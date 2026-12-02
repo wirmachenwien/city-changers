@@ -25,10 +25,20 @@ console.log(JSON.stringify(Object.fromEntries(numbers)));
         result = subprocess.run(["node", "--input-type=module", "-e", script],
                                 cwd=ROOT, check=True, capture_output=True, text=True)
         self.assertEqual(json.loads(result.stdout), question_numbers())
-        for lang in ("en", "de", "sl"):
-            numbers = [number for identifier, number in question_numbers().items()
-                       if identifier.startswith(f"{lang}-")]
-            self.assertTrue(numbers)
+        works = json.loads((ROOT / "src/data/works.json").read_text())
+        # Language keys can contain hyphens (e.g. "de-x-einfach"), so a short
+        # prefix like "de-" would wrongly match "de-x-einfach-*" ids. Match each
+        # question id to its exact configured language using the longest prefix.
+        langs = sorted(works, key=len, reverse=True)
+        by_lang: dict[str, list[int]] = {lang: [] for lang in langs}
+        for identifier, number in question_numbers().items():
+            for lang in langs:
+                if identifier.startswith(lang + "-"):
+                    by_lang[lang].append(number)
+                    break
+        for lang in langs:
+            numbers = by_lang[lang]
+            self.assertTrue(numbers, f"no questions for language {lang!r}")
             self.assertEqual(numbers, list(range(1, len(numbers) + 1)))
 
     def test_numbering_updates_after_inserting_questions(self):
