@@ -24,6 +24,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      audio_status: ${{ steps.audio-check.outputs.status }}
     permissions:
       contents: write
       pages: read
@@ -72,10 +74,9 @@ jobs:
       - name: Check color registry, generated outputs and contrast
         run: npm run colors:check && node --test scripts/tests/colors.test.mjs
 
-      - name: Check audio code and committed edition (no generation or uploads)
-        run: |
-          npm run audio:check -- --allow-missing
-          npm run audio:test
+      - name: Check committed audio integrity and report freshness (no generation or uploads)
+        id: audio-check
+        run: npm run audio:check -- --allow-missing --allow-stale --report
 
       - name: Build static site, PDFs, EPUBs and search index
         run: npm run build
@@ -89,6 +90,9 @@ jobs:
           PLAUSIBLE_DOMAIN: ${{ vars.PLAUSIBLE_DOMAIN }}
           PLAUSIBLE_SCRIPT_SRC: ${{ vars.PLAUSIBLE_SCRIPT_SRC }}
 
+      - name: Test audio code and rendered audio availability
+        run: npm run audio:test
+
       - name: Check translations, links, sitemap and search index
         run: npm run check:site
 
@@ -101,7 +105,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Verify referenced audio release before deployment (no uploads)
-        run: npm run audio:release -- --verify --allow-missing
+        run: npm run audio:release -- --verify --allow-missing --allow-stale
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -113,6 +117,8 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
 
     environment:
       name: github-pages
@@ -122,3 +128,28 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  audio-reminder:
+    name: Maintain audio update reminder
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    # Notification failures must never undo or block a successful deployment.
+    continue-on-error: true
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Checkout reminder script
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Create, update or close the audio reminder
+        run: node scripts/audio/reminder-issue.mjs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUDIO_STATUS: ${{ needs.build.outputs.audio_status }}
+          DEPLOYMENT_URL: ${{ needs.deploy.outputs.page_url }}

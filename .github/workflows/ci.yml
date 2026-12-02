@@ -57,10 +57,8 @@ jobs:
       - name: Check derived config files are in sync
         run: npm run check:config
 
-      - name: Check audio code and committed edition (no generation or uploads)
-        run: |
-          npm run audio:check -- --allow-missing
-          npm run audio:test
+      - name: Check committed audio integrity and report freshness (no generation or uploads)
+        run: npm run audio:check -- --allow-missing --allow-stale --report
 
       - name: Check theme behavior without a browser
         run: node --test scripts/tests/theme.test.mjs
@@ -73,6 +71,9 @@ jobs:
 
       - name: Build static site, PDFs, EPUBs and search index
         run: npm run build
+
+      - name: Test audio code and rendered audio availability
+        run: npm run audio:test
 
       - name: Check translations, links, sitemap and search index
         run: npm run check:site

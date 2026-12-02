@@ -67,6 +67,11 @@ class FakeGitHub:
 
 
 class ReleaseTest(unittest.TestCase):
+    def test_allow_stale_is_verify_only(self):
+        for options in [{}, {"publish": True}]:
+            with self.subTest(options=options), self.assertRaisesRegex(ValueError, "only permitted with --verify"):
+                AUDIO.run(allow_stale=True, **options)
+
     def test_date_tags_use_the_same_day_ordinal_and_reject_invalid_editions(self):
         for kind in ["audio", "brand"]:
             for revision, suffix in [(0, ""), (1, "a"), (2, "b"), (26, "z"), (27, "aa")]:
@@ -315,6 +320,9 @@ class ReleaseTest(unittest.TestCase):
                  patch.object(AUDIO, "require_committed", return_value="commit"), patch.object(AUDIO, "find_release", return_value=remote), \
                  patch.object(AUDIO, "publish_release") as publish:
                 AUDIO.run(verify=True)
+                publish.assert_not_called()
+                AUDIO.run(verify=True, allow_stale=True)
+                self.assertIn('--allow-stale', AUDIO.checked.call_args.args)
                 publish.assert_not_called()
 
 

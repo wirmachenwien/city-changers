@@ -14,6 +14,10 @@ import { outputProcessingHash, outputProcessingValid, audiobookSequenceMatches }
 import legacy from '../../audio/legacy-output.json' with { type: 'json' };
 import { makePlan } from '../audio/plan.mjs';
 import { spawnSync } from 'node:child_process';
+import { audioFreshness } from '../audio/check-release.mjs';
+import { audiobookMetadataHash } from '../audio/audiobook-metadata.mjs';
+import { syncAudioReminder, marker } from '../audio/reminder-issue.mjs';
+import { audioFreshnessSummary } from '../audio/freshness-report.mjs';
 
 const revision = 'a'.repeat(20);
 const artifact = extension => ({ file: `${revision}/en/01.${extension}`, bytes: 10, sha256: hash(extension), url: `/audio/${revision}/en/01.${extension}` });
@@ -43,7 +47,7 @@ test('release gate rejects stale encoders even after a global plan-hash update',
   const plan = makePlan();
   const published = JSON.parse(readFileSync('audio/published.json', 'utf8'));
   const root = temporary();
-  for (const file of ['audio/config.json', 'audio/blocks.json', 'audio/overrides.json', 'audio/sentence-timing-corrections.json',
+  for (const file of ['audio/config.json', 'audio/edition.json', 'audio/blocks.json', 'audio/overrides.json', 'audio/sentence-timing-corrections.json',
     'src/data/works.json', 'src/data/glossary.json', plan.config.metadata.cover,
     ...plan.chapters.map(c => `src/content/book/${c.id}.mdx`), ...published.chapters.map(c => `public/audio/${c.cues.file}`)]) {
     mkdirSync(join(root, file, '..'), { recursive: true });
@@ -61,9 +65,85 @@ test('release gate rejects stale encoders even after a global plan-hash update',
     const pub=read('audio/published.json');pub.planHash=makePlan().planHash;
     const release=releaseInventory(pub);write('audio/release.json',release);write('audio/published.json',release.publication);
     assert.throws(()=>checkAudioRelease(),/stale.incomplete audio release/);
+    assert.equal(checkAudioRelease({allowStale:true}).tag,release.tag);
+    const {writeFileSync,readFileSync}=await import('node:fs');
+    const source='src/content/book/'+pub.chapters[0].id+'.mdx';
+    writeFileSync(source,readFileSync(source,'utf8')+'\\n\\nA newly added paragraph that needs narration.\\n');
+    assert.equal(checkAudioRelease({allowStale:true}).tag,release.tag,'Old cues are validated against their published blocks, not edited text');
+    const cue='public/audio/'+release.publication.chapters[0].cues.file;
+    writeFileSync(cue,readFileSync(cue,'utf8')+' ');
+    assert.throws(()=>checkAudioRelease({allowStale:true}),/invalid website artifact/);
   `;
   const result = spawnSync(process.execPath, ['--input-type=module', '-e', script], { cwd: root, encoding: 'utf8' });
   assert.equal(result.status, 0, result.stderr);
+});
+
+test('freshness identifies changed chapters and language books without requiring new recordings', () => {
+  const plan = makePlan();
+  const edition = JSON.parse(readFileSync('audio/edition.json', 'utf8'));
+  const pub = { planHash: plan.planHash, chapters: plan.chapters.map(c => ({ ...c, revision, processingHash: outputProcessingHash(plan.config.processing) })),
+    audiobooks: [...new Set(plan.chapters.map(c => c.lang))].map(lang => ({ lang, revision, metadataHash: audiobookMetadataHash(plan, lang),
+      processingHash: outputProcessingHash(plan.config.processing), chapterIds: plan.chapters.filter(c => c.lang === lang).map(c => c.id) })) };
+  assert.equal(audioFreshness(plan, pub, edition).stale, false);
+  pub.chapters[0].sourceHash = hash('old source');
+  const stale = audioFreshness(plan, pub, edition);
+  assert.deepEqual(stale.chapters.map(c => c.id), [plan.chapters[0].id]);
+  assert.deepEqual(stale.audiobooks, [plan.chapters[0].lang]);
+  assert.match(audioFreshnessSummary(stale), /Chapters to update/);
+  const missing = audioFreshness(plan, null);
+  assert.equal(missing.chapters.length, plan.chapters.length);
+  assert.equal(missing.audiobooks.length, 3);
+  assert.equal(missing.stale, true);
+});
+
+test('CI reporting emits a warning, summary and machine-readable status without bypassing integrity', () => {
+  const root = temporary(), summary = join(root, 'summary.md'), output = join(root, 'output.txt');
+  const result = spawnSync(process.execPath, ['scripts/audio/check-release.mjs', '--allow-missing', '--allow-stale', '--report'], {
+    encoding: 'utf8', env: { ...process.env, GITHUB_ACTIONS: 'true', GITHUB_STEP_SUMMARY: summary, GITHUB_OUTPUT: output },
+  });
+  assert.equal(result.status, 0, result.stderr);
+  const status = JSON.parse(readFileSync(output, 'utf8').trim().slice('status='.length));
+  assert.equal(typeof status.stale, 'boolean');
+  assert.match(readFileSync(summary, 'utf8'), /## Audio edition/);
+  if (status.stale) assert.match(result.stdout, /::warning title=Audio update needed::/);
+});
+
+test('reminder creates once, updates/reopens, closes and ignores user issues and PRs', async () => {
+  const status = { stale: true, chapters: [{ id: 'en/01', title: 'Chapter one', lang: 'en' }], audiobooks: ['en'] };
+  const run = async (issues, status) => {
+    const calls = [];
+    await syncAudioReminder({ status, repository: 'test/repo', runUrl: 'https://example.com/run', deploymentUrl: 'https://example.com/site',
+      request: async (...args) => { calls.push(args); return args[0] === 'GET' ? issues : {}; } });
+    return calls;
+  };
+  const created = await run([{ number: 1, user: { type: 'User' }, body: marker }], status);
+  assert.equal(created[1][0], 'POST');
+  assert.match(created[1][2].body, /en\/01/);
+  assert.match(created[1][2].body, /https:\/\/example.com\/site/);
+  assert.match(created[1][2].body, /https:\/\/github.com\/test\/repo\/blob\/main\/audio\/README.md/);
+  for (const state of ['open', 'closed']) {
+    const updated = await run([{ number: 42, state, user: { type: 'Bot' }, body: marker }], status);
+    assert.equal(updated[1][0], 'PATCH');
+    assert.equal(updated[1][1], '/repos/test/repo/issues/42');
+    assert.equal(updated[1][2].state, 'open');
+  }
+  const current = { stale: false, chapters: [], audiobooks: [] };
+  const closed = await run([{ number: 42, user: { type: 'Bot' }, body: marker }], current);
+  assert.equal(closed[1][2].state, 'closed');
+  assert.equal((await run([], current)).length, 1);
+  assert.equal((await run([{ number: 3, pull_request: {}, user: { type: 'Bot' }, body: marker }], status))[1][0], 'POST');
+});
+
+test('reminder paginates old issues and propagates notification errors', async () => {
+  let pages = 0;
+  const status = { stale: false, chapters: [], audiobooks: [] };
+  await syncAudioReminder({ status, repository: 'test/repo', request: async (method, url) => {
+    if (method === 'PATCH') return {};
+    pages++;
+    return pages === 1 ? Array.from({ length: 100 }, () => ({ body: 'other issue' })) : [{ number: 42, body: marker, user: { type: 'Bot' } }];
+  } });
+  assert.equal(pages, 2);
+  await assert.rejects(syncAudioReminder({ status, repository: 'test/repo', request: async () => { throw new Error('Permission denied'); } }), /Permission denied/);
 });
 
 test('site checker validates navigation options, not audio playback speed values', () => {

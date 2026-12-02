@@ -207,6 +207,21 @@ There is no paid generation, assembly or upload in normal site builds, dev or CI
 Deployment verifies the committed public release and MP3 range responses before
 uploading Pages. Publish an edition **before pushing its manifest to main**;
 the deployment gate deliberately rejects unpublished/mismatched releases.
+Audio **freshness** is not a deployment gate: PR and deployment checks use
+`audio:check -- --allow-missing --allow-stale --report` to show a warning and a
+workflow summary listing affected chapters and language audiobooks. Existing
+catalogue, cue checksum/structure and remote release integrity checks still fail
+on corruption, mismatched inventories or unpublished releases. Stale chapter
+players and incomplete language audiobook downloads remain hidden on the site.
+
+After a successful production deployment, a separate job with `issues: write`
+maintains one bot-owned **Update the audio edition** issue. It lists affected
+chapters/languages, links to the deployment and documents the update procedure.
+It closes when audio is current, and reopens for future updates. PRs never write
+issues. Notification failures produce a warning without blocking deployment;
+check that repository Issues are enabled if the reminder job fails.
+Local `audio:check` and publication remain strict. `audio:release -- --verify
+--allow-stale` is only for verifying an older edition, never publishing one.
 Do not delete the release referenced by `audio/published.json`, nor a brand
 release still used by the deployed site. Published release tags are download
 addresses, not disposable build caches. Native immutability protects attachments

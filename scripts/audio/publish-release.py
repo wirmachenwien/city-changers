@@ -68,11 +68,15 @@ def range_check(asset):
                 raise ValueError(f"Audio byte-range delivery failed: {asset['releaseAsset']}")
 
 
-def run(*, publish=False, verify=False, allow_missing=False):
+def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
+    if allow_stale and not verify:
+        raise ValueError('--allow-stale is only permitted with --verify; publication must be current')
     # Offline validation is always first. No GH access when no edition exists.
     args = ["node", "scripts/audio/check-release.mjs"]
     if allow_missing:
         args.append("--allow-missing")
+    if allow_stale:
+        args.append("--allow-stale")
     print(checked(*args))
     inventory_file = ROOT / "audio/release.json"
     if not inventory_file.exists():
@@ -133,9 +137,10 @@ def main():
     modes.add_argument("--publish", action="store_true", help="Upload/resume an immutable release from committed local outputs")
     modes.add_argument("--verify", action="store_true", help="Verify an existing public release and MP3 range support; no uploads")
     parser.add_argument("--allow-missing", action="store_true", help="Allow a checkout without an audio edition (deployment gate)")
+    parser.add_argument("--allow-stale", action="store_true", help="Verify integrity of an older edition without requiring current content (verify only)")
     args = parser.parse_args()
     try:
-        run(publish=args.publish, verify=args.verify, allow_missing=args.allow_missing)
+        run(publish=args.publish, verify=args.verify, allow_missing=args.allow_missing, allow_stale=args.allow_stale)
     except (ValueError, RuntimeError, OSError) as error:
         parser.exit(1, f"Audio release: {error}\n")
 
