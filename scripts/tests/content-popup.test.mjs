@@ -67,12 +67,12 @@ function environment() {
   for (const [key, value] of Object.entries(globals)) Object.defineProperty(globalThis, key, { value, configurable: true });
   return {
     document, window, frames,
-    trigger: (describedBy, action, interactive) => {
+    trigger: (describedBy, action, interactive, selectableTrigger, navigateOnClick) => {
       const trigger = new Element('button');
       trigger.setAttribute('title', 'Native duplicate');
       if (describedBy) trigger.setAttribute('aria-describedby', describedBy);
       document.body.append(trigger);
-      bindContentPopup(trigger, { content: () => 'Definition', label: 'Term', closeLabel: 'Close', action, interactive });
+      bindContentPopup(trigger, { content: () => 'Definition', label: 'Term', closeLabel: 'Close', action, interactive, selectableTrigger, navigateOnClick });
       return trigger;
     },
     popup: () => document.body.children.find(child => child.className?.split(' ').includes('content-popup')),
@@ -90,6 +90,75 @@ function environment() {
     },
   };
 }
+
+test('glossary previews preserve native navigation for clicks, keyboard activation and modified clicks', () => {
+  const env = environment();
+  try {
+    const trigger = env.trigger(undefined, undefined, false, true, true);
+    assert.equal(trigger.getAttribute('aria-haspopup'), null, 'the link does not claim to activate a dialog');
+    for (const event of [{ detail: 1 }, { detail: 0 }, { detail: 1, metaKey: true }, { detail: 1, ctrlKey: true }, { detail: 1, shiftKey: true }, { detail: 1, pointerType: 'touch' }]) {
+      let prevented = false;
+      trigger.emit('click', { ...event, preventDefault: () => { prevented = true; } });
+      assert.equal(prevented, false, 'link activation retains the browser default');
+      assert.equal(env.popup(), undefined, 'clicks do not create a pinned popup');
+    }
+    trigger.emit('focus');
+    assert.equal(env.popup().getAttribute('role'), 'tooltip');
+    assert.notEqual(env.document.activeElement, env.popup().children[0], 'focus is not moved into the preview');
+    env.document.emit('keydown', { key: 'Escape' });
+    assert.equal(env.popup(), undefined);
+    env.window.getSelection = () => null;
+    trigger.emit('pointerenter', { pointerType: 'mouse', buttons: 0 });
+    assert.ok(env.popup(), 'hover still previews definitions');
+    let prevented = false;
+    trigger.emit('click', { detail: 1, preventDefault: () => { prevented = true; } });
+    assert.equal(prevented, false, 'an open hover preview does not intercept navigation');
+    assert.equal(env.popup().children[0].hidden, true, 'click does not pin the preview');
+  } finally { env.cleanup(); }
+});
+
+test('selectable triggers ignore selection gestures but retain keyboard and touch activation', () => {
+  const env = environment();
+  try {
+    const trigger = env.trigger(undefined, undefined, false, true);
+    let selected = false;
+    env.window.getSelection = () => ({ isCollapsed: !selected, containsNode: node => node === trigger });
+    trigger.emit('pointerenter', { pointerType: 'mouse', buttons: 1 });
+    assert.equal(env.popup(), undefined, 'dragging across a term does not preview it');
+    trigger.emit('pointerenter', { pointerType: 'mouse', buttons: 0 });
+    assert.ok(env.popup(), 'ordinary hover still previews');
+    selected = true;
+    trigger.emit('click', { detail: 2 });
+    assert.equal(env.popup(), undefined, 'selecting a word dismisses its unpinned preview');
+    assert.equal(trigger.getAttribute('aria-expanded'), 'false');
+    trigger.emit('pointerenter', { pointerType: 'mouse', buttons: 0 });
+    trigger.emit('click', { detail: 1 });
+    assert.equal(env.popup(), undefined, 'partial or full selection does not pin a popup');
+    trigger.emit('click', { detail: 0 });
+    assert.equal(trigger.getAttribute('aria-expanded'), 'true', 'keyboard activation works even with a selection');
+    env.popup().children[0].emit('click');
+    selected = false;
+    trigger.emit('pointerenter', { pointerType: 'touch', buttons: 0 });
+    assert.equal(env.popup(), undefined);
+    trigger.emit('click', { detail: 1, pointerType: 'touch' });
+    assert.equal(trigger.getAttribute('aria-expanded'), 'true', 'a normal touch tap opens the popup');
+  } finally { env.cleanup(); }
+});
+
+test('selection elsewhere does not block a selectable trigger or close a pinned popup', () => {
+  const env = environment();
+  try {
+    const trigger = env.trigger(undefined, undefined, false, true);
+    let intersects = false;
+    env.window.getSelection = () => ({ isCollapsed: false, containsNode: () => intersects });
+    trigger.emit('click', { detail: 1 });
+    const popup = env.popup();
+    assert.ok(popup);
+    intersects = true;
+    trigger.emit('click', { detail: 1 });
+    assert.equal(env.popup(), popup, 'selection does not toggle an already pinned popup');
+  } finally { env.cleanup(); }
+});
 
 test('definition links use dialog semantics and stay open when keyboard focus enters', () => {
   const env = environment();

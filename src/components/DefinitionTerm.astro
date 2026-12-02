@@ -5,13 +5,17 @@ import { smartQuotes } from '../lib/smart-quotes';
 import type { Language } from '../data/locales';
 import { glossaryMarkdown, glossaryText } from '../lib/glossary-markdown.mjs';
 import { textLinkMarkup } from '../lib/text-link-underlines.mjs';
+import { glossaryTermUrl } from '../lib/glossary-links';
 
 interface Props {
   term: string;
   definition: string;
   lang?: Language;
+  href?: string;
 }
-const { term, definition, lang } = Astro.props;
+const { term, definition, lang, href } = Astro.props;
+const destination = href ?? glossaryTermUrl(lang ?? 'en', term);
+if (!destination) throw new Error(`<DefinitionTerm> needs an href for terms not in the glossary: ${term}`);
 // Author-supplied strings bypass the markdown pipeline, so quotes are
 // localised here to match the hast-transformed prose (only when lang is
 // known).
@@ -19,6 +23,4 @@ const displayTerm = lang ? smartQuotes(term, lang) : term;
 const displayDefinition = lang ? smartQuotes(glossaryText(definition), lang) : glossaryText(definition);
 const definitionHtml = textLinkMarkup(glossaryMarkdown(definition, (text: string) => lang ? smartQuotes(text, lang) : text));
 ---
-<dfn>
-  <button type="button" class="definition-term" data-definition={displayDefinition} data-definition-html={definitionHtml} title={displayDefinition}>{displayTerm}</button>
-</dfn>
+<a href={destination} class="definition-term" data-definition={displayDefinition} data-definition-html={definitionHtml} title={displayDefinition}>{displayTerm}</a>

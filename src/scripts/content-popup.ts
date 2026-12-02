@@ -8,6 +8,8 @@ interface PopupOptions {
   closeLabel: string;
   action?: { href: string; label: string };
   interactive?: boolean;
+  selectableTrigger?: boolean;
+  navigateOnClick?: boolean;
   onToggle?: (open: boolean) => void;
 }
 
@@ -28,10 +30,25 @@ export function bindContentPopup(trigger: HTMLElement, options: PopupOptions): {
   const id = `content-popup-${++nextId}`;
   const describedBy = trigger.getAttribute('aria-describedby');
   trigger.removeAttribute('title');
-  trigger.setAttribute('aria-haspopup', 'dialog');
+  if (!options.navigateOnClick) trigger.setAttribute('aria-haspopup', 'dialog');
   trigger.setAttribute('aria-expanded', 'false');
 
+  function isSelectingTrigger(): boolean {
+    if (!options.selectableTrigger) return false;
+    const selection = window.getSelection();
+    return Boolean(selection && !selection.isCollapsed && selection.containsNode(trigger, true));
+  }
+
   trigger.addEventListener('click', (event) => {
+    // Real glossary links retain navigation, modified clicks and native menus.
+    if (options.navigateOnClick) return;
+    // A drag/double-click selects prose rather than pinning its definition.
+    // Keyboard and assistive-technology activation (detail 0) still works.
+    if (event.detail !== 0 && isSelectingTrigger()) {
+      const existing = openPopups.get(trigger);
+      if (existing && !existing.pinned) existing.close();
+      return;
+    }
     event.preventDefault();
     const existing = openPopups.get(trigger);
     if (existing) {
@@ -43,6 +60,7 @@ export function bindContentPopup(trigger: HTMLElement, options: PopupOptions): {
   });
   trigger.addEventListener('pointerenter', (event) => {
     if (event.pointerType === 'touch') return;
+    if (options.selectableTrigger && (event.buttons || isSelectingTrigger())) return;
     const existing = openPopups.get(trigger);
     if (existing) existing.cancelDismiss();
     else open(false);
@@ -50,6 +68,12 @@ export function bindContentPopup(trigger: HTMLElement, options: PopupOptions): {
   trigger.addEventListener('pointerleave', () => {
     openPopups.get(trigger)?.dismissPreview();
   });
+  if (options.navigateOnClick) {
+    trigger.addEventListener('focus', () => {
+      if (!openPopups.has(trigger)) open(false);
+    });
+    trigger.addEventListener('blur', () => openPopups.get(trigger)?.dismissPreview());
+  }
 
   function restoreDescription(): void {
     if (describedBy) trigger.setAttribute('aria-describedby', describedBy);

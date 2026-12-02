@@ -1,4 +1,4 @@
-// Shared definition popups for native buttons inside <dfn> elements.
+// Definition previews enhance ordinary glossary links without replacing navigation.
 import { bindContentPopup } from './content-popup';
 import { t } from '../lib/i18n';
 import { languages, type Language } from '../data/locales';
@@ -17,6 +17,8 @@ export function initDefinitions(): void {
     bindContentPopup(term, {
       content: () => content.content.cloneNode(true),
       interactive: Boolean(content.content.querySelector('a[href]')),
+      selectableTrigger: true,
+      navigateOnClick: term.matches('a[href]'),
       label: term.textContent?.trim() ?? '',
       closeLabel: t(lang, 'input.close', 'Close'),
     });

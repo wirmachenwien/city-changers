@@ -10,6 +10,7 @@ import { enhanceExternalLinks } from './external-links.mjs';
 import { enhanceTextLinks, textLinkMarkup } from './text-link-underlines.mjs';
 import { markSentenceHooks } from './audio-sentences.mjs';
 import { glossaryMarkdown, glossaryText } from './glossary-markdown.mjs';
+import { glossaryTermUrl } from './glossary-links.ts';
 
 const SKIP_TAGS = new Set(['a', 'button', 'code', 'pre', 'dfn', 'dt', 'dd', 'script', 'style']);
 const textContent = node => node.type === 'text' ? node.value
@@ -53,15 +54,13 @@ function highlightGlossary(tree, lang) {
         seen.add(entry.term);
         if (match.index > end) result.push({ type: 'text', value: node.value.slice(end, match.index) });
         result.push({
-          type: 'element', tagName: 'dfn', properties: {}, children: [{
-            type: 'element', tagName: 'button',
-            properties: {
-              type: 'button', className: ['definition-term'],
-              dataDefinition: glossaryText(entry.definition), title: glossaryText(entry.definition),
-              dataDefinitionHtml: textLinkMarkup(glossaryMarkdown(entry.definition)),
-            },
-            children: [{ type: 'text', value: match[0] }],
-          }],
+          type: 'element', tagName: 'a',
+          properties: {
+            href: glossaryTermUrl(lang, entry.term), className: ['definition-term'],
+            dataDefinition: glossaryText(entry.definition), title: glossaryText(entry.definition),
+            dataDefinitionHtml: textLinkMarkup(glossaryMarkdown(entry.definition)),
+          },
+          children: [{ type: 'text', value: match[0] }],
         });
         end = match.index + match[0].length;
       }

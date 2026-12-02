@@ -2111,15 +2111,12 @@ html:not(.js-fold) .accordion-content {
 }
 
 .definition-term {
-  appearance: none;
-  border: 0;
-  padding: 0;
-  background: transparent;
+  /* Ordinary inline links preserve selection, rich-text copying and punctuation wrapping. */
+  display: inline;
   color: inherit;
   font: inherit;
-  text-align: inherit;
   text-decoration: underline dotted;
-  cursor: help;
+  cursor: pointer;
 }
 
 /* ---------- Heading permalinks ---------- */

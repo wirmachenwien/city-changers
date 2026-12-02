@@ -5,9 +5,39 @@ import { parseHTML } from 'linkedom';
 import { renderProse } from '../../src/lib/render-prose.mjs';
 import { glossaryTerms } from '../../src/data/glossary.ts';
 import { languages } from '../../handbook.config.ts';
+import { glossaryTermUrl } from '../../src/lib/glossary-links.ts';
+import { slugifyTerms } from '../../src/lib/slug.ts';
+import { bookUrl } from '../../src/lib/site.ts';
 
 const render = (html, options = {}) => parseHTML(`<html><body>${renderProse(html, { lang: 'en', ...options })}</body></html>`).document;
-const explicit = (term, definition = 'Author-supplied definition') => `<dfn><button type="button" class="definition-term" data-definition="${definition}" title="${definition}">${term}</button></dfn>`;
+const explicit = (term, definition = 'Author-supplied definition') => `<a href="/book/en/glossary.html#term" class="definition-term" data-definition="${definition}" title="${definition}">${term}</a>`;
+
+test('glossary links resolve localized canonical entries and inflected forms to the list anchors', () => {
+  for (const lang of languages) {
+    const entries = glossaryTerms[lang];
+    const slugs = slugifyTerms(entries.map(entry => entry.term));
+    entries.forEach((entry, index) => {
+      const expected = `${bookUrl(lang, 'glossary')}#${slugs[index]}`;
+      assert.equal(glossaryTermUrl(lang, entry.term), expected);
+      for (const form of entry.forms) assert.ok(glossaryTermUrl(lang, form)?.startsWith(`${bookUrl(lang, 'glossary')}#`));
+    });
+    assert.equal(glossaryTermUrl(lang, 'Not a glossary term'), undefined);
+  }
+});
+
+test('quoted glossary terms retain adjacent punctuation and ordinary rich-text link markup', () => {
+  const text = 'Wien diskutiert auch über günstigere Lösungen: die „Low-Traffic-Grätzl“. „Grätzl“ ist ein Wiener Wort für Nachbarschaft.';
+  const document = render(`<p>${text}</p>`, { lang: 'de', glossary: true });
+  const link = document.querySelector('a.definition-term');
+  assert.equal(link.textContent, 'Low-Traffic-Grätzl');
+  assert.ok(link.previousSibling.textContent.endsWith('„'));
+  assert.ok(link.nextSibling.textContent.startsWith('“.'));
+  assert.equal(document.querySelector('button, dfn'), null);
+  assert.equal(document.body.textContent, text);
+  // Rich-text consumers may discard controls; glossary words remain link text.
+  for (const control of document.querySelectorAll('button, input, select')) control.remove();
+  assert.equal(document.body.textContent, text);
+});
 
 test('heading permalinks exist in rendered HTML with stable IDs, localized labels and decorative icons', () => {
   const document = render('<h1 id="title">Title</h1><h2 id="already-stable">A <em>heading</em></h2><aside><h3 id="component-heading">Component heading</h3></aside><h3>No ID</h3><h4 id="small">Small</h4>', { anchorLabel: 'Link zum Abschnitt' });
@@ -38,8 +68,10 @@ for (const lang of languages) {
     assert.equal(marks[0].textContent, form);
     assert.equal(marks[0].getAttribute('data-definition'), entry.definition);
     assert.equal(marks[0].getAttribute('title'), entry.definition);
-    assert.equal(marks[0].getAttribute('type'), 'button');
-    assert.equal(marks[0].parentElement.tagName, 'DFN');
+    assert.equal(marks[0].tagName, 'A');
+    assert.equal(marks[0].getAttribute('href'), glossaryTermUrl(lang, entry.term));
+    assert.equal(marks[0].parentElement.tagName, 'P');
+    assert.equal(document.querySelector('dfn'), null);
     assert.equal(document.querySelector('h1 [data-definition]'), null);
     assert.equal(document.querySelector('aside [data-definition]'), null);
   });
@@ -68,7 +100,7 @@ test('explicit and automatic definitions share document-order deduplication', ()
   ]) {
     const document = render(html, { glossary: true });
     assert.equal(document.querySelectorAll('[data-definition]').length, 1);
-    assert.equal(document.querySelectorAll('dfn').length, 1);
+    assert.equal(document.querySelectorAll('dfn').length, 0);
     assert.equal(document.querySelector('[data-definition]').getAttribute('data-definition'), expected);
     assert.equal(document.body.textContent, form.repeat(3));
     const once = renderProse(html, { lang: 'en', glossary: true });
@@ -81,7 +113,7 @@ test('title definitions do not consume the first prose occurrence and custom ter
   const document = render(`<h1>${explicit(form)}</h1><p>${form}</p>${explicit('Custom author term')}`, { glossary: true });
   assert.equal(document.querySelectorAll('[data-definition]').length, 3);
   assert.ok(document.querySelector('p [data-definition]'));
-  assert.equal(document.querySelectorAll('button')[2].textContent, 'Custom author term');
+  assert.equal(document.querySelectorAll('[data-definition]')[2].textContent, 'Custom author term');
 });
 
 test('word boundaries, longest variants, separators, and repeated matches retain surrounding text', () => {
@@ -95,9 +127,9 @@ test('one pass combines heading, glossary and external-link markup without nesti
   const document = render(`<h2 id="topic">${form}</h2><p><a href="https://example.org">${form}</a><img src="street.jpg" alt="Street"></p>`, {
     glossary: true, external: { site: 'https://city.example/', notice: 'Opens in a new tab' },
   });
-  assert.ok(document.querySelector('h2 > dfn > button[data-definition]'));
+  assert.ok(document.querySelector('h2 > a[data-definition]'));
   assert.ok(document.querySelector('h2 > a[data-heading-anchor]'));
-  assert.equal(document.querySelector('a button, button a'), null);
+  assert.equal(document.querySelector('a button, button a, a a'), null);
   assert.equal(document.querySelector('p a').getAttribute('target'), '_blank');
   assert.ok(document.querySelector('p a .external-link-icon'));
   assert.ok(document.querySelector('img'));
