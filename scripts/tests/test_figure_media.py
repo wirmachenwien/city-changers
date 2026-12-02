@@ -19,6 +19,18 @@ def builder(name):
 
 
 class FigureMediaTest(unittest.TestCase):
+    def test_paired_photos_export_both_images_with_one_caption(self):
+        pdf, epub = builder("build-pdf"), builder("build-epub")
+        source = '<Figure src="first.jpg" alt="Table" secondSrc="second.jpg" secondAlt="Banners">Shared photo credit</Figure>'
+        book = epub.EpubBook("en", {"title": "Test"}, Path("unused.epub"))
+        with patch.object(pdf, "image_uri", side_effect=lambda name: f"file:///{name}"), patch.object(book, "add_figure", side_effect=lambda name, *args: name):
+            for output in (pdf.convert_mdx(source, "en"), book.convert_mdx(source)):
+                self.assertEqual(output.count("<figure"), 1)
+                self.assertEqual(output.count("<figcaption>"), 1)
+                self.assertEqual(output.count("<img"), 2)
+                for value in ("first.jpg", "second.jpg", "Table", "Banners", "Shared photo credit"):
+                    self.assertIn(value, output)
+
     def test_exporters_ignore_commented_components_before_resolving_assets(self):
         pdf, epub = builder("build-pdf"), builder("build-epub")
         source = '''Visible text.

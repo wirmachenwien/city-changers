@@ -23,6 +23,8 @@ const displayLabel = lang ? smartQuotes(label ?? t(lang, 'slideshow.slides', 'Sl
   <div class="slide-nav">
     <button type="button" data-slide-prev aria-label={lang ? t(lang, 'nav.previous', 'Previous') : 'Previous'}><Icon name="arrow-left" /></button>
     <span data-slide-count aria-live="polite" />
+    <span class="slide-loading" aria-hidden="true"><Icon name="pebble-outline" /></span>
     <button type="button" data-slide-next aria-label={lang ? t(lang, 'nav.next', 'Next') : 'Next'}><Icon name="arrow-right" /></button>
   </div>
+  <span class="visually-hidden" data-slide-status role="status"></span>
 </div>

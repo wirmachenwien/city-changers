@@ -3,6 +3,7 @@
 // Looks up raster images by filename across book and site asset folders,
 // or embeds YouTube, Vimeo and local video files.
 import { Image } from 'astro:assets';
+import FigureImageGroup from './FigureImageGroup.astro';
 import { smartQuotes } from '../lib/smart-quotes';
 import { t } from '../lib/i18n';
 import type { Language } from '../data/locales';
@@ -14,6 +15,9 @@ interface Props {
   /** Bundled image filename, provider URL, or local video URL. */
   src: string;
   alt?: string;
+  /** Optional second photo, sharing this figure's caption. */
+  secondSrc?: string;
+  secondAlt?: string;
   caption?: string;
   eager?: boolean;
   lang?: Language;
@@ -32,6 +36,8 @@ interface Props {
 const {
   src,
   alt,
+  secondSrc,
+  secondAlt,
   caption,
   eager = false,
   lang = 'en',
@@ -52,6 +58,8 @@ if (!src?.trim()) throw new Error('Figure: src must be provided');
 const parsedVideo = resolveFigureVideo(src, customPoster);
 
 let image: ImageMetadata | undefined;
+let secondImage: ImageMetadata | undefined;
+if (secondSrc && parsedVideo) throw new Error('Figure: paired figures support images only');
 
 if (!parsedVideo) {
   if (alt === undefined) throw new Error(`Figure: image "${src}" requires alt (use alt="" only for decorative images)`);
@@ -67,12 +75,24 @@ if (!parsedVideo) {
     throw new Error(`Figure: unknown image "${src}"`);
   }
   image = match[1].default;
+  if (secondSrc) {
+    if (secondAlt === undefined) throw new Error(`Figure: image "${secondSrc}" requires secondAlt`);
+    const secondMatch = Object.entries(images).find(([path]) => path.endsWith(`/${secondSrc.split('/').pop()}`));
+    if (!secondMatch) throw new Error(`Figure: unknown image "${secondSrc}"`);
+    secondImage = secondMatch[1].default;
+  }
 }
+// Natural aspect-ratio columns give portrait/landscape photos equal heights
+// without cropping either image. On narrow screens each keeps its own ratio.
+const ratio = image ? image.width / image.height : 1;
+const secondRatio = secondImage ? secondImage.width / secondImage.height : 0;
+const pairFraction = secondImage ? ratio / (ratio + secondRatio) : undefined;
 ---
 <figure
   class:list={[
     'figure',
     parsedVideo && 'figure--video',
+    secondImage && 'figure--pair',
     frame === 'white' && 'figure--framed',
     size && `figure--${size}`,
     float && `figure--float-${float}`,
@@ -81,7 +101,11 @@ if (!parsedVideo) {
   data-embed={parsedVideo?.type === 'embed' ? parsedVideo.embedUrl : undefined}
   data-video-file={parsedVideo?.type === 'file' ? parsedVideo.url : undefined}
 >
-  <div class:list={['figure__media', parsedVideo && 'video-facade']}>
+  <FigureImageGroup columns={secondImage ? `${ratio}fr ${secondRatio}fr` : undefined}>
+  <div
+    class:list={['figure__media', image && frame !== 'white' && 'figure__media--image', parsedVideo && 'video-facade']}
+    style={image && frame !== 'white' ? `--figure-image-ratio: ${image.width} / ${image.height}` : undefined}
+  >
     <div class:list={['figure__stage', parsedVideo && 'video-stage']}>
       {parsedVideo ? (
         <button
@@ -102,12 +126,26 @@ if (!parsedVideo) {
           src={image!}
           alt={displayAlt}
           title={displayAlt || undefined}
-          {...figureImageProps(image!, { size, float, frame, wide })}
+          {...figureImageProps(image!, { size, float, frame, wide, pairFraction })}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
         />
       )}
     </div>
   </div>
+  {secondImage && (
+    <div class:list={['figure__media', frame !== 'white' && 'figure__media--image']} style={frame !== 'white' ? `--figure-image-ratio: ${secondImage.width} / ${secondImage.height}` : undefined}>
+      <div class="figure__stage">
+        <Image
+          src={secondImage}
+          alt={smartQuotes(secondAlt ?? '', lang)}
+          {...figureImageProps(secondImage, { size, float, frame, wide, pairFraction: 1 - pairFraction! })}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+        />
+      </div>
+    </div>
+  )}
+  </FigureImageGroup>
   {hasCaption && <figcaption>{displayCaption ?? <slot />}</figcaption>}
 </figure>

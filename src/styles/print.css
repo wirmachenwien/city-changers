@@ -407,6 +407,15 @@ figure img {
   max-width: 100%;
 }
 
+.figure-pair {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+  border-spacing: 6pt 0;
+}
+.figure-pair > div { display: table-cell; vertical-align: top; }
+.figure-pair img { width: 100%; height: auto; }
+
 figcaption {
   font: 9pt "Newsreader", Georgia, serif;
   line-height: 1.45;

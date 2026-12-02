@@ -1290,6 +1290,18 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   max-inline-size: 18rem;
 }
 
+.figure__images--pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.figure__images--pair > .figure__media { min-inline-size: 0; }
+
+@media (min-width: 40rem) {
+  .figure__images--pair { grid-template-columns: var(--figure-pair-columns); }
+}
+
 .figure--medium {
   max-inline-size: 28rem;
 }
@@ -1338,6 +1350,12 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   inline-size: 100%;
   block-size: 100%;
 }
+
+/* Photo paint and its outline share the exact same containing box. Intrinsic
+   image height must not leave an unpainted strip inside a stretched frame. */
+.figure__media--image { aspect-ratio: var(--figure-image-ratio); }
+.figure__media--image > .figure__stage { position: absolute; inset: 0; }
+.figure__media--image > .figure__stage > img { block-size: 100%; object-fit: cover; }
 
 .figure img {
   display: block;
@@ -2258,16 +2276,37 @@ html:not(.js-fold) .accordion-content {
 
 .slides .slide-stage {
   position: relative;
-  overflow: hidden;
-  border-radius: var(--radius);
+  /* Reserve room for the irregular edges instead of clipping them a second
+     time with a competing rectangular/rounded carousel mask. */
+  padding-inline: 0.375rem;
+  margin-inline: -0.375rem;
 }
 
 .slides .slide {
   display: none;
+  margin: 0;
 }
 
 .slides .slide[data-active="true"] {
   display: block;
+}
+
+.slides .slide[data-leaving] {
+  display: block;
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0.375rem;
+  pointer-events: none;
+}
+.slides[data-transitioning] .slide-stage { overflow: hidden; }
+.slides .slide-loading { display: none; color: var(--ink-soft); }
+.slides[data-loading] .slide-loading { display: inline-flex; }
+@media (prefers-reduced-motion: no-preference) {
+  .slides[data-loading] .slide-loading { animation: slide-loading-turn 900ms ease-in-out 3; }
+}
+@keyframes slide-loading-turn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(180deg); }
 }
 
 .slides .slide-nav {

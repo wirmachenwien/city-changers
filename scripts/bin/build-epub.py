@@ -279,6 +279,17 @@ class EpubBook:
             if values.get("float") in {"left", "right", "center"}:
                 classes.append(f'figure--float-{values["float"]}')
             class_attr = html.escape(" ".join(classes), quote=True)
+            if values.get("secondSrc"):
+                if "secondAlt" not in values:
+                    raise ValueError("Figure: paired images require secondAlt")
+                second_href = html.escape(self.add_figure(values["secondSrc"], values.get("size", ""), values.get("frame") == "white"), quote=True)
+                second_alt = html.escape(values["secondAlt"], quote=True)
+                return (
+                    f'<figure class="{class_attr}"><div class="figure-pair">'
+                    f'<div><img data-drawn-media="" src="{href}" alt="{alt_text}" /></div>'
+                    f'<div><img data-drawn-media="" src="{second_href}" alt="{second_alt}" /></div>'
+                    f'</div>{caption_html}</figure>'
+                )
             return f'<figure class="{class_attr}"><img data-drawn-media="" src="{href}" alt="{alt_text}" />{caption_html}</figure>'
 
         text = FIGURE_RE.sub(figure, text)

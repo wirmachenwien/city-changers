@@ -22,7 +22,7 @@
     "spoiler": { "show": "Antwort anzeigen", "hide": "Antwort verbergen" },
     "headings": { "link-to-section": "Link zu diesem Abschnitt" },
     "footnotes": { "notes": "Anmerkungen", "back-to-text": "Zurück zum Text", "jump-to-note": "Zur Anmerkung", "open": "Anmerkung öffnen", "close": "Anmerkung schließen" },
-    "slideshow": { "slides": "Bilder" },
+    "slideshow": { "slides": "Bilder", "loading": "Das nächste Bild wird geladen.", "failed": "Das Bild konnte nicht geladen werden. Bitte versuche es noch einmal." },
     "visual-toc": { "link-to-page-assistive-text": "Link zur Seite" }
   },
   "de": {
@@ -141,7 +141,9 @@
       "close": "Fußnote schließen"
     },
     "slideshow": {
-      "slides": "Folien"
+      "slides": "Folien",
+      "loading": "Das nächste Bild wird geladen.",
+      "failed": "Das Bild konnte nicht geladen werden. Bitte versuche es erneut."
     },
     "visual-toc": {
       "link-to-page-assistive-text": "Link zur Seite"
@@ -263,7 +265,9 @@
       "close": "Close footnote"
     },
     "slideshow": {
-      "slides": "Slides"
+      "slides": "Slides",
+      "loading": "Loading the next image.",
+      "failed": "The image could not be loaded. Please try again."
     },
     "visual-toc": {
       "link-to-page-assistive-text": "Go to page"
@@ -381,7 +385,9 @@
       "close": "Zapri opombo"
     },
     "slideshow": {
-      "slides": "Diapozitivi"
+      "slides": "Diapozitivi",
+      "loading": "Naslednja slika se nalaga.",
+      "failed": "Slike ni bilo mogoče naložiti. Poskusite znova."
     },
     "visual-toc": {
       "link-to-page-assistive-text": "Povezava do strani"

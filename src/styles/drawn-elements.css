@@ -416,6 +416,10 @@
     /* Let the irregular image edge bleed out, rather than indenting captions
        away from the surrounding text column. Logical margins also cover RTL. */
     .figure__media { overflow: visible; margin-inline: -.375rem; }
+    /* Bleed the pair once, not each panel independently: equal-height natural
+       ratios otherwise gain different extra image heights from that bleed. */
+    .figure__images--pair { margin-inline: -.375rem; }
+    .figure__images--pair > .figure__media { margin-inline: 0; align-self: start; }
     .figure__media::before, .figure__media::after { display: none; }
     .figure__media.drawn-ready > .figure__stage { overflow: hidden; }
     .figure__media.drawn-ready img { border-radius: 0; }

@@ -13,7 +13,12 @@ test('built figures preserve media wrappers, captions, alt text and click-to-loa
   for (const file of files) {
     const { document } = parseHTML(readFileSync(new URL(file, dist), 'utf8'));
     for (const figure of document.querySelectorAll('figure.figure')) {
-      const stage = figure.querySelector(':scope > .figure__media > .figure__stage');
+      const paired = figure.classList.contains('figure--pair');
+      const stages = figure.querySelectorAll(paired
+        ? ':scope > .figure__images--pair > .figure__media > .figure__stage'
+        : ':scope > .figure__media > .figure__stage');
+      assert.equal(stages.length, paired ? 2 : 1, `${file}: each image keeps its own media wrapper`);
+      const stage = stages[0];
       assert.ok(stage, `${file}: media wrapper and stage`);
       assert.equal(stage.querySelector('figcaption'), null, `${file}: caption stays outside media`);
       if (figure.hasAttribute('data-video')) {
@@ -25,6 +30,14 @@ test('built figures preserve media wrappers, captions, alt text and click-to-loa
       } else {
         images++;
         assert.ok(stage.querySelector('img[alt][srcset]'), `${file}: optimized image with explicit alt`);
+        if (!figure.classList.contains('figure--framed')) {
+          for (const panel of figure.querySelectorAll('.figure__media:not(.video-facade)')) {
+            assert.ok(panel.classList.contains('figure__media--image'), `${file}: photo fills the shared outline box`);
+            assert.match(panel.getAttribute('style'), /--figure-image-ratio:\s*\d+\s*\/\s*\d+/);
+            const img = panel.querySelector(':scope > .figure__stage > img');
+            assert.ok(img, `${file}: photo panel contains an image`);
+          }
+        }
       }
     }
   }

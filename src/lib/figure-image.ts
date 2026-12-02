@@ -5,8 +5,9 @@ export function figureImageProps(image: ImageMetadata, options: {
   float?: 'left' | 'right' | 'center';
   frame?: 'white';
   wide?: boolean;
+  pairFraction?: number;
 } = {}) {
-  const { size, float, frame, wide } = options;
+  const { size, float, frame, wide, pairFraction } = options;
   const maxRem = size === 'small' ? 18 : size === 'medium' ? 28 : wide ? 58 : 44;
   // Drawn frames bleed .375rem on each side; white cards add 1rem padding.
   const inset = frame === 'white' ? '1.25rem + 2px' : '-0.75rem + 2px';
@@ -21,6 +22,10 @@ export function figureImageProps(image: ImageMetadata, options: {
     const wideFloat = slot(cap, medium ? '50vw - 9rem' : '45vw - 8.1rem');
     const narrowFloat = slot(cap, medium ? '50vw - 1rem' : '45vw - 0.9rem');
     sizes = `(min-width: 60rem) ${wideFloat}, (min-width: 48rem) ${narrowFloat}, ${mobile}`;
+  }
+  if (pairFraction !== undefined) {
+    const fraction = Math.min(1, Math.max(0, pairFraction));
+    sizes = `(min-width: 60rem) calc((${desktop} - 1.25rem) * ${fraction}), (min-width: 40rem) calc((${mobile} - 1.25rem) * ${fraction}), ${mobile}`;
   }
 
   // Smaller figures need finer steps too: e.g. a framed 18rem figure has

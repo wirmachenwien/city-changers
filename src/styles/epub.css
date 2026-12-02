@@ -146,6 +146,11 @@ img {
 figure {
   margin: 1.5rem 0;
 }
+.figure-pair > div + div { margin-top: 1rem; }
+@media (min-width: 40rem) {
+  .figure-pair { display: table; table-layout: fixed; width: 100%; border-spacing: 0.5rem 0; }
+  .figure-pair > div { display: table-cell; vertical-align: top; }
+}
 figure.figure--small {
   max-width: 18rem;
 }

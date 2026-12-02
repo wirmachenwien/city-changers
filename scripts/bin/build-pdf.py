@@ -225,6 +225,15 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
         if values.get("float") in {"left", "right", "center"}:
             classes.append(f'figure--float-{values["float"]}')
         class_attr = f' class="{" ".join(classes)}"'
+        if values.get("secondSrc"):
+            if "secondAlt" not in values:
+                raise ValueError("Figure: paired images require secondAlt")
+            return (
+                f'<figure{class_attr}><div class="figure-pair">'
+                f'<div><img src="{image_uri(src)}" alt="{alt}"/></div>'
+                f'<div><img src="{image_uri(values["secondSrc"])}" alt="{values["secondAlt"]}"/></div>'
+                f'</div>{caption_html}</figure>'
+            )
         return (
             f'<figure{class_attr}><img src="{image_uri(src)}" alt="{alt}"/>{caption_html}</figure>'
         )

@@ -356,6 +356,8 @@ Use Figure for responsive images with meaningful alt text and a caption. Book im
 
 Use `size="small"` or `size="medium"` for a narrower figure. Add `float="left"` or `float="right"` sparingly for text wrapping on wide screens; `float="center"` centres a narrower image. Floats return to normal flow on small screens. Use `frame="white"` for marks that must stay on a white background in either theme.
 
+For two photos with one caption, add `secondSrc` and `secondAlt` to the same `Figure`. They sit side by side at their natural proportions from 40rem and stack in reading order on smaller screens. Neither photo is cropped. PDF and EPUB exports retain both images and the shared caption.
+
 <div class="showcase-demo"><Figure src="erasmus-plus_en.png" alt="Co-funded by the European Union: Erasmus+" frame="white" size="small" /></div>
 
 ```mdx
@@ -393,6 +395,8 @@ For a prominent opening image, use Figure with `eager` so it loads immediately r
 ### Slideshow
 
 Group related figures with previous and next controls. Every slide still needs its own alt text and caption.
+
+The current slide stays visible until the next image has loaded and decoded. The next photo preloads as the carousel approaches the viewport. Transitions use a short crossfade, a small directional movement and a smooth height adjustment; reduced-motion mode switches immediately. There is no autoplay. Without JavaScript, the figures remain a plain sequence.
 
 ```mdx
 <Slideshow label="Sample images">
