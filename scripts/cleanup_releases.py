@@ -54,12 +54,16 @@ def classify_release(release: dict) -> str | None:
 
 
 def list_all_releases(repository: str, command=gh) -> list[dict]:
-    """Fetch all REST releases plus any draft releases only visible via GraphQL."""
+    """Fetch all REST releases plus any draft/missing releases visible via `gh release list`."""
     pages = json.loads(command("api", f"repos/{repository}/releases?per_page=100", "--paginate", "--slurp"))
     by_id = {release["id"]: release for page in pages for release in page}
-    listed = json.loads(command("release", "list", "--repo", repository, "--limit", "1000", "--json", "databaseId"))
+    seen_pairs = {(release.get("tag_name"), bool(release.get("draft"))) for release in by_id.values()}
+    listed = json.loads(command("release", "list", "--repo", repository, "--limit", "1000", "--json", "tagName,isDraft"))
     for entry in listed:
-        release_id = entry["databaseId"]
+        pair = (entry["tagName"], bool(entry["isDraft"]))
+        if pair in seen_pairs:
+            continue
+        release_id = json.loads(command("release", "view", entry["tagName"], "--repo", repository, "--json", "databaseId"))["databaseId"]
         if release_id not in by_id:
             by_id[release_id] = json.loads(command("api", f"repos/{repository}/releases/{release_id}"))
     return list(by_id.values())

@@ -38,7 +38,13 @@ class CleanupReleasesTest(unittest.TestCase):
             if args[:2] == ("api", "repos/test/repo/releases?per_page=100"):
                 return json.dumps(rest_pages)
             if args[:2] == ("release", "list"):
-                return json.dumps([{"databaseId": 10}, {"databaseId": 11}, {"databaseId": 12}])
+                return json.dumps([
+                    {"tagName": "audio-2026-12-02a", "isDraft": False},
+                    {"tagName": "audio-2026-12-02", "isDraft": False},
+                    {"tagName": "audio-2026-12-02a", "isDraft": True},
+                ])
+            if args[:3] == ("release", "view", "audio-2026-12-02a"):
+                return json.dumps({"databaseId": 12})
             if args == ("api", "repos/test/repo/releases/12"):
                 return json.dumps({"id": 12, "tag_name": "audio-2026-12-02a", "draft": True, "body": "Audio inventory SHA-256: ccc"})
             return ""
