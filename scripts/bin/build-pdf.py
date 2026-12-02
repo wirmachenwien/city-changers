@@ -66,7 +66,8 @@ from handbook.mdx import (
     MASCOT_CLOSE_RE,
     PULLQUOTE_RE,
     QUESTION_RE,
-    QUESTION_RE,
+    SLIDESHOW_CLOSE_RE,
+    SLIDESHOW_OPEN_RE,
     attrs,
     chapter_lists,
     feature_open_html,
@@ -111,6 +112,20 @@ def image_uri(filename: str) -> str:
         return source.as_uri()
     print(f"warning: image not found: {filename}", file=sys.stderr)
     return filename
+
+
+def image_ratio(filename: str) -> float:
+    """Natural width/height ratio respecting EXIF orientation; fallback 1.0."""
+    source = find_asset(filename)
+    if source is None:
+        return 1.0
+    try:
+        from PIL import Image, ImageOps
+        with Image.open(source) as image:
+            oriented = ImageOps.exif_transpose(image)
+            return oriented.width / oriented.height if oriented.height else 1.0
+    except Exception:
+        return 1.0
 
 
 # The print cover shows the hero photo full-bleed on an A4 page. Below this
@@ -218,9 +233,11 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
         alt = values.get("alt", "")
         caption_html = f"<figcaption>{caption}</figcaption>" if caption else ""
         classes = ["figure"]
+        if values.get("secondSrc"):
+            classes.append("figure--pair")
         if values.get("frame") == "white":
             classes.append("figure--framed")
-        if values.get("size") in {"small", "medium"}:
+        if values.get("size") in {"thumbnail", "small", "medium"}:
             classes.append(f'figure--{values["size"]}')
         if values.get("float") in {"left", "right", "center"}:
             classes.append(f'figure--float-{values["float"]}')
@@ -228,10 +245,12 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
         if values.get("secondSrc"):
             if "secondAlt" not in values:
                 raise ValueError("Figure: paired images require secondAlt")
+            ratio = image_ratio(src)
+            second_ratio = image_ratio(values["secondSrc"])
             return (
                 f'<figure{class_attr}><div class="figure-pair">'
-                f'<div><img src="{image_uri(src)}" alt="{alt}"/></div>'
-                f'<div><img src="{image_uri(values["secondSrc"])}" alt="{values["secondAlt"]}"/></div>'
+                f'<div class="figure-pair__item" style="flex: {ratio:.6f} 1 0%;"><img src="{image_uri(src)}" alt="{alt}"/></div>'
+                f'<div class="figure-pair__item" style="flex: {second_ratio:.6f} 1 0%;"><img src="{image_uri(values["secondSrc"])}" alt="{values["secondAlt"]}"/></div>'
                 f'</div>{caption_html}</figure>'
             )
         return (
@@ -239,6 +258,8 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
         )
 
     text = FIGURE_RE.sub(figure, text)
+    text = SLIDESHOW_OPEN_RE.sub('\n\n<div class="slideshow">\n\n', text)
+    text = SLIDESHOW_CLOSE_RE.sub('\n\n</div>\n\n', text)
     text = strip_static_handlers(text)
     text = CCBADGE_RE.sub(cc_badge_html(), text)
     text = FEATURE_OPEN_RE.sub(lambda m: feature_open_html(
@@ -270,6 +291,16 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
         )
 
     text = LINK_RE.sub(link_note, text)
+    text = re.sub(
+        r"<figcaption>(.*?)</figcaption>",
+        lambda m: "<figcaption>" + re.sub(
+            r'\[([^\]\n]+)\]\((https?://[^)\s]+)\)',
+            lambda lm: f'<a href="{escape(lm.group(2), quote=True)}">{lm.group(1)}</a>',
+            m.group(1),
+        ) + "</figcaption>",
+        text,
+        flags=re.DOTALL,
+    )
     # Footnotes: attach inline notes to page, chapter end, or book end.
 
     def footnote(match: re.Match[str]) -> str:

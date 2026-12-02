@@ -105,6 +105,7 @@ body {
    the font size in CSS px in the browser), everything smaller gets the
    80pt display cut, exactly like h2–h4 on the web. */
 h1, h2, h3 {
+  clear: both;
   font-family: "Fraunces", Georgia, "Times New Roman", serif;
   font-weight: 700;
   line-height: 1.25;
@@ -362,6 +363,19 @@ figure {
   margin: 12pt 0;
 }
 
+figure:not(.figure--float-left):not(.figure--float-right),
+.slideshow,
+.feature-box,
+.mascot-box,
+.question,
+table {
+  clear: both;
+}
+
+figure.figure--thumbnail {
+  max-width: 34mm;
+}
+
 figure.figure--small {
   max-width: 70mm;
 }
@@ -392,6 +406,12 @@ figure.figure--float-right {
   margin-left: 12pt;
 }
 
+figure.figure--float-left.figure--thumbnail,
+figure.figure--float-right.figure--thumbnail {
+  width: auto;
+  max-width: 34mm;
+}
+
 figure.figure--float-left.figure--small,
 figure.figure--float-right.figure--small {
   max-width: 70mm;
@@ -408,19 +428,49 @@ figure img {
 }
 
 .figure-pair {
-  display: table;
-  table-layout: fixed;
+  display: flex;
+  align-items: flex-start;
+  gap: 8pt;
   width: 100%;
-  border-spacing: 6pt 0;
 }
-.figure-pair > div { display: table-cell; vertical-align: top; }
-.figure-pair img { width: 100%; height: auto; }
+.figure-pair__item { min-width: 0; }
+.figure-pair img { display: block; width: 100%; height: auto; }
+
+.slideshow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8pt;
+  margin: 10pt 0;
+}
+.slideshow > figure {
+  flex: 0 0 calc((100% - 16pt) / 3);
+  width: calc((100% - 16pt) / 3);
+  margin: 0;
+  break-inside: avoid;
+}
+.slideshow > figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 36mm;
+  height: auto;
+  margin-inline: 0;
+}
+.slideshow > figure figcaption {
+  font-size: 7.5pt;
+  line-height: 1.35;
+  margin-top: 2.5pt;
+}
 
 figcaption {
   font: 9pt "Newsreader", Georgia, serif;
   line-height: 1.45;
   color: var(--ink-soft);
   margin-top: 4pt;
+}
+figcaption p {
+  margin: 0;
 }
 
 ul.toc {

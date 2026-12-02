@@ -1,14 +1,14 @@
 /** Match global.css: 1rem shell gutters, a 14rem sidebar + 2rem gap at
  * 60rem, 44rem prose, and optional floated figures from 48rem. */
 export function figureImageProps(image: ImageMetadata, options: {
-  size?: 'small' | 'medium';
+  size?: 'thumbnail' | 'small' | 'medium';
   float?: 'left' | 'right' | 'center';
   frame?: 'white';
   wide?: boolean;
   pairFraction?: number;
 } = {}) {
   const { size, float, frame, wide, pairFraction } = options;
-  const maxRem = size === 'small' ? 18 : size === 'medium' ? 28 : wide ? 58 : 44;
+  const maxRem = size === 'thumbnail' ? 8 : size === 'small' ? 18 : size === 'medium' ? 28 : wide ? 58 : 44;
   // Drawn frames bleed .375rem on each side; white cards add 1rem padding.
   const inset = frame === 'white' ? '1.25rem + 2px' : '-0.75rem + 2px';
   const slot = (cap: number, viewport: string) =>
@@ -18,9 +18,10 @@ export function figureImageProps(image: ImageMetadata, options: {
   let sizes = `(min-width: 60rem) ${desktop}, ${mobile}`;
   if (float === 'left' || float === 'right') {
     const medium = size === 'medium';
-    const cap = Math.min(maxRem, medium ? 22 : 19.8);
-    const wideFloat = slot(cap, medium ? '50vw - 9rem' : '45vw - 8.1rem');
-    const narrowFloat = slot(cap, medium ? '50vw - 1rem' : '45vw - 0.9rem');
+    const thumbnail = size === 'thumbnail';
+    const cap = Math.min(maxRem, medium ? 22 : thumbnail ? 8 : 19.8);
+    const wideFloat = slot(cap, medium ? '50vw - 9rem' : thumbnail ? '35vw - 6rem' : '45vw - 8.1rem');
+    const narrowFloat = slot(cap, medium ? '50vw - 1rem' : thumbnail ? '35vw - 0.7rem' : '45vw - 0.9rem');
     sizes = `(min-width: 60rem) ${wideFloat}, (min-width: 48rem) ${narrowFloat}, ${mobile}`;
   }
   if (pairFraction !== undefined) {

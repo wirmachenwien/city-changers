@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "sl/03",
   "cues": [
     {
@@ -146,119 +146,119 @@
     },
     {
       "start": 99.11999999999999,
-      "end": 103.75999999999999,
+      "end": 101.52,
       "blockIds": [
         "b-efbfff99677b41df"
       ]
     },
     {
-      "start": 103.75999999999999,
-      "end": 105.19999999999999,
+      "start": 101.52,
+      "end": 102.96,
       "blockIds": [
         "b-96e1204522765c83"
       ]
     },
     {
-      "start": 105.19999999999999,
-      "end": 108.07999999999998,
+      "start": 102.96,
+      "end": 105.83999999999999,
       "blockIds": [
         "b-37dd8f92bab340cd"
       ]
     },
     {
-      "start": 108.07999999999998,
-      "end": 123.11999999999998,
+      "start": 105.83999999999999,
+      "end": 120.88,
       "blockIds": [
         "b-39fbadf31926c397"
       ]
     },
     {
-      "start": 123.11999999999998,
-      "end": 127.91999999999997,
+      "start": 120.88,
+      "end": 125.67999999999999,
       "blockIds": [
         "b-d2c5b3a612bc0e6b"
       ]
     },
     {
-      "start": 127.91999999999997,
-      "end": 145.91999999999996,
+      "start": 125.67999999999999,
+      "end": 143.68,
       "blockIds": [
         "b-53c7cfdde4c005b4"
       ]
     },
     {
-      "start": 145.91999999999996,
-      "end": 149.91999999999996,
+      "start": 143.68,
+      "end": 147.68,
       "blockIds": [
         "b-828d18fc92ce9ef8"
       ]
     },
     {
-      "start": 149.91999999999996,
-      "end": 171.43999999999997,
+      "start": 147.68,
+      "end": 169.20000000000002,
       "blockIds": [
         "b-2a68111e85e31ad2"
       ]
     },
     {
-      "start": 171.43999999999997,
-      "end": 175.35999999999996,
+      "start": 169.20000000000002,
+      "end": 173.12,
       "blockIds": [
         "b-af16828208eb558e"
       ]
     },
     {
-      "start": 175.35999999999996,
-      "end": 194.63999999999996,
+      "start": 173.12,
+      "end": 196.56,
       "blockIds": [
         "b-dffcc7f80230b836"
       ]
     },
     {
-      "start": 194.63999999999996,
-      "end": 198.71999999999997,
+      "start": 196.56,
+      "end": 200.64000000000001,
       "blockIds": [
         "b-43982b382e565e22"
       ]
     },
     {
-      "start": 198.71999999999997,
-      "end": 212.55999999999997,
+      "start": 200.64000000000001,
+      "end": 214.48000000000002,
       "blockIds": [
         "b-01a654fbfc71a881"
       ]
     },
     {
-      "start": 212.55999999999997,
-      "end": 215.35999999999999,
+      "start": 214.48000000000002,
+      "end": 217.28000000000003,
       "blockIds": [
         "b-733c81b646ac240a"
       ]
     },
     {
-      "start": 215.35999999999999,
-      "end": 244.71999999999997,
+      "start": 217.28000000000003,
+      "end": 246.64000000000004,
       "blockIds": [
         "b-1b235c695c7b3288"
       ]
     },
     {
-      "start": 244.71999999999997,
-      "end": 262.64,
+      "start": 246.64000000000004,
+      "end": 264.56000000000006,
       "blockIds": [
         "b-2d89d464be5d1d96"
       ]
     },
     {
-      "start": 262.64,
-      "end": 264.8,
+      "start": 264.56000000000006,
+      "end": 266.7200000000001,
       "blockIds": [
         "b-885686530d625896"
       ]
     },
     {
-      "start": 264.8,
-      "end": 294,
+      "start": 266.7200000000001,
+      "end": 295.9200000000001,
       "blockIds": [
         "b-1b2f02bd808ff672"
       ]
@@ -524,18 +524,18 @@
         "b-efbfff99677b41df"
       ],
       "start": 99.11999999999999,
-      "end": 103.75999999999999,
+      "end": 101.52,
       "startOffset": 0,
-      "endOffset": 58,
-      "text": "Taktični urbanizem v praksi: primera iz Gradca in z Dunaja"
+      "endOffset": 27,
+      "text": "Taktični urbanizem v praksi"
     },
     {
       "sentenceId": "b-96e1204522765c83-s1",
       "blockIds": [
         "b-96e1204522765c83"
       ],
-      "start": 103.75999999999999,
-      "end": 105.19999999999999,
+      "start": 101.52,
+      "end": 102.96,
       "startOffset": 0,
       "endOffset": 15,
       "text": "Praktični potek"
@@ -545,8 +545,8 @@
       "blockIds": [
         "b-37dd8f92bab340cd"
       ],
-      "start": 105.19999999999999,
-      "end": 105.67999999999999,
+      "start": 102.96,
+      "end": 103.44,
       "startOffset": 0,
       "endOffset": 2,
       "text": "1."
@@ -556,8 +556,8 @@
       "blockIds": [
         "b-37dd8f92bab340cd"
       ],
-      "start": 106.07999999999998,
-      "end": 108.07999999999998,
+      "start": 103.83999999999999,
+      "end": 105.83999999999999,
       "startOffset": 3,
       "endOffset": 30,
       "text": "Začnite z izkušnjami ljudi."
@@ -567,8 +567,8 @@
       "blockIds": [
         "b-39fbadf31926c397"
       ],
-      "start": 108.07999999999998,
-      "end": 113.15999999999998,
+      "start": 105.83999999999999,
+      "end": 110.91999999999999,
       "startOffset": 0,
       "endOffset": 57,
       "text": "Vprašajte, kaj naredi ulico prijetno, varno ali uporabno."
@@ -578,8 +578,8 @@
       "blockIds": [
         "b-39fbadf31926c397"
       ],
-      "start": 113.43999999999998,
-      "end": 123.11999999999998,
+      "start": 111.19999999999999,
+      "end": 120.88,
       "startOffset": 58,
       "endOffset": 201,
       "text": "Osebni spomini, na primer na ulice, kjer so se ljudje igrali kot otroci, lahko odprejo pogovor o tem, kaj bi javni prostor lahko ponujal danes."
@@ -589,8 +589,8 @@
       "blockIds": [
         "b-d2c5b3a612bc0e6b"
       ],
-      "start": 123.11999999999998,
-      "end": 123.83999999999997,
+      "start": 120.88,
+      "end": 121.6,
       "startOffset": 0,
       "endOffset": 2,
       "text": "2."
@@ -600,8 +600,8 @@
       "blockIds": [
         "b-d2c5b3a612bc0e6b"
       ],
-      "start": 124.07999999999997,
-      "end": 127.91999999999997,
+      "start": 121.83999999999999,
+      "end": 125.67999999999999,
       "startOffset": 3,
       "endOffset": 51,
       "text": "Ugotovite, kdo uporablja ulico in kaj potrebuje."
@@ -611,8 +611,8 @@
       "blockIds": [
         "b-53c7cfdde4c005b4"
       ],
-      "start": 127.91999999999997,
-      "end": 138.31999999999996,
+      "start": 125.67999999999999,
+      "end": 136.07999999999998,
       "startOffset": 0,
       "endOffset": 138,
       "text": "Pomislite na otroke, starejše, uporabnike invalidskih vozičkov, kolesarje, pešce, lokalna podjetja, dostavne službe in bližnje prebivalce."
@@ -622,8 +622,8 @@
       "blockIds": [
         "b-53c7cfdde4c005b4"
       ],
-      "start": 138.95999999999998,
-      "end": 145.91999999999996,
+      "start": 136.72,
+      "end": 143.68,
       "startOffset": 139,
       "endOffset": 243,
       "text": "Tudi drevesa in drugi elementi mestnega okolja imajo posebne potrebe, na primer dovolj prostora za rast."
@@ -633,8 +633,8 @@
       "blockIds": [
         "b-828d18fc92ce9ef8"
       ],
-      "start": 145.91999999999996,
-      "end": 146.47999999999996,
+      "start": 143.68,
+      "end": 144.24,
       "startOffset": 0,
       "endOffset": 2,
       "text": "3."
@@ -644,8 +644,8 @@
       "blockIds": [
         "b-828d18fc92ce9ef8"
       ],
-      "start": 146.95999999999995,
-      "end": 149.91999999999996,
+      "start": 144.72,
+      "end": 147.68,
       "startOffset": 3,
       "endOffset": 36,
       "text": "Skupaj opazujte in ocenite ulico."
@@ -655,8 +655,8 @@
       "blockIds": [
         "b-2a68111e85e31ad2"
       ],
-      "start": 149.91999999999996,
-      "end": 156.11999999999995,
+      "start": 147.68,
+      "end": 153.88,
       "startOffset": 0,
       "endOffset": 85,
       "text": "Preprost pregled ulice ljudem pomaga razpravljati o vprašanjih: Je kje mogoče sedeti?"
@@ -666,8 +666,8 @@
       "blockIds": [
         "b-2a68111e85e31ad2"
       ],
-      "start": 156.31999999999996,
-      "end": 157.19999999999996,
+      "start": 154.08,
+      "end": 154.96,
       "startOffset": 86,
       "endOffset": 96,
       "text": "Je hrupno?"
@@ -677,8 +677,8 @@
       "blockIds": [
         "b-2a68111e85e31ad2"
       ],
-      "start": 157.43999999999997,
-      "end": 159.67999999999995,
+      "start": 155.20000000000002,
+      "end": 157.44,
       "startOffset": 97,
       "endOffset": 130,
       "text": "Kako preprosto je prečkati ulico?"
@@ -688,8 +688,8 @@
       "blockIds": [
         "b-2a68111e85e31ad2"
       ],
-      "start": 160.15999999999997,
-      "end": 163.27999999999997,
+      "start": 157.92000000000002,
+      "end": 161.04000000000002,
       "startOffset": 131,
       "endOffset": 176,
       "text": "Kako je prostor razdeljen med oblike prevoza?"
@@ -699,8 +699,8 @@
       "blockIds": [
         "b-2a68111e85e31ad2"
       ],
-      "start": 163.59999999999997,
-      "end": 171.43999999999997,
+      "start": 161.36,
+      "end": 169.20000000000002,
       "startOffset": 177,
       "endOffset": 295,
       "text": "Leiwande Straßen Radar, ki ga je predstavil Wir machen Wien, je primer orodja za ocenjevanje ulice po več kategorijah."
@@ -710,8 +710,8 @@
       "blockIds": [
         "b-af16828208eb558e"
       ],
-      "start": 171.43999999999997,
-      "end": 172.31999999999996,
+      "start": 169.20000000000002,
+      "end": 170.08,
       "startOffset": 0,
       "endOffset": 2,
       "text": "4."
@@ -721,8 +721,8 @@
       "blockIds": [
         "b-af16828208eb558e"
       ],
-      "start": 172.55999999999997,
-      "end": 175.35999999999996,
+      "start": 170.32000000000002,
+      "end": 173.12,
       "startOffset": 3,
       "endOffset": 39,
       "text": "Skupno vizijo naredite oprijemljivo."
@@ -732,21 +732,21 @@
       "blockIds": [
         "b-dffcc7f80230b836"
       ],
-      "start": 175.35999999999996,
-      "end": 182.59999999999997,
+      "start": 173.12,
+      "end": 184.32,
       "startOffset": 0,
-      "endOffset": 99,
-      "text": "Maketa ali oblikovalska miza udeležencem omogoča preurejanje ulice in skupno raziskovanje možnosti."
+      "endOffset": 148,
+      "text": "Maketa ali oblikovalska miza udeležencem omogoča preurejanje ulice in skupno raziskovanje možnosti (glej 2. poglavje: Skupaj oblikujte svojo ulico)."
     },
     {
       "sentenceId": "b-dffcc7f80230b836-s2",
       "blockIds": [
         "b-dffcc7f80230b836"
       ],
-      "start": 182.87999999999997,
-      "end": 194.63999999999996,
-      "startOffset": 100,
-      "endOffset": 261,
+      "start": 184.96,
+      "end": 196.56,
+      "startOffset": 149,
+      "endOffset": 310,
       "text": "Začasna barva, premična sedišča, korita za rastline ali transparenti v naravni velikosti pokažejo, kako bi drugačno ureditev ulice občutili v resničnem prostoru."
     },
     {
@@ -754,8 +754,8 @@
       "blockIds": [
         "b-43982b382e565e22"
       ],
-      "start": 194.63999999999996,
-      "end": 195.11999999999995,
+      "start": 196.56,
+      "end": 197.04,
       "startOffset": 0,
       "endOffset": 2,
       "text": "5."
@@ -765,8 +765,8 @@
       "blockIds": [
         "b-43982b382e565e22"
       ],
-      "start": 195.51999999999995,
-      "end": 198.71999999999997,
+      "start": 197.44,
+      "end": 200.64000000000001,
       "startOffset": 3,
       "endOffset": 42,
       "text": "Preizkusite, prisluhnite in nadaljujte."
@@ -776,8 +776,8 @@
       "blockIds": [
         "b-01a654fbfc71a881"
       ],
-      "start": 198.71999999999997,
-      "end": 203.19999999999996,
+      "start": 200.64000000000001,
+      "end": 205.12,
       "startOffset": 0,
       "endOffset": 64,
       "text": "Z začasno intervencijo zberite odzive prebivalcev in mimoidočih."
@@ -787,8 +787,8 @@
       "blockIds": [
         "b-01a654fbfc71a881"
       ],
-      "start": 203.59999999999997,
-      "end": 212.55999999999997,
+      "start": 205.52,
+      "end": 214.48000000000002,
       "startOffset": 65,
       "endOffset": 192,
       "text": "Delite ugotovitve, pojasnite, kako bodo odzivi vplivali na naslednje korake, ter poskus povežite s pogovori z lokalno oblastjo."
@@ -798,8 +798,8 @@
       "blockIds": [
         "b-733c81b646ac240a"
       ],
-      "start": 212.55999999999997,
-      "end": 215.35999999999999,
+      "start": 214.48000000000002,
+      "end": 217.28000000000003,
       "startOffset": 0,
       "endOffset": 38,
       "text": "Kaj lahko doseže začasna intervencija?"
@@ -809,8 +809,8 @@
       "blockIds": [
         "b-1b235c695c7b3288"
       ],
-      "start": 215.35999999999999,
-      "end": 226.64,
+      "start": 217.28000000000003,
+      "end": 228.56000000000003,
       "startOffset": 0,
       "endOffset": 161,
       "text": "Prostoroževi primeri kažejo, kako lahko preprosti materiali in začasne spremembe ustvarijo nove prostore za sedenje, srečevanje ali preživljanje časa na prostem."
@@ -820,8 +820,8 @@
       "blockIds": [
         "b-1b235c695c7b3288"
       ],
-      "start": 227.2,
-      "end": 234.51999999999998,
+      "start": 229.12000000000003,
+      "end": 236.44000000000003,
       "startOffset": 162,
       "endOffset": 261,
       "text": "Pri enem od projektov so ulico s sedišči, barvo in rastlinami preoblikovali v majhen javni prostor."
@@ -831,8 +831,8 @@
       "blockIds": [
         "b-1b235c695c7b3288"
       ],
-      "start": 234.79999999999998,
-      "end": 244.71999999999997,
+      "start": 236.72000000000003,
+      "end": 246.64000000000004,
       "startOffset": 262,
       "endOffset": 407,
       "text": "Pri drugem je začasna preureditev v bližini šole zagotovila varnejšo pot in prostor za druženje po pouku, preden so se odločili o trajni rešitvi."
@@ -842,8 +842,8 @@
       "blockIds": [
         "b-2d89d464be5d1d96"
       ],
-      "start": 244.71999999999997,
-      "end": 248.95999999999998,
+      "start": 246.64000000000004,
+      "end": 250.88000000000005,
       "startOffset": 0,
       "endOffset": 57,
       "text": "Ti primeri kažejo tudi, da začasno ni nujno kratkotrajno."
@@ -853,8 +853,8 @@
       "blockIds": [
         "b-2d89d464be5d1d96"
       ],
-      "start": 249.43999999999997,
-      "end": 262.64,
+      "start": 251.36000000000004,
+      "end": 264.56000000000006,
       "startOffset": 58,
       "endOffset": 251,
       "text": "Materiale izberite glede na namen: lahki elementi so lahko primerni za kratek preizkus, pilotni projekt, ki bo morda ostal več let, pa potrebuje trpežne materiale, ki jih je mogoče popravljati."
@@ -864,8 +864,8 @@
       "blockIds": [
         "b-885686530d625896"
       ],
-      "start": 262.64,
-      "end": 264.8,
+      "start": 264.56000000000006,
+      "end": 266.7200000000001,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Na kaj morate biti pozorni"
@@ -875,8 +875,8 @@
       "blockIds": [
         "b-1b2f02bd808ff672"
       ],
-      "start": 264.8,
-      "end": 267.92,
+      "start": 266.7200000000001,
+      "end": 269.8400000000001,
       "startOffset": 0,
       "endOffset": 47,
       "text": "Proces je prav tako pomemben kot fizični poseg."
@@ -886,8 +886,8 @@
       "blockIds": [
         "b-1b2f02bd808ff672"
       ],
-      "start": 268.40000000000003,
-      "end": 276.24,
+      "start": 270.3200000000001,
+      "end": 278.1600000000001,
       "startOffset": 48,
       "endOffset": 168,
       "text": "Če ljudi le prosimo za odziv, nato pa nikoli ne izvedo, kako smo ga uporabili, lahko sodelovanje deluje zgolj navidezno."
@@ -897,8 +897,8 @@
       "blockIds": [
         "b-1b2f02bd808ff672"
       ],
-      "start": 276.56,
-      "end": 283.76,
+      "start": 278.4800000000001,
+      "end": 285.68000000000006,
       "startOffset": 169,
       "endOffset": 276,
       "text": "Jasno povejte, kaj se lahko spremeni, prizadete ljudi vključite zgodaj in jih obveščajte o razvoju načrtov."
@@ -908,8 +908,8 @@
       "blockIds": [
         "b-1b2f02bd808ff672"
       ],
-      "start": 284.24,
-      "end": 294,
+      "start": 286.1600000000001,
+      "end": 295.9200000000001,
       "startOffset": 277,
       "endOffset": 412,
       "text": "Taktični urbanizem je najučinkovitejši, ko poskus prinese nova spoznanja – in ko imajo ta jasno pot do trajnih, vključujočih izboljšav."

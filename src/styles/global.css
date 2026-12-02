@@ -1049,6 +1049,7 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
 .prose h2,
 .prose h3,
 .prose h4 {
+  clear: both;
   font-family: var(--font-title);
   font-weight: 700;
   line-height: 1.25;
@@ -1286,6 +1287,19 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   margin-inline: 0;
 }
 
+.figure:not(.figure--float-left):not(.figure--float-right),
+.slides,
+.feature-box,
+.mascot-box,
+.question,
+.drawn-scroll-shell {
+  clear: both;
+}
+
+.figure--thumbnail {
+  max-inline-size: 8rem;
+}
+
 .figure--small {
   max-inline-size: 18rem;
 }
@@ -1325,6 +1339,11 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   .figure--float-right {
     float: right;
     margin-inline-start: 1.25rem;
+  }
+
+  .figure--float-left.figure--thumbnail,
+  .figure--float-right.figure--thumbnail {
+    max-inline-size: min(35%, 8rem);
   }
 
   .figure--float-left.figure--small,

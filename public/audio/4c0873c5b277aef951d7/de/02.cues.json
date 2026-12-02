@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "de/02",
   "cues": [
     {
@@ -853,20 +853,20 @@
         "b-084309e7617c8b5a"
       ],
       "start": 267.6000000000001,
-      "end": 272.24000000000007,
+      "end": 272.31000000000006,
       "startOffset": 0,
-      "endOffset": 72,
-      "text": "Unter diesem Link findet ihr das LTN-Tool mit dem Wiener Czerninviertel."
+      "endOffset": 87,
+      "text": "Unter diesem Link findet ihr das LTN-Tool mit dem Wiener Czerninviertel (auf Englisch)."
     },
     {
       "sentenceId": "b-084309e7617c8b5a-s2",
       "blockIds": [
         "b-084309e7617c8b5a"
       ],
-      "start": 272.2800000000001,
-      "end": 276.0800000000001,
-      "startOffset": 73,
-      "endOffset": 142,
+      "start": 272.3200000000001,
+      "end": 276.1600000000001,
+      "startOffset": 88,
+      "endOffset": 157,
       "text": "Ihr könnt dort eigene Ideen für Superblocks entwickeln und verändern."
     },
     {
@@ -874,10 +874,10 @@
       "blockIds": [
         "b-084309e7617c8b5a"
       ],
-      "start": 276.3200000000001,
+      "start": 276.4000000000001,
       "end": 282.24000000000007,
-      "startOffset": 143,
-      "endOffset": 233,
+      "startOffset": 158,
+      "endOffset": 248,
       "text": "Um ein neues Projekt anzulegen, klickt auf „Start a new project“ und wählt ein Gebiet aus."
     },
     {

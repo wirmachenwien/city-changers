@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "de/06",
   "cues": [
     {
@@ -356,21 +356,21 @@
     },
     {
       "start": 493.7199999999998,
-      "end": 494.8399999999998,
+      "end": 495.2399999999998,
       "blockIds": [
         "b-6424c6329b649784"
       ]
     },
     {
-      "start": 494.9999999999998,
-      "end": 496.9999999999998,
+      "start": 495.2399999999998,
+      "end": 498.43999999999977,
       "blockIds": [
         "b-571798bec3435326"
       ]
     },
     {
-      "start": 496.9999999999998,
-      "end": 500.43999999999977,
+      "start": 498.43999999999977,
+      "end": 503.07999999999976,
       "blockIds": [
         "b-f52273bbf6a899e0"
       ]
@@ -1494,32 +1494,32 @@
         "b-6424c6329b649784"
       ],
       "start": 493.7199999999998,
-      "end": 494.8399999999998,
+      "end": 495.2399999999998,
       "startOffset": 0,
-      "endOffset": 9,
-      "text": "Prostorož"
+      "endOffset": 24,
+      "text": "Prostorož (auf Englisch)"
     },
     {
       "sentenceId": "b-571798bec3435326-s1",
       "blockIds": [
         "b-571798bec3435326"
       ],
-      "start": 494.9999999999998,
-      "end": 496.9999999999998,
+      "start": 495.2399999999998,
+      "end": 498.43999999999977,
       "startOffset": 0,
-      "endOffset": 23,
-      "text": "Tactical Urbanism Guide"
+      "endOffset": 38,
+      "text": "Tactical Urbanism Guide (auf Englisch)"
     },
     {
       "sentenceId": "b-f52273bbf6a899e0-s1",
       "blockIds": [
         "b-f52273bbf6a899e0"
       ],
-      "start": 496.9999999999998,
-      "end": 500.43999999999977,
+      "start": 498.43999999999977,
+      "end": 503.07999999999976,
       "startOffset": 0,
-      "endOffset": 39,
-      "text": "LTN-Tool für Low Traffic Neighbourhoods"
+      "endOffset": 54,
+      "text": "LTN-Tool für Low Traffic Neighbourhoods (auf Englisch)"
     }
   ]
 }

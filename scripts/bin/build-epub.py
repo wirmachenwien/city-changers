@@ -236,7 +236,7 @@ class EpubBook:
         with Image.open(source) as original:
             oriented = ImageOps.exif_transpose(original)
             aspect = oriented.height / oriented.width
-        width = {"small": 288, "medium": 448}.get(size, 704)
+        width = {"thumbnail": 144, "small": 288, "medium": 448}.get(size, 704)
         height = (width - 32) * aspect + 32 if framed else width * aspect
         path = frame_paths([(width, height)])[0]
         # 2x the CSS width keeps figures crisp without embedding camera originals.
@@ -274,7 +274,7 @@ class EpubBook:
             classes = ["figure"]
             if values.get("frame") == "white":
                 classes.append("figure--framed")
-            if values.get("size") in {"small", "medium"}:
+            if values.get("size") in {"thumbnail", "small", "medium"}:
                 classes.append(f'figure--{values["size"]}')
             if values.get("float") in {"left", "right", "center"}:
                 classes.append(f'figure--float-{values["float"]}')

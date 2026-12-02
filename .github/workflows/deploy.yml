@@ -129,6 +129,27 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
 
+  cleanup-releases:
+    name: Clean up old releases
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    # Cleanup runs only after Pages deployment succeeds so rollback assets stay intact on failure.
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout cleanup script
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Remove superseded brand and audio releases
+        run: python3 scripts/cleanup_releases.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
   audio-reminder:
     name: Maintain audio update reminder
     needs: [build, deploy]

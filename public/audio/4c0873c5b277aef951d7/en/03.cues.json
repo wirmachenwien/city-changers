@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "en/03",
   "cues": [
     {
@@ -209,56 +209,56 @@
     },
     {
       "start": 169.60000000000005,
-      "end": 186.00000000000006,
+      "end": 189.20000000000005,
       "blockIds": [
         "b-db7d05b19263a5e3"
       ]
     },
     {
-      "start": 186.00000000000006,
-      "end": 189.60000000000005,
+      "start": 189.20000000000005,
+      "end": 192.80000000000004,
       "blockIds": [
         "b-624c0fb6690d27d7"
       ]
     },
     {
-      "start": 189.60000000000005,
-      "end": 203.04000000000005,
+      "start": 192.80000000000004,
+      "end": 206.24000000000004,
       "blockIds": [
         "b-54639e613c6885e0"
       ]
     },
     {
-      "start": 203.04000000000005,
-      "end": 205.84000000000006,
+      "start": 206.24000000000004,
+      "end": 209.04000000000005,
       "blockIds": [
         "b-cd9dab14357036dd"
       ]
     },
     {
-      "start": 205.84000000000006,
-      "end": 234.72000000000006,
+      "start": 209.04000000000005,
+      "end": 237.92000000000004,
       "blockIds": [
         "b-e8ad1435ee3b9cb9"
       ]
     },
     {
-      "start": 234.72000000000006,
-      "end": 250.96000000000006,
+      "start": 237.92000000000004,
+      "end": 254.16000000000005,
       "blockIds": [
         "b-0d5686f047f8c8a6"
       ]
     },
     {
-      "start": 250.96000000000006,
-      "end": 252.48000000000008,
+      "start": 254.16000000000005,
+      "end": 255.68000000000006,
       "blockIds": [
         "b-ddbf744435b761f4"
       ]
     },
     {
-      "start": 252.48000000000008,
-      "end": 280.80000000000007,
+      "start": 255.68000000000006,
+      "end": 284.00000000000006,
       "blockIds": [
         "b-8e5d8d41e018fea0"
       ]
@@ -733,20 +733,20 @@
         "b-db7d05b19263a5e3"
       ],
       "start": 169.60000000000005,
-      "end": 176.72000000000006,
+      "end": 180.48000000000005,
       "startOffset": 0,
-      "endOffset": 112,
-      "text": "A scale model or design table lets participants rearrange a street and explore different possibilities together."
+      "endOffset": 157,
+      "text": "A scale model or design table lets participants rearrange a street and explore different possibilities together (see Chapter 2: Design your street together)."
     },
     {
       "sentenceId": "b-db7d05b19263a5e3-s2",
       "blockIds": [
         "b-db7d05b19263a5e3"
       ],
-      "start": 177.20000000000005,
-      "end": 186.00000000000006,
-      "startOffset": 113,
-      "endOffset": 241,
+      "start": 180.56000000000006,
+      "end": 189.20000000000005,
+      "startOffset": 158,
+      "endOffset": 286,
       "text": "Temporary paint, movable seating, planters, or full-size banners can show how a different street layout might feel in real life."
     },
     {
@@ -754,8 +754,8 @@
       "blockIds": [
         "b-624c0fb6690d27d7"
       ],
-      "start": 186.00000000000006,
-      "end": 186.64000000000004,
+      "start": 189.20000000000005,
+      "end": 189.84000000000003,
       "startOffset": 0,
       "endOffset": 2,
       "text": "5."
@@ -765,8 +765,8 @@
       "blockIds": [
         "b-624c0fb6690d27d7"
       ],
-      "start": 187.04000000000005,
-      "end": 189.60000000000005,
+      "start": 190.24000000000004,
+      "end": 192.80000000000004,
       "startOffset": 3,
       "endOffset": 30,
       "text": "Test, listen, and follow up"
@@ -776,8 +776,8 @@
       "blockIds": [
         "b-54639e613c6885e0"
       ],
-      "start": 189.60000000000005,
-      "end": 194.48000000000005,
+      "start": 192.80000000000004,
+      "end": 197.68000000000004,
       "startOffset": 0,
       "endOffset": 79,
       "text": "Use a temporary intervention to gather reactions from residents and passers-by."
@@ -787,8 +787,8 @@
       "blockIds": [
         "b-54639e613c6885e0"
       ],
-      "start": 194.96000000000006,
-      "end": 203.04000000000005,
+      "start": 198.16000000000005,
+      "end": 206.24000000000004,
       "startOffset": 80,
       "endOffset": 223,
       "text": "Share what you learned, explain how feedback will influence the next steps, and connect the experiment to discussions with the local authority."
@@ -798,8 +798,8 @@
       "blockIds": [
         "b-cd9dab14357036dd"
       ],
-      "start": 203.04000000000005,
-      "end": 205.84000000000006,
+      "start": 206.24000000000004,
+      "end": 209.04000000000005,
       "startOffset": 0,
       "endOffset": 42,
       "text": "What can a temporary intervention achieve?"
@@ -809,8 +809,8 @@
       "blockIds": [
         "b-e8ad1435ee3b9cb9"
       ],
-      "start": 205.84000000000006,
-      "end": 216.24000000000007,
+      "start": 209.04000000000005,
+      "end": 219.44000000000005,
       "startOffset": 0,
       "endOffset": 143,
       "text": "Prostorož’s examples from Ljubljana show how simple materials and temporary changes can create new places to sit, meet, or spend time outdoors."
@@ -820,8 +820,8 @@
       "blockIds": [
         "b-e8ad1435ee3b9cb9"
       ],
-      "start": 216.56000000000006,
-      "end": 223.72000000000006,
+      "start": 219.76000000000005,
+      "end": 226.92000000000004,
       "startOffset": 144,
       "endOffset": 242,
       "text": "In one project, a street was reimagined as a small public place using seating, colour, and plants."
@@ -831,8 +831,8 @@
       "blockIds": [
         "b-e8ad1435ee3b9cb9"
       ],
-      "start": 224.00000000000006,
-      "end": 234.72000000000006,
+      "start": 227.20000000000005,
+      "end": 237.92000000000004,
       "startOffset": 243,
       "endOffset": 414,
       "text": "In another, a temporary redesign near schools created a safer route and a place for children to spend time after school while a permanent solution was still being decided."
@@ -842,8 +842,8 @@
       "blockIds": [
         "b-0d5686f047f8c8a6"
       ],
-      "start": 234.72000000000006,
-      "end": 239.12000000000006,
+      "start": 237.92000000000004,
+      "end": 242.32000000000005,
       "startOffset": 0,
       "endOffset": 66,
       "text": "These examples also show that temporary can still be long-lasting."
@@ -853,8 +853,8 @@
       "blockIds": [
         "b-0d5686f047f8c8a6"
       ],
-      "start": 239.68000000000006,
-      "end": 250.96000000000006,
+      "start": 242.88000000000005,
+      "end": 254.16000000000005,
       "startOffset": 67,
       "endOffset": 243,
       "text": "Choose materials to match the purpose: lightweight elements can work well for a brief test, while a pilot that may remain in place for years needs robust, repairable materials."
@@ -864,8 +864,8 @@
       "blockIds": [
         "b-ddbf744435b761f4"
       ],
-      "start": 250.96000000000006,
-      "end": 252.48000000000008,
+      "start": 254.16000000000005,
+      "end": 255.68000000000006,
       "startOffset": 0,
       "endOffset": 20,
       "text": "What to keep in mind"
@@ -875,8 +875,8 @@
       "blockIds": [
         "b-8e5d8d41e018fea0"
       ],
-      "start": 252.48000000000008,
-      "end": 256.00000000000006,
+      "start": 255.68000000000006,
+      "end": 259.20000000000005,
       "startOffset": 0,
       "endOffset": 57,
       "text": "The process matters as much as the physical intervention."
@@ -886,8 +886,8 @@
       "blockIds": [
         "b-8e5d8d41e018fea0"
       ],
-      "start": 256.4800000000001,
-      "end": 264.2800000000001,
+      "start": 259.68000000000006,
+      "end": 267.4800000000001,
       "startOffset": 58,
       "endOffset": 187,
       "text": "If people are only asked for feedback and then hear nothing about how their feedback was used, participation can feel tokenistic."
@@ -897,8 +897,8 @@
       "blockIds": [
         "b-8e5d8d41e018fea0"
       ],
-      "start": 264.56000000000006,
-      "end": 271.56000000000006,
+      "start": 267.76000000000005,
+      "end": 274.76000000000005,
       "startOffset": 188,
       "endOffset": 297,
       "text": "Be transparent about what can change, involve affected people early, and keep them informed as plans develop."
@@ -908,8 +908,8 @@
       "blockIds": [
         "b-8e5d8d41e018fea0"
       ],
-      "start": 271.8400000000001,
-      "end": 280.80000000000007,
+      "start": 275.0400000000001,
+      "end": 284.00000000000006,
       "startOffset": 298,
       "endOffset": 446,
       "text": "Tactical urbanism works best when an experiment leads to learning – and when that learning has a clear path towards lasting, inclusive improvements."

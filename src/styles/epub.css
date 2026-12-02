@@ -146,10 +146,17 @@ img {
 figure {
   margin: 1.5rem 0;
 }
+figure:not(.figure--float-left):not(.figure--float-right),
+h1, h2, h3 {
+  clear: both;
+}
 .figure-pair > div + div { margin-top: 1rem; }
 @media (min-width: 40rem) {
   .figure-pair { display: table; table-layout: fixed; width: 100%; border-spacing: 0.5rem 0; }
   .figure-pair > div { display: table-cell; vertical-align: top; }
+}
+figure.figure--thumbnail {
+  max-width: 8rem;
 }
 figure.figure--small {
   max-width: 18rem;
@@ -174,6 +181,11 @@ figure.figure--float-left {
 figure.figure--float-right {
   float: right;
   margin-left: 1rem;
+}
+figure.figure--float-left.figure--thumbnail,
+figure.figure--float-right.figure--thumbnail {
+  width: auto;
+  max-width: 8rem;
 }
 figure.figure--float-left.figure--small,
 figure.figure--float-right.figure--small {

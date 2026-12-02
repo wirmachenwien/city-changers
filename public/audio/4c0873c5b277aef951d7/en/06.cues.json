@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "en/06",
   "cues": [
     {
@@ -286,70 +286,70 @@
     },
     {
       "start": 418.52,
-      "end": 421.96,
+      "end": 423,
       "blockIds": [
         "b-bef046621bcc6faa"
       ]
     },
     {
-      "start": 421.96,
-      "end": 424.52,
+      "start": 423,
+      "end": 425.8,
       "blockIds": [
         "b-a70dd32dd9279f65"
       ]
     },
     {
-      "start": 424.52,
-      "end": 427.56,
+      "start": 425.8,
+      "end": 428.92,
       "blockIds": [
         "b-19b1d2016972c7b7"
       ]
     },
     {
-      "start": 427.56,
-      "end": 430.28000000000003,
+      "start": 428.92,
+      "end": 432.76,
       "blockIds": [
         "b-43bbc30d0a8b998b"
       ]
     },
     {
-      "start": 430.28000000000003,
-      "end": 433.48,
+      "start": 432.76,
+      "end": 436.03999999999996,
       "blockIds": [
         "b-d47cb23796a92dd7"
       ]
     },
     {
-      "start": 433.48,
-      "end": 435,
+      "start": 436.03999999999996,
+      "end": 437.71999999999997,
       "blockIds": [
         "b-7152c20bc2be2355"
       ]
     },
     {
-      "start": 435,
-      "end": 436.12,
+      "start": 437.71999999999997,
+      "end": 439.15999999999997,
       "blockIds": [
         "b-da41c15927e592f7"
       ]
     },
     {
-      "start": 436.12,
-      "end": 437.24,
+      "start": 439.15999999999997,
+      "end": 440.28,
       "blockIds": [
         "b-6424c6329b649784"
       ]
     },
     {
-      "start": 437.4,
-      "end": 439.4,
+      "start": 440.43999999999994,
+      "end": 442.43999999999994,
       "blockIds": [
         "b-571798bec3435326"
       ]
     },
     {
-      "start": 439.4,
-      "end": 442.76,
+      "start": 442.43999999999994,
+      "end": 445.79999999999995,
       "blockIds": [
         "b-786059e9dba48a2d"
       ]
@@ -1396,84 +1396,84 @@
         "b-bef046621bcc6faa"
       ],
       "start": 418.52,
-      "end": 421.96,
+      "end": 423,
       "startOffset": 0,
-      "endOffset": 42,
-      "text": "Toolbox for City Changers: three workshops"
+      "endOffset": 54,
+      "text": "Toolbox for City Changers: three workshops (in German)"
     },
     {
       "sentenceId": "b-a70dd32dd9279f65-s1",
       "blockIds": [
         "b-a70dd32dd9279f65"
       ],
-      "start": 421.96,
-      "end": 424.52,
+      "start": 423,
+      "end": 425.8,
       "startOffset": 0,
-      "endOffset": 35,
-      "text": "How to start superblock initiatives"
+      "endOffset": 47,
+      "text": "How to start superblock initiatives (in German)"
     },
     {
       "sentenceId": "b-19b1d2016972c7b7-s1",
       "blockIds": [
         "b-19b1d2016972c7b7"
       ],
-      "start": 424.52,
-      "end": 427.56,
+      "start": 425.8,
+      "end": 428.92,
       "startOffset": 0,
-      "endOffset": 38,
-      "text": "How to use tactical urbanism in Vienna"
+      "endOffset": 50,
+      "text": "How to use tactical urbanism in Vienna (in German)"
     },
     {
       "sentenceId": "b-43bbc30d0a8b998b-s1",
       "blockIds": [
         "b-43bbc30d0a8b998b"
       ],
-      "start": 427.56,
-      "end": 430.28000000000003,
+      "start": 428.92,
+      "end": 432.76,
       "startOffset": 0,
-      "endOffset": 36,
-      "text": "How to work on strategies for change"
+      "endOffset": 48,
+      "text": "How to work on strategies for change (in German)"
     },
     {
       "sentenceId": "b-d47cb23796a92dd7-s1",
       "blockIds": [
         "b-d47cb23796a92dd7"
       ],
-      "start": 430.28000000000003,
-      "end": 433.48,
+      "start": 432.76,
+      "end": 436.03999999999996,
       "startOffset": 0,
-      "endOffset": 47,
-      "text": "The street design workshop with Wir machen Wien"
+      "endOffset": 59,
+      "text": "The street design workshop with Wir machen Wien (in German)"
     },
     {
       "sentenceId": "b-7152c20bc2be2355-s1",
       "blockIds": [
         "b-7152c20bc2be2355"
       ],
-      "start": 433.48,
-      "end": 435,
+      "start": 436.03999999999996,
+      "end": 437.71999999999997,
       "startOffset": 0,
-      "endOffset": 15,
-      "text": "Changing Cities"
+      "endOffset": 27,
+      "text": "Changing Cities (in German)"
     },
     {
       "sentenceId": "b-da41c15927e592f7-s1",
       "blockIds": [
         "b-da41c15927e592f7"
       ],
-      "start": 435,
-      "end": 436.12,
+      "start": 437.71999999999997,
+      "end": 439.15999999999997,
       "startOffset": 0,
-      "endOffset": 10,
-      "text": "Kiezblocks"
+      "endOffset": 22,
+      "text": "Kiezblocks (in German)"
     },
     {
       "sentenceId": "b-6424c6329b649784-s1",
       "blockIds": [
         "b-6424c6329b649784"
       ],
-      "start": 436.12,
-      "end": 437.24,
+      "start": 439.15999999999997,
+      "end": 440.28,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Prostorož"
@@ -1483,8 +1483,8 @@
       "blockIds": [
         "b-571798bec3435326"
       ],
-      "start": 437.4,
-      "end": 439.4,
+      "start": 440.43999999999994,
+      "end": 442.43999999999994,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Tactical Urbanism Guide"
@@ -1494,8 +1494,8 @@
       "blockIds": [
         "b-786059e9dba48a2d"
       ],
-      "start": 439.4,
-      "end": 442.76,
+      "start": 442.43999999999994,
+      "end": 445.79999999999995,
       "startOffset": 0,
       "endOffset": 39,
       "text": "LTN tool for low-traffic neighbourhoods"

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "sl/06",
   "cues": [
     {
@@ -307,70 +307,70 @@
     },
     {
       "start": 469.24,
-      "end": 473.32,
+      "end": 474.44,
       "blockIds": [
         "b-4589cc6afe6c2275"
       ]
     },
     {
-      "start": 473.32,
-      "end": 476.04,
+      "start": 474.6,
+      "end": 477.32000000000005,
       "blockIds": [
         "b-e2767e2d08726baa"
       ]
     },
     {
-      "start": 476.04,
-      "end": 479.48,
+      "start": 477.32000000000005,
+      "end": 482.0400000000001,
       "blockIds": [
         "b-9122cf4b658ce091"
       ]
     },
     {
-      "start": 479.48,
-      "end": 482.12,
+      "start": 482.0400000000001,
+      "end": 485.56000000000006,
       "blockIds": [
         "b-9f2849860e053d19"
       ]
     },
     {
-      "start": 482.12,
-      "end": 485.64,
+      "start": 485.56000000000006,
+      "end": 490.6000000000001,
       "blockIds": [
         "b-6e6219535122af88"
       ]
     },
     {
-      "start": 485.64,
-      "end": 487.15999999999997,
+      "start": 490.6000000000001,
+      "end": 493.4000000000001,
       "blockIds": [
         "b-7152c20bc2be2355"
       ]
     },
     {
-      "start": 487.15999999999997,
-      "end": 488.28,
+      "start": 493.4000000000001,
+      "end": 495.8800000000001,
       "blockIds": [
         "b-da41c15927e592f7"
       ]
     },
     {
-      "start": 488.28,
-      "end": 489.4,
+      "start": 495.8800000000001,
+      "end": 497.0000000000001,
       "blockIds": [
         "b-6424c6329b649784"
       ]
     },
     {
-      "start": 489.55999999999995,
-      "end": 491.55999999999995,
+      "start": 497.1600000000001,
+      "end": 499.4000000000001,
       "blockIds": [
         "b-571798bec3435326"
       ]
     },
     {
-      "start": 491.55999999999995,
-      "end": 495.3999999999999,
+      "start": 499.4000000000001,
+      "end": 503.24000000000007,
       "blockIds": [
         "b-2645dfdea9955fa6"
       ]
@@ -1417,84 +1417,84 @@
         "b-4589cc6afe6c2275"
       ],
       "start": 469.24,
-      "end": 473.32,
+      "end": 474.44,
       "startOffset": 0,
-      "endOffset": 49,
-      "text": "Zbirka orodij za spreminjanje mest: tri delavnice"
+      "endOffset": 62,
+      "text": "Zbirka orodij za spreminjanje mest: tri delavnice (v nemščini)"
     },
     {
       "sentenceId": "b-e2767e2d08726baa-s1",
       "blockIds": [
         "b-e2767e2d08726baa"
       ],
-      "start": 473.32,
-      "end": 476.04,
+      "start": 474.6,
+      "end": 477.32000000000005,
       "startOffset": 0,
-      "endOffset": 32,
-      "text": "Kako začeti pobude za superbloke"
+      "endOffset": 45,
+      "text": "Kako začeti pobude za superbloke (v nemščini)"
     },
     {
       "sentenceId": "b-9122cf4b658ce091-s1",
       "blockIds": [
         "b-9122cf4b658ce091"
       ],
-      "start": 476.04,
-      "end": 479.48,
+      "start": 477.32000000000005,
+      "end": 482.0400000000001,
       "startOffset": 0,
-      "endOffset": 45,
-      "text": "Kako uporabljati taktični urbanizem na Dunaju"
+      "endOffset": 58,
+      "text": "Kako uporabljati taktični urbanizem na Dunaju (v nemščini)"
     },
     {
       "sentenceId": "b-9f2849860e053d19-s1",
       "blockIds": [
         "b-9f2849860e053d19"
       ],
-      "start": 479.48,
-      "end": 482.12,
+      "start": 482.0400000000001,
+      "end": 485.56000000000006,
       "startOffset": 0,
-      "endOffset": 34,
-      "text": "Kako razvijati strategije sprememb"
+      "endOffset": 46,
+      "text": "Kako razvijati strategije sprememb, v nemščini"
     },
     {
       "sentenceId": "b-6e6219535122af88-s1",
       "blockIds": [
         "b-6e6219535122af88"
       ],
-      "start": 482.12,
-      "end": 485.64,
+      "start": 485.56000000000006,
+      "end": 490.6000000000001,
       "startOffset": 0,
-      "endOffset": 44,
-      "text": "Delavnica oblikovanja ulic z Wir machen Wien"
+      "endOffset": 57,
+      "text": "Delavnica oblikovanja ulic z Wir machen Wien (v nemščini)"
     },
     {
       "sentenceId": "b-7152c20bc2be2355-s1",
       "blockIds": [
         "b-7152c20bc2be2355"
       ],
-      "start": 485.64,
-      "end": 487.15999999999997,
+      "start": 490.6000000000001,
+      "end": 493.4000000000001,
       "startOffset": 0,
-      "endOffset": 15,
-      "text": "Changing Cities"
+      "endOffset": 28,
+      "text": "Changing Cities (v nemščini)"
     },
     {
       "sentenceId": "b-da41c15927e592f7-s1",
       "blockIds": [
         "b-da41c15927e592f7"
       ],
-      "start": 487.15999999999997,
-      "end": 488.28,
+      "start": 493.4000000000001,
+      "end": 495.8800000000001,
       "startOffset": 0,
-      "endOffset": 10,
-      "text": "Kiezblocks"
+      "endOffset": 23,
+      "text": "Kiezblocks (v nemščini)"
     },
     {
       "sentenceId": "b-6424c6329b649784-s1",
       "blockIds": [
         "b-6424c6329b649784"
       ],
-      "start": 488.28,
-      "end": 489.4,
+      "start": 495.8800000000001,
+      "end": 497.0000000000001,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Prostorož"
@@ -1504,22 +1504,22 @@
       "blockIds": [
         "b-571798bec3435326"
       ],
-      "start": 489.55999999999995,
-      "end": 491.55999999999995,
+      "start": 497.1600000000001,
+      "end": 499.4000000000001,
       "startOffset": 0,
-      "endOffset": 23,
-      "text": "Tactical Urbanism Guide"
+      "endOffset": 38,
+      "text": "Tactical Urbanism Guide (v angleščini)"
     },
     {
       "sentenceId": "b-2645dfdea9955fa6-s1",
       "blockIds": [
         "b-2645dfdea9955fa6"
       ],
-      "start": 491.55999999999995,
-      "end": 495.3999999999999,
+      "start": 499.4000000000001,
+      "end": 503.24000000000007,
       "startOffset": 0,
-      "endOffset": 36,
-      "text": "Orodje LTN za soseske z malo prometa"
+      "endOffset": 51,
+      "text": "Orodje LTN za soseske z malo prometa (v angleščini)"
     }
   ]
 }

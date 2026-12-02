@@ -118,6 +118,15 @@ def bracket_svg(height: float, warm: bool = False) -> str:
             f'fill="none" stroke="{stroke}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">{layers}</svg>')
 
 
+def _figure_ancestor(element, parents):
+    current = parents.get(element)
+    while current is not None:
+        if current.tag == "figure" and "figure" in current.get("class", "").split():
+            return current
+        current = parents.get(current)
+    return None
+
+
 def pdf_document(source: str):
     """Measure once, then paint actual-size SVGs without changing the layout.
 
@@ -140,9 +149,10 @@ def pdf_document(source: str):
             if ("feature-box" in element.get("class", "").split()
                     and box.__class__.__name__ == "BlockBox" and box.element_tag == "div"):
                 brackets.append((element, box.border_height()))
-            is_table = box.__class__.__name__ == "TableBox"
+            is_table = box.__class__.__name__ == "TableBox" and element.tag == "table"
+            figure_el = _figure_ancestor(element, parents)
             is_image = (box.__class__.__name__.endswith("ReplacedBox") and element.tag == "img"
-                        and "figure" in parents.get(element, ElementTree.Element("div")).get("class", "").split())
+                        and figure_el is not None)
             if is_table or is_image:
                 candidates.setdefault(element, []).append((box, is_table))
     items = [(element, fragments[0]) for element, fragments in candidates.items() if len(fragments) == 1]
@@ -176,7 +186,8 @@ def pdf_document(source: str):
             src = element.get("src", "")
             if src == "..." or not (src.startswith("file:") or Path(src).is_file()):
                 continue
-            framed = "figure--framed" in parents[element].get("class", "").split()
+            figure_el = _figure_ancestor(element, parents)
+            framed = figure_el is not None and "figure--framed" in figure_el.get("class", "").split()
             # The outer SVG replaces padding too; retain the measured footprint.
             svg = media_svg(src, width, height, path, framed)
             element.set("src", svg_uri(svg))

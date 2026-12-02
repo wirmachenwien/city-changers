@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "de/05",
   "cues": [
     {
@@ -153,280 +153,280 @@
     },
     {
       "start": 175.28000000000003,
-      "end": 208.32000000000002,
+      "end": 208.40000000000003,
       "blockIds": [
         "b-dddaf4e6dafc56cc"
       ]
     },
     {
-      "start": 208.32000000000002,
-      "end": 210.00000000000003,
+      "start": 208.40000000000003,
+      "end": 210.08000000000004,
       "blockIds": [
         "b-11b62f24aa38b02b"
       ]
     },
     {
-      "start": 210.00000000000003,
-      "end": 215.76000000000002,
+      "start": 210.08000000000004,
+      "end": 215.84000000000003,
       "blockIds": [
         "b-a9d11165ba77363e"
       ]
     },
     {
-      "start": 215.76000000000002,
-      "end": 221.68,
+      "start": 215.84000000000003,
+      "end": 221.76000000000002,
       "blockIds": [
         "b-2261a2d6c01c274e"
       ]
     },
     {
-      "start": 221.68,
-      "end": 228,
+      "start": 221.76000000000002,
+      "end": 228.08,
       "blockIds": [
         "b-fdd9e47f0c4f2d81"
       ]
     },
     {
-      "start": 228,
-      "end": 234.88,
+      "start": 228.08,
+      "end": 234.96,
       "blockIds": [
         "b-414fd7179d9eaab0"
       ]
     },
     {
-      "start": 234.88,
-      "end": 239.28,
+      "start": 234.96,
+      "end": 239.36,
       "blockIds": [
         "b-50146f5724f25ac6"
       ]
     },
     {
-      "start": 239.28,
-      "end": 246.16,
+      "start": 239.36,
+      "end": 246.24,
       "blockIds": [
         "b-b68c02614468464d"
       ]
     },
     {
-      "start": 246.16,
-      "end": 253.52,
+      "start": 246.24,
+      "end": 253.60000000000002,
       "blockIds": [
         "b-707d1c56736ba41c"
       ]
     },
     {
-      "start": 253.52,
-      "end": 260.72,
+      "start": 253.60000000000002,
+      "end": 260.8,
       "blockIds": [
         "b-67e0ece21569e2e7"
       ]
     },
     {
-      "start": 260.72,
-      "end": 366.8,
+      "start": 260.8,
+      "end": 366.88,
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ]
     },
     {
-      "start": 366.8,
-      "end": 368.96000000000004,
+      "start": 366.88,
+      "end": 369.04,
       "blockIds": [
         "b-0a57259c850e2bbc"
       ]
     },
     {
-      "start": 368.96000000000004,
-      "end": 400.96000000000004,
+      "start": 369.04,
+      "end": 401.04,
       "blockIds": [
         "b-8232b36fcd59d4e2"
       ]
     },
     {
-      "start": 400.96000000000004,
-      "end": 403.36,
+      "start": 401.04,
+      "end": 403.44,
       "blockIds": [
         "b-c0a80a0a6545a214"
       ]
     },
     {
-      "start": 403.36,
-      "end": 412,
+      "start": 403.44,
+      "end": 412.08,
       "blockIds": [
         "b-723c36f194b7bbfb"
       ]
     },
     {
-      "start": 412,
-      "end": 423.36,
+      "start": 412.08,
+      "end": 423.44,
       "blockIds": [
         "b-2717885c611c5462"
       ]
     },
     {
-      "start": 423.36,
-      "end": 432.72,
+      "start": 423.44,
+      "end": 432.8,
       "blockIds": [
         "b-a51788d263c45a52"
       ]
     },
     {
-      "start": 432.72,
-      "end": 440.8,
+      "start": 432.8,
+      "end": 440.88,
       "blockIds": [
         "b-44a12816d7b35104"
       ]
     },
     {
-      "start": 440.8,
-      "end": 442.96000000000004,
+      "start": 440.88,
+      "end": 443.04,
       "blockIds": [
         "b-60fdb0b9935339c4"
       ]
     },
     {
-      "start": 442.96000000000004,
-      "end": 450.40000000000003,
+      "start": 443.04,
+      "end": 450.48,
       "blockIds": [
         "b-e297c0eaf28823c1"
       ]
     },
     {
-      "start": 450.40000000000003,
-      "end": 459.20000000000005,
+      "start": 450.48,
+      "end": 459.28000000000003,
       "blockIds": [
         "b-80756f1b7a003b1e"
       ]
     },
     {
-      "start": 459.20000000000005,
-      "end": 470.40000000000003,
+      "start": 459.28000000000003,
+      "end": 470.48,
       "blockIds": [
         "b-0492b83713b177f1"
       ]
     },
     {
-      "start": 470.40000000000003,
-      "end": 478.88000000000005,
+      "start": 470.48,
+      "end": 478.96000000000004,
       "blockIds": [
         "b-4657bd57240b9693"
       ]
     },
     {
-      "start": 478.88000000000005,
-      "end": 488.32000000000005,
+      "start": 478.96000000000004,
+      "end": 488.40000000000003,
       "blockIds": [
         "b-714baa45f5f3b1db"
       ]
     },
     {
-      "start": 488.32000000000005,
-      "end": 497.6,
+      "start": 488.40000000000003,
+      "end": 497.68,
       "blockIds": [
         "b-c37c0283010c34e3"
       ]
     },
     {
-      "start": 497.6,
-      "end": 504.72,
+      "start": 497.68,
+      "end": 504.8,
       "blockIds": [
         "b-17ded7400cbf081d"
       ]
     },
     {
-      "start": 504.72,
-      "end": 506.24,
+      "start": 504.8,
+      "end": 506.32,
       "blockIds": [
         "b-2303d98ffe41b8bd"
       ]
     },
     {
-      "start": 506.24,
-      "end": 517.52,
+      "start": 506.32,
+      "end": 517.6,
       "blockIds": [
         "b-d142928a806d3ed3"
       ]
     },
     {
-      "start": 517.52,
-      "end": 519.84,
+      "start": 517.6,
+      "end": 519.9200000000001,
       "blockIds": [
         "b-001cca9830128667"
       ]
     },
     {
-      "start": 519.84,
-      "end": 542.08,
+      "start": 519.9200000000001,
+      "end": 542.1600000000001,
       "blockIds": [
         "b-f9fb6bb52d384810"
       ]
     },
     {
-      "start": 542.08,
-      "end": 565.88,
+      "start": 542.1600000000001,
+      "end": 565.96,
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ]
     },
     {
-      "start": 565.88,
-      "end": 568.28,
+      "start": 565.96,
+      "end": 568.36,
       "blockIds": [
         "b-8cfb7ba55a7a0d75"
       ]
     },
     {
-      "start": 568.28,
-      "end": 572.52,
+      "start": 568.36,
+      "end": 572.6,
       "blockIds": [
         "b-1d5957dc5649b1e6"
       ]
     },
     {
-      "start": 572.52,
-      "end": 577.0799999999999,
+      "start": 572.6,
+      "end": 577.16,
       "blockIds": [
         "b-b66b1ed1e79a4619"
       ]
     },
     {
-      "start": 577.0799999999999,
-      "end": 580.5999999999999,
+      "start": 577.16,
+      "end": 580.68,
       "blockIds": [
         "b-7b67538e17f6f42f"
       ]
     },
     {
-      "start": 580.5999999999999,
-      "end": 584.1999999999999,
+      "start": 580.68,
+      "end": 584.28,
       "blockIds": [
         "b-a479575095f421b5"
       ]
     },
     {
-      "start": 584.1999999999999,
-      "end": 588.5999999999999,
+      "start": 584.28,
+      "end": 588.68,
       "blockIds": [
         "b-ecd04678336363ab"
       ]
     },
     {
-      "start": 588.5999999999999,
-      "end": 592.68,
+      "start": 588.68,
+      "end": 592.76,
       "blockIds": [
         "b-3f0c97fddc9f020e"
       ]
     },
     {
-      "start": 592.68,
-      "end": 597.64,
+      "start": 592.76,
+      "end": 597.72,
       "blockIds": [
         "b-a1fb2be009ad727c"
       ]
     },
     {
-      "start": 597.64,
-      "end": 602.04,
+      "start": 597.72,
+      "end": 602.12,
       "blockIds": [
         "b-633fdfc9766f399c"
       ]
@@ -826,8 +826,8 @@
       "start": 175.28000000000003,
       "end": 184.48000000000002,
       "startOffset": 0,
-      "endOffset": 131,
-      "text": "Die kostenlose Urban95 Public Life App, entwickelt von Gehl und der Van Leer Foundation, basiert auf dem Public Life Data Protocol."
+      "endOffset": 146,
+      "text": "Die kostenlose Urban95 Public Life App (auf Englisch), entwickelt von Gehl und der Van Leer Foundation, basiert auf dem Public Life Data Protocol."
     },
     {
       "sentenceId": "b-dddaf4e6dafc56cc-s2",
@@ -835,10 +835,10 @@
         "b-dddaf4e6dafc56cc"
       ],
       "start": 184.96000000000004,
-      "end": 188.88000000000002,
-      "startOffset": 132,
-      "endOffset": 180,
-      "text": "Mehr dazu im Urban95 Public Life Data Framework."
+      "end": 189.34000000000003,
+      "startOffset": 147,
+      "endOffset": 210,
+      "text": "Mehr dazu im Urban95 Public Life Data Framework (auf Englisch)."
     },
     {
       "sentenceId": "b-dddaf4e6dafc56cc-s3",
@@ -846,9 +846,9 @@
         "b-dddaf4e6dafc56cc"
       ],
       "start": 189.36000000000004,
-      "end": 195.76000000000002,
-      "startOffset": 181,
-      "endOffset": 287,
+      "end": 195.88000000000002,
+      "startOffset": 211,
+      "endOffset": 317,
       "text": "Freiwillige zählen jede Stunde 10 Minuten lang die Passanten und notieren, wo sich die Menschen aufhalten."
     },
     {
@@ -856,10 +856,10 @@
       "blockIds": [
         "b-dddaf4e6dafc56cc"
       ],
-      "start": 196.00000000000003,
-      "end": 203.64000000000004,
-      "startOffset": 288,
-      "endOffset": 406,
+      "start": 196.16000000000003,
+      "end": 203.68000000000004,
+      "startOffset": 318,
+      "endOffset": 436,
       "text": "Plant fünf bis sechs Freiwillige pro Straße und ein Beobachtungsfenster vom frühen Morgen (5 Uhr) bis Mitternacht ein."
     },
     {
@@ -867,10 +867,10 @@
       "blockIds": [
         "b-dddaf4e6dafc56cc"
       ],
-      "start": 203.84000000000003,
-      "end": 208.32000000000002,
-      "startOffset": 407,
-      "endOffset": 481,
+      "start": 203.92000000000002,
+      "end": 208.40000000000003,
+      "startOffset": 437,
+      "endOffset": 511,
       "text": "Ihr braucht nicht viele Tage, aber Tabellen zur Auswertung der Ergebnisse."
     },
     {
@@ -878,8 +878,8 @@
       "blockIds": [
         "b-11b62f24aa38b02b"
       ],
-      "start": 208.32000000000002,
-      "end": 210.00000000000003,
+      "start": 208.40000000000003,
+      "end": 210.08000000000004,
       "startOffset": 0,
       "endOffset": 24,
       "text": "Was gemessen werden kann"
@@ -889,8 +889,8 @@
       "blockIds": [
         "b-a9d11165ba77363e"
       ],
-      "start": 210.00000000000003,
-      "end": 215.76000000000002,
+      "start": 210.08000000000004,
+      "end": 215.84000000000003,
       "startOffset": 0,
       "endOffset": 86,
       "text": "Für Superblocks, Tactical Urbanism und Street Design eignen sich einfache Indikatoren:"
@@ -900,8 +900,8 @@
       "blockIds": [
         "b-2261a2d6c01c274e"
       ],
-      "start": 215.76000000000002,
-      "end": 221.68,
+      "start": 215.84000000000003,
+      "end": 221.76000000000002,
       "startOffset": 0,
       "endOffset": 82,
       "text": "Verkehrsmengen: Wie viele Autos, Räder und Fußgänger:innen nutzen einen Abschnitt?"
@@ -911,8 +911,8 @@
       "blockIds": [
         "b-fdd9e47f0c4f2d81"
       ],
-      "start": 221.68,
-      "end": 228,
+      "start": 221.76000000000002,
+      "end": 228.08,
       "startOffset": 0,
       "endOffset": 97,
       "text": "Geschwindigkeit und Konflikte: Wo wird zu schnell gefahren, wo entstehen gefährliche Situationen?"
@@ -922,8 +922,8 @@
       "blockIds": [
         "b-414fd7179d9eaab0"
       ],
-      "start": 228,
-      "end": 234.88,
+      "start": 228.08,
+      "end": 234.96,
       "startOffset": 0,
       "endOffset": 93,
       "text": "Aufenthaltsnutzung: Bleiben Menschen stehen, sitzen sie, spielen Kinder, entstehen Gespräche?"
@@ -933,8 +933,8 @@
       "blockIds": [
         "b-50146f5724f25ac6"
       ],
-      "start": 234.88,
-      "end": 239.28,
+      "start": 234.96,
+      "end": 239.36,
       "startOffset": 0,
       "endOffset": 59,
       "text": "Parken: Welche Plätze werden tatsächlich genutzt, und wann?"
@@ -944,8 +944,8 @@
       "blockIds": [
         "b-b68c02614468464d"
       ],
-      "start": 239.28,
-      "end": 246.16,
+      "start": 239.36,
+      "end": 246.24,
       "startOffset": 0,
       "endOffset": 83,
       "text": "Klima und Komfort: Gibt es Schatten, Hitzeinseln, Grün, Trinkwasser, Lärmreduktion?"
@@ -955,8 +955,8 @@
       "blockIds": [
         "b-707d1c56736ba41c"
       ],
-      "start": 246.16,
-      "end": 253.52,
+      "start": 246.24,
+      "end": 253.60000000000002,
       "startOffset": 0,
       "endOffset": 105,
       "text": "Unterstützung: Wie viele Menschen unterschreiben, kommen zu Treffen, teilen Inhalte oder bieten Hilfe an?"
@@ -966,8 +966,8 @@
       "blockIds": [
         "b-67e0ece21569e2e7"
       ],
-      "start": 253.52,
-      "end": 260.72,
+      "start": 253.60000000000002,
+      "end": 260.8,
       "startOffset": 0,
       "endOffset": 94,
       "text": "Politischer Fortschritt: Welche Anträge, Gespräche, Zusagen oder Verwaltungsprüfungen gibt es?"
@@ -977,8 +977,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 260.72,
-      "end": 263.20000000000005,
+      "start": 260.8,
+      "end": 263.28000000000003,
       "startOffset": 0,
       "endOffset": 28,
       "text": "Indikator: Durchzugsverkehr."
@@ -988,8 +988,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 263.44000000000005,
-      "end": 267.40000000000003,
+      "start": 263.52000000000004,
+      "end": 267.48,
       "startOffset": 29,
       "endOffset": 83,
       "text": "Einfache Methode: Zählung zu zwei festen Zeitfenstern."
@@ -999,8 +999,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 267.6,
-      "end": 270.88000000000005,
+      "start": 267.68,
+      "end": 270.96000000000004,
       "startOffset": 84,
       "endOffset": 124,
       "text": "Gutes Ergebnisformat: Zahl, Foto, Karte."
@@ -1010,8 +1010,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 271.36,
-      "end": 273.96000000000004,
+      "start": 271.44,
+      "end": 274.04,
       "startOffset": 126,
       "endOffset": 159,
       "text": "Indikator: Fußgänger:innenströme."
@@ -1021,8 +1021,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 274.16,
-      "end": 278.8,
+      "start": 274.24,
+      "end": 278.88,
       "startOffset": 160,
       "endOffset": 230,
       "text": "Einfache Methode: Zählungen in 15-Minuten-Intervallen mit Gehrichtung."
@@ -1032,8 +1032,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 279.12,
-      "end": 282.52000000000004,
+      "start": 279.2,
+      "end": 282.6,
       "startOffset": 231,
       "endOffset": 279,
       "text": "Gutes Ergebnisformat: Karte der Bewegungsströme."
@@ -1043,8 +1043,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 282.8,
-      "end": 285.8,
+      "start": 282.88,
+      "end": 285.88,
       "startOffset": 281,
       "endOffset": 322,
       "text": "Indikator: Geschwindigkeit und Konflikte."
@@ -1054,8 +1054,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 286,
-      "end": 296.04,
+      "start": 286.08000000000004,
+      "end": 296.12,
       "startOffset": 323,
       "endOffset": 479,
       "text": "Einfache Methode: Beobachten und Fotos an festen Punkten auswerten; nach Möglichkeit Daten von Geschwindigkeitsanzeigen und polizeiliche Unfalldaten nutzen."
@@ -1065,8 +1065,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 296.24,
-      "end": 304.40000000000003,
+      "start": 296.32,
+      "end": 304.48,
       "startOffset": 480,
       "endOffset": 607,
       "text": "Gutes Ergebnisformat: Konfliktkarte mit Stellen, an denen zu schnell gefahren wird, und Unfallorten, dazu Kennzahlen und Fotos."
@@ -1076,8 +1076,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 304.8,
-      "end": 307.36,
+      "start": 304.88,
+      "end": 307.44,
       "startOffset": 609,
       "endOffset": 640,
       "text": "Indikator: Aufenthaltsqualität."
@@ -1087,8 +1087,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 307.52000000000004,
-      "end": 312.16,
+      "start": 307.6,
+      "end": 312.24,
       "startOffset": 641,
       "endOffset": 714,
       "text": "Einfache Methode: Vor-Ort-Beobachtung und Kartierung der Aufenthaltsorte."
@@ -1098,8 +1098,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 312.48,
-      "end": 316.64000000000004,
+      "start": 312.56,
+      "end": 316.72,
       "startOffset": 715,
       "endOffset": 766,
       "text": "Gutes Ergebnisformat: Kurze Notizen, Zitate, Karte."
@@ -1109,8 +1109,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 317.04,
-      "end": 318.76000000000005,
+      "start": 317.12,
+      "end": 318.84000000000003,
       "startOffset": 768,
       "endOffset": 786,
       "text": "Indikator: Parken."
@@ -1120,8 +1120,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 318.96000000000004,
-      "end": 322.8,
+      "start": 319.04,
+      "end": 322.88,
       "startOffset": 787,
       "endOffset": 847,
       "text": "Einfache Methode: Auslastung zu verschiedenen Zeiten zählen."
@@ -1131,8 +1131,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 322.96000000000004,
-      "end": 325.76000000000005,
+      "start": 323.04,
+      "end": 325.84000000000003,
       "startOffset": 848,
       "endOffset": 890,
       "text": "Gutes Ergebnisformat: Auslastungsdiagramm."
@@ -1142,8 +1142,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 326.16,
-      "end": 328.6,
+      "start": 326.24,
+      "end": 328.68,
       "startOffset": 892,
       "endOffset": 921,
       "text": "Indikator: Hitze und Komfort."
@@ -1153,8 +1153,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 328.8,
-      "end": 333.12,
+      "start": 328.88,
+      "end": 333.20000000000005,
       "startOffset": 922,
       "endOffset": 983,
       "text": "Einfache Methode: Hotspot-Mapping, Schattenkarte, Fotopunkte."
@@ -1164,8 +1164,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 333.44000000000005,
-      "end": 337.72,
+      "start": 333.52,
+      "end": 337.8,
       "startOffset": 984,
       "endOffset": 1042,
       "text": "Gutes Ergebnisformat: Hitzekarte, Vorher-Nachher-Bildpaar."
@@ -1175,8 +1175,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 337.92,
-      "end": 339.88,
+      "start": 338,
+      "end": 339.96000000000004,
       "startOffset": 1044,
       "endOffset": 1069,
       "text": "Indikator: Unterstützung."
@@ -1186,8 +1186,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 340.08000000000004,
-      "end": 343.84000000000003,
+      "start": 340.16,
+      "end": 343.92,
       "startOffset": 1070,
       "endOffset": 1123,
       "text": "Einfache Methode: Gespräche, Unterschriften, Treffen."
@@ -1197,8 +1197,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 344,
-      "end": 347.64000000000004,
+      "start": 344.08000000000004,
+      "end": 347.72,
       "startOffset": 1124,
       "endOffset": 1177,
       "text": "Gutes Ergebnisformat: Liste mit Rollen und Kontakten."
@@ -1208,8 +1208,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 347.84000000000003,
-      "end": 350,
+      "start": 347.92,
+      "end": 350.08000000000004,
       "startOffset": 1179,
       "endOffset": 1214,
       "text": "Indikator: Politischer Fortschritt."
@@ -1219,8 +1219,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 350.32000000000005,
-      "end": 359.84000000000003,
+      "start": 350.4,
+      "end": 359.92,
       "startOffset": 1215,
       "endOffset": 1359,
       "text": "Einfache Methode: Tagesordnungen und Protokolle, Anträge, Antworten und Zusagen verfolgen; Daten, Zuständigkeiten und nächste Schritte notieren."
@@ -1230,8 +1230,8 @@
       "blockIds": [
         "b-3810fa2675fb0aa6"
       ],
-      "start": 360.16,
-      "end": 366.8,
+      "start": 360.24,
+      "end": 366.88,
       "startOffset": 1360,
       "endOffset": 1459,
       "text": "Gutes Ergebnisformat: Zeitstrahl oder Tabelle mit Datum, Status und Links zu relevanten Dokumenten."
@@ -1241,8 +1241,8 @@
       "blockIds": [
         "b-0a57259c850e2bbc"
       ],
-      "start": 366.8,
-      "end": 368.96000000000004,
+      "start": 366.88,
+      "end": 369.04,
       "startOffset": 0,
       "endOffset": 24,
       "text": "Von Daten zu Veränderung"
@@ -1252,8 +1252,8 @@
       "blockIds": [
         "b-8232b36fcd59d4e2"
       ],
-      "start": 368.96000000000004,
-      "end": 371.20000000000005,
+      "start": 369.04,
+      "end": 371.28000000000003,
       "startOffset": 0,
       "endOffset": 31,
       "text": "Daten allein überzeugen selten."
@@ -1263,8 +1263,8 @@
       "blockIds": [
         "b-8232b36fcd59d4e2"
       ],
-      "start": 371.6,
-      "end": 377.92,
+      "start": 371.68,
+      "end": 378,
       "startOffset": 32,
       "endOffset": 126,
       "text": "Prostorož verbindet drei Schritte: aktivieren, Visionen entwickeln und sich für sie einsetzen."
@@ -1274,8 +1274,8 @@
       "blockIds": [
         "b-8232b36fcd59d4e2"
       ],
-      "start": 378.24,
-      "end": 382.08000000000004,
+      "start": 378.32,
+      "end": 382.16,
       "startOffset": 127,
       "endOffset": 195,
       "text": "Erkenntnisse überzeugen, wenn Menschen sie sehen und erleben können."
@@ -1285,8 +1285,8 @@
       "blockIds": [
         "b-8232b36fcd59d4e2"
       ],
-      "start": 382.48,
-      "end": 388.72,
+      "start": 382.56,
+      "end": 388.8,
       "startOffset": 196,
       "endOffset": 305,
       "text": "Visualisierungen, die direkt auf Forschungsergebnisse reagieren, argumentieren besser als eine Zahlentabelle."
@@ -1296,8 +1296,8 @@
       "blockIds": [
         "b-8232b36fcd59d4e2"
       ],
-      "start": 389.12000000000006,
-      "end": 400.96000000000004,
+      "start": 389.20000000000005,
+      "end": 401.04,
       "startOffset": 306,
       "endOffset": 490,
       "text": "Eine temporäre Aktion kann Ergebnisse greifbar machen: Bei einer Aktion verwandelten Kajakständer, ein rotes Stoffdach und ein paar Klappstühle fünf Parkplätze in einen Aufenthaltsort."
@@ -1307,8 +1307,8 @@
       "blockIds": [
         "b-c0a80a0a6545a214"
       ],
-      "start": 400.96000000000004,
-      "end": 403.36,
+      "start": 401.04,
+      "end": 403.44,
       "startOffset": 0,
       "endOffset": 31,
       "text": "Vier Erkenntnisse aus Ljubljana"
@@ -1318,8 +1318,8 @@
       "blockIds": [
         "b-723c36f194b7bbfb"
       ],
-      "start": 403.36,
-      "end": 404.2,
+      "start": 403.44,
+      "end": 404.28,
       "startOffset": 0,
       "endOffset": 8,
       "text": "Erstens."
@@ -1329,8 +1329,8 @@
       "blockIds": [
         "b-723c36f194b7bbfb"
       ],
-      "start": 404.40000000000003,
-      "end": 406.6,
+      "start": 404.48,
+      "end": 406.68,
       "startOffset": 9,
       "endOffset": 41,
       "text": "Verbindet Daten mit Geschichten."
@@ -1340,8 +1340,8 @@
       "blockIds": [
         "b-723c36f194b7bbfb"
       ],
-      "start": 406.88,
-      "end": 412,
+      "start": 406.96,
+      "end": 412.08,
       "startOffset": 42,
       "endOffset": 134,
       "text": "Zahlen werden stark, wenn sie Teil einer Geschichte sind, in der Menschen sich wiederfinden."
@@ -1351,8 +1351,8 @@
       "blockIds": [
         "b-2717885c611c5462"
       ],
-      "start": 412,
-      "end": 412.92,
+      "start": 412.08,
+      "end": 413,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Zweitens."
@@ -1362,8 +1362,8 @@
       "blockIds": [
         "b-2717885c611c5462"
       ],
-      "start": 413.12,
-      "end": 417.2,
+      "start": 413.2,
+      "end": 417.28,
       "startOffset": 10,
       "endOffset": 72,
       "text": "Verbindet räumliche Interventionen mit langfristigen Visionen."
@@ -1373,8 +1373,8 @@
       "blockIds": [
         "b-2717885c611c5462"
       ],
-      "start": 417.44,
-      "end": 423.36,
+      "start": 417.52,
+      "end": 423.44,
       "startOffset": 73,
       "endOffset": 155,
       "text": "Eine temporäre Aktion zeigt, was möglich ist; die Vision erklärt, wohin sie führt."
@@ -1384,8 +1384,8 @@
       "blockIds": [
         "b-a51788d263c45a52"
       ],
-      "start": 423.36,
-      "end": 424.16,
+      "start": 423.44,
+      "end": 424.24,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Drittens."
@@ -1395,8 +1395,8 @@
       "blockIds": [
         "b-a51788d263c45a52"
       ],
-      "start": 424.40000000000003,
-      "end": 426.48,
+      "start": 424.48,
+      "end": 426.56,
       "startOffset": 10,
       "endOffset": 40,
       "text": "Lernt von der »anderen Seite«."
@@ -1406,8 +1406,8 @@
       "blockIds": [
         "b-a51788d263c45a52"
       ],
-      "start": 426.96000000000004,
-      "end": 432.72,
+      "start": 427.04,
+      "end": 432.8,
       "startOffset": 41,
       "endOffset": 118,
       "text": "Nutzt Marketing-Werkzeuge: starke Bilder, einfache Botschaften, gutes Timing."
@@ -1417,8 +1417,8 @@
       "blockIds": [
         "b-44a12816d7b35104"
       ],
-      "start": 432.72,
-      "end": 433.56,
+      "start": 432.8,
+      "end": 433.64,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Viertens."
@@ -1428,8 +1428,8 @@
       "blockIds": [
         "b-44a12816d7b35104"
       ],
-      "start": 433.76000000000005,
-      "end": 435.20000000000005,
+      "start": 433.84000000000003,
+      "end": 435.28000000000003,
       "startOffset": 10,
       "endOffset": 28,
       "text": "Macht viele Fotos."
@@ -1439,8 +1439,8 @@
       "blockIds": [
         "b-44a12816d7b35104"
       ],
-      "start": 435.36,
-      "end": 440.8,
+      "start": 435.44,
+      "end": 440.88,
       "startOffset": 29,
       "endOffset": 107,
       "text": "Ihr braucht sie – für Berichte, Social Media, Presse und politische Gespräche."
@@ -1450,8 +1450,8 @@
       "blockIds": [
         "b-60fdb0b9935339c4"
       ],
-      "start": 440.8,
-      "end": 442.96000000000004,
+      "start": 440.88,
+      "end": 443.04,
       "startOffset": 0,
       "endOffset": 25,
       "text": "Minimaler Monitoring-Plan"
@@ -1461,8 +1461,8 @@
       "blockIds": [
         "b-e297c0eaf28823c1"
       ],
-      "start": 442.96000000000004,
-      "end": 443.68000000000006,
+      "start": 443.04,
+      "end": 443.76000000000005,
       "startOffset": 0,
       "endOffset": 8,
       "text": "Erstens."
@@ -1472,8 +1472,8 @@
       "blockIds": [
         "b-e297c0eaf28823c1"
       ],
-      "start": 444.08000000000004,
-      "end": 450.40000000000003,
+      "start": 444.16,
+      "end": 450.48,
       "startOffset": 9,
       "endOffset": 85,
       "text": "Ausgangslage dokumentieren: Fotos, Karte, kurze Problemnotiz, erste Zählung."
@@ -1483,8 +1483,8 @@
       "blockIds": [
         "b-80756f1b7a003b1e"
       ],
-      "start": 450.40000000000003,
-      "end": 451.12000000000006,
+      "start": 450.48,
+      "end": 451.20000000000005,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Zweitens."
@@ -1494,8 +1494,8 @@
       "blockIds": [
         "b-80756f1b7a003b1e"
       ],
-      "start": 451.20000000000005,
-      "end": 459.20000000000005,
+      "start": 451.28000000000003,
+      "end": 459.28000000000003,
       "startOffset": 10,
       "endOffset": 122,
       "text": "Zielwert definieren: Zum Beispiel weniger Durchzugsverkehr, mehr sichere Querungen oder mehr Unterstützer:innen."
@@ -1505,8 +1505,8 @@
       "blockIds": [
         "b-0492b83713b177f1"
       ],
-      "start": 459.20000000000005,
-      "end": 460.04,
+      "start": 459.28000000000003,
+      "end": 460.12,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Drittens."
@@ -1516,8 +1516,8 @@
       "blockIds": [
         "b-0492b83713b177f1"
       ],
-      "start": 460.24000000000007,
-      "end": 470.40000000000003,
+      "start": 460.32000000000005,
+      "end": 470.48,
       "startOffset": 10,
       "endOffset": 143,
       "text": "Methode festlegen: Befragung, Kartierung, Verkehrs- oder Fußgänger:innenzählung, Beobachtung, Straßenradar oder Vorher-Nachher-Fotos."
@@ -1527,8 +1527,8 @@
       "blockIds": [
         "b-4657bd57240b9693"
       ],
-      "start": 470.40000000000003,
-      "end": 471.24,
+      "start": 470.48,
+      "end": 471.32,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Viertens."
@@ -1538,8 +1538,8 @@
       "blockIds": [
         "b-4657bd57240b9693"
       ],
-      "start": 471.44000000000005,
-      "end": 478.88000000000005,
+      "start": 471.52000000000004,
+      "end": 478.96000000000004,
       "startOffset": 10,
       "endOffset": 111,
       "text": "Den richtigen Zeitpunkt wählen: Hitze an heißen Tagen, Verkehr zur Stoßzeit, Spielen nach der Schule."
@@ -1549,8 +1549,8 @@
       "blockIds": [
         "b-714baa45f5f3b1db"
       ],
-      "start": 478.88000000000005,
-      "end": 479.80000000000007,
+      "start": 478.96000000000004,
+      "end": 479.88000000000005,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Fünftens."
@@ -1560,8 +1560,8 @@
       "blockIds": [
         "b-714baa45f5f3b1db"
       ],
-      "start": 480.00000000000006,
-      "end": 488.32000000000005,
+      "start": 480.08000000000004,
+      "end": 488.40000000000003,
       "startOffset": 10,
       "endOffset": 128,
       "text": "Verantwortliche bestimmen: Eine Person koordiniert die Daten, eine fotografiert, und eine sammelt Zitate und Kontakte."
@@ -1571,8 +1571,8 @@
       "blockIds": [
         "b-c37c0283010c34e3"
       ],
-      "start": 488.32000000000005,
-      "end": 489.0400000000001,
+      "start": 488.40000000000003,
+      "end": 489.12000000000006,
       "startOffset": 0,
       "endOffset": 10,
       "text": "Sechstens."
@@ -1582,8 +1582,8 @@
       "blockIds": [
         "b-c37c0283010c34e3"
       ],
-      "start": 489.24000000000007,
-      "end": 497.6,
+      "start": 489.32000000000005,
+      "end": 497.68,
       "startOffset": 11,
       "endOffset": 112,
       "text": "Ergebnisse aufbereiten: Eine Seite reicht oft: Problem, Methode, wichtigste Zahlen, Fotos, Forderung."
@@ -1593,8 +1593,8 @@
       "blockIds": [
         "b-17ded7400cbf081d"
       ],
-      "start": 497.6,
-      "end": 498.40000000000003,
+      "start": 497.68,
+      "end": 498.48,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Siebtens."
@@ -1604,8 +1604,8 @@
       "blockIds": [
         "b-17ded7400cbf081d"
       ],
-      "start": 498.8,
-      "end": 504.72,
+      "start": 498.88,
+      "end": 504.8,
       "startOffset": 10,
       "endOffset": 84,
       "text": "Lernen: Was muss an Forderung, Aktion oder Bündnisarbeit angepasst werden?"
@@ -1615,8 +1615,8 @@
       "blockIds": [
         "b-2303d98ffe41b8bd"
       ],
-      "start": 504.72,
-      "end": 506.24,
+      "start": 504.8,
+      "end": 506.32,
       "startOffset": 0,
       "endOffset": 14,
       "text": "Klein anfangen"
@@ -1626,8 +1626,8 @@
       "blockIds": [
         "b-d142928a806d3ed3"
       ],
-      "start": 506.24,
-      "end": 510.56,
+      "start": 506.32,
+      "end": 510.64,
       "startOffset": 0,
       "endOffset": 68,
       "text": "Ein belastbares Monitoring muss nicht wissenschaftlich perfekt sein."
@@ -1637,8 +1637,8 @@
       "blockIds": [
         "b-d142928a806d3ed3"
       ],
-      "start": 510.64,
-      "end": 517.52,
+      "start": 510.71999999999997,
+      "end": 517.6,
       "startOffset": 69,
       "endOffset": 179,
       "text": "Für den Start reicht oft eine wiederholbare Methode: gleicher Ort, gleiche Uhrzeit, gleiche Beobachtungsfrage."
@@ -1648,8 +1648,8 @@
       "blockIds": [
         "b-001cca9830128667"
       ],
-      "start": 517.52,
-      "end": 519.84,
+      "start": 517.6,
+      "end": 519.9200000000001,
       "startOffset": 0,
       "endOffset": 28,
       "text": "Monitoring als Mobilisierung"
@@ -1659,8 +1659,8 @@
       "blockIds": [
         "b-f9fb6bb52d384810"
       ],
-      "start": 519.84,
-      "end": 522.48,
+      "start": 519.9200000000001,
+      "end": 522.5600000000001,
       "startOffset": 0,
       "endOffset": 40,
       "text": "Monitoring kann selbst eine Aktion sein."
@@ -1670,8 +1670,8 @@
       "blockIds": [
         "b-f9fb6bb52d384810"
       ],
-      "start": 522.72,
-      "end": 526.24,
+      "start": 522.8000000000001,
+      "end": 526.32,
       "startOffset": 41,
       "endOffset": 106,
       "text": "Eine Verkehrszählung auf der Straße bringt Menschen ins Gespräch."
@@ -1681,8 +1681,8 @@
       "blockIds": [
         "b-f9fb6bb52d384810"
       ],
-      "start": 526.48,
-      "end": 531.1600000000001,
+      "start": 526.5600000000001,
+      "end": 531.2400000000001,
       "startOffset": 107,
       "endOffset": 185,
       "text": "Testbänke mit Feedbackformular laden Passant:innen ein, ihre Meinung zu sagen."
@@ -1692,8 +1692,8 @@
       "blockIds": [
         "b-f9fb6bb52d384810"
       ],
-      "start": 531.36,
-      "end": 542.08,
+      "start": 531.44,
+      "end": 542.1600000000001,
       "startOffset": 186,
       "endOffset": 362,
       "text": "Eine Karte mit heißen oder gefährlichen Orten kann neue Unterstützer:innen gewinnen – und jede Person, die bei einer Zählung mitmacht, ist eine mögliche neue aktive Verbündete."
@@ -1703,8 +1703,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 542.08,
-      "end": 543.88,
+      "start": 542.1600000000001,
+      "end": 543.96,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Frage zum Nachdenken."
@@ -1714,8 +1714,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 544.1600000000001,
-      "end": 546.96,
+      "start": 544.2400000000001,
+      "end": 547.0400000000001,
       "startOffset": 22,
       "endOffset": 69,
       "text": "Ihr wollt städtische Hitze im Grätzl kartieren."
@@ -1725,8 +1725,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 547.2,
-      "end": 549.36,
+      "start": 547.2800000000001,
+      "end": 549.44,
       "startOffset": 70,
       "endOffset": 109,
       "text": "Wann solltet ihr die Befragung starten?"
@@ -1736,8 +1736,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 549.6,
-      "end": 552,
+      "start": 549.6800000000001,
+      "end": 552.08,
       "startOffset": 110,
       "endOffset": 152,
       "text": "Im Frühling, wenn die Menschen Zeit haben."
@@ -1747,8 +1747,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 552.24,
-      "end": 554.84,
+      "start": 552.32,
+      "end": 554.9200000000001,
       "startOffset": 153,
       "endOffset": 173,
       "text": "An Tagen über 30 °C."
@@ -1758,8 +1758,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 555.0400000000001,
-      "end": 557.12,
+      "start": 555.1200000000001,
+      "end": 557.2,
       "startOffset": 174,
       "endOffset": 207,
       "text": "Der Zeitpunkt spielt keine Rolle."
@@ -1769,8 +1769,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 557.1600000000001,
-      "end": 558.8000000000001,
+      "start": 557.2400000000001,
+      "end": 558.8800000000001,
       "startOffset": 208,
       "endOffset": 235,
       "text": "Nimm dir einen Moment Zeit."
@@ -1780,8 +1780,8 @@
       "blockIds": [
         "b-9dbc1e939c4ba4c5"
       ],
-      "start": 562.12,
-      "end": 565.88,
+      "start": 562.2,
+      "end": 565.96,
       "startOffset": 236,
       "endOffset": 265,
       "text": "Antwort: An Tagen über 30 °C."
@@ -1791,8 +1791,8 @@
       "blockIds": [
         "b-8cfb7ba55a7a0d75"
       ],
-      "start": 565.88,
-      "end": 568.28,
+      "start": 565.96,
+      "end": 568.36,
       "startOffset": 0,
       "endOffset": 31,
       "text": "Werkzeuge aus der Workshopreihe"
@@ -1802,8 +1802,8 @@
       "blockIds": [
         "b-1d5957dc5649b1e6"
       ],
-      "start": 568.28,
-      "end": 572.52,
+      "start": 568.36,
+      "end": 572.6,
       "startOffset": 0,
       "endOffset": 61,
       "text": "Befragungen und Hotspot-Mapping nach dem Ansatz von Prostorož"
@@ -1813,8 +1813,8 @@
       "blockIds": [
         "b-b66b1ed1e79a4619"
       ],
-      "start": 572.52,
-      "end": 577.0799999999999,
+      "start": 572.6,
+      "end": 577.16,
       "startOffset": 0,
       "endOffset": 64,
       "text": "Fußgänger:innenzählungen und Beobachtung der Parkplatzauslastung"
@@ -1824,8 +1824,8 @@
       "blockIds": [
         "b-7b67538e17f6f42f"
       ],
-      "start": 577.0799999999999,
-      "end": 580.5999999999999,
+      "start": 577.16,
+      "end": 580.68,
       "startOffset": 0,
       "endOffset": 49,
       "text": "Public Life App zur Beobachtung des Straßenlebens"
@@ -1835,8 +1835,8 @@
       "blockIds": [
         "b-a479575095f421b5"
       ],
-      "start": 580.5999999999999,
-      "end": 584.1999999999999,
+      "start": 580.68,
+      "end": 584.28,
       "startOffset": 0,
       "endOffset": 50,
       "text": "Verkehrszählungen nach Vorbild von Changing Cities"
@@ -1846,8 +1846,8 @@
       "blockIds": [
         "b-ecd04678336363ab"
       ],
-      "start": 584.1999999999999,
-      "end": 588.5999999999999,
+      "start": 584.28,
+      "end": 588.68,
       "startOffset": 0,
       "endOffset": 63,
       "text": "Gesprächsleitfäden für Gewerbetreibende und lokale Akteur:innen"
@@ -1857,8 +1857,8 @@
       "blockIds": [
         "b-3f0c97fddc9f020e"
       ],
-      "start": 588.5999999999999,
-      "end": 592.68,
+      "start": 588.68,
+      "end": 592.76,
       "startOffset": 0,
       "endOffset": 53,
       "text": "Leiwande Straßen Radar für schnelle Vor-Ort-Bewertung"
@@ -1868,8 +1868,8 @@
       "blockIds": [
         "b-a1fb2be009ad727c"
       ],
-      "start": 592.68,
-      "end": 597.64,
+      "start": 592.76,
+      "end": 597.72,
       "startOffset": 0,
       "endOffset": 58,
       "text": "Superblock-Grundkarte und LTN-Tool für räumliche Szenarien"
@@ -1879,8 +1879,8 @@
       "blockIds": [
         "b-633fdfc9766f399c"
       ],
-      "start": 597.64,
-      "end": 602.04,
+      "start": 597.72,
+      "end": 602.12,
       "startOffset": 0,
       "endOffset": 59,
       "text": "Vorher-Nachher-Dokumentation für Tactical-Urbanism-Aktionen"

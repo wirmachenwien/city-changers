@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "6b0419fe8ef3a1c9a8b8",
+  "revision": "4c0873c5b277aef951d7",
   "chapterId": "en/01",
   "cues": [
     {
@@ -20,140 +20,140 @@
     },
     {
       "start": 14.079999999999998,
-      "end": 45.44,
+      "end": 51.04,
       "blockIds": [
         "b-bb4e980024c4cd52"
       ]
     },
     {
-      "start": 45.44,
-      "end": 48.239999999999995,
+      "start": 51.04,
+      "end": 53.839999999999996,
       "blockIds": [
         "b-835ddca7485fb528"
       ]
     },
     {
-      "start": 48.239999999999995,
-      "end": 50.71999999999999,
+      "start": 53.839999999999996,
+      "end": 56.31999999999999,
       "blockIds": [
         "b-26b25c56fb07e141"
       ]
     },
     {
-      "start": 50.71999999999999,
-      "end": 64.32,
+      "start": 56.31999999999999,
+      "end": 69.91999999999999,
       "blockIds": [
         "b-8e4e651e2671510d"
       ]
     },
     {
-      "start": 64.32,
-      "end": 66.24,
+      "start": 69.91999999999999,
+      "end": 71.83999999999999,
       "blockIds": [
         "b-1cc683c6c9f8eea5"
       ]
     },
     {
-      "start": 66.24,
-      "end": 80.47999999999999,
+      "start": 71.83999999999999,
+      "end": 86.07999999999998,
       "blockIds": [
         "b-14b68e0bc2407c5d"
       ]
     },
     {
-      "start": 80.47999999999999,
-      "end": 82.47999999999999,
+      "start": 86.07999999999998,
+      "end": 88.07999999999998,
       "blockIds": [
         "b-ab6d3463747c66e0"
       ]
     },
     {
-      "start": 82.47999999999999,
-      "end": 87.67999999999999,
+      "start": 88.07999999999998,
+      "end": 93.27999999999999,
       "blockIds": [
         "b-766b2f333c0a6b4c"
       ]
     },
     {
-      "start": 87.67999999999999,
-      "end": 96,
+      "start": 93.27999999999999,
+      "end": 101.6,
       "blockIds": [
         "b-94de59ac78b7c937"
       ]
     },
     {
-      "start": 96,
-      "end": 102,
+      "start": 101.6,
+      "end": 107.6,
       "blockIds": [
         "b-f49464bed9f57778"
       ]
     },
     {
-      "start": 102,
-      "end": 109.6,
+      "start": 107.6,
+      "end": 115.19999999999999,
       "blockIds": [
         "b-129419a152eaacba"
       ]
     },
     {
-      "start": 109.6,
-      "end": 117.44,
+      "start": 115.19999999999999,
+      "end": 123.03999999999999,
       "blockIds": [
         "b-bda5fdab41fcc54f"
       ]
     },
     {
-      "start": 117.44,
-      "end": 123.67999999999999,
+      "start": 123.03999999999999,
+      "end": 129.28,
       "blockIds": [
         "b-d2aca6ecb3ad9248"
       ]
     },
     {
-      "start": 123.67999999999999,
-      "end": 134.4,
+      "start": 129.28,
+      "end": 140,
       "blockIds": [
         "b-d5ca2ffbd20b7aec"
       ]
     },
     {
-      "start": 134.4,
-      "end": 136.72,
+      "start": 140,
+      "end": 142.32,
       "blockIds": [
         "b-9099f7fb6e9f3f94"
       ]
     },
     {
-      "start": 136.72,
-      "end": 170,
+      "start": 142.32,
+      "end": 175.6,
       "blockIds": [
         "b-0158d5746839a4ce"
       ]
     },
     {
-      "start": 170,
-      "end": 171.6,
+      "start": 175.6,
+      "end": 177.2,
       "blockIds": [
         "b-0bbb8c8f889dd42b"
       ]
     },
     {
-      "start": 171.6,
-      "end": 184,
+      "start": 177.2,
+      "end": 189.6,
       "blockIds": [
         "b-c07594a126d36336"
       ]
     },
     {
-      "start": 184,
-      "end": 198.88,
+      "start": 189.6,
+      "end": 204.48,
       "blockIds": [
         "b-a17cb557e526b05a"
       ]
     },
     {
-      "start": 198.88,
-      "end": 212,
+      "start": 204.48,
+      "end": 217.6,
       "blockIds": [
         "b-154f8b3fe6284ebe"
       ]
@@ -188,7 +188,7 @@
         "b-bb4e980024c4cd52"
       ],
       "start": 14.079999999999998,
-      "end": 18.4,
+      "end": 18.32,
       "startOffset": 0,
       "endOffset": 66,
       "text": "It brings together experiences from Berlin, Vienna, and Ljubljana."
@@ -198,32 +198,32 @@
       "blockIds": [
         "b-bb4e980024c4cd52"
       ],
-      "start": 18.639999999999997,
-      "end": 26.88,
+      "start": 18.799999999999997,
+      "end": 29,
       "startOffset": 67,
-      "endOffset": 205,
-      "text": "Changing Cities from Berlin supports more than 70 initiatives that demand superblocks for their neighbourhoods – for a more liveable city."
+      "endOffset": 225,
+      "text": "Changing Cities (website in German) from Berlin supports more than 70 initiatives that demand superblocks for their neighbourhoods – for a more liveable city."
     },
     {
       "sentenceId": "b-bb4e980024c4cd52-s3",
       "blockIds": [
         "b-bb4e980024c4cd52"
       ],
-      "start": 27.119999999999997,
-      "end": 37.76,
-      "startOffset": 206,
-      "endOffset": 364,
-      "text": "Wir machen Wien from Vienna grew out of Platz für Wien, the city's biggest-ever campaign for better public spaces, which gathered more than 57,000 signatures."
+      "start": 29.279999999999998,
+      "end": 43.12,
+      "startOffset": 226,
+      "endOffset": 424,
+      "text": "Wir machen Wien (website in German) from Vienna grew out of Platz für Wien (website in German), the city's biggest-ever campaign for better public spaces, which gathered more than 57,000 signatures."
     },
     {
       "sentenceId": "b-bb4e980024c4cd52-s4",
       "blockIds": [
         "b-bb4e980024c4cd52"
       ],
-      "start": 38.16,
-      "end": 45.44,
-      "startOffset": 365,
-      "endOffset": 474,
+      "start": 43.36,
+      "end": 51.04,
+      "startOffset": 425,
+      "endOffset": 534,
       "text": "And Prostorož is a Slovenian non-profit urban design studio leading the way in creating human-centred spaces."
     },
     {
@@ -231,8 +231,8 @@
       "blockIds": [
         "b-835ddca7485fb528"
       ],
-      "start": 45.44,
-      "end": 48.239999999999995,
+      "start": 51.04,
+      "end": 53.839999999999996,
       "startOffset": 0,
       "endOffset": 37,
       "text": "This handbook is for everyone asking:"
@@ -242,8 +242,8 @@
       "blockIds": [
         "b-26b25c56fb07e141"
       ],
-      "start": 48.239999999999995,
-      "end": 50.71999999999999,
+      "start": 53.839999999999996,
+      "end": 56.31999999999999,
       "startOffset": 0,
       "endOffset": 39,
       "text": "How can we make our city more liveable?"
@@ -253,8 +253,8 @@
       "blockIds": [
         "b-8e4e651e2671510d"
       ],
-      "start": 50.71999999999999,
-      "end": 54.919999999999995,
+      "start": 56.31999999999999,
+      "end": 60.519999999999996,
       "startOffset": 0,
       "endOffset": 66,
       "text": "All the following chapters help answer this question step by step."
@@ -264,8 +264,8 @@
       "blockIds": [
         "b-8e4e651e2671510d"
       ],
-      "start": 55.19999999999999,
-      "end": 62.07999999999999,
+      "start": 60.8,
+      "end": 67.67999999999999,
       "startOffset": 67,
       "endOffset": 190,
       "text": "We believe that cities should be designed for people and that everyone has the right to a beautiful and safe neighbourhood."
@@ -275,8 +275,8 @@
       "blockIds": [
         "b-8e4e651e2671510d"
       ],
-      "start": 62.31999999999999,
-      "end": 64.32,
+      "start": 67.91999999999999,
+      "end": 69.91999999999999,
       "startOffset": 191,
       "endOffset": 220,
       "text": "If you do, too, keep reading."
@@ -286,8 +286,8 @@
       "blockIds": [
         "b-1cc683c6c9f8eea5"
       ],
-      "start": 64.32,
-      "end": 66.24,
+      "start": 69.91999999999999,
+      "end": 71.83999999999999,
       "startOffset": 0,
       "endOffset": 24,
       "text": "How to use this handbook"
@@ -297,8 +297,8 @@
       "blockIds": [
         "b-14b68e0bc2407c5d"
       ],
-      "start": 66.24,
-      "end": 71.08,
+      "start": 71.83999999999999,
+      "end": 76.67999999999999,
       "startOffset": 0,
       "endOffset": 74,
       "text": "If you are already part of an initiative, do not read everything in order."
@@ -308,8 +308,8 @@
       "blockIds": [
         "b-14b68e0bc2407c5d"
       ],
-      "start": 71.36,
-      "end": 80.47999999999999,
+      "start": 76.96,
+      "end": 86.07999999999998,
       "startOffset": 75,
       "endOffset": 214,
       "text": "Start with the chapter that fits your next decision: defining a vision, planning a first action, building alliances, or documenting impact."
@@ -319,8 +319,8 @@
       "blockIds": [
         "b-ab6d3463747c66e0"
       ],
-      "start": 80.47999999999999,
-      "end": 82.47999999999999,
+      "start": 86.07999999999998,
+      "end": 88.07999999999998,
       "startOffset": 0,
       "endOffset": 25,
       "text": "What this handbook offers"
@@ -330,8 +330,8 @@
       "blockIds": [
         "b-766b2f333c0a6b4c"
       ],
-      "start": 82.47999999999999,
-      "end": 87.67999999999999,
+      "start": 88.07999999999998,
+      "end": 93.27999999999999,
       "startOffset": 0,
       "endOffset": 80,
       "text": "As an essential part of the Toolbox for City Changers, this handbook summarises:"
@@ -341,8 +341,8 @@
       "blockIds": [
         "b-94de59ac78b7c937"
       ],
-      "start": 87.67999999999999,
-      "end": 96,
+      "start": 93.27999999999999,
+      "end": 101.6,
       "startOffset": 0,
       "endOffset": 122,
       "text": "How superblocks work as a planning concept to make your neighbourhood safer, greener, and more people-friendly (chapter 2)"
@@ -352,8 +352,8 @@
       "blockIds": [
         "b-f49464bed9f57778"
       ],
-      "start": 96,
-      "end": 102,
+      "start": 101.6,
+      "end": 107.6,
       "startOffset": 0,
       "endOffset": 83,
       "text": "How tactical urbanism can turn these ideas into reality with little effort and cost"
@@ -363,8 +363,8 @@
       "blockIds": [
         "b-129419a152eaacba"
       ],
-      "start": 102,
-      "end": 109.6,
+      "start": 107.6,
+      "end": 115.19999999999999,
       "startOffset": 0,
       "endOffset": 109,
       "text": "How street design tools and interventions can make better public space tangible for City Changers (chapter 3)"
@@ -374,8 +374,8 @@
       "blockIds": [
         "b-bda5fdab41fcc54f"
       ],
-      "start": 109.6,
-      "end": 117.44,
+      "start": 115.19999999999999,
+      "end": 123.03999999999999,
       "startOffset": 0,
       "endOffset": 111,
       "text": "What it takes to inspire as many people as possible to support your cause and actively get involved (chapter 4)"
@@ -385,8 +385,8 @@
       "blockIds": [
         "b-d2aca6ecb3ad9248"
       ],
-      "start": 117.44,
-      "end": 123.67999999999999,
+      "start": 123.03999999999999,
+      "end": 129.28,
       "startOffset": 0,
       "endOffset": 82,
       "text": "How various monitoring tools provide measurable arguments for redesign (chapter 5)"
@@ -396,8 +396,8 @@
       "blockIds": [
         "b-d5ca2ffbd20b7aec"
       ],
-      "start": 123.67999999999999,
-      "end": 134.4,
+      "start": 129.28,
+      "end": 140,
       "startOffset": 0,
       "endOffset": 142,
       "text": "Finally, a step-by-step guide to turn an idea into a vision and a vision into change (chapter 6); a glossary of key terms follows the chapters"
@@ -407,8 +407,8 @@
       "blockIds": [
         "b-9099f7fb6e9f3f94"
       ],
-      "start": 134.4,
-      "end": 136.72,
+      "start": 140,
+      "end": 142.32,
       "startOffset": 0,
       "endOffset": 29,
       "text": "How this toolbox came to life"
@@ -418,8 +418,8 @@
       "blockIds": [
         "b-0158d5746839a4ce"
       ],
-      "start": 136.72,
-      "end": 148,
+      "start": 142.32,
+      "end": 153.6,
       "startOffset": 0,
       "endOffset": 177,
       "text": "The Toolbox for City Changers is an Erasmus+-funded project that aims to give people the knowledge, practical skills, and confidence to shape change in their own neighbourhoods."
@@ -429,8 +429,8 @@
       "blockIds": [
         "b-0158d5746839a4ce"
       ],
-      "start": 148.12,
-      "end": 162.07999999999998,
+      "start": 153.72,
+      "end": 167.68,
       "startOffset": 178,
       "endOffset": 401,
       "text": "Its three workshops brought together residents, local initiatives, and practitioners to share experiences and explore how to build a neighbourhood initiative, test ideas in public space, and engage in local decision-making."
@@ -440,8 +440,8 @@
       "blockIds": [
         "b-0158d5746839a4ce"
       ],
-      "start": 162.2,
-      "end": 170,
+      "start": 167.79999999999998,
+      "end": 175.6,
       "startOffset": 402,
       "endOffset": 541,
       "text": "This handbook makes the tools and approaches available beyond the workshops, so that more people can adapt them to their own local context."
@@ -451,8 +451,8 @@
       "blockIds": [
         "b-0bbb8c8f889dd42b"
       ],
-      "start": 170,
-      "end": 171.6,
+      "start": 175.6,
+      "end": 177.2,
       "startOffset": 0,
       "endOffset": 19,
       "text": "The three workshops"
@@ -462,8 +462,8 @@
       "blockIds": [
         "b-c07594a126d36336"
       ],
-      "start": 171.6,
-      "end": 184,
+      "start": 177.2,
+      "end": 189.6,
       "startOffset": 0,
       "endOffset": 158,
       "text": "Superblocks & Playful Interventions, 5 March 2026 in Ljubljana: How local initiatives emerge, how superblocks work, and how playful actions attract attention."
@@ -473,8 +473,8 @@
       "blockIds": [
         "b-a17cb557e526b05a"
       ],
-      "start": 184,
-      "end": 198.88,
+      "start": 189.6,
+      "end": 204.48,
       "startOffset": 0,
       "endOffset": 204,
       "text": "Tactical Urbanism & Street Design, 24 April 2026 in Berlin: How temporary, low-cost interventions visibly open up different uses of street space, and how groups can develop street design visions together."
@@ -484,8 +484,8 @@
       "blockIds": [
         "b-154f8b3fe6284ebe"
       ],
-      "start": 198.88,
-      "end": 212,
+      "start": 204.48,
+      "end": 217.6,
       "startOffset": 0,
       "endOffset": 171,
       "text": "Organising & Monitoring Tools, 30 May 2026 online: How initiatives gain supporters, track progress, and structure their campaigns with goals, milestones, and shared tasks."

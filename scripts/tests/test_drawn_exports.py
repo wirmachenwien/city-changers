@@ -204,6 +204,29 @@ A useful reminder.
         # Painting catches border-image failures that layout alone does not.
         self.assertTrue(doc.write_pdf().startswith(b"%PDF"))
 
+    def test_paired_figures_and_slideshows_draw_individual_frames_not_a_table_border(self):
+        pdf = builder("build-pdf")
+        source = '''<Figure
+  src="wirmachenwien-meidling-youtopia-katrinapuke-250922-056.jpg"
+  alt="Table"
+  secondSrc="wirmachenwien-meidling-youtopia-katrinapuke-250922-035.jpg"
+  secondAlt="Banners"
+>Shared caption</Figure>
+
+<Slideshow label="Examples">
+<Figure src="furniture.jpg" alt="Bench">[The cheapest city bench](https://www.prostoroz.org/projects/the-cheapest-city-bench)</Figure>
+<Figure src="furniture.webp" alt="Seating">Simple seating</Figure>
+</Slideshow>
+'''
+        body = markdown_to_html(pdf.convert_mdx(source, "en"), "en")
+        self.assertIn('<div class="slideshow">', body)
+        self.assertIn('<a href="https://www.prostoroz.org/projects/the-cheapest-city-bench">The cheapest city bench</a>', body)
+        doc, final = pdf_document(f"<html><head><style>{pdf.print_css()}</style></head><body>{body}</body></html>")
+        rendered_body = final.split("<body>", 1)[1]
+        self.assertNotIn("data-drawn-table", rendered_body)
+        self.assertEqual(rendered_body.count("data:image/svg+xml"), 4)
+        self.assertTrue(doc.write_pdf().startswith(b"%PDF"))
+
 
 if __name__ == "__main__":
     unittest.main()

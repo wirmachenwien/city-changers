@@ -155,6 +155,12 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
   test(`${lang}: chapter references and external sources match ${editorialSource}`, () => {
     // Automatic glossary links depend on wording and inflection, not authored
     // reference coverage (they used to be buttons, outside this link check).
+    const canonicalExternal = {
+      'https://prostoroz.org/': 'https://www.prostoroz.org/eng',
+      'https://www.prostoroz.org/': 'https://www.prostoroz.org/eng',
+      'https://www.prostoroz.org/projekti/intervencije': 'https://www.prostoroz.org/projects/interventions',
+      'https://www.prostoroz.org/projekti/najcenejsa-mestna-klop': 'https://www.prostoroz.org/projects/the-cheapest-city-bench',
+    };
     const targets = main => [...main.querySelectorAll('[data-prose] a[href]:not([data-definition])')]
       .map(link => link.getAttribute('href')).filter(href => !href.startsWith('#'))
       .map(href => {
@@ -166,7 +172,7 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
           const chapter = url.pathname.match(/\/book\/(?:[a-z]+(?:-[a-z]+)*\/)?(\d+)-[^/]+\.html$/)?.[1];
           if (chapter) return `chapter:${chapter}`;
         }
-        return url.href;
+        return canonicalExternal[url.href] ?? url.href;
       }).filter(Boolean).sort();
     for (const chapter of sourceChapters) {
       assert.deepEqual(targets(page(lang, chapter)), targets(page(editorialSource, chapter)), `${chapter}: reference targets`);
