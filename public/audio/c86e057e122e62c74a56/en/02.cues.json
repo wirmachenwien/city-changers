@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "973d6200fb81bf23fc3d",
+  "revision": "c86e057e122e62c74a56",
   "chapterId": "en/02",
   "cues": [
     {
@@ -167,91 +167,119 @@
     },
     {
       "start": 231.6,
-      "end": 233.44,
+      "end": 234.16,
+      "blockIds": [
+        "b-d551dafb0054ef53"
+      ]
+    },
+    {
+      "start": 234.16,
+      "end": 248.64,
+      "blockIds": [
+        "b-d97887b63b71e251"
+      ]
+    },
+    {
+      "start": 248.64,
+      "end": 262.32,
+      "blockIds": [
+        "b-92a6d37ecf5e301b"
+      ]
+    },
+    {
+      "start": 262.32,
+      "end": 275.92,
+      "blockIds": [
+        "b-1e250d7cdcfd91df"
+      ]
+    },
+    {
+      "start": 275.92,
+      "end": 277.76,
       "blockIds": [
         "b-fc5ff9027ef483d3"
       ]
     },
     {
-      "start": 233.44,
-      "end": 256.56,
+      "start": 277.76,
+      "end": 300.88,
       "blockIds": [
         "b-3839a871a5f258ef"
       ]
     },
     {
-      "start": 256.56,
-      "end": 267.28000000000003,
+      "start": 300.88,
+      "end": 311.6,
       "blockIds": [
         "b-bb507317b80fc9fc"
       ]
     },
     {
-      "start": 267.28000000000003,
-      "end": 269.44000000000005,
+      "start": 311.6,
+      "end": 313.76000000000005,
       "blockIds": [
         "b-de1e92f1c93bb6c6"
       ]
     },
     {
-      "start": 269.44000000000005,
-      "end": 284.88000000000005,
+      "start": 313.76000000000005,
+      "end": 329.20000000000005,
       "blockIds": [
         "b-fcefd11125241503"
       ]
     },
     {
-      "start": 284.88000000000005,
-      "end": 291.0400000000001,
+      "start": 329.20000000000005,
+      "end": 335.36000000000007,
       "blockIds": [
         "b-315157f5c1fc517b"
       ]
     },
     {
-      "start": 291.0400000000001,
-      "end": 317.2800000000001,
+      "start": 335.36000000000007,
+      "end": 361.6000000000001,
       "blockIds": [
         "b-9f90bd8cd6fbebae"
       ]
     },
     {
-      "start": 317.2800000000001,
-      "end": 324.0800000000001,
+      "start": 361.6000000000001,
+      "end": 368.4000000000001,
       "blockIds": [
         "b-cc425114843bb978"
       ]
     },
     {
-      "start": 324.0800000000001,
-      "end": 357.9200000000001,
+      "start": 368.4000000000001,
+      "end": 402.2400000000001,
       "blockIds": [
         "b-f6013c57114a49f6"
       ]
     },
     {
-      "start": 357.9200000000001,
-      "end": 364.9600000000001,
+      "start": 402.2400000000001,
+      "end": 409.28000000000014,
       "blockIds": [
         "b-c3c51ffb7482324b"
       ]
     },
     {
-      "start": 364.9600000000001,
-      "end": 372.24000000000007,
+      "start": 409.28000000000014,
+      "end": 416.5600000000001,
       "blockIds": [
         "b-ad53d7fbdc47edf1"
       ]
     },
     {
-      "start": 372.24000000000007,
-      "end": 385.76000000000005,
+      "start": 416.5600000000001,
+      "end": 430.0800000000001,
       "blockIds": [
         "b-889c99321b269c3d"
       ]
     },
     {
-      "start": 385.76000000000005,
-      "end": 419.80000000000007,
+      "start": 430.0800000000001,
+      "end": 464.1200000000001,
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ]
@@ -776,12 +804,89 @@
       "text": "Read the full How-to Superblock guide by Changing Cities."
     },
     {
+      "sentenceId": "b-d551dafb0054ef53-s1",
+      "blockIds": [
+        "b-d551dafb0054ef53"
+      ],
+      "start": 231.6,
+      "end": 234.16,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "A handy tool to plan your superblock"
+    },
+    {
+      "sentenceId": "b-d97887b63b71e251-s1",
+      "blockIds": [
+        "b-d97887b63b71e251"
+      ],
+      "start": 234.16,
+      "end": 243.8,
+      "startOffset": 0,
+      "endOffset": 148,
+      "text": "The LTN Tool is a free online planning tool that allows anyone, including people without specialist knowledge, to design low-traffic neighbourhoods."
+    },
+    {
+      "sentenceId": "b-d97887b63b71e251-s2",
+      "blockIds": [
+        "b-d97887b63b71e251"
+      ],
+      "start": 244.07999999999998,
+      "end": 248.64,
+      "startOffset": 149,
+      "endOffset": 217,
+      "text": "It is based on the concept of the “Low Traffic Neighbourhood” (LTN)."
+    },
+    {
+      "sentenceId": "b-92a6d37ecf5e301b-s1",
+      "blockIds": [
+        "b-92a6d37ecf5e301b"
+      ],
+      "start": 248.64,
+      "end": 262.32,
+      "startOffset": 0,
+      "endOffset": 234,
+      "text": "The tool can also be used to plan superblocks: you can define a neighbourhood, try out measures that restrict through-traffic – known as “modal filters” – and explore their potential effects on traffic routes using a simplified model."
+    },
+    {
+      "sentenceId": "b-1e250d7cdcfd91df-s1",
+      "blockIds": [
+        "b-1e250d7cdcfd91df"
+      ],
+      "start": 262.32,
+      "end": 266.96,
+      "startOffset": 0,
+      "endOffset": 69,
+      "text": "Follow this link to access the LTN Tool with Vienna’s Czerninviertel."
+    },
+    {
+      "sentenceId": "b-1e250d7cdcfd91df-s2",
+      "blockIds": [
+        "b-1e250d7cdcfd91df"
+      ],
+      "start": 267,
+      "end": 270.88,
+      "startOffset": 70,
+      "endOffset": 133,
+      "text": "You can use it to develop and change your own superblock ideas."
+    },
+    {
+      "sentenceId": "b-1e250d7cdcfd91df-s3",
+      "blockIds": [
+        "b-1e250d7cdcfd91df"
+      ],
+      "start": 270.96,
+      "end": 275.92,
+      "startOffset": 134,
+      "endOffset": 206,
+      "text": "To create a new project, click “Start a new project” and select an area."
+    },
+    {
       "sentenceId": "b-fc5ff9027ef483d3-s1",
       "blockIds": [
         "b-fc5ff9027ef483d3"
       ],
-      "start": 231.6,
-      "end": 233.44,
+      "start": 275.92,
+      "end": 277.76,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Playful interventions"
@@ -791,8 +896,8 @@
       "blockIds": [
         "b-3839a871a5f258ef"
       ],
-      "start": 233.44,
-      "end": 237.6,
+      "start": 277.76,
+      "end": 281.92,
       "startOffset": 0,
       "endOffset": 66,
       "text": "Playful interventions show how differently a street could be used."
@@ -802,8 +907,8 @@
       "blockIds": [
         "b-3839a871a5f258ef"
       ],
-      "start": 237.68,
-      "end": 245.44,
+      "start": 282,
+      "end": 289.76,
       "startOffset": 67,
       "endOffset": 192,
       "text": "They are an ideal way – for example for superblock initiatives – to attract public attention and connect with your community."
@@ -813,8 +918,8 @@
       "blockIds": [
         "b-3839a871a5f258ef"
       ],
-      "start": 245.52,
-      "end": 256.56,
+      "start": 289.84,
+      "end": 300.88,
       "startOffset": 193,
       "endOffset": 344,
       "text": "They can be easy to join: chalk, mobile seating, pop-up games, temporary greenery, information stalls, street picnics, or visualisations using banners."
@@ -824,8 +929,8 @@
       "blockIds": [
         "b-bb507317b80fc9fc"
       ],
-      "start": 256.56,
-      "end": 261.2,
+      "start": 300.88,
+      "end": 305.52,
       "startOffset": 0,
       "endOffset": 72,
       "text": "The action should do more than look nice: it should make a demand clear."
@@ -835,8 +940,8 @@
       "blockIds": [
         "b-bb507317b80fc9fc"
       ],
-      "start": 261.44,
-      "end": 263.2,
+      "start": 305.76,
+      "end": 307.52,
       "startOffset": 73,
       "endOffset": 99,
       "text": "What problem does it show?"
@@ -846,8 +951,8 @@
       "blockIds": [
         "b-bb507317b80fc9fc"
       ],
-      "start": 263.28000000000003,
-      "end": 265.52,
+      "start": 307.6,
+      "end": 309.84,
       "startOffset": 100,
       "endOffset": 133,
       "text": "What solution does it anticipate?"
@@ -857,8 +962,8 @@
       "blockIds": [
         "b-bb507317b80fc9fc"
       ],
-      "start": 265.6,
-      "end": 267.28000000000003,
+      "start": 309.92,
+      "end": 311.6,
       "startOffset": 134,
       "endOffset": 160,
       "text": "Who should act afterwards?"
@@ -868,8 +973,8 @@
       "blockIds": [
         "b-de1e92f1c93bb6c6"
       ],
-      "start": 267.28000000000003,
-      "end": 269.44000000000005,
+      "start": 311.6,
+      "end": 313.76000000000005,
       "startOffset": 0,
       "endOffset": 27,
       "text": "Design your street together"
@@ -879,8 +984,8 @@
       "blockIds": [
         "b-fcefd11125241503"
       ],
-      "start": 269.44000000000005,
-      "end": 276.24000000000007,
+      "start": 313.76000000000005,
+      "end": 320.56000000000006,
       "startOffset": 0,
       "endOffset": 106,
       "text": "A street design workshop can help you and your neighbours turn everyday frustrations into a shared vision."
@@ -890,8 +995,8 @@
       "blockIds": [
         "b-fcefd11125241503"
       ],
-      "start": 276.32000000000005,
-      "end": 281.9200000000001,
+      "start": 320.64000000000004,
+      "end": 326.24000000000007,
       "startOffset": 107,
       "endOffset": 190,
       "text": "Wir machen Wien uses a range of tools to explore problems and imagine alternatives."
@@ -901,8 +1006,8 @@
       "blockIds": [
         "b-fcefd11125241503"
       ],
-      "start": 282.00000000000006,
-      "end": 284.88000000000005,
+      "start": 326.32000000000005,
+      "end": 329.20000000000005,
       "startOffset": 191,
       "endOffset": 242,
       "text": "Choose the ones that fit your group and your goals."
@@ -912,8 +1017,8 @@
       "blockIds": [
         "b-315157f5c1fc517b"
       ],
-      "start": 284.88000000000005,
-      "end": 285.44000000000005,
+      "start": 329.20000000000005,
+      "end": 329.76000000000005,
       "startOffset": 0,
       "endOffset": 6,
       "text": "First."
@@ -923,8 +1028,8 @@
       "blockIds": [
         "b-315157f5c1fc517b"
       ],
-      "start": 285.84000000000003,
-      "end": 287.52000000000004,
+      "start": 330.16,
+      "end": 331.84000000000003,
       "startOffset": 7,
       "endOffset": 35,
       "text": "Choose a street or junction."
@@ -934,8 +1039,8 @@
       "blockIds": [
         "b-315157f5c1fc517b"
       ],
-      "start": 287.9200000000001,
-      "end": 291.0400000000001,
+      "start": 332.24000000000007,
+      "end": 335.36000000000007,
       "startOffset": 36,
       "endOffset": 87,
       "text": "Pick a place your group knows and wants to improve."
@@ -945,8 +1050,8 @@
       "blockIds": [
         "b-9f90bd8cd6fbebae"
       ],
-      "start": 291.0400000000001,
-      "end": 291.6000000000001,
+      "start": 335.36000000000007,
+      "end": 335.9200000000001,
       "startOffset": 0,
       "endOffset": 7,
       "text": "Second."
@@ -956,8 +1061,8 @@
       "blockIds": [
         "b-9f90bd8cd6fbebae"
       ],
-      "start": 292.00000000000006,
-      "end": 293.4000000000001,
+      "start": 336.32000000000005,
+      "end": 337.7200000000001,
       "startOffset": 8,
       "endOffset": 28,
       "text": "Gather the problems."
@@ -967,8 +1072,8 @@
       "blockIds": [
         "b-9f90bd8cd6fbebae"
       ],
-      "start": 293.6000000000001,
-      "end": 302.0800000000001,
+      "start": 337.9200000000001,
+      "end": 346.4000000000001,
       "startOffset": 29,
       "endOffset": 153,
       "text": "Look for heat, noise, narrow pavements, difficult crossings, parking pressure, conflicts, and a lack of seating or greenery."
@@ -978,8 +1083,8 @@
       "blockIds": [
         "b-9f90bd8cd6fbebae"
       ],
-      "start": 302.4000000000001,
-      "end": 309.2800000000001,
+      "start": 346.7200000000001,
+      "end": 353.6000000000001,
       "startOffset": 154,
       "endOffset": 258,
       "text": "Street Shit Bingo: Take a walk together to spot obstacles, hazards, and surprising uses of street space."
@@ -989,8 +1094,8 @@
       "blockIds": [
         "b-9f90bd8cd6fbebae"
       ],
-      "start": 309.5200000000001,
-      "end": 317.2800000000001,
+      "start": 353.8400000000001,
+      "end": 361.6000000000001,
       "startOffset": 259,
       "endOffset": 375,
       "text": "Leiwande Straßen Radar: Use this simple survey sheet to explore quality of life, safety, and where action is needed."
@@ -1000,8 +1105,8 @@
       "blockIds": [
         "b-cc425114843bb978"
       ],
-      "start": 317.2800000000001,
-      "end": 317.8400000000001,
+      "start": 361.6000000000001,
+      "end": 362.1600000000001,
       "startOffset": 0,
       "endOffset": 6,
       "text": "Third."
@@ -1011,8 +1116,8 @@
       "blockIds": [
         "b-cc425114843bb978"
       ],
-      "start": 318.24000000000007,
-      "end": 319.68000000000006,
+      "start": 362.56000000000006,
+      "end": 364.00000000000006,
       "startOffset": 7,
       "endOffset": 28,
       "text": "Understand the space."
@@ -1022,8 +1127,8 @@
       "blockIds": [
         "b-cc425114843bb978"
       ],
-      "start": 320.1600000000001,
-      "end": 324.0800000000001,
+      "start": 364.4800000000001,
+      "end": 368.4000000000001,
       "startOffset": 29,
       "endOffset": 88,
       "text": "Measure the street or use plans to work out its dimensions."
@@ -1033,8 +1138,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 324.0800000000001,
-      "end": 324.6400000000001,
+      "start": 368.4000000000001,
+      "end": 368.9600000000001,
       "startOffset": 0,
       "endOffset": 7,
       "text": "Fourth."
@@ -1044,8 +1149,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 325.0400000000001,
-      "end": 326.4000000000001,
+      "start": 369.36000000000007,
+      "end": 370.7200000000001,
       "startOffset": 8,
       "endOffset": 27,
       "text": "Build alternatives."
@@ -1055,8 +1160,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 326.8000000000001,
-      "end": 333.2800000000001,
+      "start": 371.1200000000001,
+      "end": 377.6000000000001,
       "startOffset": 28,
       "endOffset": 118,
       "text": "Imagine a range of changes: small improvements, bold ideas, and longer-term possibilities."
@@ -1066,8 +1171,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 333.7600000000001,
-      "end": 338.4800000000001,
+      "start": 378.0800000000001,
+      "end": 382.80000000000007,
       "startOffset": 119,
       "endOffset": 191,
       "text": "Street Design Table: Adapt a street plan with paper, scissors, and pens."
@@ -1077,8 +1182,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 338.8800000000001,
-      "end": 342.9600000000001,
+      "start": 383.2000000000001,
+      "end": 387.2800000000001,
       "startOffset": 192,
       "endOffset": 264,
       "text": "Discuss different uses, how much space they need, and what could change."
@@ -1088,8 +1193,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 343.4400000000001,
-      "end": 351.5200000000001,
+      "start": 387.7600000000001,
+      "end": 395.8400000000001,
       "startOffset": 265,
       "endOffset": 393,
       "text": "Street Banner: Show on-site how the street’s width could be shared between walking, cycling, greenery, and places to spend time."
@@ -1099,8 +1204,8 @@
       "blockIds": [
         "b-f6013c57114a49f6"
       ],
-      "start": 351.9200000000001,
-      "end": 357.9200000000001,
+      "start": 396.24000000000007,
+      "end": 402.2400000000001,
       "startOffset": 394,
       "endOffset": 484,
       "text": "Tree Love Set: Use mobile tree visualisations to show where shade and greenery are needed."
@@ -1110,8 +1215,8 @@
       "blockIds": [
         "b-c3c51ffb7482324b"
       ],
-      "start": 357.9200000000001,
-      "end": 358.4800000000001,
+      "start": 402.2400000000001,
+      "end": 402.8000000000001,
       "startOffset": 0,
       "endOffset": 6,
       "text": "Fifth."
@@ -1121,8 +1226,8 @@
       "blockIds": [
         "b-c3c51ffb7482324b"
       ],
-      "start": 358.88000000000005,
-      "end": 360.6400000000001,
+      "start": 403.2000000000001,
+      "end": 404.96000000000015,
       "startOffset": 7,
       "endOffset": 34,
       "text": "Choose an immediate action."
@@ -1132,8 +1237,8 @@
       "blockIds": [
         "b-c3c51ffb7482324b"
       ],
-      "start": 361.12000000000006,
-      "end": 364.9600000000001,
+      "start": 405.4400000000001,
+      "end": 409.28000000000014,
       "startOffset": 35,
       "endOffset": 99,
       "text": "Which temporary intervention could best bring your idea to life?"
@@ -1143,8 +1248,8 @@
       "blockIds": [
         "b-ad53d7fbdc47edf1"
       ],
-      "start": 364.9600000000001,
-      "end": 365.6000000000001,
+      "start": 409.28000000000014,
+      "end": 409.92000000000013,
       "startOffset": 0,
       "endOffset": 6,
       "text": "Sixth."
@@ -1154,8 +1259,8 @@
       "blockIds": [
         "b-ad53d7fbdc47edf1"
       ],
-      "start": 366.0000000000001,
-      "end": 368.1600000000001,
+      "start": 410.32000000000016,
+      "end": 412.48000000000013,
       "startOffset": 7,
       "endOffset": 37,
       "text": "Clarify permits and alliances."
@@ -1165,8 +1270,8 @@
       "blockIds": [
         "b-ad53d7fbdc47edf1"
       ],
-      "start": 368.6400000000001,
-      "end": 372.24000000000007,
+      "start": 412.96000000000015,
+      "end": 416.5600000000001,
       "startOffset": 38,
       "endOffset": 102,
       "text": "Find out what permission you may need and who could support you."
@@ -1176,8 +1281,8 @@
       "blockIds": [
         "b-889c99321b269c3d"
       ],
-      "start": 372.24000000000007,
-      "end": 372.88000000000005,
+      "start": 416.5600000000001,
+      "end": 417.2000000000001,
       "startOffset": 0,
       "endOffset": 8,
       "text": "Seventh."
@@ -1187,8 +1292,8 @@
       "blockIds": [
         "b-889c99321b269c3d"
       ],
-      "start": 373.08000000000004,
-      "end": 374.56000000000006,
+      "start": 417.4000000000001,
+      "end": 418.8800000000001,
       "startOffset": 9,
       "endOffset": 29,
       "text": "Document the action."
@@ -1198,8 +1303,8 @@
       "blockIds": [
         "b-889c99321b269c3d"
       ],
-      "start": 374.80000000000007,
-      "end": 382.64000000000004,
+      "start": 419.1200000000001,
+      "end": 426.9600000000001,
       "startOffset": 30,
       "endOffset": 140,
       "text": "Gather photos, people’s views, observations of how the space is used, media coverage, and political reactions."
@@ -1209,8 +1314,8 @@
       "blockIds": [
         "b-889c99321b269c3d"
       ],
-      "start": 382.88000000000005,
-      "end": 385.76000000000005,
+      "start": 427.2000000000001,
+      "end": 430.0800000000001,
       "startOffset": 141,
       "endOffset": 193,
       "text": "These can help you make the case for lasting change."
@@ -1220,8 +1325,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 385.76000000000005,
-      "end": 386.96000000000004,
+      "start": 430.0800000000001,
+      "end": 431.2800000000001,
       "startOffset": 0,
       "endOffset": 20,
       "text": "Reflection question."
@@ -1231,8 +1336,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 387.6,
-      "end": 390.56000000000006,
+      "start": 431.9200000000001,
+      "end": 434.8800000000001,
       "startOffset": 21,
       "endOffset": 73,
       "text": "What makes a good start for a superblock initiative?"
@@ -1242,8 +1347,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 391.20000000000005,
-      "end": 392.88000000000005,
+      "start": 435.5200000000001,
+      "end": 437.2000000000001,
       "startOffset": 74,
       "endOffset": 97,
       "text": "A clearly defined area."
@@ -1253,8 +1358,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 393.36000000000007,
-      "end": 394.80000000000007,
+      "start": 437.6800000000001,
+      "end": 439.1200000000001,
       "startOffset": 98,
       "endOffset": 119,
       "text": "A documented problem."
@@ -1264,8 +1369,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 395.28000000000003,
-      "end": 397.6,
+      "start": 439.6000000000001,
+      "end": 441.9200000000001,
       "startOffset": 120,
       "endOffset": 152,
       "text": "A finished official master plan."
@@ -1275,8 +1380,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 397.9200000000001,
-      "end": 399.52000000000004,
+      "start": 442.2400000000001,
+      "end": 443.8400000000001,
       "startOffset": 153,
       "endOffset": 172,
       "text": "First local allies."
@@ -1286,8 +1391,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 400.08000000000004,
-      "end": 400.96000000000004,
+      "start": 444.4000000000001,
+      "end": 445.2800000000001,
       "startOffset": 173,
       "endOffset": 188,
       "text": "Pause to think."
@@ -1297,8 +1402,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 404.6,
-      "end": 407.32000000000005,
+      "start": 448.9200000000001,
+      "end": 451.6400000000001,
       "startOffset": 189,
       "endOffset": 220,
       "text": "Answer: A clearly defined area."
@@ -1308,8 +1413,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 407.80000000000007,
-      "end": 409.24000000000007,
+      "start": 452.1200000000001,
+      "end": 453.5600000000001,
       "startOffset": 221,
       "endOffset": 242,
       "text": "A documented problem."
@@ -1319,8 +1424,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 409.72,
-      "end": 411.32000000000005,
+      "start": 454.0400000000001,
+      "end": 455.6400000000001,
       "startOffset": 243,
       "endOffset": 262,
       "text": "First local allies."
@@ -1330,8 +1435,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 411.72,
-      "end": 412.36000000000007,
+      "start": 456.0400000000001,
+      "end": 456.6800000000001,
       "startOffset": 263,
       "endOffset": 271,
       "text": "Correct!"
@@ -1341,8 +1446,8 @@
       "blockIds": [
         "b-cfe5a96de15e9bb2"
       ],
-      "start": 412.76000000000005,
-      "end": 419.80000000000007,
+      "start": 457.0800000000001,
+      "end": 464.1200000000001,
       "startOffset": 272,
       "endOffset": 370,
       "text": "A defined area, documented evidence, and allies are enough to start – the master plan comes later."

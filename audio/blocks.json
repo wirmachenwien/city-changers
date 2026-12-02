@@ -7,147 +7,147 @@
         "kind": "heading",
         "fingerprint": "988d31754dbe57cd42f42b973e17acaff9073eb919de976d9b1a73d255eeec93",
         "bindingKey": "988d31754dbe57cd42f42b973e17acaff9073eb919de976d9b1a73d255eeec93:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-3caab5294bfcd7bc",
         "kind": "paragraph",
-        "fingerprint": "7f87efeff9485984bbec626acdb92a6ee5c37c437da7797f9cee919cc6664fd1",
-        "bindingKey": "7f87efeff9485984bbec626acdb92a6ee5c37c437da7797f9cee919cc6664fd1:1",
-        "line": 9
+        "fingerprint": "bbc0cb11a82f0e0b2f5dbde613d04f9dcf12eeeaa54f837bdcf652937f1475a9",
+        "bindingKey": "bbc0cb11a82f0e0b2f5dbde613d04f9dcf12eeeaa54f837bdcf652937f1475a9:1",
+        "line": 8
       },
       {
         "id": "b-bdd760a5d504711b",
         "kind": "heading",
         "fingerprint": "6eb91bda033284a60d361874b197cfe549fdc83f878a72de321cf3ad151ad8cd",
         "bindingKey": "6eb91bda033284a60d361874b197cfe549fdc83f878a72de321cf3ad151ad8cd:1",
-        "line": 11
+        "line": 10
       },
       {
         "id": "b-cf7e2f499dc63e56",
         "kind": "paragraph",
         "fingerprint": "17e419bd8da2298a9f6b897ec43a366e7bb86745d84f7af5c003bdd85d5e13b1",
         "bindingKey": "17e419bd8da2298a9f6b897ec43a366e7bb86745d84f7af5c003bdd85d5e13b1:1",
-        "line": 13
+        "line": 12
       },
       {
         "id": "b-3b4a21091612f67c",
         "kind": "paragraph",
-        "fingerprint": "6fc9dec9ab43673b5865dcc550cee91cf73ec4d3fdfb8adb642e0e09bb4c8382",
-        "bindingKey": "6fc9dec9ab43673b5865dcc550cee91cf73ec4d3fdfb8adb642e0e09bb4c8382:1",
-        "line": 15
+        "fingerprint": "338b80248a100e5eb483789e5c9000b232797b9d04cb83cabb17a0a6825c43f5",
+        "bindingKey": "338b80248a100e5eb483789e5c9000b232797b9d04cb83cabb17a0a6825c43f5:1",
+        "line": 14
       },
       {
         "id": "b-5dce1567ed3e6d68",
         "kind": "callout-title",
         "fingerprint": "377feab5e1248e789856e3530ca9678d83e82ec6bf9450578769821c881ff5b2",
         "bindingKey": "377feab5e1248e789856e3530ca9678d83e82ec6bf9450578769821c881ff5b2:1",
-        "line": 17
+        "line": 16
       },
       {
         "id": "b-cf6239e5eb55923d",
         "kind": "paragraph",
         "fingerprint": "2d619f9a7a52080bb659c3d081c3cda065ac8bdf3e8ac53ba809f9936bdfa663",
         "bindingKey": "2d619f9a7a52080bb659c3d081c3cda065ac8bdf3e8ac53ba809f9936bdfa663:1",
-        "line": 18
+        "line": 17
       },
       {
         "id": "b-850cbd4a58350dcc",
         "kind": "heading",
         "fingerprint": "5284358be2e68e6a4c2d1d55be3d512f3cda700d632999a88164812bedff42b4",
         "bindingKey": "5284358be2e68e6a4c2d1d55be3d512f3cda700d632999a88164812bedff42b4:1",
-        "line": 21
+        "line": 20
       },
       {
         "id": "b-276f1bc3345eee61",
         "kind": "paragraph",
         "fingerprint": "567c6034ff6960f13621150df2700d5b1dab07d7ee1b490ff4d811b17c403c29",
         "bindingKey": "567c6034ff6960f13621150df2700d5b1dab07d7ee1b490ff4d811b17c403c29:1",
-        "line": 23
+        "line": 22
       },
       {
         "id": "b-507133df30efae35",
         "kind": "list",
         "fingerprint": "eded3c50db7672198672be8d6e8c826d305969570c379026017b4c516f3042ee",
         "bindingKey": "eded3c50db7672198672be8d6e8c826d305969570c379026017b4c516f3042ee:1",
-        "line": 25
+        "line": 24
       },
       {
         "id": "b-a1c64f4159af0b72",
         "kind": "list",
         "fingerprint": "9b6515fc43ea9fde2d5601ac0fe2143f1f2bb763a77d349d548d764606ce079f",
         "bindingKey": "9b6515fc43ea9fde2d5601ac0fe2143f1f2bb763a77d349d548d764606ce079f:1",
-        "line": 26
+        "line": 25
       },
       {
         "id": "b-6fbd2ebd7c701f78",
         "kind": "list",
         "fingerprint": "b5ba0f9410fad3b65639ce9caccd513976d259359b98e7545e07b01875662f3a",
         "bindingKey": "b5ba0f9410fad3b65639ce9caccd513976d259359b98e7545e07b01875662f3a:1",
-        "line": 27
+        "line": 26
       },
       {
         "id": "b-3d81864084833a9c",
         "kind": "list",
         "fingerprint": "e59c3561b5ed919794904c68c56301a7ca35db8bf51c9ba452e642ca5141dd79",
         "bindingKey": "e59c3561b5ed919794904c68c56301a7ca35db8bf51c9ba452e642ca5141dd79:1",
-        "line": 28
+        "line": 27
       },
       {
         "id": "b-beda986519ade681",
         "kind": "list",
         "fingerprint": "3223d1f78aa6864889a9f3a8f24571751edd10599bc4b7560d930881a4571682",
         "bindingKey": "3223d1f78aa6864889a9f3a8f24571751edd10599bc4b7560d930881a4571682:1",
-        "line": 29
+        "line": 28
       },
       {
         "id": "b-3a83091f9220dd6b",
         "kind": "list",
         "fingerprint": "55f8192564896ce99fd1af50e3120d3642ed53c8133d8fe29383240d320db732",
         "bindingKey": "55f8192564896ce99fd1af50e3120d3642ed53c8133d8fe29383240d320db732:1",
-        "line": 30
+        "line": 29
       },
       {
         "id": "b-acfc612b8e9871b6",
         "kind": "heading",
         "fingerprint": "ed11c2581c2ba5c9c5e180c135f347611b72f37523006d47268850b4d099a6ef",
         "bindingKey": "ed11c2581c2ba5c9c5e180c135f347611b72f37523006d47268850b4d099a6ef:1",
-        "line": 32
+        "line": 31
       },
       {
         "id": "b-ed5ed45820906a61",
         "kind": "paragraph",
-        "fingerprint": "c73c63ac46b67428eb699e2c07d545b6cfd9c427f3532525429fde8f2e8b3386",
-        "bindingKey": "c73c63ac46b67428eb699e2c07d545b6cfd9c427f3532525429fde8f2e8b3386:1",
-        "line": 34
+        "fingerprint": "12ce2a29ec0f09526a5dcd916b94697985582d270a53e4fc825b2e561b120fd6",
+        "bindingKey": "12ce2a29ec0f09526a5dcd916b94697985582d270a53e4fc825b2e561b120fd6:1",
+        "line": 33
       },
       {
         "id": "b-8b4cf82b4e59a940",
         "kind": "heading",
         "fingerprint": "164a47ff777b7c30c0f81eede4cdd654579b54e33309de8891e3886b5c2b33ea",
         "bindingKey": "164a47ff777b7c30c0f81eede4cdd654579b54e33309de8891e3886b5c2b33ea:1",
-        "line": 36
+        "line": 35
       },
       {
         "id": "b-364b2bf53ff204cf",
         "kind": "list",
         "fingerprint": "558d3d3debe9298d0e204c0944b8855a2fdf345ca93d7ef1cbacc705635a4dba",
         "bindingKey": "558d3d3debe9298d0e204c0944b8855a2fdf345ca93d7ef1cbacc705635a4dba:1",
-        "line": 38
+        "line": 37
       },
       {
         "id": "b-b8e7bda40aa1125d",
         "kind": "list",
         "fingerprint": "16d1de929dd9c3082ef3d1824fea073cb27ceaf5ebcfbd6c1590e22143233eaf",
         "bindingKey": "16d1de929dd9c3082ef3d1824fea073cb27ceaf5ebcfbd6c1590e22143233eaf:1",
-        "line": 39
+        "line": 38
       },
       {
         "id": "b-df136a639beb16b6",
         "kind": "list",
         "fingerprint": "3f7294ff3f41b6997ce671f7977c316346ab0788b4fa41303b47c9ffdc5918bd",
         "bindingKey": "3f7294ff3f41b6997ce671f7977c316346ab0788b4fa41303b47c9ffdc5918bd:1",
-        "line": 40
+        "line": 39
       }
     ],
     "de/02": [
@@ -156,252 +156,280 @@
         "kind": "heading",
         "fingerprint": "453573ceb147ca5f42a4750f46e586c1578703b28b8e6a1d32c9d904a7f08985",
         "bindingKey": "453573ceb147ca5f42a4750f46e586c1578703b28b8e6a1d32c9d904a7f08985:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-01f1d4ca32c71c4e",
         "kind": "paragraph",
         "fingerprint": "c8f969782fa6308e79ba54eabfc14cb399c2454db8359810a412b6b8e2f7154a",
         "bindingKey": "c8f969782fa6308e79ba54eabfc14cb399c2454db8359810a412b6b8e2f7154a:1",
-        "line": 9
+        "line": 8
       },
       {
         "id": "b-ba7e8e6d75e217a7",
         "kind": "heading",
         "fingerprint": "3d8499543a16dc9904cfd67a50d8e05d6b924edd0548cb654b637f0fec5f0dce",
         "bindingKey": "3d8499543a16dc9904cfd67a50d8e05d6b924edd0548cb654b637f0fec5f0dce:1",
-        "line": 15
+        "line": 40
       },
       {
         "id": "b-2c94027dffa0562c",
         "kind": "paragraph",
         "fingerprint": "44d7e9ba46574a4792328767c4f551f3a985875a76268b4fea6ee0fe426a50ad",
         "bindingKey": "44d7e9ba46574a4792328767c4f551f3a985875a76268b4fea6ee0fe426a50ad:1",
-        "line": 17
+        "line": 42
       },
       {
         "id": "b-d09538be05d558a5",
         "kind": "list",
         "fingerprint": "9d54fee46c316f77b4b59f3c3e76bee79c40536ccc20e9d3bccfcc2349e2e311",
         "bindingKey": "9d54fee46c316f77b4b59f3c3e76bee79c40536ccc20e9d3bccfcc2349e2e311:1",
-        "line": 19
+        "line": 44
       },
       {
         "id": "b-c3eca3e6b899b944",
         "kind": "list",
         "fingerprint": "a6495ec571ce557c1f05f8e6fb627a9a66d3b0a7c119a8aff5e5ed5877d404f3",
         "bindingKey": "a6495ec571ce557c1f05f8e6fb627a9a66d3b0a7c119a8aff5e5ed5877d404f3:1",
-        "line": 20
+        "line": 45
       },
       {
         "id": "b-277b2add01fab31f",
         "kind": "list",
         "fingerprint": "94fcd3d8f82cf87020d0f125819da4a2c08a3d82ab417db59aea411b72cc46ee",
         "bindingKey": "94fcd3d8f82cf87020d0f125819da4a2c08a3d82ab417db59aea411b72cc46ee:1",
-        "line": 21
+        "line": 46
       },
       {
         "id": "b-f6071af8f4825982",
         "kind": "table",
         "fingerprint": "e3a58a781801815fc1fd153c048351b52772b9bb0f8fc38c66b6d8e7e697d249",
         "bindingKey": "e3a58a781801815fc1fd153c048351b52772b9bb0f8fc38c66b6d8e7e697d249:1",
-        "line": 25
+        "line": 50
       },
       {
         "id": "b-73666011c503308b",
         "kind": "heading",
         "fingerprint": "87c26f90b7f2d5f90abf3cecb449523c82dc2a5daa25ae4baaa575bc4fddf490",
         "bindingKey": "87c26f90b7f2d5f90abf3cecb449523c82dc2a5daa25ae4baaa575bc4fddf490:1",
-        "line": 37
+        "line": 62
       },
       {
         "id": "b-b71d612c9f3ef4f2",
         "kind": "paragraph",
         "fingerprint": "2330a18d78d3b341d407428be3f1c6f45ff7fd924d63b28fba278ceea877d6cf",
         "bindingKey": "2330a18d78d3b341d407428be3f1c6f45ff7fd924d63b28fba278ceea877d6cf:1",
-        "line": 39
+        "line": 64
       },
       {
         "id": "b-d345fa3d7281183d",
         "kind": "paragraph",
         "fingerprint": "9c773ac7d3a3a8d1995a8fb5938586903581f87b117b40e119d7d919659b60e8",
         "bindingKey": "9c773ac7d3a3a8d1995a8fb5938586903581f87b117b40e119d7d919659b60e8:1",
-        "line": 42
+        "line": 67
       },
       {
         "id": "b-5362d6daa42a10b6",
         "kind": "heading",
         "fingerprint": "e972ebe7985ef5b8e8834a1f1205538550fcae4f3cbd13b5d327ebfbbccd5f68",
         "bindingKey": "e972ebe7985ef5b8e8834a1f1205538550fcae4f3cbd13b5d327ebfbbccd5f68:1",
-        "line": 45
+        "line": 70
       },
       {
         "id": "b-25dcb5f1f68ce05a",
         "kind": "heading",
         "fingerprint": "551f6f65609c9bfdf9596a948b8100ac574d6febfeb3998dd71c6db66aa1d2a5",
         "bindingKey": "551f6f65609c9bfdf9596a948b8100ac574d6febfeb3998dd71c6db66aa1d2a5:1",
-        "line": 49
+        "line": 74
       },
       {
         "id": "b-50ef966701763c37",
         "kind": "list",
         "fingerprint": "3d70e65d7f406381bf64169e0cde62d2598c64e88d663611cf0756f5af08e464",
         "bindingKey": "3d70e65d7f406381bf64169e0cde62d2598c64e88d663611cf0756f5af08e464:1",
-        "line": 51
+        "line": 76
       },
       {
         "id": "b-1a49848f9e99bd64",
         "kind": "list",
         "fingerprint": "73429550502a57d39f441cc232e8f63f0aa3240f9563d41a2ee51ee3ecf2f140",
         "bindingKey": "73429550502a57d39f441cc232e8f63f0aa3240f9563d41a2ee51ee3ecf2f140:1",
-        "line": 52
+        "line": 77
       },
       {
         "id": "b-261102dc9ddd2db5",
         "kind": "list",
         "fingerprint": "9a564083a64649756dd424f5684cda71b1e7981cacaad1c8cdbc820f3f389b0e",
         "bindingKey": "9a564083a64649756dd424f5684cda71b1e7981cacaad1c8cdbc820f3f389b0e:1",
-        "line": 53
+        "line": 78
       },
       {
         "id": "b-3f99281f5cd98e6c",
         "kind": "list",
         "fingerprint": "dc193a4fbf71e869e2c8e6032a56b4aa2bba1573012de4cb2a521f45101763f3",
         "bindingKey": "dc193a4fbf71e869e2c8e6032a56b4aa2bba1573012de4cb2a521f45101763f3:1",
-        "line": 54
+        "line": 79
       },
       {
         "id": "b-546f526a0f4ff8d2",
         "kind": "list",
         "fingerprint": "dfe635b1eefa416f4e2f0656eec142a4376300b3fc2fa25cd69476c4163641d0",
         "bindingKey": "dfe635b1eefa416f4e2f0656eec142a4376300b3fc2fa25cd69476c4163641d0:1",
-        "line": 55
+        "line": 80
       },
       {
         "id": "b-874a703c9835d12c",
         "kind": "list",
         "fingerprint": "44f12283bcea6bba52b4b04a88aa8c4bb16f9f0a6a7c3038e4f8c81e0bdb51cd",
         "bindingKey": "44f12283bcea6bba52b4b04a88aa8c4bb16f9f0a6a7c3038e4f8c81e0bdb51cd:1",
-        "line": 56
+        "line": 81
       },
       {
         "id": "b-eb2aa586816d48b3",
         "kind": "list",
         "fingerprint": "81f03171041f5beae080fa1b3d7501b3e77088a69b6a765bbabe898fff5fe6ff",
         "bindingKey": "81f03171041f5beae080fa1b3d7501b3e77088a69b6a765bbabe898fff5fe6ff:1",
-        "line": 57
+        "line": 82
       },
       {
         "id": "b-c6fd0d57e7500dee",
         "kind": "callout-title",
         "fingerprint": "4aa787f3c3dd786eb34f9437ad7202bbaa9e0d398cc4bef5f0eecf899715b8b4",
         "bindingKey": "4aa787f3c3dd786eb34f9437ad7202bbaa9e0d398cc4bef5f0eecf899715b8b4:1",
-        "line": 59
+        "line": 84
       },
       {
         "id": "b-287c108524fe0945",
         "kind": "paragraph",
         "fingerprint": "d27bb5810a6833b1f9c45965a7df9c7309afdf4562f63e00588b73f9958808cb",
         "bindingKey": "d27bb5810a6833b1f9c45965a7df9c7309afdf4562f63e00588b73f9958808cb:1",
-        "line": 60
+        "line": 85
       },
       {
         "id": "b-c84fa98d63b300d2",
         "kind": "paragraph",
         "fingerprint": "529cfe873de62287adacce2ad089620e5503a17e6d65935adca36e5e2a419c52",
         "bindingKey": "529cfe873de62287adacce2ad089620e5503a17e6d65935adca36e5e2a419c52:1",
-        "line": 67
+        "line": 92
+      },
+      {
+        "id": "b-1ed35e96a9cc9d39",
+        "kind": "heading",
+        "fingerprint": "716143ecdb2f93e723788f77b06151b8413d44bfb16e320e1b5da93df4236f43",
+        "bindingKey": "716143ecdb2f93e723788f77b06151b8413d44bfb16e320e1b5da93df4236f43:1",
+        "line": 94
+      },
+      {
+        "id": "b-bfada0092263fd06",
+        "kind": "paragraph",
+        "fingerprint": "992306d2f909983eb7820be94311d292d9123e2716a9110fc751593c6494b100",
+        "bindingKey": "992306d2f909983eb7820be94311d292d9123e2716a9110fc751593c6494b100:1",
+        "line": 100
+      },
+      {
+        "id": "b-afc5e6057817bf77",
+        "kind": "paragraph",
+        "fingerprint": "65f373dd8943c07778e6aa4af4339b181e74d2242eb976823edfbbd0a8a00f2e",
+        "bindingKey": "65f373dd8943c07778e6aa4af4339b181e74d2242eb976823edfbbd0a8a00f2e:1",
+        "line": 102
+      },
+      {
+        "id": "b-084309e7617c8b5a",
+        "kind": "paragraph",
+        "fingerprint": "793012777d2e3b976c4b53689fcec1898b0a2785d134f32516db2aa0a54e09e3",
+        "bindingKey": "793012777d2e3b976c4b53689fcec1898b0a2785d134f32516db2aa0a54e09e3:1",
+        "line": 104
       },
       {
         "id": "b-dd26ecd59da1f619",
         "kind": "heading",
         "fingerprint": "8a26bb134340dc41ea5d5b1ed816a5b25adc90e3a58b5abace7edc2e3ad62c3c",
         "bindingKey": "8a26bb134340dc41ea5d5b1ed816a5b25adc90e3a58b5abace7edc2e3ad62c3c:1",
-        "line": 69
+        "line": 106
       },
       {
         "id": "b-55a420042d82736f",
         "kind": "paragraph",
         "fingerprint": "7c5f57518e0ee12dbfad79078ed0057ccdf25f8dfa45de876544ccdfa6f29783",
         "bindingKey": "7c5f57518e0ee12dbfad79078ed0057ccdf25f8dfa45de876544ccdfa6f29783:1",
-        "line": 71
+        "line": 108
       },
       {
         "id": "b-dccace84b688b7ac",
         "kind": "paragraph",
         "fingerprint": "407e9cb6f8a6c0cd8c964906559ee055c04ad7fabbcc568ba89af5db00a3bdbd",
         "bindingKey": "407e9cb6f8a6c0cd8c964906559ee055c04ad7fabbcc568ba89af5db00a3bdbd:1",
-        "line": 73
+        "line": 110
       },
       {
         "id": "b-bfca1cef4cc021df",
         "kind": "heading",
         "fingerprint": "d171d8c4ff79999c5a5d00525d602af31bc88774ec1c138c8910edb7214da5e6",
         "bindingKey": "d171d8c4ff79999c5a5d00525d602af31bc88774ec1c138c8910edb7214da5e6:1",
-        "line": 77
+        "line": 114
       },
       {
         "id": "b-2ef4d1dfa0bb246c",
         "kind": "paragraph",
         "fingerprint": "4e6e952e3e263a15cb4b5e3e7e589e07effcc2625aa658fd059817d5d255e91b",
         "bindingKey": "4e6e952e3e263a15cb4b5e3e7e589e07effcc2625aa658fd059817d5d255e91b:1",
-        "line": 79
+        "line": 116
       },
       {
         "id": "b-c4be3fdca02372e8",
         "kind": "list",
         "fingerprint": "041419e2c8e5c170507c78cedd7ce92e55e9b09dc53abab1c12124074cc744a2",
         "bindingKey": "041419e2c8e5c170507c78cedd7ce92e55e9b09dc53abab1c12124074cc744a2:1",
-        "line": 81
+        "line": 118
       },
       {
         "id": "b-36db46b06dfc7d20",
         "kind": "list",
         "fingerprint": "0da03da7d5cb5efed17566b66cbcf3ae8ce1013ebe019a8d2b7d32837b3f2b03",
         "bindingKey": "0da03da7d5cb5efed17566b66cbcf3ae8ce1013ebe019a8d2b7d32837b3f2b03:1",
-        "line": 82
+        "line": 119
       },
       {
         "id": "b-c353f8dabe42963f",
         "kind": "list",
         "fingerprint": "9c956651977f03c630ed688fd2e802393ac0a8299146b3491eb88f1f8a78438a",
         "bindingKey": "9c956651977f03c630ed688fd2e802393ac0a8299146b3491eb88f1f8a78438a:1",
-        "line": 85
+        "line": 122
       },
       {
         "id": "b-ef037e82ba3cbfb6",
         "kind": "list",
         "fingerprint": "df2910a266f823ff282502ef13c604578a316e67c00700a92c4e013c6dd31ad6",
         "bindingKey": "df2910a266f823ff282502ef13c604578a316e67c00700a92c4e013c6dd31ad6:1",
-        "line": 86
+        "line": 123
       },
       {
         "id": "b-0e3be05ac9930240",
         "kind": "list",
         "fingerprint": "b0e0d602de570b9dc7949d48dc3f1eab9bf0eea4543866918e53ed9461162896",
         "bindingKey": "b0e0d602de570b9dc7949d48dc3f1eab9bf0eea4543866918e53ed9461162896:1",
-        "line": 90
+        "line": 127
       },
       {
         "id": "b-9249f4d7510f44a1",
         "kind": "list",
         "fingerprint": "f4b7e9505c0a58481da819f033d0fae1a30f7bab49f35fe35a93762adcd18031",
         "bindingKey": "f4b7e9505c0a58481da819f033d0fae1a30f7bab49f35fe35a93762adcd18031:1",
-        "line": 91
+        "line": 128
       },
       {
         "id": "b-932b86f3d4eaa37d",
         "kind": "list",
         "fingerprint": "48ef7b1f5687e22ea2b2f81f7df10e6a9016dfcc325bc63ca3d807da7e7bbe46",
         "bindingKey": "48ef7b1f5687e22ea2b2f81f7df10e6a9016dfcc325bc63ca3d807da7e7bbe46:1",
-        "line": 92
+        "line": 129
       },
       {
         "id": "b-93499625579bc7b4",
         "kind": "quiz",
         "fingerprint": "b67b6908c5695477701cbfbf14a133e05a9c30e8425b52110e0057e13525eefb",
         "bindingKey": "b67b6908c5695477701cbfbf14a133e05a9c30e8425b52110e0057e13525eefb:1",
-        "line": 94
+        "line": 131
       }
     ],
     "de/03": [
@@ -1233,427 +1261,427 @@
         "kind": "heading",
         "fingerprint": "5dba585debd746e84056b79b841be7d15e71f2e5022191f9b8dbf3c854b7528a",
         "bindingKey": "5dba585debd746e84056b79b841be7d15e71f2e5022191f9b8dbf3c854b7528a:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-a12ac873a2ad2be3",
         "kind": "paragraph",
         "fingerprint": "7408e40f75bc9dbd6203e6f5b24f31dc5df5628819e4868191bbfcc2ee132619",
         "bindingKey": "7408e40f75bc9dbd6203e6f5b24f31dc5df5628819e4868191bbfcc2ee132619:1",
-        "line": 9
+        "line": 8
       },
       {
         "id": "b-37cbfa03c08daca1",
         "kind": "paragraph",
         "fingerprint": "62ab207d14e25a5a47a0c9d22427f0428cad651461d465f791d0d1a353a2e409",
         "bindingKey": "62ab207d14e25a5a47a0c9d22427f0428cad651461d465f791d0d1a353a2e409:1",
-        "line": 12
+        "line": 11
       },
       {
         "id": "b-1721f9776a484faa",
         "kind": "attribution",
         "fingerprint": "e4df15f35f0a02e50fdc451609835c31f7ec41c6823e5b19c94b13b2976fe74a",
         "bindingKey": "e4df15f35f0a02e50fdc451609835c31f7ec41c6823e5b19c94b13b2976fe74a:1",
-        "line": 11
+        "line": 10
       },
       {
         "id": "b-75e108fde43e75ec",
         "kind": "heading",
         "fingerprint": "ca198afa3cbf3dde3a7a89049297f406ea39dc50ec08d9d5198666fed9d2a886",
         "bindingKey": "ca198afa3cbf3dde3a7a89049297f406ea39dc50ec08d9d5198666fed9d2a886:1",
-        "line": 19
+        "line": 18
       },
       {
         "id": "b-d16a4e7fae82755f",
         "kind": "paragraph",
         "fingerprint": "66f76e88f2473ab4f317cc69cc199b65d2748006444d53e281daaa916b7bbc2b",
         "bindingKey": "66f76e88f2473ab4f317cc69cc199b65d2748006444d53e281daaa916b7bbc2b:1",
-        "line": 21
+        "line": 20
       },
       {
         "id": "b-52182d27b655c22b",
         "kind": "callout-title",
         "fingerprint": "67ec5277f7adbba0f3203c4b348166ee91698ecf693b6bdf116ad7a7f62f5883",
         "bindingKey": "67ec5277f7adbba0f3203c4b348166ee91698ecf693b6bdf116ad7a7f62f5883:1",
-        "line": 23
+        "line": 22
       },
       {
         "id": "b-417bf01ee93c981c",
         "kind": "paragraph",
         "fingerprint": "0fa10a60b986005d1b1a57cbfe39bee160b28a35e440b528e91af7165c87d32d",
         "bindingKey": "0fa10a60b986005d1b1a57cbfe39bee160b28a35e440b528e91af7165c87d32d:1",
-        "line": 23
+        "line": 22
       },
       {
         "id": "b-e314b149747b4846",
         "kind": "callout-title",
         "fingerprint": "af4640cf6e4a502a0b243e052ab6a8ec4c64a4e3bc1298702e413cd2e22d2bd4",
         "bindingKey": "af4640cf6e4a502a0b243e052ab6a8ec4c64a4e3bc1298702e413cd2e22d2bd4:1",
-        "line": 24
+        "line": 23
       },
       {
         "id": "b-1990d7e99538256f",
         "kind": "paragraph",
         "fingerprint": "855d5095b6fc12921ad8894e255952a10d78d912643d8ffafe1197bc88ee6846",
         "bindingKey": "855d5095b6fc12921ad8894e255952a10d78d912643d8ffafe1197bc88ee6846:1",
-        "line": 24
+        "line": 23
       },
       {
         "id": "b-23bfca54b89ca8ab",
         "kind": "callout-title",
         "fingerprint": "459550234e039c6f4ddde34fc8809e16ab08a2c43ec3510a1eca77dfdd092374",
         "bindingKey": "459550234e039c6f4ddde34fc8809e16ab08a2c43ec3510a1eca77dfdd092374:1",
-        "line": 25
+        "line": 24
       },
       {
         "id": "b-b46c77607e5f5d44",
         "kind": "paragraph",
         "fingerprint": "fab25505de96f8e9c984a48576894135acebae06494431d02804834dfe3c81d9",
         "bindingKey": "fab25505de96f8e9c984a48576894135acebae06494431d02804834dfe3c81d9:1",
-        "line": 25
+        "line": 24
       },
       {
         "id": "b-798b153ac32a84a9",
         "kind": "callout-title",
         "fingerprint": "d3dc88b7496da33322c9f3273f6dcd18e9a6ebd7950f5c7c731fbd92ef5dc291",
         "bindingKey": "d3dc88b7496da33322c9f3273f6dcd18e9a6ebd7950f5c7c731fbd92ef5dc291:1",
-        "line": 26
+        "line": 25
       },
       {
         "id": "b-aedd91d1942b00b6",
         "kind": "paragraph",
         "fingerprint": "2b77271515f578fafc2bab2baafb1cd0bbd25e25a991bf4bc898e5305797012d",
         "bindingKey": "2b77271515f578fafc2bab2baafb1cd0bbd25e25a991bf4bc898e5305797012d:1",
-        "line": 26
+        "line": 25
       },
       {
         "id": "b-f796d03aad89e314",
         "kind": "heading",
         "fingerprint": "093a0db4c8490047bbb433d0ef85b9865c0a12cebaeae312600b8d1a0a90d05e",
         "bindingKey": "093a0db4c8490047bbb433d0ef85b9865c0a12cebaeae312600b8d1a0a90d05e:1",
-        "line": 28
+        "line": 27
       },
       {
         "id": "b-3585b94f649d3562",
         "kind": "paragraph",
         "fingerprint": "dc5b0e235689872432f4b116efab52a3cf042093188c79e1d5168b1f0e137aa0",
         "bindingKey": "dc5b0e235689872432f4b116efab52a3cf042093188c79e1d5168b1f0e137aa0:1",
-        "line": 30
+        "line": 29
       },
       {
         "id": "b-6cf513e571a40ee7",
         "kind": "callout-title",
         "fingerprint": "3bb9aea892fe506e9ba3992d05c4e05f3144274067bb88477f543eff5a995a69",
         "bindingKey": "3bb9aea892fe506e9ba3992d05c4e05f3144274067bb88477f543eff5a995a69:1",
-        "line": 32
+        "line": 31
       },
       {
         "id": "b-30310d567b2200a1",
         "kind": "paragraph",
         "fingerprint": "07b5291c2e2e3120b4d938215a2d5a5947b2de626b46b8e7c57124c53ff852fd",
         "bindingKey": "07b5291c2e2e3120b4d938215a2d5a5947b2de626b46b8e7c57124c53ff852fd:1",
-        "line": 33
+        "line": 32
       },
       {
         "id": "b-a8587d7d94d0dae8",
         "kind": "callout-title",
         "fingerprint": "9f80932301359e2e355b31e019afbf8359c4b4ed893435e191e27deb1ae0f5ee",
         "bindingKey": "9f80932301359e2e355b31e019afbf8359c4b4ed893435e191e27deb1ae0f5ee:1",
-        "line": 36
+        "line": 35
       },
       {
         "id": "b-47895dbf68d9b124",
         "kind": "paragraph",
         "fingerprint": "f449af331b9a58d249c338fc32f6b85d9f707ef5ff6b496809526fdd29e22d8b",
         "bindingKey": "f449af331b9a58d249c338fc32f6b85d9f707ef5ff6b496809526fdd29e22d8b:1",
-        "line": 37
+        "line": 36
       },
       {
         "id": "b-6e9ebf79fe8d503a",
         "kind": "callout-title",
         "fingerprint": "6a2172c49d4cf96e248f4463e5302d0d3000a280ae48c0f8e06e2ade7384fbaf",
         "bindingKey": "6a2172c49d4cf96e248f4463e5302d0d3000a280ae48c0f8e06e2ade7384fbaf:1",
-        "line": 40
+        "line": 39
       },
       {
         "id": "b-dddaf4e6dafc56cc",
         "kind": "paragraph",
-        "fingerprint": "933b83d24d5d189ba988f8d9c058744e38257139a78596b9d3e70e8206cbf3bb",
-        "bindingKey": "933b83d24d5d189ba988f8d9c058744e38257139a78596b9d3e70e8206cbf3bb:1",
-        "line": 41
+        "fingerprint": "a09bd7ab9c2c3c3458fdc5b372c7c3aba77c97ab030639a9c5f6f596479abff1",
+        "bindingKey": "a09bd7ab9c2c3c3458fdc5b372c7c3aba77c97ab030639a9c5f6f596479abff1:1",
+        "line": 40
       },
       {
         "id": "b-11b62f24aa38b02b",
         "kind": "heading",
         "fingerprint": "0d9a0ae55ea38b7c74511a05ebfda286bdb1091d38d0152cc54706ef10d12dfb",
         "bindingKey": "0d9a0ae55ea38b7c74511a05ebfda286bdb1091d38d0152cc54706ef10d12dfb:1",
-        "line": 44
+        "line": 43
       },
       {
         "id": "b-a9d11165ba77363e",
         "kind": "paragraph",
         "fingerprint": "85796ce0383debd4bf8ea8fe0ee9a71bc694ae03896f36527efd311552d5d0df",
         "bindingKey": "85796ce0383debd4bf8ea8fe0ee9a71bc694ae03896f36527efd311552d5d0df:1",
-        "line": 46
+        "line": 45
       },
       {
         "id": "b-2261a2d6c01c274e",
         "kind": "list",
         "fingerprint": "305c400d1fca1b439d8d6b981046796188bd25c96b077907a454dfc8a868b821",
         "bindingKey": "305c400d1fca1b439d8d6b981046796188bd25c96b077907a454dfc8a868b821:1",
-        "line": 48
+        "line": 47
       },
       {
         "id": "b-fdd9e47f0c4f2d81",
         "kind": "list",
         "fingerprint": "c9bff24bcc911dd44edf88c1d4b19119810bd14a78b4bdd1a0c99d526c3da9be",
         "bindingKey": "c9bff24bcc911dd44edf88c1d4b19119810bd14a78b4bdd1a0c99d526c3da9be:1",
-        "line": 49
+        "line": 48
       },
       {
         "id": "b-414fd7179d9eaab0",
         "kind": "list",
         "fingerprint": "dffdf0d0b9a2ead0eae8048a3f072b9a3bbc031533b0764e69c43210d0a90360",
         "bindingKey": "dffdf0d0b9a2ead0eae8048a3f072b9a3bbc031533b0764e69c43210d0a90360:1",
-        "line": 50
+        "line": 49
       },
       {
         "id": "b-50146f5724f25ac6",
         "kind": "list",
         "fingerprint": "bc2c28d7e4472bce42e701a2d2f66636d6eb398c13d26faa8c88f62b590ee2c8",
         "bindingKey": "bc2c28d7e4472bce42e701a2d2f66636d6eb398c13d26faa8c88f62b590ee2c8:1",
-        "line": 51
+        "line": 50
       },
       {
         "id": "b-b68c02614468464d",
         "kind": "list",
         "fingerprint": "11be6f7f7a3693f322cec04021fd5113bcb752ba9f7a9bccdf0128919028f9e8",
         "bindingKey": "11be6f7f7a3693f322cec04021fd5113bcb752ba9f7a9bccdf0128919028f9e8:1",
-        "line": 52
+        "line": 51
       },
       {
         "id": "b-707d1c56736ba41c",
         "kind": "list",
         "fingerprint": "2b7c25306319911684e9b131c9bfb606a77cbf3236575a1af28adadc7d322e6a",
         "bindingKey": "2b7c25306319911684e9b131c9bfb606a77cbf3236575a1af28adadc7d322e6a:1",
-        "line": 53
+        "line": 52
       },
       {
         "id": "b-67e0ece21569e2e7",
         "kind": "list",
         "fingerprint": "757a8f34075b1386fec04d58a0e21978cf1d22233885df9cb6745e89574e8d6d",
         "bindingKey": "757a8f34075b1386fec04d58a0e21978cf1d22233885df9cb6745e89574e8d6d:1",
-        "line": 54
+        "line": 53
       },
       {
         "id": "b-3810fa2675fb0aa6",
         "kind": "table",
         "fingerprint": "d4e9caa59f9bbfc0bc0602dcc6afe55e4070e8cff9bf0df1ed78eb18cceddb0a",
         "bindingKey": "d4e9caa59f9bbfc0bc0602dcc6afe55e4070e8cff9bf0df1ed78eb18cceddb0a:1",
-        "line": 58
+        "line": 57
       },
       {
         "id": "b-0a57259c850e2bbc",
         "kind": "heading",
         "fingerprint": "a01a600816c4140af48d283d18e09dea15be38c1b55af59bed3fe05f48da5893",
         "bindingKey": "a01a600816c4140af48d283d18e09dea15be38c1b55af59bed3fe05f48da5893:1",
-        "line": 71
+        "line": 70
       },
       {
         "id": "b-8232b36fcd59d4e2",
         "kind": "paragraph",
         "fingerprint": "df2541cde34f0046fb2b3dae69a749272a96e24401f14af93afa1248bf7eceec",
         "bindingKey": "df2541cde34f0046fb2b3dae69a749272a96e24401f14af93afa1248bf7eceec:1",
-        "line": 73
+        "line": 72
       },
       {
         "id": "b-c0a80a0a6545a214",
         "kind": "callout-title",
         "fingerprint": "27a5c3ab24b615b3c82f347917350317d6467dc99217227034ad06ebee78fed3",
         "bindingKey": "27a5c3ab24b615b3c82f347917350317d6467dc99217227034ad06ebee78fed3:1",
-        "line": 75
+        "line": 74
       },
       {
         "id": "b-723c36f194b7bbfb",
         "kind": "list",
         "fingerprint": "e14b094e7435afa6856e87ae2e1359c7cec0542494ab468eb8f9c4d1fc5bb3c0",
         "bindingKey": "e14b094e7435afa6856e87ae2e1359c7cec0542494ab468eb8f9c4d1fc5bb3c0:1",
-        "line": 76
+        "line": 75
       },
       {
         "id": "b-2717885c611c5462",
         "kind": "list",
         "fingerprint": "f6f0e235fd55e8baa44f1bd5d9539af8ea45e42648d8931b3eeebc36893d9891",
         "bindingKey": "f6f0e235fd55e8baa44f1bd5d9539af8ea45e42648d8931b3eeebc36893d9891:1",
-        "line": 77
+        "line": 76
       },
       {
         "id": "b-a51788d263c45a52",
         "kind": "list",
         "fingerprint": "e2e72831964b18410b32a27e69b7d04d390778d7a987f5f22f6a7a6e2acf7f7e",
         "bindingKey": "e2e72831964b18410b32a27e69b7d04d390778d7a987f5f22f6a7a6e2acf7f7e:1",
-        "line": 78
+        "line": 77
       },
       {
         "id": "b-44a12816d7b35104",
         "kind": "list",
         "fingerprint": "6160959140b40f282fb63e7f33d4053039118473002a8df1cab3bd4734c05b5d",
         "bindingKey": "6160959140b40f282fb63e7f33d4053039118473002a8df1cab3bd4734c05b5d:1",
-        "line": 79
+        "line": 78
       },
       {
         "id": "b-60fdb0b9935339c4",
         "kind": "heading",
         "fingerprint": "7343594c459a3ca6627c068ae4dc557552c1243f35ae48cdd2e5670c433864c5",
         "bindingKey": "7343594c459a3ca6627c068ae4dc557552c1243f35ae48cdd2e5670c433864c5:1",
-        "line": 82
+        "line": 81
       },
       {
         "id": "b-e297c0eaf28823c1",
         "kind": "list",
         "fingerprint": "dde48f08b8b0faaabf910f5204b310fa7e34a2bbf3ab0d209303baff53e19ead",
         "bindingKey": "dde48f08b8b0faaabf910f5204b310fa7e34a2bbf3ab0d209303baff53e19ead:1",
-        "line": 84
+        "line": 83
       },
       {
         "id": "b-80756f1b7a003b1e",
         "kind": "list",
         "fingerprint": "090c1315cea3f73a71495a93b8f167b4da7604b3395ac9daa16dbc420252a4f8",
         "bindingKey": "090c1315cea3f73a71495a93b8f167b4da7604b3395ac9daa16dbc420252a4f8:1",
-        "line": 85
+        "line": 84
       },
       {
         "id": "b-0492b83713b177f1",
         "kind": "list",
         "fingerprint": "b060e0e5e571a5f2178d75e8c04aca11a06d02a422de3db5930a035969be86e6",
         "bindingKey": "b060e0e5e571a5f2178d75e8c04aca11a06d02a422de3db5930a035969be86e6:1",
-        "line": 86
+        "line": 85
       },
       {
         "id": "b-4657bd57240b9693",
         "kind": "list",
         "fingerprint": "c2c3589894facd8989b2998585b9846e3284ef98c4f5d0b62d2bee550c28609f",
         "bindingKey": "c2c3589894facd8989b2998585b9846e3284ef98c4f5d0b62d2bee550c28609f:1",
-        "line": 87
+        "line": 86
       },
       {
         "id": "b-714baa45f5f3b1db",
         "kind": "list",
         "fingerprint": "c8357a2b24c71468c74f758138f00e740474e1b7898823fe4b84ec702a56248f",
         "bindingKey": "c8357a2b24c71468c74f758138f00e740474e1b7898823fe4b84ec702a56248f:1",
-        "line": 88
+        "line": 87
       },
       {
         "id": "b-c37c0283010c34e3",
         "kind": "list",
         "fingerprint": "7eec2769524978d7ed0f474a6bfeca7d671dde48972454bc0a434b31d0e20676",
         "bindingKey": "7eec2769524978d7ed0f474a6bfeca7d671dde48972454bc0a434b31d0e20676:1",
-        "line": 89
+        "line": 88
       },
       {
         "id": "b-17ded7400cbf081d",
         "kind": "list",
         "fingerprint": "ba68b99a174d8e1084106ddf812dee8ce56de5342010613052f9fb9451e6a479",
         "bindingKey": "ba68b99a174d8e1084106ddf812dee8ce56de5342010613052f9fb9451e6a479:1",
-        "line": 90
+        "line": 89
       },
       {
         "id": "b-2303d98ffe41b8bd",
         "kind": "callout-title",
         "fingerprint": "d48e63b39bed90b3c985ff62d12ff57474cddde587a54af982ddc18c1eafba60",
         "bindingKey": "d48e63b39bed90b3c985ff62d12ff57474cddde587a54af982ddc18c1eafba60:1",
-        "line": 92
+        "line": 91
       },
       {
         "id": "b-d142928a806d3ed3",
         "kind": "paragraph",
         "fingerprint": "7e57c3bae39e1a0ddf32e4089f29a48a4d8bd08941e36b619ee8cca48f3d07cf",
         "bindingKey": "7e57c3bae39e1a0ddf32e4089f29a48a4d8bd08941e36b619ee8cca48f3d07cf:1",
-        "line": 93
+        "line": 92
       },
       {
         "id": "b-001cca9830128667",
         "kind": "heading",
         "fingerprint": "3ffa448f7543d8ff5a44bd993068658fb922e0c88baf6f1a5b7298f3d199a435",
         "bindingKey": "3ffa448f7543d8ff5a44bd993068658fb922e0c88baf6f1a5b7298f3d199a435:1",
-        "line": 96
+        "line": 95
       },
       {
         "id": "b-f9fb6bb52d384810",
         "kind": "paragraph",
         "fingerprint": "1de428fd3f9f0e0fe49a51e79c6ef447b0fb242aa10ef9c8f53bac9d18e13da2",
         "bindingKey": "1de428fd3f9f0e0fe49a51e79c6ef447b0fb242aa10ef9c8f53bac9d18e13da2:1",
-        "line": 98
+        "line": 97
       },
       {
         "id": "b-9dbc1e939c4ba4c5",
         "kind": "quiz",
         "fingerprint": "7e5f7059751939866dbdb077488cce54d63acb492b102f0d5bac9d8f84eba967",
         "bindingKey": "7e5f7059751939866dbdb077488cce54d63acb492b102f0d5bac9d8f84eba967:1",
-        "line": 100
+        "line": 99
       },
       {
         "id": "b-8cfb7ba55a7a0d75",
         "kind": "heading",
         "fingerprint": "de600a16f31882f219085ca42569e51cead12f2b4de24d3253a39bd487e370fe",
         "bindingKey": "de600a16f31882f219085ca42569e51cead12f2b4de24d3253a39bd487e370fe:1",
-        "line": 102
+        "line": 101
       },
       {
         "id": "b-1d5957dc5649b1e6",
         "kind": "list",
         "fingerprint": "ea049eef7c8dc67384273a4f21c723b47a4501f1f7bcb1f050a2a0cf786643ab",
         "bindingKey": "ea049eef7c8dc67384273a4f21c723b47a4501f1f7bcb1f050a2a0cf786643ab:1",
-        "line": 104
+        "line": 103
       },
       {
         "id": "b-b66b1ed1e79a4619",
         "kind": "list",
         "fingerprint": "6b3bb93fb52471cbba4eae770f6558f273f334af2b16f930a4680d2a5ce1997a",
         "bindingKey": "6b3bb93fb52471cbba4eae770f6558f273f334af2b16f930a4680d2a5ce1997a:1",
-        "line": 105
+        "line": 104
       },
       {
         "id": "b-7b67538e17f6f42f",
         "kind": "list",
         "fingerprint": "b1ae7684464ebd0584664f95a0e6e01b4074a9ad4155449d25ec59b53a3017d1",
         "bindingKey": "b1ae7684464ebd0584664f95a0e6e01b4074a9ad4155449d25ec59b53a3017d1:1",
-        "line": 106
+        "line": 105
       },
       {
         "id": "b-a479575095f421b5",
         "kind": "list",
         "fingerprint": "ff65a4490f88649b0f5d7f8892dadbf6c86ed0a25ff4df3d93acd1887621395c",
         "bindingKey": "ff65a4490f88649b0f5d7f8892dadbf6c86ed0a25ff4df3d93acd1887621395c:1",
-        "line": 107
+        "line": 106
       },
       {
         "id": "b-ecd04678336363ab",
         "kind": "list",
         "fingerprint": "b404a04dc13bc42b7eb701e7e0a7f6c3037a282edc28c093e78cb1679e81e86b",
         "bindingKey": "b404a04dc13bc42b7eb701e7e0a7f6c3037a282edc28c093e78cb1679e81e86b:1",
-        "line": 108
+        "line": 107
       },
       {
         "id": "b-3f0c97fddc9f020e",
         "kind": "list",
         "fingerprint": "a1aaf71ff855f7b37a6d14457b21370986667d70cba4efccd1685dab0be0eff6",
         "bindingKey": "a1aaf71ff855f7b37a6d14457b21370986667d70cba4efccd1685dab0be0eff6:1",
-        "line": 109
+        "line": 108
       },
       {
         "id": "b-a1fb2be009ad727c",
         "kind": "list",
         "fingerprint": "7d0cb846f3e2d37b6a67b9d740f1f6167fa82468ceab61e52f1570f682b73a2e",
         "bindingKey": "7d0cb846f3e2d37b6a67b9d740f1f6167fa82468ceab61e52f1570f682b73a2e:1",
-        "line": 110
+        "line": 109
       },
       {
         "id": "b-633fdfc9766f399c",
         "kind": "list",
         "fingerprint": "dd7abbf8fb85dfe6ce650c339a4dfa2c59be68dd112317fac8e9f6773f7f6f5a",
         "bindingKey": "dd7abbf8fb85dfe6ce650c339a4dfa2c59be68dd112317fac8e9f6773f7f6f5a:1",
-        "line": 111
+        "line": 110
       }
     ],
     "de/06": [
@@ -2417,238 +2445,266 @@
         "kind": "heading",
         "fingerprint": "b0fc03218500cfe082957198a7d29484962c810616e1fb340dae2b09c7692b69",
         "bindingKey": "b0fc03218500cfe082957198a7d29484962c810616e1fb340dae2b09c7692b69:1",
-        "line": 14
+        "line": 43
       },
       {
         "id": "b-1ed4abb4b5fdea63",
         "kind": "paragraph",
         "fingerprint": "bcc3405ab09a6727c3818501fc2a20113e5428c10c5fba9b4c877aa3b9164737",
         "bindingKey": "bcc3405ab09a6727c3818501fc2a20113e5428c10c5fba9b4c877aa3b9164737:1",
-        "line": 16
+        "line": 45
       },
       {
         "id": "b-a7aa3fe2c4d1bc62",
         "kind": "list",
         "fingerprint": "b511b18fe5c8959db9ecc918743d05373b64e0d007c74dd3617e4f7933ec67b8",
         "bindingKey": "b511b18fe5c8959db9ecc918743d05373b64e0d007c74dd3617e4f7933ec67b8:1",
-        "line": 18
+        "line": 47
       },
       {
         "id": "b-72b5b1ecbbd9a6c9",
         "kind": "list",
         "fingerprint": "7394d1d153f7f2c58ee461b3173e03bd580b2ede35ec6aeb53ca47daf1c1c1bc",
         "bindingKey": "7394d1d153f7f2c58ee461b3173e03bd580b2ede35ec6aeb53ca47daf1c1c1bc:1",
-        "line": 19
+        "line": 48
       },
       {
         "id": "b-42dd63ee22d7ac24",
         "kind": "list",
         "fingerprint": "2569784f532ce8040ca14ce2b32f9919d034f527c6e1cdad09dae27c60aa8f7a",
         "bindingKey": "2569784f532ce8040ca14ce2b32f9919d034f527c6e1cdad09dae27c60aa8f7a:1",
-        "line": 20
+        "line": 49
       },
       {
         "id": "b-0cc86417655ce0c2",
         "kind": "table",
         "fingerprint": "7baf6a4b2b7eef5f5f0481c2d0f46a0cdd9f0f742e0310e6b08533219a4c8d15",
         "bindingKey": "7baf6a4b2b7eef5f5f0481c2d0f46a0cdd9f0f742e0310e6b08533219a4c8d15:1",
-        "line": 24
+        "line": 53
       },
       {
         "id": "b-22fa7e52fad2e488",
         "kind": "heading",
         "fingerprint": "a1b232745d6e1155ea755c9eb280dfd83225fec7142718fbc0f7f46d96766845",
         "bindingKey": "a1b232745d6e1155ea755c9eb280dfd83225fec7142718fbc0f7f46d96766845:1",
-        "line": 36
+        "line": 65
       },
       {
         "id": "b-a3fc7286d11d0385",
         "kind": "paragraph",
         "fingerprint": "3699c9eda323c67a834d59dcc4e5532616fd4e40f9959f0353b104f9c96ccaf4",
         "bindingKey": "3699c9eda323c67a834d59dcc4e5532616fd4e40f9959f0353b104f9c96ccaf4:1",
-        "line": 38
+        "line": 67
       },
       {
         "id": "b-50dbcf425538570e",
         "kind": "paragraph",
         "fingerprint": "1e792d3ea72d428a9b0f4a86adb7ec8f783c96d629e3758896cc29b0840fb5c2",
         "bindingKey": "1e792d3ea72d428a9b0f4a86adb7ec8f783c96d629e3758896cc29b0840fb5c2:1",
-        "line": 41
+        "line": 70
       },
       {
         "id": "b-ec35f3ef74e1c5ee",
         "kind": "heading",
         "fingerprint": "21f65a1c5df8da32c6848fd49362e2f42c88d68ce9b816064b29904c813daed8",
         "bindingKey": "21f65a1c5df8da32c6848fd49362e2f42c88d68ce9b816064b29904c813daed8:1",
-        "line": 44
+        "line": 73
       },
       {
         "id": "b-50737f8caca0057c",
         "kind": "heading",
         "fingerprint": "de418a14854b507c33918c0f241375be7eba43e061abf97ffc22998ffa34cf7f",
         "bindingKey": "de418a14854b507c33918c0f241375be7eba43e061abf97ffc22998ffa34cf7f:1",
-        "line": 48
+        "line": 77
       },
       {
         "id": "b-4de7e6b4ad0544fc",
         "kind": "list",
         "fingerprint": "2cadc523f40daf48837dcc990e95caf2af79871c67ec9a8c84007b2756541de6",
         "bindingKey": "2cadc523f40daf48837dcc990e95caf2af79871c67ec9a8c84007b2756541de6:1",
-        "line": 50
+        "line": 79
       },
       {
         "id": "b-f7cf3997fcce9b2c",
         "kind": "list",
         "fingerprint": "13eb00c2b038cad541d2b81f21b18cdeeba55095af75c972db077cb0699a4279",
         "bindingKey": "13eb00c2b038cad541d2b81f21b18cdeeba55095af75c972db077cb0699a4279:1",
-        "line": 51
+        "line": 80
       },
       {
         "id": "b-9273aea9a9a39499",
         "kind": "list",
         "fingerprint": "9d980938066fe806a5192784de8ab428c5305ccc178a312e2338d38b14c7850e",
         "bindingKey": "9d980938066fe806a5192784de8ab428c5305ccc178a312e2338d38b14c7850e:1",
-        "line": 52
+        "line": 81
       },
       {
         "id": "b-e47a97b49b3b3c40",
         "kind": "list",
         "fingerprint": "59c9607518e9caf10ccb5565f1b9d0910b58f4cc202896e1c8deff99a64a1265",
         "bindingKey": "59c9607518e9caf10ccb5565f1b9d0910b58f4cc202896e1c8deff99a64a1265:1",
-        "line": 53
+        "line": 82
       },
       {
         "id": "b-d3c4175221748e14",
         "kind": "list",
         "fingerprint": "ca2dbcead8fbcb95930b13b70aabe5d5a7301ba265b4d63e7df1b6c18695aa1b",
         "bindingKey": "ca2dbcead8fbcb95930b13b70aabe5d5a7301ba265b4d63e7df1b6c18695aa1b:1",
-        "line": 54
+        "line": 83
       },
       {
         "id": "b-96210d38b89d043c",
         "kind": "list",
         "fingerprint": "7c0ec6a1d5bd08886e93ee75a7c2755d0418ccf5d16305defaa696abb54c85ef",
         "bindingKey": "7c0ec6a1d5bd08886e93ee75a7c2755d0418ccf5d16305defaa696abb54c85ef:1",
-        "line": 55
+        "line": 84
       },
       {
         "id": "b-6794319c6adf62d7",
         "kind": "list",
         "fingerprint": "4735168bed2f2dcdc98a4eb90f881c8d7b48177daa82df72488dac44d0f135f5",
         "bindingKey": "4735168bed2f2dcdc98a4eb90f881c8d7b48177daa82df72488dac44d0f135f5:1",
-        "line": 56
+        "line": 85
       },
       {
         "id": "b-f3e1cccdb3d3f7e0",
         "kind": "callout-title",
         "fingerprint": "5c7642346264b5dc2c22db4b04beee30c7b6bece9404951342f7052b1af90ab1",
         "bindingKey": "5c7642346264b5dc2c22db4b04beee30c7b6bece9404951342f7052b1af90ab1:1",
-        "line": 58
+        "line": 87
       },
       {
         "id": "b-4e8c908a030ecd4c",
         "kind": "paragraph",
         "fingerprint": "4b788a5883d63ecad1baa46638996c1ff0c0c3da39e8a7a31c1ab65401878dbe",
         "bindingKey": "4b788a5883d63ecad1baa46638996c1ff0c0c3da39e8a7a31c1ab65401878dbe:1",
-        "line": 59
+        "line": 88
       },
       {
         "id": "b-57bfb9b7da834c4a",
         "kind": "paragraph",
         "fingerprint": "ac90240301bd2e1d86a83add55bc946e640806e5af641ce9b5377a59a7743b51",
         "bindingKey": "ac90240301bd2e1d86a83add55bc946e640806e5af641ce9b5377a59a7743b51:1",
-        "line": 66
+        "line": 95
+      },
+      {
+        "id": "b-d551dafb0054ef53",
+        "kind": "heading",
+        "fingerprint": "a6eccc51ce8984e0338a25b325bcd74706207f12e474b636239228b97b48edec",
+        "bindingKey": "a6eccc51ce8984e0338a25b325bcd74706207f12e474b636239228b97b48edec:1",
+        "line": 97
+      },
+      {
+        "id": "b-d97887b63b71e251",
+        "kind": "paragraph",
+        "fingerprint": "691f8e1d7276079b1a7cdd66f5b8989cfc6b356d0d0434b77492d7073a4edc7b",
+        "bindingKey": "691f8e1d7276079b1a7cdd66f5b8989cfc6b356d0d0434b77492d7073a4edc7b:1",
+        "line": 103
+      },
+      {
+        "id": "b-92a6d37ecf5e301b",
+        "kind": "paragraph",
+        "fingerprint": "0db7f2f6b6a664e033e77fb404bc8910d96887be7d3d70ec6df312f5aebf0130",
+        "bindingKey": "0db7f2f6b6a664e033e77fb404bc8910d96887be7d3d70ec6df312f5aebf0130:1",
+        "line": 105
+      },
+      {
+        "id": "b-1e250d7cdcfd91df",
+        "kind": "paragraph",
+        "fingerprint": "a3584c9a8695e844677ad13a377b7c384947a626d4fe6b38063658f6fd49d07e",
+        "bindingKey": "a3584c9a8695e844677ad13a377b7c384947a626d4fe6b38063658f6fd49d07e:1",
+        "line": 107
       },
       {
         "id": "b-fc5ff9027ef483d3",
         "kind": "heading",
         "fingerprint": "b51f899f79bf5f2cc2f258a846e1324c33486c6311b57582f9a78ce8899a913c",
         "bindingKey": "b51f899f79bf5f2cc2f258a846e1324c33486c6311b57582f9a78ce8899a913c:1",
-        "line": 69
+        "line": 109
       },
       {
         "id": "b-3839a871a5f258ef",
         "kind": "paragraph",
         "fingerprint": "e1450d532e29d294060601d2d158ab5f8a7be14e1c1ab3d0a03f164acb89b07a",
         "bindingKey": "e1450d532e29d294060601d2d158ab5f8a7be14e1c1ab3d0a03f164acb89b07a:1",
-        "line": 71
+        "line": 111
       },
       {
         "id": "b-bb507317b80fc9fc",
         "kind": "paragraph",
         "fingerprint": "19ab5a0204c27bfc515dba09eb100d8267bed9c159fa69d13811b79d46ede53a",
         "bindingKey": "19ab5a0204c27bfc515dba09eb100d8267bed9c159fa69d13811b79d46ede53a:1",
-        "line": 73
+        "line": 113
       },
       {
         "id": "b-de1e92f1c93bb6c6",
         "kind": "heading",
         "fingerprint": "7998e4bd4d1d9b644fb6e37c7032939b28fb8a4e6882a408ca44b0b2237ed1a0",
         "bindingKey": "7998e4bd4d1d9b644fb6e37c7032939b28fb8a4e6882a408ca44b0b2237ed1a0:1",
-        "line": 77
+        "line": 117
       },
       {
         "id": "b-fcefd11125241503",
         "kind": "paragraph",
         "fingerprint": "7c807c9aba7f27e2e3488c879ce25898d94d5135080f957fb0d5cc68df95ecd4",
         "bindingKey": "7c807c9aba7f27e2e3488c879ce25898d94d5135080f957fb0d5cc68df95ecd4:1",
-        "line": 79
+        "line": 119
       },
       {
         "id": "b-315157f5c1fc517b",
         "kind": "list",
         "fingerprint": "d39c682f8540bc8a7b3fa92a42f4e5b2dafb67793e06a1cc32e70c496d22b404",
         "bindingKey": "d39c682f8540bc8a7b3fa92a42f4e5b2dafb67793e06a1cc32e70c496d22b404:1",
-        "line": 81
+        "line": 121
       },
       {
         "id": "b-9f90bd8cd6fbebae",
         "kind": "list",
         "fingerprint": "fa033d548219efabe9feeee0e09c75ceeaaf2de10adfcf1d086d400cca676dd8",
         "bindingKey": "fa033d548219efabe9feeee0e09c75ceeaaf2de10adfcf1d086d400cca676dd8:1",
-        "line": 83
+        "line": 123
       },
       {
         "id": "b-cc425114843bb978",
         "kind": "list",
         "fingerprint": "3ce5fdfc29d9110acaa1bc5a983aa77ba6412d20c0b70d17be5ef2370eb602dc",
         "bindingKey": "3ce5fdfc29d9110acaa1bc5a983aa77ba6412d20c0b70d17be5ef2370eb602dc:1",
-        "line": 87
+        "line": 127
       },
       {
         "id": "b-f6013c57114a49f6",
         "kind": "list",
         "fingerprint": "be3bd03bb9848e44abead45eafbe6f0f07ef5c8059ffcb4e1aba3cf1bac61b98",
         "bindingKey": "be3bd03bb9848e44abead45eafbe6f0f07ef5c8059ffcb4e1aba3cf1bac61b98:1",
-        "line": 89
+        "line": 129
       },
       {
         "id": "b-c3c51ffb7482324b",
         "kind": "list",
         "fingerprint": "24c56445122f1a766c08b8ac80b1f357efa4de7b49b736cf138f58640599a87c",
         "bindingKey": "24c56445122f1a766c08b8ac80b1f357efa4de7b49b736cf138f58640599a87c:1",
-        "line": 94
+        "line": 134
       },
       {
         "id": "b-ad53d7fbdc47edf1",
         "kind": "list",
         "fingerprint": "01ae631d5c24c8e25a7550dc144cc6f4d47964c2c0d21e22bffb75e2796604f7",
         "bindingKey": "01ae631d5c24c8e25a7550dc144cc6f4d47964c2c0d21e22bffb75e2796604f7:1",
-        "line": 96
+        "line": 136
       },
       {
         "id": "b-889c99321b269c3d",
         "kind": "list",
         "fingerprint": "6d3c6b39b352f8bcaca1e8fcf7ebcc3a481d3622f0284db474ddc581fb2768ec",
         "bindingKey": "6d3c6b39b352f8bcaca1e8fcf7ebcc3a481d3622f0284db474ddc581fb2768ec:1",
-        "line": 98
+        "line": 138
       },
       {
         "id": "b-cfe5a96de15e9bb2",
         "kind": "quiz",
         "fingerprint": "01e9660e8ccf5f79395cb77caa32b725a9b9db739761dfa93b28e44c4bd3aef5",
         "bindingKey": "01e9660e8ccf5f79395cb77caa32b725a9b9db739761dfa93b28e44c4bd3aef5:1",
-        "line": 101
+        "line": 141
       }
     ],
     "en/03": [
@@ -3632,8 +3688,8 @@
       {
         "id": "b-a8205405946bc8da",
         "kind": "paragraph",
-        "fingerprint": "0ddb3c361b71e012764cf983b412402a7b8369e49779953ae8f68c2a3f3483ec",
-        "bindingKey": "0ddb3c361b71e012764cf983b412402a7b8369e49779953ae8f68c2a3f3483ec:1",
+        "fingerprint": "9bafc04a7c0447bf86591ba043a35bf258b64b8feda585284e16a5b92d4f7d82",
+        "bindingKey": "9bafc04a7c0447bf86591ba043a35bf258b64b8feda585284e16a5b92d4f7d82:1",
         "line": 44
       },
       {
@@ -4629,252 +4685,280 @@
         "kind": "heading",
         "fingerprint": "21a3ac9a96c85cf2519c677d914e2c9fcd2fd301c8d91179aa9a5ce7557f5046",
         "bindingKey": "21a3ac9a96c85cf2519c677d914e2c9fcd2fd301c8d91179aa9a5ce7557f5046:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-74877f55f4597fec",
         "kind": "paragraph",
         "fingerprint": "9d90f2b68e8f37270a8e8cfe074fbcb609fe14d495a271e4fb843dfaf0eb95c7",
         "bindingKey": "9d90f2b68e8f37270a8e8cfe074fbcb609fe14d495a271e4fb843dfaf0eb95c7:1",
-        "line": 9
+        "line": 8
       },
       {
         "id": "b-80c70e4749d12d46",
         "kind": "heading",
         "fingerprint": "ccf4897f8e3d841b2f233dd47b29b5b2fb620f4707c9fbeb516da6b26f4634fa",
         "bindingKey": "ccf4897f8e3d841b2f233dd47b29b5b2fb620f4707c9fbeb516da6b26f4634fa:1",
-        "line": 16
+        "line": 41
       },
       {
         "id": "b-499ad1afacadb06c",
         "kind": "paragraph",
         "fingerprint": "5405433397211e94238c695e9f9ef7abdb3aa063e7aa45d17b02992911f91737",
         "bindingKey": "5405433397211e94238c695e9f9ef7abdb3aa063e7aa45d17b02992911f91737:1",
-        "line": 18
+        "line": 43
       },
       {
         "id": "b-032c820a66991e57",
         "kind": "list",
         "fingerprint": "19b35b5959b3d332538b602e7889057b04485efdfb121c0b1b4ffa6e8c8c8f42",
         "bindingKey": "19b35b5959b3d332538b602e7889057b04485efdfb121c0b1b4ffa6e8c8c8f42:1",
-        "line": 20
+        "line": 45
       },
       {
         "id": "b-52823014d7a9d6eb",
         "kind": "list",
         "fingerprint": "efe5a008a30a2cf4b2958cecb86ace907a7a92f95afd321bf94ea35d165181d0",
         "bindingKey": "efe5a008a30a2cf4b2958cecb86ace907a7a92f95afd321bf94ea35d165181d0:1",
-        "line": 21
+        "line": 46
       },
       {
         "id": "b-e6694886f6782821",
         "kind": "list",
         "fingerprint": "0b4ca08ff02fdfd8d0fb8771e508152ab3843aba29bea5ead8ea14d11978a2e1",
         "bindingKey": "0b4ca08ff02fdfd8d0fb8771e508152ab3843aba29bea5ead8ea14d11978a2e1:1",
-        "line": 22
+        "line": 47
       },
       {
         "id": "b-65f5ff9035c096cd",
         "kind": "table",
         "fingerprint": "3642b94a97e717501d1094ccbce355e7b0b62bc7a1303df0f23df2a6cd9d5155",
         "bindingKey": "3642b94a97e717501d1094ccbce355e7b0b62bc7a1303df0f23df2a6cd9d5155:1",
-        "line": 26
+        "line": 51
       },
       {
         "id": "b-d2ba942d55dd78f0",
         "kind": "heading",
         "fingerprint": "d29040e4d8ab6ee54c435ff9b0dea42268e2bde23ac50df6d4d034007db603f5",
         "bindingKey": "d29040e4d8ab6ee54c435ff9b0dea42268e2bde23ac50df6d4d034007db603f5:1",
-        "line": 38
+        "line": 63
       },
       {
         "id": "b-3a957a899f754bd2",
         "kind": "paragraph",
         "fingerprint": "b8d5d203e23bbf4731c93865679c3daad50621cbfb77373a77332d046b475389",
         "bindingKey": "b8d5d203e23bbf4731c93865679c3daad50621cbfb77373a77332d046b475389:1",
-        "line": 40
+        "line": 65
       },
       {
         "id": "b-f457ad867bf59f3a",
         "kind": "paragraph",
         "fingerprint": "d595931f0ad0aea82f3003b129bef62a2f63612e354124253fe9509bd318ddd6",
         "bindingKey": "d595931f0ad0aea82f3003b129bef62a2f63612e354124253fe9509bd318ddd6:1",
-        "line": 43
+        "line": 68
       },
       {
         "id": "b-5bd04c6b90cdba86",
         "kind": "heading",
         "fingerprint": "b3358d6ad390bad5f91af6fa76d248e8faf01adeb71517238ffbfcef0e9b7514",
         "bindingKey": "b3358d6ad390bad5f91af6fa76d248e8faf01adeb71517238ffbfcef0e9b7514:1",
-        "line": 46
+        "line": 71
       },
       {
         "id": "b-b730abf38f49ce71",
         "kind": "heading",
         "fingerprint": "2741ec13ff56ad9e73538ccf86a265efe0ceb3d1efd678801c8c05dd50a4fc85",
         "bindingKey": "2741ec13ff56ad9e73538ccf86a265efe0ceb3d1efd678801c8c05dd50a4fc85:1",
-        "line": 50
+        "line": 75
       },
       {
         "id": "b-58b25576400c01fa",
         "kind": "list",
         "fingerprint": "4adc09bbaa4e7726e2189c946b6adc692308f2bdb6e6df78756c6dbbe07389fd",
         "bindingKey": "4adc09bbaa4e7726e2189c946b6adc692308f2bdb6e6df78756c6dbbe07389fd:1",
-        "line": 52
+        "line": 77
       },
       {
         "id": "b-645d214f8eed05f9",
         "kind": "list",
         "fingerprint": "ef18c0e491e51e6a9514ada444f319d1944055183c57bdb0c16af4c100695e4b",
         "bindingKey": "ef18c0e491e51e6a9514ada444f319d1944055183c57bdb0c16af4c100695e4b:1",
-        "line": 53
+        "line": 78
       },
       {
         "id": "b-ac63058d8acb758e",
         "kind": "list",
         "fingerprint": "29cbf0b8aecc82483de8e4823f4b1b1c44f9f7ac54ead7c9ab7e07d4efcaff1e",
         "bindingKey": "29cbf0b8aecc82483de8e4823f4b1b1c44f9f7ac54ead7c9ab7e07d4efcaff1e:1",
-        "line": 54
+        "line": 79
       },
       {
         "id": "b-a1fe360c03e883d1",
         "kind": "list",
         "fingerprint": "e35952cc505aca0ea487f0ce8e17bf5ee9a90b0caada0fc75aff7d405c7fb26e",
         "bindingKey": "e35952cc505aca0ea487f0ce8e17bf5ee9a90b0caada0fc75aff7d405c7fb26e:1",
-        "line": 55
+        "line": 80
       },
       {
         "id": "b-f9728af3b02b7879",
         "kind": "list",
         "fingerprint": "43525644e6979a10526cb00dfdb2e00f4c5b6b8950fc1ff927d84b05df694ad1",
         "bindingKey": "43525644e6979a10526cb00dfdb2e00f4c5b6b8950fc1ff927d84b05df694ad1:1",
-        "line": 56
+        "line": 81
       },
       {
         "id": "b-a1fd6981f48ef4a6",
         "kind": "list",
         "fingerprint": "fcc323f733902f976929708dc19cb518c0d01eda1d2f7fc8c0d5b9244dad83d2",
         "bindingKey": "fcc323f733902f976929708dc19cb518c0d01eda1d2f7fc8c0d5b9244dad83d2:1",
-        "line": 57
+        "line": 82
       },
       {
         "id": "b-dd87c9871492b15d",
         "kind": "list",
         "fingerprint": "1217f136d757679b21f18869086fdf96190b285eb431200c71c6efd2d46aa065",
         "bindingKey": "1217f136d757679b21f18869086fdf96190b285eb431200c71c6efd2d46aa065:1",
-        "line": 58
+        "line": 83
       },
       {
         "id": "b-95f8cdb20671ff1b",
         "kind": "callout-title",
         "fingerprint": "c6d6ab2f939eefcbd162117610bfdba38b8cd8c2b45fccc6a0b7343dec94d4b9",
         "bindingKey": "c6d6ab2f939eefcbd162117610bfdba38b8cd8c2b45fccc6a0b7343dec94d4b9:1",
-        "line": 60
+        "line": 85
       },
       {
         "id": "b-20c4375215decd7d",
         "kind": "paragraph",
         "fingerprint": "cc04481a9b8a4c8157aa9059867e12baa51c0b6a03582e97871322ab2eb8d805",
         "bindingKey": "cc04481a9b8a4c8157aa9059867e12baa51c0b6a03582e97871322ab2eb8d805:1",
-        "line": 61
+        "line": 86
       },
       {
         "id": "b-ecdcfcde61a3aafe",
         "kind": "paragraph",
         "fingerprint": "38dc18ea813d11f2ac24a872bf9d032d1575fff0d91de412cb2401117e5fe049",
         "bindingKey": "38dc18ea813d11f2ac24a872bf9d032d1575fff0d91de412cb2401117e5fe049:1",
-        "line": 68
+        "line": 93
+      },
+      {
+        "id": "b-49f6b9e1b57b0a31",
+        "kind": "heading",
+        "fingerprint": "2a7c1c55f2c4e261d7e5ede606e357ec6105cd3fdedbeeaa0418a8442d2bd419",
+        "bindingKey": "2a7c1c55f2c4e261d7e5ede606e357ec6105cd3fdedbeeaa0418a8442d2bd419:1",
+        "line": 95
+      },
+      {
+        "id": "b-b11988787d75288b",
+        "kind": "paragraph",
+        "fingerprint": "c1dd4de07624c64413a0d87ba2f94dd708d99664314593a98f9d058383a607d3",
+        "bindingKey": "c1dd4de07624c64413a0d87ba2f94dd708d99664314593a98f9d058383a607d3:1",
+        "line": 101
+      },
+      {
+        "id": "b-b3e50e0f307089e0",
+        "kind": "paragraph",
+        "fingerprint": "723b6035248f1b8cb304d412408bb1abfcd90f1e6cc162ac07ca93a1a65115b3",
+        "bindingKey": "723b6035248f1b8cb304d412408bb1abfcd90f1e6cc162ac07ca93a1a65115b3:1",
+        "line": 103
+      },
+      {
+        "id": "b-d93c2fcbe830beff",
+        "kind": "paragraph",
+        "fingerprint": "f876a107aeffcbddd99b3607328b9885e28eeb97f371292d5e205b5370c29591",
+        "bindingKey": "f876a107aeffcbddd99b3607328b9885e28eeb97f371292d5e205b5370c29591:1",
+        "line": 105
       },
       {
         "id": "b-4249baa46991bd74",
         "kind": "heading",
         "fingerprint": "e691adbd46deef499666c0e63bf909d111cb788c05e05d748ca061d1afb3e59c",
         "bindingKey": "e691adbd46deef499666c0e63bf909d111cb788c05e05d748ca061d1afb3e59c:1",
-        "line": 70
+        "line": 107
       },
       {
         "id": "b-9bbe6eed9e1efa76",
         "kind": "paragraph",
         "fingerprint": "236006ddc20a6c2a8f66ad689279c039907f9de7af957a432ec8daeefb8a695f",
         "bindingKey": "236006ddc20a6c2a8f66ad689279c039907f9de7af957a432ec8daeefb8a695f:1",
-        "line": 72
+        "line": 109
       },
       {
         "id": "b-97f2ed6b31984602",
         "kind": "paragraph",
         "fingerprint": "002b049dde8c28335dc38bca41985db91a40fa31667d6bb4463381ce37c841d3",
         "bindingKey": "002b049dde8c28335dc38bca41985db91a40fa31667d6bb4463381ce37c841d3:1",
-        "line": 74
+        "line": 111
       },
       {
         "id": "b-e98a5f160378df5c",
         "kind": "heading",
         "fingerprint": "97e619c0a083279828708522c658268f2c8092549592eeba2b23fda9949c0d56",
         "bindingKey": "97e619c0a083279828708522c658268f2c8092549592eeba2b23fda9949c0d56:1",
-        "line": 78
+        "line": 115
       },
       {
         "id": "b-19d5eb253c397797",
         "kind": "paragraph",
         "fingerprint": "da8aba234b1d8c07ae9b48cea204ddfc74f9023a20eb44cf585f045aa225e0a9",
         "bindingKey": "da8aba234b1d8c07ae9b48cea204ddfc74f9023a20eb44cf585f045aa225e0a9:1",
-        "line": 80
+        "line": 117
       },
       {
         "id": "b-5e298273619f04fe",
         "kind": "list",
         "fingerprint": "f94b41ec6bd9416648cd9bc3277a9e9d4f611341519cf7385a223dc01875859d",
         "bindingKey": "f94b41ec6bd9416648cd9bc3277a9e9d4f611341519cf7385a223dc01875859d:1",
-        "line": 82
+        "line": 119
       },
       {
         "id": "b-a415be6069b728a5",
         "kind": "list",
         "fingerprint": "d715b9d9f4fb273565008cfbb4cb9f90a9f83d7572a0346ecf869326a224321e",
         "bindingKey": "d715b9d9f4fb273565008cfbb4cb9f90a9f83d7572a0346ecf869326a224321e:1",
-        "line": 83
+        "line": 120
       },
       {
         "id": "b-1fb37e9bbb04db91",
         "kind": "list",
         "fingerprint": "5f5acae209510d01ef9fbdcf5943e296bb4d2b3dc98e81efc9cc8ab7037ab1c1",
         "bindingKey": "5f5acae209510d01ef9fbdcf5943e296bb4d2b3dc98e81efc9cc8ab7037ab1c1:1",
-        "line": 86
+        "line": 123
       },
       {
         "id": "b-4b924775f76505b5",
         "kind": "list",
         "fingerprint": "3906df70edefdccfe509a091126c8856459d3303c50f6cc35d1818bc074649f5",
         "bindingKey": "3906df70edefdccfe509a091126c8856459d3303c50f6cc35d1818bc074649f5:1",
-        "line": 87
+        "line": 124
       },
       {
         "id": "b-0818e45ca9c8b550",
         "kind": "list",
         "fingerprint": "7a11155da43674826ed8434b93795257a867d04fbc17ca3afc84fc38d10c5d36",
         "bindingKey": "7a11155da43674826ed8434b93795257a867d04fbc17ca3afc84fc38d10c5d36:1",
-        "line": 91
+        "line": 128
       },
       {
         "id": "b-db4b48e056f6d01a",
         "kind": "list",
         "fingerprint": "b2044dcc5e256ae9f0aea29c37576267f9ca1633776d06ab6e7432bb9ca1c16e",
         "bindingKey": "b2044dcc5e256ae9f0aea29c37576267f9ca1633776d06ab6e7432bb9ca1c16e:1",
-        "line": 92
+        "line": 129
       },
       {
         "id": "b-c1f2ce7894e06fe6",
         "kind": "list",
         "fingerprint": "a9ac7ff6dd89b9ec9f28086a44c7d240ab0333259f80fc2a8117b1935ecc3b10",
         "bindingKey": "a9ac7ff6dd89b9ec9f28086a44c7d240ab0333259f80fc2a8117b1935ecc3b10:1",
-        "line": 93
+        "line": 130
       },
       {
         "id": "b-5f2005b756fdf59f",
         "kind": "quiz",
         "fingerprint": "40e399099b5cad4665d1f749786416e5114d6de4526ae5eb0e752d655c27f2c6",
         "bindingKey": "40e399099b5cad4665d1f749786416e5114d6de4526ae5eb0e752d655c27f2c6:1",
-        "line": 95
+        "line": 132
       }
     ],
     "sl/03": [
@@ -5144,560 +5228,560 @@
         "kind": "heading",
         "fingerprint": "2808f917981a51cae4aa828668f91a2130ccf43b04f883743fb43efcab1159b6",
         "bindingKey": "2808f917981a51cae4aa828668f91a2130ccf43b04f883743fb43efcab1159b6:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-d4c8093eec8e5093",
         "kind": "paragraph",
         "fingerprint": "2e7d3f33b103a92a9b11db999038822f0b197ef275f1af9cb763fc7e93dab6a8",
         "bindingKey": "2e7d3f33b103a92a9b11db999038822f0b197ef275f1af9cb763fc7e93dab6a8:1",
-        "line": 9
+        "line": 8
       },
       {
         "id": "b-12c1ea2cf45ef692",
         "kind": "paragraph",
         "fingerprint": "c53c52e56610676d98810ce404ce8ad05f4f6a17e1c8892b977c2307ff5f2a42",
         "bindingKey": "c53c52e56610676d98810ce404ce8ad05f4f6a17e1c8892b977c2307ff5f2a42:1",
-        "line": 12
+        "line": 11
       },
       {
         "id": "b-5c44d2c1dbf7c6e1",
         "kind": "attribution",
         "fingerprint": "fe4e1b3ba3329b68afa22e378fa6f6cdfe149117598a0929cc9c1f6ef28d953e",
         "bindingKey": "fe4e1b3ba3329b68afa22e378fa6f6cdfe149117598a0929cc9c1f6ef28d953e:1",
-        "line": 11
+        "line": 10
       },
       {
         "id": "b-1a4e58b8d812e891",
         "kind": "heading",
         "fingerprint": "c470a58540578c478d44f9a6aa669b46f289b12872d1f533663f61e44a8466f7",
         "bindingKey": "c470a58540578c478d44f9a6aa669b46f289b12872d1f533663f61e44a8466f7:1",
-        "line": 15
+        "line": 14
       },
       {
         "id": "b-d556a2a1f8b03b7e",
         "kind": "paragraph",
         "fingerprint": "dfa3c56c3d930f2125881b43ad97a23874cd12ad7498b4f0d8a75e5f6acbfbbc",
         "bindingKey": "dfa3c56c3d930f2125881b43ad97a23874cd12ad7498b4f0d8a75e5f6acbfbbc:1",
-        "line": 17
+        "line": 16
       },
       {
         "id": "b-0160e0607b71e652",
         "kind": "paragraph",
         "fingerprint": "7baefd96f954ed420c41f1d06e264d3cb5a53a564a176eeff0d9abd479b341eb",
         "bindingKey": "7baefd96f954ed420c41f1d06e264d3cb5a53a564a176eeff0d9abd479b341eb:1",
-        "line": 19
+        "line": 18
       },
       {
         "id": "b-bf19b7f2614d1229",
         "kind": "heading",
         "fingerprint": "da64069be3487f408fb82ca1761b87965d0ad787084b86b92307ac6f41f8c488",
         "bindingKey": "da64069be3487f408fb82ca1761b87965d0ad787084b86b92307ac6f41f8c488:1",
-        "line": 21
+        "line": 20
       },
       {
         "id": "b-4f89c27742366675",
         "kind": "heading",
         "fingerprint": "3c9b407825533cb25bd1391710ca524a3359fcdf01acec88bacb9003a23030e3",
         "bindingKey": "3c9b407825533cb25bd1391710ca524a3359fcdf01acec88bacb9003a23030e3:1",
-        "line": 23
+        "line": 22
       },
       {
         "id": "b-d05655effd4fb6e3",
         "kind": "paragraph",
         "fingerprint": "dacd9f2de5c4cbc7d00d3473fad60f6dfd937e7a184c02048e3f98bb451c0d9d",
         "bindingKey": "dacd9f2de5c4cbc7d00d3473fad60f6dfd937e7a184c02048e3f98bb451c0d9d:1",
-        "line": 25
+        "line": 24
       },
       {
         "id": "b-d4081b8597b37ada",
         "kind": "list",
         "fingerprint": "16b1b2569584031d6d5591c5a462d6df62bf39036966deba6602a5e8cf7a138f",
         "bindingKey": "16b1b2569584031d6d5591c5a462d6df62bf39036966deba6602a5e8cf7a138f:1",
-        "line": 27
+        "line": 26
       },
       {
         "id": "b-4a6a7639101158cb",
         "kind": "list",
         "fingerprint": "b0f31c46b35beb0d450deb2fa216d9f4e73c55f6dbb8ed851ec71d8de16227c0",
         "bindingKey": "b0f31c46b35beb0d450deb2fa216d9f4e73c55f6dbb8ed851ec71d8de16227c0:1",
-        "line": 28
+        "line": 27
       },
       {
         "id": "b-c94db9d47026e2f6",
         "kind": "list",
         "fingerprint": "23b8020ba19630487d1d9b683eaa91b3b6d57900bf9d776c8bc1919a581ace95",
         "bindingKey": "23b8020ba19630487d1d9b683eaa91b3b6d57900bf9d776c8bc1919a581ace95:1",
-        "line": 29
+        "line": 28
       },
       {
         "id": "b-6d3a781342fea1fb",
         "kind": "paragraph",
         "fingerprint": "f9d31862f91ca6f858ea8de6b3ab60cfcaefabd8e9e896909eafa25e437d52ad",
         "bindingKey": "f9d31862f91ca6f858ea8de6b3ab60cfcaefabd8e9e896909eafa25e437d52ad:1",
-        "line": 31
+        "line": 30
       },
       {
         "id": "b-a193736b97ad76f6",
         "kind": "callout-title",
         "fingerprint": "5c9095a3577aa529c052cc51a12d4466918caaf43d35eb5c9ad80b6d211dd685",
         "bindingKey": "5c9095a3577aa529c052cc51a12d4466918caaf43d35eb5c9ad80b6d211dd685:1",
-        "line": 33
+        "line": 32
       },
       {
         "id": "b-7c0fdac5b3a6f01e",
         "kind": "paragraph",
         "fingerprint": "ce68ebbcf54dd63240675b252234f8d4303eac182d2b2c5527e3b02aa3b4686c",
         "bindingKey": "ce68ebbcf54dd63240675b252234f8d4303eac182d2b2c5527e3b02aa3b4686c:1",
-        "line": 34
+        "line": 33
       },
       {
         "id": "b-ff61c7dfdea1ffc3",
         "kind": "heading",
         "fingerprint": "05b55a0587d634828cb3411971479abd48aadf0f8ae9e4496e6eeeddbbb8ed05",
         "bindingKey": "05b55a0587d634828cb3411971479abd48aadf0f8ae9e4496e6eeeddbbb8ed05:1",
-        "line": 37
+        "line": 36
       },
       {
         "id": "b-957feb5002b98d88",
         "kind": "paragraph",
         "fingerprint": "1b395d264f77fd711fe2efb75f345c8ec079794c406e4d8f98ade115763280ce",
         "bindingKey": "1b395d264f77fd711fe2efb75f345c8ec079794c406e4d8f98ade115763280ce:1",
-        "line": 39
+        "line": 38
       },
       {
         "id": "b-db73f514e1cc26ea",
         "kind": "visual",
         "fingerprint": "8ab4c16077d28d924f2ab0d9a190b808b7f8efe6b545fe2e897e11f9437f4718",
         "bindingKey": "8ab4c16077d28d924f2ab0d9a190b808b7f8efe6b545fe2e897e11f9437f4718:1",
-        "line": 41
+        "line": 40
       },
       {
         "id": "b-0a13725b3dd29054",
         "kind": "paragraph",
         "fingerprint": "556a2bf1e21a4ac68234128fe2edb81e869623bcb6280d00bea1b4de04c727ae",
         "bindingKey": "556a2bf1e21a4ac68234128fe2edb81e869623bcb6280d00bea1b4de04c727ae:1",
-        "line": 45
+        "line": 44
       },
       {
         "id": "b-c912e346f21d3b53",
         "kind": "table",
         "fingerprint": "ca0e4760c5381ee044b202a9939d78d7ac91ce63ed0c4c3cb3668022224ab67b",
         "bindingKey": "ca0e4760c5381ee044b202a9939d78d7ac91ce63ed0c4c3cb3668022224ab67b:1",
-        "line": 49
+        "line": 48
       },
       {
         "id": "b-e131975eca2b4aea",
         "kind": "paragraph",
         "fingerprint": "f35842af88ed63f4866811f02f035398e139fa081e219765fc0d169a77b433af",
         "bindingKey": "f35842af88ed63f4866811f02f035398e139fa081e219765fc0d169a77b433af:1",
-        "line": 57
+        "line": 56
       },
       {
         "id": "b-5e12762df5032a34",
         "kind": "callout-title",
         "fingerprint": "924f65cdb68e5c725626402e81a930b79c44bef0899d46035da650d6934f8667",
         "bindingKey": "924f65cdb68e5c725626402e81a930b79c44bef0899d46035da650d6934f8667:1",
-        "line": 59
+        "line": 58
       },
       {
         "id": "b-4add4b7f92d2f972",
         "kind": "paragraph",
         "fingerprint": "baf2a3f5f5ddfb2de4b5ac3dcfb11f364285371c96eccde59e304ef40a547677",
         "bindingKey": "baf2a3f5f5ddfb2de4b5ac3dcfb11f364285371c96eccde59e304ef40a547677:1",
-        "line": 60
+        "line": 59
       },
       {
         "id": "b-b6ceeb86fea7c70e",
         "kind": "paragraph",
         "fingerprint": "b29e60d89444345f4c9d43e867cc588ba8f743a4f0b39e048a977d0ab7227e14",
         "bindingKey": "b29e60d89444345f4c9d43e867cc588ba8f743a4f0b39e048a977d0ab7227e14:1",
-        "line": 67
+        "line": 66
       },
       {
         "id": "b-324ada782c0e4ba1",
         "kind": "quiz",
         "fingerprint": "c275c45591f54c7215809f9bf3fc2c719c8707efc106486f1147c05fca9828cd",
         "bindingKey": "c275c45591f54c7215809f9bf3fc2c719c8707efc106486f1147c05fca9828cd:1",
-        "line": 69
+        "line": 68
       },
       {
         "id": "b-8feb42c09fdee315",
         "kind": "heading",
         "fingerprint": "e9a5d2d35b4e1aab768154566272c17cd6255a6c56a991ea3db676e1d8220503",
         "bindingKey": "e9a5d2d35b4e1aab768154566272c17cd6255a6c56a991ea3db676e1d8220503:1",
-        "line": 71
+        "line": 70
       },
       {
         "id": "b-63c8a7efe9378995",
         "kind": "paragraph",
         "fingerprint": "2a57e754d45489b60207558382667f448d1a2fc0725605dd891f92a0c91c8b71",
         "bindingKey": "2a57e754d45489b60207558382667f448d1a2fc0725605dd891f92a0c91c8b71:1",
-        "line": 74
+        "line": 73
       },
       {
         "id": "b-e7dbf89de30ea87a",
         "kind": "paragraph",
         "fingerprint": "372ca5b77e5adfe25504b63bf788cec4020efb39b60e7626ba14454bbbc96717",
         "bindingKey": "372ca5b77e5adfe25504b63bf788cec4020efb39b60e7626ba14454bbbc96717:1",
-        "line": 77
+        "line": 76
       },
       {
         "id": "b-32026066d5875154",
         "kind": "paragraph",
         "fingerprint": "a457dc367d940713bfe07f04d75aafc63a9037e31cc6a86d6e8e378c96d6d41d",
         "bindingKey": "a457dc367d940713bfe07f04d75aafc63a9037e31cc6a86d6e8e378c96d6d41d:1",
-        "line": 79
+        "line": 78
       },
       {
         "id": "b-e0bad3bbc5b6bcda",
         "kind": "paragraph",
-        "fingerprint": "cf179072818d1a4642492363af12568277a8f84b75b11964d1edeeaad295e3d1",
-        "bindingKey": "cf179072818d1a4642492363af12568277a8f84b75b11964d1edeeaad295e3d1:1",
-        "line": 81
+        "fingerprint": "4d8262e532123bb8d91cf43672de369c37f6e34750dfd17132c90460deb8afee",
+        "bindingKey": "4d8262e532123bb8d91cf43672de369c37f6e34750dfd17132c90460deb8afee:1",
+        "line": 80
       },
       {
         "id": "b-50cf29824e04f998",
         "kind": "paragraph",
         "fingerprint": "b944043e29b1ba347f239cc31d4320cfc53668b47ac5aa46db170d93b8eb766e",
         "bindingKey": "b944043e29b1ba347f239cc31d4320cfc53668b47ac5aa46db170d93b8eb766e:1",
-        "line": 83
+        "line": 82
       },
       {
         "id": "b-5eac41264d7fc225",
         "kind": "callout-title",
         "fingerprint": "298a06b59d38ced341b753fc8414285bf42449d1bc6a5bdef0d9a24bcf121a69",
         "bindingKey": "298a06b59d38ced341b753fc8414285bf42449d1bc6a5bdef0d9a24bcf121a69:1",
-        "line": 85
+        "line": 84
       },
       {
         "id": "b-10d1ac5feb16be48",
         "kind": "paragraph",
         "fingerprint": "2def2e787e13fdb88af3ab4006f5f0995317fdc8f0192c7558630e043b32cbec",
         "bindingKey": "2def2e787e13fdb88af3ab4006f5f0995317fdc8f0192c7558630e043b32cbec:1",
-        "line": 85
+        "line": 84
       },
       {
         "id": "b-78822c86bb5508af",
         "kind": "callout-title",
         "fingerprint": "e9eacd880e73de5ecbcb3d0d3794abefb4d2cd7d9c094912a351314969f1da92",
         "bindingKey": "e9eacd880e73de5ecbcb3d0d3794abefb4d2cd7d9c094912a351314969f1da92:1",
-        "line": 86
+        "line": 85
       },
       {
         "id": "b-b94353969a8c1920",
         "kind": "paragraph",
         "fingerprint": "f28686b18c7b5a1345e6079acce5f8a2519d6614b00bc3c057037654d6a71bd7",
         "bindingKey": "f28686b18c7b5a1345e6079acce5f8a2519d6614b00bc3c057037654d6a71bd7:1",
-        "line": 86
+        "line": 85
       },
       {
         "id": "b-618e0b23d0c969dd",
         "kind": "callout-title",
         "fingerprint": "6ce5ff30ff02fcc3580a4cb6ea52baebbf84ec7478dce0f74856d6001d24b278",
         "bindingKey": "6ce5ff30ff02fcc3580a4cb6ea52baebbf84ec7478dce0f74856d6001d24b278:1",
-        "line": 87
+        "line": 86
       },
       {
         "id": "b-35adf47bc985debb",
         "kind": "paragraph",
         "fingerprint": "bb57f1f3c4064d7ace3a3be92aa9dea43782d921fa7aa008ec91dc0b7db229e0",
         "bindingKey": "bb57f1f3c4064d7ace3a3be92aa9dea43782d921fa7aa008ec91dc0b7db229e0:1",
-        "line": 87
+        "line": 86
       },
       {
         "id": "b-12055aa91d0606ee",
         "kind": "callout-title",
         "fingerprint": "24127b74c06e0dd56880c499a3f367b31d2506d8967d6110ee660c6a96d18462",
         "bindingKey": "24127b74c06e0dd56880c499a3f367b31d2506d8967d6110ee660c6a96d18462:1",
-        "line": 88
+        "line": 87
       },
       {
         "id": "b-329391b341091de8",
         "kind": "paragraph",
         "fingerprint": "ea21cbd6b5411d2ccb248997a52ba1c136691b029d4b965a4e8bb476e3b98667",
         "bindingKey": "ea21cbd6b5411d2ccb248997a52ba1c136691b029d4b965a4e8bb476e3b98667:1",
-        "line": 88
+        "line": 87
       },
       {
         "id": "b-feb78832ab268b70",
         "kind": "callout-title",
         "fingerprint": "50d322b387046e8a985880adf9d217a7c121acf43fa0b07dcd175f7697680b1f",
         "bindingKey": "50d322b387046e8a985880adf9d217a7c121acf43fa0b07dcd175f7697680b1f:1",
-        "line": 89
+        "line": 88
       },
       {
         "id": "b-387b08a39aea52fd",
         "kind": "paragraph",
         "fingerprint": "b57b7ab990c10d1ef26c663d65c479a9e548e0ff09b218d459be8df465a05cca",
         "bindingKey": "b57b7ab990c10d1ef26c663d65c479a9e548e0ff09b218d459be8df465a05cca:1",
-        "line": 89
+        "line": 88
       },
       {
         "id": "b-17bae1cf216a864b",
         "kind": "callout-title",
         "fingerprint": "7960124209697589270cd981fd10c702806c8f0c22bae1bd98273f3f4bcaadbe",
         "bindingKey": "7960124209697589270cd981fd10c702806c8f0c22bae1bd98273f3f4bcaadbe:1",
-        "line": 90
+        "line": 89
       },
       {
         "id": "b-89adc5be4351461a",
         "kind": "paragraph",
         "fingerprint": "6220d0bf432c1f8b0d0128a0fe7902c8b62bd67922e28a6ab1225a333618501a",
         "bindingKey": "6220d0bf432c1f8b0d0128a0fe7902c8b62bd67922e28a6ab1225a333618501a:1",
-        "line": 90
+        "line": 89
       },
       {
         "id": "b-2549431604b7c407",
         "kind": "paragraph",
-        "fingerprint": "d9c21e8fa178db0c2ad9e2b3baa7ad0be7002b46f120b0e0f58b0cdb3c99d36e",
-        "bindingKey": "d9c21e8fa178db0c2ad9e2b3baa7ad0be7002b46f120b0e0f58b0cdb3c99d36e:1",
-        "line": 93
+        "fingerprint": "24ce9e2775b6cf883fd0e4d0f516cf5a44a3d481528a00e4dd967d948c42c8a7",
+        "bindingKey": "24ce9e2775b6cf883fd0e4d0f516cf5a44a3d481528a00e4dd967d948c42c8a7:1",
+        "line": 92
       },
       {
         "id": "b-585b12516c8aef31",
         "kind": "heading",
         "fingerprint": "37eed5a8bb23045017a645d536f23eb4a5007cbd639d248cc71d801dfbf13fe0",
         "bindingKey": "37eed5a8bb23045017a645d536f23eb4a5007cbd639d248cc71d801dfbf13fe0:1",
-        "line": 96
+        "line": 95
       },
       {
         "id": "b-820f7c6416c6346f",
         "kind": "paragraph",
         "fingerprint": "a88efe928be73a16900eb8abdf54e78e9d6636b8a0c219ea90e3a4c8bc25bdcb",
         "bindingKey": "a88efe928be73a16900eb8abdf54e78e9d6636b8a0c219ea90e3a4c8bc25bdcb:1",
-        "line": 98
+        "line": 97
       },
       {
         "id": "b-8b6ded039e4409de",
         "kind": "paragraph",
         "fingerprint": "1e0a3342a1cc12d108a98df34779b01b57a3ad8905782a846419ed2e1ae6dc2a",
         "bindingKey": "1e0a3342a1cc12d108a98df34779b01b57a3ad8905782a846419ed2e1ae6dc2a:1",
-        "line": 100
+        "line": 99
       },
       {
         "id": "b-2f21b5cb29fce242",
         "kind": "heading",
         "fingerprint": "bc42e65cff5a10f3177daea261777d37fda50dc0ebac8809f19de3095fa34a82",
         "bindingKey": "bc42e65cff5a10f3177daea261777d37fda50dc0ebac8809f19de3095fa34a82:1",
-        "line": 102
+        "line": 101
       },
       {
         "id": "b-22b56de24abf1cd1",
         "kind": "paragraph",
         "fingerprint": "10c5e7b24cb2c6b1eb472db0666f1c7074b8bf00bff4953df92eae8e7578ac94",
         "bindingKey": "10c5e7b24cb2c6b1eb472db0666f1c7074b8bf00bff4953df92eae8e7578ac94:1",
-        "line": 105
+        "line": 104
       },
       {
         "id": "b-aef22aad65419f43",
         "kind": "paragraph",
         "fingerprint": "5108cdaadeeac2c3ac51e32a1758e867bd439aa6627068182fe6a17cd96ade8f",
         "bindingKey": "5108cdaadeeac2c3ac51e32a1758e867bd439aa6627068182fe6a17cd96ade8f:1",
-        "line": 108
+        "line": 107
       },
       {
         "id": "b-eff00f108592aab1",
         "kind": "list",
         "fingerprint": "746c82fbda318665e6d275a9075b2e74c38ce7178fb6b58a9ca4f61695765caf",
         "bindingKey": "746c82fbda318665e6d275a9075b2e74c38ce7178fb6b58a9ca4f61695765caf:1",
-        "line": 110
+        "line": 109
       },
       {
         "id": "b-52e7f4a9b29b80fd",
         "kind": "list",
         "fingerprint": "2393afc46ba48c50d35345706f8c6c7a3b72022ae2ab5cce3441c8668a45f68a",
         "bindingKey": "2393afc46ba48c50d35345706f8c6c7a3b72022ae2ab5cce3441c8668a45f68a:1",
-        "line": 111
+        "line": 110
       },
       {
         "id": "b-a46463aec41398ad",
         "kind": "list",
         "fingerprint": "a5eb35d646ecf7cdb5880db662672a013d04731fa798dd660cbf170f9002b14e",
         "bindingKey": "a5eb35d646ecf7cdb5880db662672a013d04731fa798dd660cbf170f9002b14e:1",
-        "line": 112
+        "line": 111
       },
       {
         "id": "b-cf4bb3c12f935211",
         "kind": "heading",
         "fingerprint": "6ba6bd0debb99f68948c809445708736ce9bc3bbf656381378c837e5ed973e14",
         "bindingKey": "6ba6bd0debb99f68948c809445708736ce9bc3bbf656381378c837e5ed973e14:1",
-        "line": 114
+        "line": 113
       },
       {
         "id": "b-7937fbc72c56a1dd",
         "kind": "list",
         "fingerprint": "ac6f878975ca5c3c64af8826a72f1fed896231bb70e48a20c15fa9df5915dca3",
         "bindingKey": "ac6f878975ca5c3c64af8826a72f1fed896231bb70e48a20c15fa9df5915dca3:1",
-        "line": 116
+        "line": 115
       },
       {
         "id": "b-b33a496de5ad8d37",
         "kind": "list",
         "fingerprint": "6ff7d373a578555861163c917af2443ddeab0422022d6c49d7a2c9cb8e403d89",
         "bindingKey": "6ff7d373a578555861163c917af2443ddeab0422022d6c49d7a2c9cb8e403d89:1",
-        "line": 117
+        "line": 116
       },
       {
         "id": "b-c5aea23c69aeccb4",
         "kind": "list",
         "fingerprint": "1d5800de66ac5aa00cd221ca242bff632bfffe77e56c21c3c26e1a53fdb881ee",
         "bindingKey": "1d5800de66ac5aa00cd221ca242bff632bfffe77e56c21c3c26e1a53fdb881ee:1",
-        "line": 118
+        "line": 117
       },
       {
         "id": "b-f579a64611a61153",
         "kind": "list",
         "fingerprint": "b37bf8caddc6aeb9758777b545f8dd2a76931384640169bfb94a565b4a1d8fb4",
         "bindingKey": "b37bf8caddc6aeb9758777b545f8dd2a76931384640169bfb94a565b4a1d8fb4:1",
-        "line": 119
+        "line": 118
       },
       {
         "id": "b-323a88e6ede57814",
         "kind": "list",
         "fingerprint": "63053016c9583caa8e8c6034867fa64d51b5d7a3cdca7f032b30961bab21143f",
         "bindingKey": "63053016c9583caa8e8c6034867fa64d51b5d7a3cdca7f032b30961bab21143f:1",
-        "line": 120
+        "line": 119
       },
       {
         "id": "b-c4d073d887d2a36e",
         "kind": "heading",
         "fingerprint": "91036dc711cd230ade7ce6188f177d8b51c1b403e53031cfc94f797f39efabe8",
         "bindingKey": "91036dc711cd230ade7ce6188f177d8b51c1b403e53031cfc94f797f39efabe8:1",
-        "line": 122
+        "line": 121
       },
       {
         "id": "b-4457184108e465de",
         "kind": "paragraph",
         "fingerprint": "69343319a61a6f6f71aacae0f9bea65035f54bebf7767f0b42a45b15b298129f",
         "bindingKey": "69343319a61a6f6f71aacae0f9bea65035f54bebf7767f0b42a45b15b298129f:1",
-        "line": 124
+        "line": 123
       },
       {
         "id": "b-8c0754001e0f55cb",
         "kind": "list",
         "fingerprint": "97db40db5ea0bf8573d855f7b449df3918432f0c21a384d4524b27eb63b6467d",
         "bindingKey": "97db40db5ea0bf8573d855f7b449df3918432f0c21a384d4524b27eb63b6467d:1",
-        "line": 126
+        "line": 125
       },
       {
         "id": "b-da95184e9ea36fd6",
         "kind": "list",
         "fingerprint": "257c20c2e5f0f278c3e35d0f0aedc8974dc0c81634839bdfc2a3c3840aa7a330",
         "bindingKey": "257c20c2e5f0f278c3e35d0f0aedc8974dc0c81634839bdfc2a3c3840aa7a330:1",
-        "line": 127
+        "line": 126
       },
       {
         "id": "b-69d7f24e88eb7cad",
         "kind": "list",
         "fingerprint": "20fd40a7c565f272bae446a466578cc13457d69b25284356f75fcb12e2dccd11",
         "bindingKey": "20fd40a7c565f272bae446a466578cc13457d69b25284356f75fcb12e2dccd11:1",
-        "line": 128
+        "line": 127
       },
       {
         "id": "b-0b2dd94a3a18229c",
         "kind": "list",
         "fingerprint": "67793b933834116b4013fd45021192c3d73e9429ca984082c6ee71ced31bc63b",
         "bindingKey": "67793b933834116b4013fd45021192c3d73e9429ca984082c6ee71ced31bc63b:1",
-        "line": 129
+        "line": 128
       },
       {
         "id": "b-31e89dd4092d8c09",
         "kind": "paragraph",
         "fingerprint": "987469f7a2d8abfee2fb82953528a40a4548fb9ac93657957c4b453db872dd49",
         "bindingKey": "987469f7a2d8abfee2fb82953528a40a4548fb9ac93657957c4b453db872dd49:1",
-        "line": 131
+        "line": 130
       },
       {
         "id": "b-4a59e90e998bd879",
         "kind": "paragraph",
         "fingerprint": "0348db1b23e5959a72b92a98acda0dc7f19a67b42150441c401a73fc93b6ace2",
         "bindingKey": "0348db1b23e5959a72b92a98acda0dc7f19a67b42150441c401a73fc93b6ace2:1",
-        "line": 134
+        "line": 133
       },
       {
         "id": "b-f3715b2b99811fde",
         "kind": "paragraph",
         "fingerprint": "05db8a149e560adc872a6afe862ae4c16061c420e730f28b1f9125e5c5769a79",
         "bindingKey": "05db8a149e560adc872a6afe862ae4c16061c420e730f28b1f9125e5c5769a79:1",
-        "line": 137
+        "line": 136
       },
       {
         "id": "b-ba42511d66b3c475",
         "kind": "paragraph",
         "fingerprint": "847cf3898c392f18acdf0249bec83656c8bac28a8c47f087645231bb8704e69b",
         "bindingKey": "847cf3898c392f18acdf0249bec83656c8bac28a8c47f087645231bb8704e69b:1",
-        "line": 139
+        "line": 138
       },
       {
         "id": "b-b609852a9916e3c9",
         "kind": "table",
         "fingerprint": "adcf1bc3d7138d7f51c73c80936ab033d030913df0d222d1e7224d84ddeb8d4e",
         "bindingKey": "adcf1bc3d7138d7f51c73c80936ab033d030913df0d222d1e7224d84ddeb8d4e:1",
-        "line": 143
+        "line": 142
       },
       {
         "id": "b-8f6feb7028a2b114",
         "kind": "heading",
         "fingerprint": "b3f640855d77483604614c53dc7b7137987e7d9c6258c862686ae4345b3fc95a",
         "bindingKey": "b3f640855d77483604614c53dc7b7137987e7d9c6258c862686ae4345b3fc95a:1",
-        "line": 151
+        "line": 150
       },
       {
         "id": "b-a19232b5e4cb65c1",
         "kind": "paragraph",
         "fingerprint": "5c82d35842eae78a1350afba75f5671ab54c918c719f0802fb5debe677644b58",
         "bindingKey": "5c82d35842eae78a1350afba75f5671ab54c918c719f0802fb5debe677644b58:1",
-        "line": 153
+        "line": 152
       },
       {
         "id": "b-dc6d3d964cf8bf2b",
         "kind": "list",
         "fingerprint": "a5f96c8347d80e56ca34cac250da9c11bebf7082e9033b4dcc52e84ee8cf1c3f",
         "bindingKey": "a5f96c8347d80e56ca34cac250da9c11bebf7082e9033b4dcc52e84ee8cf1c3f:1",
-        "line": 155
+        "line": 154
       },
       {
         "id": "b-0699ce398672ac14",
         "kind": "list",
         "fingerprint": "7124216e00c4ba69245348a7a1cfee0d5f859aa98c3adc272e8a715d52636cbe",
         "bindingKey": "7124216e00c4ba69245348a7a1cfee0d5f859aa98c3adc272e8a715d52636cbe:1",
-        "line": 156
+        "line": 155
       },
       {
         "id": "b-d4b3bf84ac07572d",
         "kind": "list",
         "fingerprint": "8911a3571e38b6b6a41489cf678dc29dec01298dd0c52fac4969bde90b94af46",
         "bindingKey": "8911a3571e38b6b6a41489cf678dc29dec01298dd0c52fac4969bde90b94af46:1",
-        "line": 157
+        "line": 156
       },
       {
         "id": "b-bb22403a179bdb1c",
         "kind": "list",
         "fingerprint": "f08d437e41321c316cc7b0661ab9a5e3ba45e8c0b2e71b5978c19a84ae3ca4c9",
         "bindingKey": "f08d437e41321c316cc7b0661ab9a5e3ba45e8c0b2e71b5978c19a84ae3ca4c9:1",
-        "line": 158
+        "line": 157
       },
       {
         "id": "b-b79dfce3d011d9ab",
         "kind": "list",
         "fingerprint": "9cf12606af1fa1555eb84650db2f391ac583d2c6dec011ec5863bbb19374e14b",
         "bindingKey": "9cf12606af1fa1555eb84650db2f391ac583d2c6dec011ec5863bbb19374e14b:1",
-        "line": 159
+        "line": 158
       },
       {
         "id": "b-9ff6ea1cd8ad0bc7",
         "kind": "list",
         "fingerprint": "d4c94501cb0ac41ae49fd5b8c4a99bf213285ecb5cdbdcfa968ba1b728790a09",
         "bindingKey": "d4c94501cb0ac41ae49fd5b8c4a99bf213285ecb5cdbdcfa968ba1b728790a09:1",
-        "line": 160
+        "line": 159
       },
       {
         "id": "b-f49ff6a44321510e",
         "kind": "quiz",
-        "fingerprint": "77922bf95b6edb4366f22871e9d2048658826ddd3b175d9f8efc35fd1efc319b",
-        "bindingKey": "77922bf95b6edb4366f22871e9d2048658826ddd3b175d9f8efc35fd1efc319b:1",
-        "line": 162
+        "fingerprint": "e52d6c6f986da67b2acfd892fbcf8b1db4db4e58ecd82d1d57de272f51591368",
+        "bindingKey": "e52d6c6f986da67b2acfd892fbcf8b1db4db4e58ecd82d1d57de272f51591368:1",
+        "line": 161
       }
     ],
     "sl/05": [
@@ -5706,427 +5790,427 @@
         "kind": "heading",
         "fingerprint": "5ab628f794cb7a3b8a491432a6741085ad394b9636f26deed18f8d0ea01a0c06",
         "bindingKey": "5ab628f794cb7a3b8a491432a6741085ad394b9636f26deed18f8d0ea01a0c06:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-9a6f49620364106c",
         "kind": "paragraph",
         "fingerprint": "5ae8dfed6fd6133ec7c4f7383e138fa0afa768ea8dd758d2f01998605b61cb09",
         "bindingKey": "5ae8dfed6fd6133ec7c4f7383e138fa0afa768ea8dd758d2f01998605b61cb09:1",
-        "line": 9
+        "line": 8
       },
       {
         "id": "b-eeb702c5347a2690",
         "kind": "paragraph",
         "fingerprint": "25dea7cdff133502d8e009d74368472217374261cbe360474f316f2d1e39889b",
         "bindingKey": "25dea7cdff133502d8e009d74368472217374261cbe360474f316f2d1e39889b:1",
-        "line": 12
+        "line": 11
       },
       {
         "id": "b-1721f9776a484faa",
         "kind": "attribution",
         "fingerprint": "e4df15f35f0a02e50fdc451609835c31f7ec41c6823e5b19c94b13b2976fe74a",
         "bindingKey": "e4df15f35f0a02e50fdc451609835c31f7ec41c6823e5b19c94b13b2976fe74a:1",
-        "line": 11
+        "line": 10
       },
       {
         "id": "b-ce4386153ef9667d",
         "kind": "heading",
         "fingerprint": "ccc7f4953371d5e88a98cb00b4cfc238e57e5b380381eef88ed2abac6c06e143",
         "bindingKey": "ccc7f4953371d5e88a98cb00b4cfc238e57e5b380381eef88ed2abac6c06e143:1",
-        "line": 19
+        "line": 18
       },
       {
         "id": "b-d8ff1b678d2a5eb4",
         "kind": "paragraph",
         "fingerprint": "38303ef9c75af12a9f228b2ae0999d9350d6ae38d10a3fa4d513f0626d8b6bd5",
         "bindingKey": "38303ef9c75af12a9f228b2ae0999d9350d6ae38d10a3fa4d513f0626d8b6bd5:1",
-        "line": 21
+        "line": 20
       },
       {
         "id": "b-34ce45a0d8ddaa22",
         "kind": "callout-title",
         "fingerprint": "5ba8608456867e1407a8e1d53a53a6c07a39acd902e2f6770bbd4e5d6cd81838",
         "bindingKey": "5ba8608456867e1407a8e1d53a53a6c07a39acd902e2f6770bbd4e5d6cd81838:1",
-        "line": 23
+        "line": 22
       },
       {
         "id": "b-926640d7c797a6c9",
         "kind": "paragraph",
         "fingerprint": "c0ef18256ff19d9dba649287bfb4fcd86038184b98931817f9d19e8359f2fd8c",
         "bindingKey": "c0ef18256ff19d9dba649287bfb4fcd86038184b98931817f9d19e8359f2fd8c:1",
-        "line": 23
+        "line": 22
       },
       {
         "id": "b-88984809b6dfc917",
         "kind": "callout-title",
         "fingerprint": "1604fcb7727331addc379a3b5b1aba51f28394ce7c94c6a80f5d2e999e710f26",
         "bindingKey": "1604fcb7727331addc379a3b5b1aba51f28394ce7c94c6a80f5d2e999e710f26:1",
-        "line": 24
+        "line": 23
       },
       {
         "id": "b-2906ca8f32d725c4",
         "kind": "paragraph",
         "fingerprint": "2e389143b7e77ea08f7434b1950527659fd9fb40f119a97ac06334758e3162ec",
         "bindingKey": "2e389143b7e77ea08f7434b1950527659fd9fb40f119a97ac06334758e3162ec:1",
-        "line": 24
+        "line": 23
       },
       {
         "id": "b-b53f9677e664d436",
         "kind": "callout-title",
         "fingerprint": "982576f29683589f99d5d4ebce75e0d9f986dc4f9dfb73bb34dffe52fb6c22e1",
         "bindingKey": "982576f29683589f99d5d4ebce75e0d9f986dc4f9dfb73bb34dffe52fb6c22e1:1",
-        "line": 25
+        "line": 24
       },
       {
         "id": "b-929c729eeb28502e",
         "kind": "paragraph",
         "fingerprint": "2ae1b671679678dda50541e614c03d563d9e14846eb1a268c65a8f15327fdbcc",
         "bindingKey": "2ae1b671679678dda50541e614c03d563d9e14846eb1a268c65a8f15327fdbcc:1",
-        "line": 25
+        "line": 24
       },
       {
         "id": "b-7501bbe7320ce287",
         "kind": "callout-title",
         "fingerprint": "1d52e50a210e27da9af884c48674e30fc69fa09ca682fe44f38a929cc08d3c87",
         "bindingKey": "1d52e50a210e27da9af884c48674e30fc69fa09ca682fe44f38a929cc08d3c87:1",
-        "line": 26
+        "line": 25
       },
       {
         "id": "b-9148297c5df70c6f",
         "kind": "paragraph",
         "fingerprint": "172b391390450048a072a722ba6ceab035a7e9f683229f87a8601c3bbc82f0e9",
         "bindingKey": "172b391390450048a072a722ba6ceab035a7e9f683229f87a8601c3bbc82f0e9:1",
-        "line": 26
+        "line": 25
       },
       {
         "id": "b-869a8d93871c7a3a",
         "kind": "heading",
         "fingerprint": "496189e8460fdcdbce46e8ad682f7906a5845ae3026db3c340400e124a9e5bcc",
         "bindingKey": "496189e8460fdcdbce46e8ad682f7906a5845ae3026db3c340400e124a9e5bcc:1",
-        "line": 28
+        "line": 27
       },
       {
         "id": "b-5faec76a5d3b62cd",
         "kind": "paragraph",
         "fingerprint": "5d4e88551aecbc1e2592d527d2725bda8b355488a6acc40d2d3a332e117c07b5",
         "bindingKey": "5d4e88551aecbc1e2592d527d2725bda8b355488a6acc40d2d3a332e117c07b5:1",
-        "line": 30
+        "line": 29
       },
       {
         "id": "b-5988dad789c72a27",
         "kind": "callout-title",
         "fingerprint": "459bc823e24d0403195f07aa64c2505ddb143ae95ac9e7638f115b8a9de33f66",
         "bindingKey": "459bc823e24d0403195f07aa64c2505ddb143ae95ac9e7638f115b8a9de33f66:1",
-        "line": 32
+        "line": 31
       },
       {
         "id": "b-4601d6e576e31b06",
         "kind": "paragraph",
         "fingerprint": "48eb01d991a8a0c12ace807a8653261d362747225da2b57fa2542b00365c87e4",
         "bindingKey": "48eb01d991a8a0c12ace807a8653261d362747225da2b57fa2542b00365c87e4:1",
-        "line": 33
+        "line": 32
       },
       {
         "id": "b-a8587d7d94d0dae8",
         "kind": "callout-title",
         "fingerprint": "9f80932301359e2e355b31e019afbf8359c4b4ed893435e191e27deb1ae0f5ee",
         "bindingKey": "9f80932301359e2e355b31e019afbf8359c4b4ed893435e191e27deb1ae0f5ee:1",
-        "line": 36
+        "line": 35
       },
       {
         "id": "b-428e41b17409970f",
         "kind": "paragraph",
-        "fingerprint": "f2fea739dea83bf6b439da4287d3211df640326e64be6ce62abda2f45fc60dc3",
-        "bindingKey": "f2fea739dea83bf6b439da4287d3211df640326e64be6ce62abda2f45fc60dc3:1",
-        "line": 37
+        "fingerprint": "4536850a00684f41f3f5aa168e2475431853193e084157f9d4fac07f0e8044b8",
+        "bindingKey": "4536850a00684f41f3f5aa168e2475431853193e084157f9d4fac07f0e8044b8:1",
+        "line": 36
       },
       {
         "id": "b-88284c5de74204e4",
         "kind": "callout-title",
         "fingerprint": "5acc8ba8195d1a3d966792456f596cc6035d44a24136c57d5ed4eaba425685c1",
         "bindingKey": "5acc8ba8195d1a3d966792456f596cc6035d44a24136c57d5ed4eaba425685c1:1",
-        "line": 40
+        "line": 39
       },
       {
         "id": "b-8b34559d118f2033",
         "kind": "paragraph",
-        "fingerprint": "8b7363e616d65ee716d2480ab7378ec7805fd0fd585d1b7f9db6f33409c50add",
-        "bindingKey": "8b7363e616d65ee716d2480ab7378ec7805fd0fd585d1b7f9db6f33409c50add:1",
-        "line": 41
+        "fingerprint": "9597c53e01ced9ec129e96280713d1552f78603bc1ddf2fc964d9bcad28e534f",
+        "bindingKey": "9597c53e01ced9ec129e96280713d1552f78603bc1ddf2fc964d9bcad28e534f:1",
+        "line": 40
       },
       {
         "id": "b-09231c6fd23917c0",
         "kind": "heading",
         "fingerprint": "f7721bd920713695e4f86250f76f06258dda1c890ff88ccd9d935b07497196f2",
         "bindingKey": "f7721bd920713695e4f86250f76f06258dda1c890ff88ccd9d935b07497196f2:1",
-        "line": 44
+        "line": 43
       },
       {
         "id": "b-7c089f22e97508b9",
         "kind": "paragraph",
         "fingerprint": "70d5656f524ce8990e70c72598f55de595cfc5fbad7a6d42903612c51978c641",
         "bindingKey": "70d5656f524ce8990e70c72598f55de595cfc5fbad7a6d42903612c51978c641:1",
-        "line": 46
+        "line": 45
       },
       {
         "id": "b-470926f342415145",
         "kind": "list",
         "fingerprint": "430eecb6d70ebd8d1b9e23d90198fb1054f1406a6840dbdf1e079f446c37c618",
         "bindingKey": "430eecb6d70ebd8d1b9e23d90198fb1054f1406a6840dbdf1e079f446c37c618:1",
-        "line": 48
+        "line": 47
       },
       {
         "id": "b-2b465e281b1d8474",
         "kind": "list",
         "fingerprint": "d8f6dcd0042dc1506d6eace65aa88135f828085b47f302d7e6dd21608bf658cd",
         "bindingKey": "d8f6dcd0042dc1506d6eace65aa88135f828085b47f302d7e6dd21608bf658cd:1",
-        "line": 49
+        "line": 48
       },
       {
         "id": "b-ec98a4113cf90e35",
         "kind": "list",
         "fingerprint": "d720c3beddd0535f0d26cc6ea18d47e00d55a31f325dad11ad63bdd6c9dae46b",
         "bindingKey": "d720c3beddd0535f0d26cc6ea18d47e00d55a31f325dad11ad63bdd6c9dae46b:1",
-        "line": 50
+        "line": 49
       },
       {
         "id": "b-e350b8f8c55973de",
         "kind": "list",
         "fingerprint": "a632efbd3249b31736b0bed338128e3bac4efb08a1f1722b21eac85cd3c16585",
         "bindingKey": "a632efbd3249b31736b0bed338128e3bac4efb08a1f1722b21eac85cd3c16585:1",
-        "line": 51
+        "line": 50
       },
       {
         "id": "b-b53c02b70a97f4ec",
         "kind": "list",
         "fingerprint": "03ccce4361755064766d02aebde2aaf5f03ab546ac3d81b52b7031970867f7a5",
         "bindingKey": "03ccce4361755064766d02aebde2aaf5f03ab546ac3d81b52b7031970867f7a5:1",
-        "line": 52
+        "line": 51
       },
       {
         "id": "b-9910b4bc4af54da1",
         "kind": "list",
         "fingerprint": "631d5f73d9033e2df572a06c0c93ee1b0fa5478b8ad184fed4a4b20ca6240175",
         "bindingKey": "631d5f73d9033e2df572a06c0c93ee1b0fa5478b8ad184fed4a4b20ca6240175:1",
-        "line": 53
+        "line": 52
       },
       {
         "id": "b-ec137b90a32b2b0a",
         "kind": "list",
         "fingerprint": "aaa76be57867efbdcc0cbd825f481bf67fa5c87c3d3dea3bc2a74783f800ca3e",
         "bindingKey": "aaa76be57867efbdcc0cbd825f481bf67fa5c87c3d3dea3bc2a74783f800ca3e:1",
-        "line": 54
+        "line": 53
       },
       {
         "id": "b-c3defb4319448f44",
         "kind": "table",
-        "fingerprint": "bfd6c598384c1fc4fe634ebf82c579abadd5ea7ab6eba78e8856fe8befc258e4",
-        "bindingKey": "bfd6c598384c1fc4fe634ebf82c579abadd5ea7ab6eba78e8856fe8befc258e4:1",
-        "line": 58
+        "fingerprint": "2b1460d760635dc7df9e59e49249629e0b0bf80d7746a9c99128bcf18c5296b4",
+        "bindingKey": "2b1460d760635dc7df9e59e49249629e0b0bf80d7746a9c99128bcf18c5296b4:1",
+        "line": 57
       },
       {
         "id": "b-dd482276613ecafe",
         "kind": "heading",
         "fingerprint": "bd7eb7b39c0a2e704dcb57330f6b838f1ec38f4dfe454b88a308914f20b6a590",
         "bindingKey": "bd7eb7b39c0a2e704dcb57330f6b838f1ec38f4dfe454b88a308914f20b6a590:1",
-        "line": 71
+        "line": 70
       },
       {
         "id": "b-11ade2cfc7656544",
         "kind": "paragraph",
-        "fingerprint": "151321aaf101e0b624b69d5955de137b210b98848aa287ba04690ef4c1db01c4",
-        "bindingKey": "151321aaf101e0b624b69d5955de137b210b98848aa287ba04690ef4c1db01c4:1",
-        "line": 73
+        "fingerprint": "c44c8efddfcd6af791ece667095ceac10ae6f040ffe39b0df3896997c6ce5fe1",
+        "bindingKey": "c44c8efddfcd6af791ece667095ceac10ae6f040ffe39b0df3896997c6ce5fe1:1",
+        "line": 72
       },
       {
         "id": "b-ecdad7c29d12eba7",
         "kind": "callout-title",
         "fingerprint": "8566880ed9424dddefb910f1c00255eb5f7fd73f33f3e18c4ee5654d5bdff769",
         "bindingKey": "8566880ed9424dddefb910f1c00255eb5f7fd73f33f3e18c4ee5654d5bdff769:1",
-        "line": 75
+        "line": 74
       },
       {
         "id": "b-c201b7fd75bee196",
         "kind": "list",
         "fingerprint": "92daf199cae86dda81d7fd1ab71eb1d1a1b443f301474704eaf15f86e486e787",
         "bindingKey": "92daf199cae86dda81d7fd1ab71eb1d1a1b443f301474704eaf15f86e486e787:1",
-        "line": 76
+        "line": 75
       },
       {
         "id": "b-6d74beceab15f9d1",
         "kind": "list",
         "fingerprint": "a1ebcd295b12497fe63a6ba56b4a54dd0626d927fc366e4c847ba7fad215bec8",
         "bindingKey": "a1ebcd295b12497fe63a6ba56b4a54dd0626d927fc366e4c847ba7fad215bec8:1",
-        "line": 77
+        "line": 76
       },
       {
         "id": "b-6e690c4efd6b4cab",
         "kind": "list",
         "fingerprint": "0d31e5d836b8ab7a96817416cb0ad7fe13f7aa1a9571c2a3d92c87df0e320ae3",
         "bindingKey": "0d31e5d836b8ab7a96817416cb0ad7fe13f7aa1a9571c2a3d92c87df0e320ae3:1",
-        "line": 78
+        "line": 77
       },
       {
         "id": "b-d8669b8665e142ce",
         "kind": "list",
         "fingerprint": "4dc12a4fbc9780fb01ce2637d54b206815c9eed0d904506308b9f6091a9dfeca",
         "bindingKey": "4dc12a4fbc9780fb01ce2637d54b206815c9eed0d904506308b9f6091a9dfeca:1",
-        "line": 79
+        "line": 78
       },
       {
         "id": "b-62763ce3d55dde95",
         "kind": "heading",
         "fingerprint": "46e5c30a12ec4f78ba472f14a30c835cf504636622c083bc21e977e89c34e8e2",
         "bindingKey": "46e5c30a12ec4f78ba472f14a30c835cf504636622c083bc21e977e89c34e8e2:1",
-        "line": 82
+        "line": 81
       },
       {
         "id": "b-b64a30824f0f666e",
         "kind": "list",
         "fingerprint": "3dd84d4b70638bb6160574a25ec20b39e8579eb73b515bc42961275a0f0b7079",
         "bindingKey": "3dd84d4b70638bb6160574a25ec20b39e8579eb73b515bc42961275a0f0b7079:1",
-        "line": 84
+        "line": 83
       },
       {
         "id": "b-9b51626de0a07527",
         "kind": "list",
         "fingerprint": "637123ee585d0936c40514fa2dc307d559772c37a2c40f504063a2b5a614c24d",
         "bindingKey": "637123ee585d0936c40514fa2dc307d559772c37a2c40f504063a2b5a614c24d:1",
-        "line": 85
+        "line": 84
       },
       {
         "id": "b-5629f54eac4a1af3",
         "kind": "list",
         "fingerprint": "e2beba3b6e36c12820c08fde2869ebb31b9b42f9cfedbfd489e4ea640c95b5cc",
         "bindingKey": "e2beba3b6e36c12820c08fde2869ebb31b9b42f9cfedbfd489e4ea640c95b5cc:1",
-        "line": 86
+        "line": 85
       },
       {
         "id": "b-d3b3d089d16f99c9",
         "kind": "list",
         "fingerprint": "3100090402c3fc8042d2052a413114bd823c8e38e626f8a7371c5c4a6efb24f5",
         "bindingKey": "3100090402c3fc8042d2052a413114bd823c8e38e626f8a7371c5c4a6efb24f5:1",
-        "line": 87
+        "line": 86
       },
       {
         "id": "b-8ef80560988b2494",
         "kind": "list",
         "fingerprint": "3a1d6eddf2fe6792e30f55fbe7200b1c1e1b00f8ec26044843207143cbfb4a15",
         "bindingKey": "3a1d6eddf2fe6792e30f55fbe7200b1c1e1b00f8ec26044843207143cbfb4a15:1",
-        "line": 88
+        "line": 87
       },
       {
         "id": "b-515edcc3453c8935",
         "kind": "list",
         "fingerprint": "3af306ff2a28a0ae65320aacccdff80f2268ef1a4f785665cc6f4f11eb04e987",
         "bindingKey": "3af306ff2a28a0ae65320aacccdff80f2268ef1a4f785665cc6f4f11eb04e987:1",
-        "line": 89
+        "line": 88
       },
       {
         "id": "b-ed794abdee989017",
         "kind": "list",
         "fingerprint": "c889bdd195f3c1ea1e1a538f8242599558d7bb913d866cfee915329cce1786b5",
         "bindingKey": "c889bdd195f3c1ea1e1a538f8242599558d7bb913d866cfee915329cce1786b5:1",
-        "line": 90
+        "line": 89
       },
       {
         "id": "b-d87709538d563847",
         "kind": "callout-title",
         "fingerprint": "cdf9e7b2e305c34a148c55f81b34992c70c8c09552fa50ce74a5f2abaff0804a",
         "bindingKey": "cdf9e7b2e305c34a148c55f81b34992c70c8c09552fa50ce74a5f2abaff0804a:1",
-        "line": 92
+        "line": 91
       },
       {
         "id": "b-a274429e16ed413f",
         "kind": "paragraph",
         "fingerprint": "dabd5d185f37f87a3d6c1957b2404680ca0b6119c0849bbbdfdf3e821d042ea9",
         "bindingKey": "dabd5d185f37f87a3d6c1957b2404680ca0b6119c0849bbbdfdf3e821d042ea9:1",
-        "line": 93
+        "line": 92
       },
       {
         "id": "b-0062e85fdad8f442",
         "kind": "heading",
         "fingerprint": "2346c72669f445213cc6ad8090dc45e79db6fb966501745dcc14b9699638b69b",
         "bindingKey": "2346c72669f445213cc6ad8090dc45e79db6fb966501745dcc14b9699638b69b:1",
-        "line": 96
+        "line": 95
       },
       {
         "id": "b-6a75b82ea2e7840d",
         "kind": "paragraph",
         "fingerprint": "8a5dc46cce9c4e500f67b5bfbb6e78c276d7c30f267cd070914a91791a5c4404",
         "bindingKey": "8a5dc46cce9c4e500f67b5bfbb6e78c276d7c30f267cd070914a91791a5c4404:1",
-        "line": 98
+        "line": 97
       },
       {
         "id": "b-4de1b1cfcdd69426",
         "kind": "quiz",
         "fingerprint": "f77036b265bca768181b0754fb1fb3f886f965c17336f426a6a48270299fc301",
         "bindingKey": "f77036b265bca768181b0754fb1fb3f886f965c17336f426a6a48270299fc301:1",
-        "line": 100
+        "line": 99
       },
       {
         "id": "b-35343e384ec29b44",
         "kind": "heading",
         "fingerprint": "84e21c1308c1b43fe5b7d5313fbb9a2a3ae8fbd9f67cbd595c6cfe8ae5271eb2",
         "bindingKey": "84e21c1308c1b43fe5b7d5313fbb9a2a3ae8fbd9f67cbd595c6cfe8ae5271eb2:1",
-        "line": 102
+        "line": 101
       },
       {
         "id": "b-bf9678b741e0edf1",
         "kind": "list",
         "fingerprint": "31433ae81c24add02820e4ed5707fcf30f5a62699b3d99c600367463e3570aad",
         "bindingKey": "31433ae81c24add02820e4ed5707fcf30f5a62699b3d99c600367463e3570aad:1",
-        "line": 104
+        "line": 103
       },
       {
         "id": "b-a0cc162ce6bd9fc3",
         "kind": "list",
         "fingerprint": "28242226dcd3a244f98a0134119f5b07625464ba06439786e0186f43f420ab59",
         "bindingKey": "28242226dcd3a244f98a0134119f5b07625464ba06439786e0186f43f420ab59:1",
-        "line": 105
+        "line": 104
       },
       {
         "id": "b-45c48999aa36a720",
         "kind": "list",
         "fingerprint": "6448ef8e91a2b25c9a6d940d7c1221e3a34fb0ede44ef141856041d3f434ab70",
         "bindingKey": "6448ef8e91a2b25c9a6d940d7c1221e3a34fb0ede44ef141856041d3f434ab70:1",
-        "line": 106
+        "line": 105
       },
       {
         "id": "b-c8a5a02146023503",
         "kind": "list",
         "fingerprint": "dbb55c8ee0cb8d436ef08ed901c9183190d458145c6821c42a74e5013d2ef9b7",
         "bindingKey": "dbb55c8ee0cb8d436ef08ed901c9183190d458145c6821c42a74e5013d2ef9b7:1",
-        "line": 107
+        "line": 106
       },
       {
         "id": "b-f38a64392dc61329",
         "kind": "list",
         "fingerprint": "538c7d185b20efbe043cef8e4e2a2926af8949e3d0e15f5bd07cd9f27a8d1c27",
         "bindingKey": "538c7d185b20efbe043cef8e4e2a2926af8949e3d0e15f5bd07cd9f27a8d1c27:1",
-        "line": 108
+        "line": 107
       },
       {
         "id": "b-298a5c5da5fb9c73",
         "kind": "list",
         "fingerprint": "2bb778913c528850bcfed6aa05a2e04254ce4b571e6209526222b01ac33200cb",
         "bindingKey": "2bb778913c528850bcfed6aa05a2e04254ce4b571e6209526222b01ac33200cb:1",
-        "line": 109
+        "line": 108
       },
       {
         "id": "b-55ac1838524b2ab4",
         "kind": "list",
         "fingerprint": "dee5b8a399e1ede43af44764b4c67f9fc513693f45c4b214ad643154d38e4f9c",
         "bindingKey": "dee5b8a399e1ede43af44764b4c67f9fc513693f45c4b214ad643154d38e4f9c:1",
-        "line": 110
+        "line": 109
       },
       {
         "id": "b-5511f0c4d56f23a8",
         "kind": "list",
         "fingerprint": "ed1173ed0068c97c5cc4f3b73a512ca1d1aa1c13003410682f019f7a1d615be0",
         "bindingKey": "ed1173ed0068c97c5cc4f3b73a512ca1d1aa1c13003410682f019f7a1d615be0:1",
-        "line": 111
+        "line": 110
       }
     ],
     "sl/06": [
@@ -6135,371 +6219,371 @@
         "kind": "heading",
         "fingerprint": "d2f1d4973569065ec511f79154a969f232665ea97d79c3946ecd3e86432f4844",
         "bindingKey": "d2f1d4973569065ec511f79154a969f232665ea97d79c3946ecd3e86432f4844:1",
-        "line": 7
+        "line": 6
       },
       {
         "id": "b-ec75dc5d89d9ed9c",
         "kind": "paragraph",
         "fingerprint": "c104c273a6d3ab0ba9bdf20c97da61257dda3a99f11acfa4df242bcbffd51ec5",
         "bindingKey": "c104c273a6d3ab0ba9bdf20c97da61257dda3a99f11acfa4df242bcbffd51ec5:1",
-        "line": 9
+        "line": 8
       },
       {
         "id": "b-8ca8c01eea4f5dfb",
         "kind": "heading",
         "fingerprint": "5ea8f1d6ea57dadfa5881744f185f96f920d869274ca713dc04824be0282b80b",
         "bindingKey": "5ea8f1d6ea57dadfa5881744f185f96f920d869274ca713dc04824be0282b80b:1",
-        "line": 11
+        "line": 10
       },
       {
         "id": "b-55e38511bf8b3634",
         "kind": "paragraph",
         "fingerprint": "0fc3c22a1b3e7dd52f97329c8a8316aa0f4e9624d39613b696e549e328b27db5",
         "bindingKey": "0fc3c22a1b3e7dd52f97329c8a8316aa0f4e9624d39613b696e549e328b27db5:1",
-        "line": 13
+        "line": 12
       },
       {
         "id": "b-2ce26bf7a54057cc",
         "kind": "heading",
         "fingerprint": "f136761ccf48233975eaa5d3819c3be854db74a2bc7a3cb8cb60a154aa1a2164",
         "bindingKey": "f136761ccf48233975eaa5d3819c3be854db74a2bc7a3cb8cb60a154aa1a2164:1",
-        "line": 15
+        "line": 14
       },
       {
         "id": "b-c71d747773ba8156",
         "kind": "list",
         "fingerprint": "57baae549bf329ba1b544fd3077a9c5b6784860be1b66a9c8a73ae65887a6c42",
         "bindingKey": "57baae549bf329ba1b544fd3077a9c5b6784860be1b66a9c8a73ae65887a6c42:1",
-        "line": 17
+        "line": 16
       },
       {
         "id": "b-89113e1ec4869f42",
         "kind": "list",
         "fingerprint": "11048969f2d08f4b5a111199e73f2df0f22a923e61cfbf347f769bceea13f7af",
         "bindingKey": "11048969f2d08f4b5a111199e73f2df0f22a923e61cfbf347f769bceea13f7af:1",
-        "line": 18
+        "line": 17
       },
       {
         "id": "b-a9c701c0e0e843ba",
         "kind": "list",
         "fingerprint": "3f71e1b950d7426c7a6116d3ec1504c1577b5211c9d39a225436ebb611199a10",
         "bindingKey": "3f71e1b950d7426c7a6116d3ec1504c1577b5211c9d39a225436ebb611199a10:1",
-        "line": 19
+        "line": 18
       },
       {
         "id": "b-018d9787f74534a9",
         "kind": "list",
         "fingerprint": "19249b7ed0e17d05314904ad6cbf0ef63b31a0b5c77b44328a078f9c12939c34",
         "bindingKey": "19249b7ed0e17d05314904ad6cbf0ef63b31a0b5c77b44328a078f9c12939c34:1",
-        "line": 20
+        "line": 19
       },
       {
         "id": "b-e157f813b151d430",
         "kind": "paragraph",
         "fingerprint": "75f3ca16f1e94e324d60c7426324c294c36a06961c03bc6deaa85374b483c676",
         "bindingKey": "75f3ca16f1e94e324d60c7426324c294c36a06961c03bc6deaa85374b483c676:1",
-        "line": 22
+        "line": 21
       },
       {
         "id": "b-8b226926ddd8ed72",
         "kind": "paragraph",
         "fingerprint": "ea6c9ad01f3660c22e99582953a419cd3b9e0c21c8f8b71def374c6adad887d9",
         "bindingKey": "ea6c9ad01f3660c22e99582953a419cd3b9e0c21c8f8b71def374c6adad887d9:1",
-        "line": 24
+        "line": 23
       },
       {
         "id": "b-144f591d84e72dc2",
         "kind": "heading",
         "fingerprint": "85d05ad80b8d4182df2fc5fd74b6a7bdf0aed136ae82cc28816b477a1ffb1e28",
         "bindingKey": "85d05ad80b8d4182df2fc5fd74b6a7bdf0aed136ae82cc28816b477a1ffb1e28:1",
-        "line": 26
+        "line": 25
       },
       {
         "id": "b-6fab165afdf06c2c",
         "kind": "list",
         "fingerprint": "0309ed9a0928c941b9fa774c9846c7f952d61e000368b3aebf4ed57967ed7a77",
         "bindingKey": "0309ed9a0928c941b9fa774c9846c7f952d61e000368b3aebf4ed57967ed7a77:1",
-        "line": 28
+        "line": 27
       },
       {
         "id": "b-011b04fec0579853",
         "kind": "list",
         "fingerprint": "1377f0c606378237fc7221282fe6c75f39713dd721b5fbdde9ec8a9065d8c3a4",
         "bindingKey": "1377f0c606378237fc7221282fe6c75f39713dd721b5fbdde9ec8a9065d8c3a4:1",
-        "line": 29
+        "line": 28
       },
       {
         "id": "b-2a63b9511a606cfe",
         "kind": "list",
         "fingerprint": "baf1cf3f7ca9d0049a9abf953a48c3fbe144614f927e6798f2ee7ce385ba52fb",
         "bindingKey": "baf1cf3f7ca9d0049a9abf953a48c3fbe144614f927e6798f2ee7ce385ba52fb:1",
-        "line": 30
+        "line": 29
       },
       {
         "id": "b-5d41f25e2f47479a",
         "kind": "list",
-        "fingerprint": "1bc95e06783511214dd4976c7bfaec6311239d9429638c6b033ca355a325bd2d",
-        "bindingKey": "1bc95e06783511214dd4976c7bfaec6311239d9429638c6b033ca355a325bd2d:1",
-        "line": 31
+        "fingerprint": "fc06e9a81406346cce4aa04c0c797a4ba2ecca34234167791455d1b59a2f26c0",
+        "bindingKey": "fc06e9a81406346cce4aa04c0c797a4ba2ecca34234167791455d1b59a2f26c0:1",
+        "line": 30
       },
       {
         "id": "b-f6810049eaf084ae",
         "kind": "list",
         "fingerprint": "c3ccde8d96eec427a196af6e57eebfd134aa7dc24310c48594c0137c57babbb5",
         "bindingKey": "c3ccde8d96eec427a196af6e57eebfd134aa7dc24310c48594c0137c57babbb5:1",
-        "line": 32
+        "line": 31
       },
       {
         "id": "b-d1f04f58729d7e29",
         "kind": "paragraph",
         "fingerprint": "9b9827e4dfc01edca9e33f0b30da6c1912e2c4660826df38b95355fc2cea9a3c",
         "bindingKey": "9b9827e4dfc01edca9e33f0b30da6c1912e2c4660826df38b95355fc2cea9a3c:1",
-        "line": 34
+        "line": 33
       },
       {
         "id": "b-f0c123c4830a338c",
         "kind": "paragraph",
         "fingerprint": "df20ac0cb19f845118a93c6dc56cad3c41793cf2b6e231d9a25ce04ee69b7a8b",
         "bindingKey": "df20ac0cb19f845118a93c6dc56cad3c41793cf2b6e231d9a25ce04ee69b7a8b:1",
-        "line": 36
+        "line": 35
       },
       {
         "id": "b-ec09c0d188e1598e",
         "kind": "heading",
         "fingerprint": "75c93bd6674b7b542a241d6a917dfd44a22351ef34e6604ab9e065476338321c",
         "bindingKey": "75c93bd6674b7b542a241d6a917dfd44a22351ef34e6604ab9e065476338321c:1",
-        "line": 38
+        "line": 37
       },
       {
         "id": "b-350493b51b5ad224",
         "kind": "list",
         "fingerprint": "f9d59bc9f489744d441d4deaeab59023d2179f56628f530e0c78b1acc8cd069f",
         "bindingKey": "f9d59bc9f489744d441d4deaeab59023d2179f56628f530e0c78b1acc8cd069f:1",
-        "line": 40
+        "line": 39
       },
       {
         "id": "b-88d9c2bdfa850763",
         "kind": "list",
         "fingerprint": "503921da0a30d761efd6b111b5288d91ce366ac03caec8e7a2fcfe87a15058b5",
         "bindingKey": "503921da0a30d761efd6b111b5288d91ce366ac03caec8e7a2fcfe87a15058b5:1",
-        "line": 41
+        "line": 40
       },
       {
         "id": "b-3a9b01472d392a4e",
         "kind": "list",
         "fingerprint": "dca28be97319a73c77d9a94d40d9c48c3a50ff87b702a845131468f3482c96e1",
         "bindingKey": "dca28be97319a73c77d9a94d40d9c48c3a50ff87b702a845131468f3482c96e1:1",
-        "line": 42
+        "line": 41
       },
       {
         "id": "b-5eebf1e22c92e852",
         "kind": "list",
         "fingerprint": "c05727a6748878572aaa2e5f3335fc082df4ecc8a88c2d17aa79a5a3ec96ffff",
         "bindingKey": "c05727a6748878572aaa2e5f3335fc082df4ecc8a88c2d17aa79a5a3ec96ffff:1",
-        "line": 43
+        "line": 42
       },
       {
         "id": "b-427abd4d9a128a57",
         "kind": "list",
         "fingerprint": "38ebbd989800a78027dfa219431b9135787a9fd0f0f8fca9687c213c40e7bbb3",
         "bindingKey": "38ebbd989800a78027dfa219431b9135787a9fd0f0f8fca9687c213c40e7bbb3:1",
-        "line": 44
+        "line": 43
       },
       {
         "id": "b-1c5ef072830201f5",
         "kind": "paragraph",
         "fingerprint": "986ad40b7e57986a01f11ab3ac3e79ab0cf9fbcafa4888b41b69690f1d8eb6a6",
         "bindingKey": "986ad40b7e57986a01f11ab3ac3e79ab0cf9fbcafa4888b41b69690f1d8eb6a6:1",
-        "line": 46
+        "line": 45
       },
       {
         "id": "b-bfadb2e19de8a288",
         "kind": "paragraph",
         "fingerprint": "9d985357bbe0df5b0ad029b7aabea795e20aed7c38294e22de9b7bff154b7cd1",
         "bindingKey": "9d985357bbe0df5b0ad029b7aabea795e20aed7c38294e22de9b7bff154b7cd1:1",
-        "line": 48
+        "line": 47
       },
       {
         "id": "b-711c7baff2c81269",
         "kind": "heading",
         "fingerprint": "ed599eeb785840ae0b256d277566110dffafb8e7b3de782a2a11b772c5f76644",
         "bindingKey": "ed599eeb785840ae0b256d277566110dffafb8e7b3de782a2a11b772c5f76644:1",
-        "line": 50
+        "line": 49
       },
       {
         "id": "b-81b406fb26a80f5f",
         "kind": "list",
         "fingerprint": "c6703e261c55cad64cf9b8d7b65b2d7577fc08e4632951bdace4fa5c80f2084f",
         "bindingKey": "c6703e261c55cad64cf9b8d7b65b2d7577fc08e4632951bdace4fa5c80f2084f:1",
-        "line": 52
+        "line": 51
       },
       {
         "id": "b-80223e4eb19a01af",
         "kind": "list",
         "fingerprint": "297ca1afae77e401d74829c8379ac0e2c6e31d95954403b0737d99cb372b220a",
         "bindingKey": "297ca1afae77e401d74829c8379ac0e2c6e31d95954403b0737d99cb372b220a:1",
-        "line": 53
+        "line": 52
       },
       {
         "id": "b-e6954d4025a63927",
         "kind": "list",
         "fingerprint": "0f8ec198e038c12bb0e7d1325642288bae0c6c784ee5c41ddf481a1b9e42ebb0",
         "bindingKey": "0f8ec198e038c12bb0e7d1325642288bae0c6c784ee5c41ddf481a1b9e42ebb0:1",
-        "line": 54
+        "line": 53
       },
       {
         "id": "b-4e731c60f4b176c8",
         "kind": "list",
         "fingerprint": "1701c9fef68d3fb2e6cf1d5cf59ec19e84581a619f82583cdf43c18d2a0a1d42",
         "bindingKey": "1701c9fef68d3fb2e6cf1d5cf59ec19e84581a619f82583cdf43c18d2a0a1d42:1",
-        "line": 55
+        "line": 54
       },
       {
         "id": "b-4bf8fc67aa12d1e7",
         "kind": "list",
         "fingerprint": "52f4dece147091bc576a7e0dcfedbb2962966fc6ca9d896f5b67a43c34adfb49",
         "bindingKey": "52f4dece147091bc576a7e0dcfedbb2962966fc6ca9d896f5b67a43c34adfb49:1",
-        "line": 56
+        "line": 55
       },
       {
         "id": "b-f9b5d1dd7948a603",
         "kind": "paragraph",
         "fingerprint": "eecb5f023668ffd812b09cb3326409baea1e34e0e7d6b3f14fb541832ec53ee3",
         "bindingKey": "eecb5f023668ffd812b09cb3326409baea1e34e0e7d6b3f14fb541832ec53ee3:1",
-        "line": 58
+        "line": 57
       },
       {
         "id": "b-a5d636d5123eae09",
         "kind": "paragraph",
         "fingerprint": "3c79a303d24cbe9c80d4f6f98b05f604b4f66b72f09825028119a78f67027914",
         "bindingKey": "3c79a303d24cbe9c80d4f6f98b05f604b4f66b72f09825028119a78f67027914:1",
-        "line": 60
+        "line": 59
       },
       {
         "id": "b-2042a9ec40465aae",
         "kind": "heading",
         "fingerprint": "a98db5009ee78e312546bf86e936141ad24646b4a22a1daf83010cfa240e0f6c",
         "bindingKey": "a98db5009ee78e312546bf86e936141ad24646b4a22a1daf83010cfa240e0f6c:1",
-        "line": 62
+        "line": 61
       },
       {
         "id": "b-fe18ffefeb579e1b",
         "kind": "paragraph",
         "fingerprint": "49545f44fd68183a78d1b11ed58009d330309f45a9525e1747030f1372af485a",
         "bindingKey": "49545f44fd68183a78d1b11ed58009d330309f45a9525e1747030f1372af485a:1",
-        "line": 64
+        "line": 63
       },
       {
         "id": "b-53fc2d1708016602",
         "kind": "heading",
         "fingerprint": "2cff1f950011859d67e9625d6e8264a609f0a944c2b8ce3ef2bd0112f3dbba1d",
         "bindingKey": "2cff1f950011859d67e9625d6e8264a609f0a944c2b8ce3ef2bd0112f3dbba1d:1",
-        "line": 66
+        "line": 65
       },
       {
         "id": "b-e0adf053c4b6627b",
         "kind": "paragraph",
         "fingerprint": "904ae5150a45c396cf5a47ab7c92c0ac0b7b1fb607a02a0b808c5475011f03bf",
         "bindingKey": "904ae5150a45c396cf5a47ab7c92c0ac0b7b1fb607a02a0b808c5475011f03bf:1",
-        "line": 68
+        "line": 67
       },
       {
         "id": "b-52ede63279416e24",
         "kind": "callout-title",
         "fingerprint": "fd317eb54238d758ba4a6dca7b2125e20b64d8e79be40e527bb58a62883f1223",
         "bindingKey": "fd317eb54238d758ba4a6dca7b2125e20b64d8e79be40e527bb58a62883f1223:1",
-        "line": 70
+        "line": 69
       },
       {
         "id": "b-6ce9c2c728b35342",
         "kind": "paragraph",
         "fingerprint": "fc05b4a53ebf881bc43e897f82333d3dd62afabd1697d7eed5f00cbbc3ee8985",
         "bindingKey": "fc05b4a53ebf881bc43e897f82333d3dd62afabd1697d7eed5f00cbbc3ee8985:1",
-        "line": 71
+        "line": 70
       },
       {
         "id": "b-b90229e3df37ab25",
         "kind": "quiz",
         "fingerprint": "7cd8b8d4b3af695026d1dc33e0dacd871c85721ce700f6f92397202ab97c0b2c",
         "bindingKey": "7cd8b8d4b3af695026d1dc33e0dacd871c85721ce700f6f92397202ab97c0b2c:1",
-        "line": 74
+        "line": 73
       },
       {
         "id": "b-2341271f88709724",
         "kind": "heading",
         "fingerprint": "99979442b37cc3e61cbb56a9fe2680e5e7e5ad1bd240e7eb4fb9729558fa4f5c",
         "bindingKey": "99979442b37cc3e61cbb56a9fe2680e5e7e5ad1bd240e7eb4fb9729558fa4f5c:1",
-        "line": 76
+        "line": 75
       },
       {
         "id": "b-4589cc6afe6c2275",
         "kind": "list",
         "fingerprint": "53d1720e329c866952fce669a1774f8c7e70757d9d0f4b4faf561e52a0315b61",
         "bindingKey": "53d1720e329c866952fce669a1774f8c7e70757d9d0f4b4faf561e52a0315b61:1",
-        "line": 78
+        "line": 77
       },
       {
         "id": "b-e2767e2d08726baa",
         "kind": "list",
         "fingerprint": "c813d001c4db2c5a437c30053cced4e52a9a4281e55227a132503af893f65f6d",
         "bindingKey": "c813d001c4db2c5a437c30053cced4e52a9a4281e55227a132503af893f65f6d:1",
-        "line": 79
+        "line": 78
       },
       {
         "id": "b-9122cf4b658ce091",
         "kind": "list",
         "fingerprint": "5b47576f7d07d07f323304b542d6489c80f6dc6e2f1200a7b5ba2f78f2b2b580",
         "bindingKey": "5b47576f7d07d07f323304b542d6489c80f6dc6e2f1200a7b5ba2f78f2b2b580:1",
-        "line": 80
+        "line": 79
       },
       {
         "id": "b-9f2849860e053d19",
         "kind": "list",
         "fingerprint": "e9b5a8e0d3fd2ddaa9dbf5a858c115963059ff12ec728c0e9498fbd92dee9b96",
         "bindingKey": "e9b5a8e0d3fd2ddaa9dbf5a858c115963059ff12ec728c0e9498fbd92dee9b96:1",
-        "line": 81
+        "line": 80
       },
       {
         "id": "b-6e6219535122af88",
         "kind": "list",
         "fingerprint": "1fbef3f894c40c3babcd87488aa598d472197ceaf977495a723ef1fc38a68e30",
         "bindingKey": "1fbef3f894c40c3babcd87488aa598d472197ceaf977495a723ef1fc38a68e30:1",
-        "line": 82
+        "line": 81
       },
       {
         "id": "b-7152c20bc2be2355",
         "kind": "list",
         "fingerprint": "1c9e6f7dc1ef65c043e75d0c19e12332a9d2b7088f38bfa0cb26facd1858c09e",
         "bindingKey": "1c9e6f7dc1ef65c043e75d0c19e12332a9d2b7088f38bfa0cb26facd1858c09e:1",
-        "line": 83
+        "line": 82
       },
       {
         "id": "b-da41c15927e592f7",
         "kind": "list",
         "fingerprint": "688f2831127c21b6bc74b9d727d6a470cbbc3c54244fa6b9fe8a365daae2f111",
         "bindingKey": "688f2831127c21b6bc74b9d727d6a470cbbc3c54244fa6b9fe8a365daae2f111:1",
-        "line": 84
+        "line": 83
       },
       {
         "id": "b-6424c6329b649784",
         "kind": "list",
         "fingerprint": "f5ba6440b1e65255a3c67f829a49f6f88dbf3a13e68c0144a7170c713e1aca54",
         "bindingKey": "f5ba6440b1e65255a3c67f829a49f6f88dbf3a13e68c0144a7170c713e1aca54:1",
-        "line": 85
+        "line": 84
       },
       {
         "id": "b-571798bec3435326",
         "kind": "list",
         "fingerprint": "1ca48f8e879f6493154f0bdcc6c8c0f56adf9d2e83dda4bd2b893248d94c9451",
         "bindingKey": "1ca48f8e879f6493154f0bdcc6c8c0f56adf9d2e83dda4bd2b893248d94c9451:1",
-        "line": 86
+        "line": 85
       },
       {
         "id": "b-2645dfdea9955fa6",
         "kind": "list",
         "fingerprint": "ccc0fa86a951a72e855bb65b337585b5b46304653c8943c7761a611d4f829da1",
         "bindingKey": "ccc0fa86a951a72e855bb65b337585b5b46304653c8943c7761a611d4f829da1:1",
-        "line": 87
+        "line": 86
       }
     ],
     "sl/glossary": [
