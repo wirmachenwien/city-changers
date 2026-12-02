@@ -1,6 +1,9 @@
 ---
-// Site footer: credit line and language dropdown.
-import { projectText } from '../lib/i18n';
+// Site footer: credits, language dropdown, and EU funding notice.
+import { projectText, t } from '../lib/i18n';
+import { Image } from 'astro:assets';
+import erasmusDe from '../assets/book/erasmus-plus_de.png';
+import erasmusEn from '../assets/book/erasmus-plus_en.png';
 import type { Language } from '../data/locales';
 import LanguageMenu from './LanguageMenu.astro';
 import PartnerLogos from './PartnerLogos.astro';
@@ -24,5 +27,15 @@ const credit = textLinkMarkup(projectText(lang).credit);
       <p set:html={credit} />
     </div>
     <LanguageMenu lang={lang} kind={kind} file={file} id="foot-language" />
+    <div class="footer-eu-notice">
+      <Image
+        src={lang === 'de' ? erasmusDe : erasmusEn}
+        alt={t(lang, 'eu-funding.alt')}
+        width={160}
+        densities={[1, 2, 3]}
+        loading="lazy"
+      />
+      <p><small>{t(lang, 'eu-funding.disclaimer')}</small></p>
+    </div>
   </div>
 </footer>

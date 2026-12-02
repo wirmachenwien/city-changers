@@ -2848,6 +2848,31 @@ html:not(.js-fold) .accordion-content {
   margin-block: 0.25rem;
 }
 
+.footer-eu-notice {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.footer-eu-notice img {
+  inline-size: 10rem;
+  block-size: auto;
+}
+
+.footer-eu-notice p {
+  flex: 1 1 30rem;
+  margin: 0;
+  max-inline-size: 90ch;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.footer-eu-notice small {
+  font-size: inherit;
+}
+
 .site-footer a {
   color: var(--ink-soft);
 }

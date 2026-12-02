@@ -1,6 +1,10 @@
 {
   "de": {
     "direction": "ltr",
+    "eu-funding": {
+      "alt": "Kofinanziert von der Europäischen Union: Erasmus+",
+      "disclaimer": "Dieses Projekt wurde mit Unterstützung der Europäischen Kommission finanziert. Diese Website gibt ausschließlich die Ansichten der Autor:innen wieder, und die Kommission kann nicht für die Verwendung der darin enthaltenen Informationen verantwortlich gemacht werden."
+    },
     "local-name": "Deutsch",
     "external-link-notice": "Externer Link, öffnet in einem neuen Tab",
     "nav": {
@@ -119,6 +123,10 @@
   },
   "en": {
     "direction": "ltr",
+    "eu-funding": {
+      "alt": "Co-funded by the European Union: Erasmus+",
+      "disclaimer": "This project has been funded with support from the European Commission. This website reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein."
+    },
     "local-name": "English",
     "external-link-notice": "External link (opens in a new tab)",
     "nav": {
