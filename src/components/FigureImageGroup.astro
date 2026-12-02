@@ -1,0 +1,11 @@
+---
+// Preserve the existing direct media wrapper for single-image/video figures.
+// Only paired photos need a layout wrapper around their two media panels.
+interface Props { columns?: string; }
+const { columns } = Astro.props;
+---
+{columns ? (
+  <div class="figure__images figure__images--pair" style={`--figure-pair-columns: ${columns}`}>
+    <slot />
+  </div>
+) : <slot />}
