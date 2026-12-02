@@ -25,7 +25,7 @@ const audioLabels = audioLang && {
   en: { download: 'Download audiobook' },
   de: { download: 'Hörbuch herunterladen' },
   sl: { download: 'Prenesi zvočno knjigo' },
-}[audioLang];
+}[audioLang === 'de-x-einfach' ? 'de' : audioLang];
 ---
 {(visibleLinks.length > 0 || audiobook) && (
   <div class="download-buttons">

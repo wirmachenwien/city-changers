@@ -13,6 +13,7 @@ export function initScrollOffset(): void {
   const EXTRA = 16;
 
   function update(): void {
+    if (!headerEl.isConnected) return;
     const height = Math.ceil(headerEl.getBoundingClientRect().height);
     root.style.setProperty('--scroll-offset', `${height + EXTRA}px`);
     // Exact height for the modeless nav drawer, whose full-height sheet
@@ -25,8 +26,15 @@ export function initScrollOffset(): void {
   window.addEventListener('orientationchange', update);
   window.addEventListener('load', update);
   if (typeof ResizeObserver !== 'undefined') {
-    new ResizeObserver(update).observe(headerEl);
+    const observer = new ResizeObserver(update);
+    observer.observe(headerEl);
+    document.addEventListener('astro:before-swap', () => observer.disconnect(), { once: true });
   }
+  document.addEventListener('astro:before-swap', () => {
+    window.removeEventListener('resize', update);
+    window.removeEventListener('orientationchange', update);
+    window.removeEventListener('load', update);
+  }, { once: true });
   if (document.fonts?.ready) {
     void document.fonts.ready.then(update);
   }

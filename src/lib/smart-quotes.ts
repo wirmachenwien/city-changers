@@ -24,6 +24,7 @@ const QUOTES: Record<QuoteLang, QuoteSet> = {
 const APOSTROPHE = '’';
 
 export function normalizeLang(lang: string | undefined, fallback: QuoteLang = 'en'): QuoteLang {
+  if (lang?.startsWith('de-')) return 'de';
   return lang === 'de' || lang === 'en' || lang === 'sl' ? lang : fallback;
 }
 

@@ -1,4 +1,8 @@
 {
+  "de-x-einfach": [
+    { "label": "Start", "file": "index" },
+    { "label": "Inhalt", "file": "book/contents", "nav": false }
+  ],
   "de": [
     {
       "label": "Start",

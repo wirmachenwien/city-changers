@@ -51,8 +51,14 @@ export function initPaginationUnderlines(): void {
   if ('ResizeObserver' in window) {
     const sizes = new ResizeObserver(entries => schedule(entries.map(entry => entry.target as HTMLElement)));
     labels.forEach(label => sizes.observe(label));
+    document.addEventListener('astro:before-swap', () => sizes.disconnect(), { once: true });
   }
   schedule();
-  window.addEventListener('resize', () => schedule());
+  const onResize = () => schedule();
+  window.addEventListener('resize', onResize);
+  document.addEventListener('astro:before-swap', () => {
+    window.removeEventListener('resize', onResize);
+    initialized.delete(document);
+  }, { once: true });
   document.fonts?.ready.then(() => schedule());
 }

@@ -1,6 +1,7 @@
 # Toolbox for City Changers
 
-English, German and Slovenian handbook for the Erasmus+ Toolbox for City Changers
+English, German and Slovenian handbook, plus a German Einfache Sprache edition,
+for the Erasmus+ Toolbox for City Changers
 project. Built with Astro and published as a static site on GitHub Pages.
 
 ## Setup and development
@@ -34,6 +35,15 @@ Normal dev/build commands never regenerate artwork or narration.
   and sources; translation meaning still needs editorial review.
 - **URLs:** English lives at `/` and `/book/…`; other languages at `/<lang>/`
   and `/book/<lang>/…`. Prefixed English URLs redirect to their canonical paths.
+- **Einfache Sprache:** the separate German edition uses `de-x-einfach`.
+  Readers select Deutsch and use the “Einfache Sprache” checkbox below the
+  language picker to switch reading editions on the equivalent page.
+  The checkbox uses an unanimated client-side swap, preserving the exact scroll
+  offset, focus and open mobile menu. The footer toggle anchors the footer
+  instead. Ordinary links still reload normally.
+  Update it alongside German; keep short, clear sentences and explain specialist
+  terms. Editorial basis and remaining review: [edition notes](reports/einfache-sprache-de.md).
+  It has no narration and is not a certified Leichte Sprache translation.
 - **Site settings:** edit `handbook.config.ts` for the URL, base path, download
   slug and languages. Run `npm run sync:config` afterward to update `.pages.yml`,
   `public/robots.txt` and `public/site.webmanifest`.

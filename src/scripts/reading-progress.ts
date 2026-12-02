@@ -3,12 +3,12 @@
 const initialized = new WeakSet<Document>();
 
 export function initReadingProgress(): void {
-  const bar = document.querySelector<HTMLElement>('[data-reading-progress]');
   if (initialized.has(document)) return;
   initialized.add(document);
   const root = document.documentElement;
-  if (bar) bar.hidden = false;
   const paint = (): void => {
+    const bar = document.querySelector<HTMLElement>('[data-reading-progress]');
+    if (bar) bar.hidden = false;
     const total = root.scrollHeight - innerHeight;
     const ratio = total > 0 ? Math.min(1, Math.max(0, scrollY / total)) : 0;
     const scrollable = String(total > 0);
@@ -30,6 +30,7 @@ export function initReadingProgress(): void {
   };
   addEventListener('scroll', schedule, { passive: true });
   addEventListener('resize', schedule);
-  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.body);
+  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.documentElement);
+  document.addEventListener('astro:after-swap', paint);
   paint();
 }

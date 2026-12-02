@@ -90,7 +90,7 @@ export function applyTheme(mode: ThemeMode): void {
 export function initTheme(): void {
   // Track the current choice in memory too: blocked localStorage must not
   // make every click behave like the first one.
-  let mode = readMode();
+  let mode = readMode((document.documentElement.dataset.theme as ThemeMode) || 'system');
   applyTheme(mode);
 
   function selectMode(next: ThemeMode): void {
@@ -113,24 +113,33 @@ export function initTheme(): void {
   // equals the system theme does nothing but block future flips, so collapse
   // it back to system. A pin that still differs is genuine user intent and
   // is left alone.
-  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+  const onSystemChange = () => {
     if (mode === 'system') {
       applyTheme('system');
     } else if (mode === effective('system')) {
       selectMode('system');
     }
-  });
+  };
+  media.addEventListener('change', onSystemChange);
 
   // bfcache restores can skip suspended listeners across an OS flip while
   // frozen; re-sync on return. Same for a toggle made in another tab.
-  window.addEventListener('pageshow', () => {
+  const onPageShow = () => {
     mode = readMode(mode);
     applyTheme(mode);
-  });
-  window.addEventListener('storage', (event) => {
+  };
+  const onStorage = (event: StorageEvent) => {
     if (event.key === STORAGE_KEY || event.key === null) {
       mode = readMode();
       applyTheme(mode);
     }
-  });
+  };
+  window.addEventListener('pageshow', onPageShow);
+  window.addEventListener('storage', onStorage);
+  document.addEventListener('astro:before-swap', () => {
+    media.removeEventListener('change', onSystemChange);
+    window.removeEventListener('pageshow', onPageShow);
+    window.removeEventListener('storage', onStorage);
+  }, { once: true });
 }

@@ -22,8 +22,9 @@ function environment({ dark = false, stored = null, blocked = false } = {}) {
     setAttribute: (key, value) => attributes.set(key, value),
     addEventListener: (name, fn) => buttonEvents.set(name, fn),
   };
-  const media = { matches: dark, addEventListener: (_, fn) => events.set('os-change', fn) };
+  const media = { matches: dark, addEventListener: (_, fn) => events.set('os-change', fn), removeEventListener: () => events.delete('os-change') };
   const document = {
+    addEventListener: (name, fn) => events.set(`document:${name}`, fn),
     documentElement: root,
     querySelectorAll: () => [button],
     head: { querySelector: () => ({ setAttribute: (key, value) => meta.set(key, value) }) },
@@ -31,6 +32,7 @@ function environment({ dark = false, stored = null, blocked = false } = {}) {
   const window = {
     matchMedia: () => media,
     addEventListener: (name, fn) => events.set(name, fn),
+    removeEventListener: name => events.delete(name),
   };
   const localStorage = {
     getItem: () => { if (blocked) throw new Error('Storage disabled'); return stored; },
@@ -49,6 +51,8 @@ function environment({ dark = false, stored = null, blocked = false } = {}) {
     osChange: (next) => { media.matches = next; events.get('os-change')(); },
     storage: (next, key = 'wmw-theme') => { stored = next; events.get('storage')({ key }); },
     restore: next => { stored = next; events.get('pageshow')(); },
+    swap: () => events.get('document:astro:before-swap')(),
+    activeListeners: () => [...events.keys()].filter(key => !key.startsWith('document:')),
   };
 }
 
@@ -97,4 +101,16 @@ test('restoring a page with disabled storage preserves its in-memory choice', ()
   env.click();
   env.restore(null);
   assert.equal(env.shown(), 'dark');
+});
+
+test('reading-edition swaps release old global theme listeners before reinitializing', () => {
+  const env = environment({ blocked: true });
+  env.click();
+  assert.equal(env.shown(), 'dark');
+  env.swap();
+  assert.deepEqual(env.activeListeners(), []);
+  initTheme();
+  assert.equal(env.shown(), 'dark', 'the carried theme survives when storage is blocked');
+  env.click();
+  assert.equal(env.shown(), 'light');
 });

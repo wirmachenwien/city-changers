@@ -116,7 +116,7 @@ export function initLinkUnderlines(): void {
       } else schedule([entry.target as HTMLElement]);
     }
   });
-  sizes.observe(document.body);
+  sizes.observe(document.documentElement);
   function candidates(root: ParentNode): HTMLElement[] {
     const links = [...root.querySelectorAll<HTMLElement>(selector)];
     if (root instanceof HTMLElement && root.matches(selector)) links.unshift(root);
@@ -153,7 +153,7 @@ export function initLinkUnderlines(): void {
         }
       }
     }
-  }).observe(document.body, { childList: true, characterData: true, subtree: true });
+  }).observe(document.documentElement, { childList: true, characterData: true, subtree: true });
   for (const event of ['pointerover', 'pointerout', 'focusin', 'focusout']) {
     document.addEventListener(event, event => {
       const link = event.target instanceof Element ? event.target.closest<HTMLElement>(selector) : null;

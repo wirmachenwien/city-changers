@@ -64,6 +64,8 @@ components:
       values:
         - name: de
           label: "Deutsch"
+        - name: de-x-einfach
+          label: "Deutsch · Einfache Sprache"
         - name: en
           label: "English"
         - name: sl
@@ -623,6 +625,398 @@ content:
         label: Chapters
         type: collection
         path: src/content/book/de
+        format: yaml-frontmatter
+        filename:
+          template: "{primary}.mdx"
+          field: create
+        view:
+          primary: title
+        fields:
+          - name: title
+            label: Page title
+            type: string
+            required: true
+          - name: lang
+            component: language
+          - name: template
+            component: book_template
+          - name: body
+            component: markdown_body
+            options:
+              media: book_images
+              path: src/assets/book
+              rename: safe
+
+  - name: language_de-x-einfach
+    label: "Deutsch · Einfache Sprache"
+    type: group
+    items:
+      - name: project_settings_de-x-einfach
+        label: Language Settings
+        type: group
+        items:
+          - name: metadata_de-x-einfach
+            label: Metadata
+            type: file
+            path: src/data/works.json
+            format: json
+            operations:
+              create: false
+              delete: false
+            fields:
+              - name: de-x-einfach
+                label: German · Einfache Sprache metadata
+                type: object
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: subtitle
+                    type: string
+                  - name: description
+                    label: Description
+                    type: text
+                  - name: credit
+                    label: Credit
+                    type: text
+                  - name: language
+                    type: string
+                  - name: type
+                    type: string
+                  - name: subject
+                    type: string
+
+          - name: navigation_de-x-einfach
+            label: Navigation
+            type: file
+            path: src/data/nav.json
+            format: json
+            operations:
+              create: false
+              delete: false
+            fields:
+              - name: de-x-einfach
+                label: German · Einfache Sprache navigation
+                type: object
+                list: true
+                fields:
+                  - name: label
+                    type: string
+                    required: true
+                  - name: file
+                    type: string
+                    required: true
+                  - name: nav
+                    label: Show in main navigation
+                    description: Virtual pages (e.g. the book contents sheet) carry a label here but render via the book navigation. Leave on for header/footer links.
+                    type: boolean
+                    required: false
+                    default: true
+
+          - name: locale_strings_de-x-einfach
+            label: UI translations
+            type: file
+            path: src/data/locales.json
+            format: json
+            operations:
+              create: false
+              delete: false
+            fields:
+              - name: de-x-einfach
+                label: German · Einfache Sprache UI strings
+                type: object
+                fields:
+                  - name: direction
+                    type: select
+                    options:
+                      values:
+                        - name: ltr
+                          label: Left to right
+                        - name: rtl
+                          label: Right to left
+                  - name: local-name
+                    label: Local language name
+                    type: string
+                  - name: nav
+                    label: Navigation labels
+                    type: object
+                    fields:
+                      - name: breadcrumb
+                        type: string
+                      - name: menu
+                        type: string
+                      - name: next
+                        type: string
+                      - name: previous
+                        type: string
+                      - name: toc
+                        type: string
+                  - name: input
+                    label: Input labels
+                    type: object
+                    fields:
+                      - name: submit
+                        type: string
+                      - name: close
+                        type: string
+                  - name: errors
+                    label: Error labels
+                    type: object
+                    fields:
+                      - name: page-not-found
+                        type: string
+                  - name: search
+                    label: Search labels
+                    type: object
+                    fields:
+                      - name: search-title
+                        label: Search title
+                        type: string
+                      - name: placeholder
+                        type: string
+                      - name: placeholder-searching
+                        label: Searching placeholder
+                        type: string
+                      - name: search-results
+                        label: Search results heading
+                        type: string
+                      - name: results-for-singular
+                        type: string
+                      - name: results-for-plural
+                        type: string
+                      - name: results-for-none
+                        type: string
+                  - name: questions
+                    label: Question labels
+                    type: object
+                    fields:
+                      - name: check-answers-button
+                        type: string
+                      - name: correct-answers
+                        type: string
+                      - name: feedback-correct
+                        type: string
+                      - name: feedback-incorrect
+                        type: string
+                      - name: feedback-unfinished
+                        type: text
+                  - name: cross-references
+                    label: Cross-reference labels
+                    type: object
+                    fields:
+                      - name: pre-page-number
+                        type: string
+                      - name: post-page-number
+                        type: string
+                  - name: bookmarks
+                    label: Bookmark labels
+                    type: object
+                    fields:
+                      - name: bookmark
+                        type: string
+                      - name: set-bookmark
+                        type: string
+                      - name: remove-bookmark
+                        type: string
+                      - name: bookmarks
+                        type: string
+                      - name: last-location-prompt
+                        type: string
+                      - name: delete-bookmark
+                        type: string
+                  - name: controls
+                    label: Control labels
+                    type: object
+                    fields:
+                      - name: language-select
+                        type: string
+                      - name: choose-chapter
+                        type: string
+                  - name: theme
+                    label: Theme labels
+                    type: object
+                    fields:
+                      - name: theme
+                        type: string
+                      - name: system
+                        type: string
+                      - name: light
+                        type: string
+                      - name: dark
+                        type: string
+                  - name: metadata
+                    label: Metadata labels
+                    type: object
+                    fields:
+                      - name: title
+                        type: string
+                      - name: subtitle
+                        type: string
+                      - name: creator
+                        type: string
+                      - name: contributor
+                        type: string
+                      - name: publisher
+                        type: string
+                      - name: language
+                        type: string
+                      - name: identifier
+                        type: string
+                      - name: description
+                        type: string
+                  - name: video
+                    label: Video labels
+                    type: object
+                    fields:
+                      - name: video-title
+                        type: string
+                      - name: play-video
+                        type: string
+                  - name: copy
+                    label: Copy labels
+                    type: object
+                    fields:
+                      - name: copy
+                        type: string
+                      - name: copied
+                        type: string
+                      - name: copy-failed
+                        type: string
+                  - name: share
+                    label: Share labels
+                    type: object
+                    fields:
+                      - name: share
+                        type: string
+                      - name: link
+                        type: string
+                      - name: email
+                        type: string
+                      - name: bluesky
+                        type: string
+                      - name: facebook
+                        type: string
+                      - name: linkedin
+                        type: string
+                      - name: reddit
+                        type: string
+                      - name: twitter
+                        type: string
+                      - name: whatsapp
+                        type: string
+                  - name: expandable-box
+                    label: Expandable-box labels
+                    type: object
+                    fields:
+                      - name: read-more
+                        type: string
+                  - name: spoiler
+                    label: Spoiler labels
+                    type: object
+                    fields:
+                      - name: show
+                        type: string
+                      - name: hide
+                        type: string
+                  - name: headings
+                    label: Heading labels
+                    type: object
+                    fields:
+                      - name: link-to-section
+                        type: string
+                  - name: footnotes
+                    label: Footnote labels
+                    type: object
+                    fields:
+                      - name: notes
+                        type: string
+                      - name: back-to-text
+                        type: string
+                      - name: open
+                        type: string
+                      - name: close
+                        type: string
+                  - name: slideshow
+                    label: Slideshow labels
+                    type: object
+                    fields:
+                      - name: slides
+                        type: string
+                  - name: visual-toc
+                    label: Visual table-of-contents labels
+                    type: object
+                    fields:
+                      - name: link-to-page-assistive-text
+                        type: string
+
+      - name: glossary_de-x-einfach
+        label: Glossary
+        type: file
+        path: src/data/glossary.json
+        format: json
+        operations:
+          create: false
+          delete: false
+        fields:
+          - name: de-x-einfach
+            label: German · Einfache Sprache glossary
+            type: object
+            list: true
+            fields:
+              - name: term
+                label: Term
+                type: string
+                required: true
+              - name: definition
+                label: Definition
+                description: 'Supports inline Markdown, including [link text](/resources/filename.pdf). Upload PDFs in Documents.'
+                type: text
+                required: true
+              - name: forms
+                label: Word forms
+                description: Additional inflected forms found in the chapters (plurals, cases). Leave empty to match the term itself.
+                type: string
+                list: true
+
+      - name: pages_de-x-einfach
+        label: Pages
+        type: collection
+        path: src/content/pages/de-x-einfach
+        format: yaml-frontmatter
+        filename:
+          template: "{primary}.mdx"
+          field: create
+        view:
+          primary: title
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: lang
+            component: language
+          - name: template
+            component: page_template
+          - name: openerImage
+            label: Opener image
+            type: image
+            options:
+              media: book_images
+              path: src/assets/book
+          - name: openerImageAlt
+            label: Opener image alt text
+            type: text
+          - name: body
+            component: markdown_body
+            options:
+              media: site_images
+              path: src/assets/site
+              rename: safe
+
+      - name: chapters_de-x-einfach
+        label: Chapters
+        type: collection
+        path: src/content/book/de-x-einfach
         format: yaml-frontmatter
         filename:
           template: "{primary}.mdx"

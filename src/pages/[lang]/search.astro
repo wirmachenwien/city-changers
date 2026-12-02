@@ -29,6 +29,10 @@ const query = Astro.url.searchParams.get(settings.web.search.param) ?? '';
 <script>
   import { initSearchUI } from '../../scripts/search-ui';
   import type { Language } from '../../data/locales';
-  const lang = document.documentElement.lang as Language;
-  void initSearchUI(lang);
+  const search = () => {
+    const current = document.documentElement.lang as Language;
+    void initSearchUI(current);
+  };
+  document.addEventListener('astro:after-swap', search);
+  search();
 </script>

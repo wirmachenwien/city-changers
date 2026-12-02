@@ -29,7 +29,7 @@ const credit = textLinkMarkup(projectText(lang).credit);
     <LanguageMenu lang={lang} kind={kind} file={file} id="foot-language" />
     <div class="footer-eu-notice">
       <Image
-        src={lang === 'de' ? erasmusDe : erasmusEn}
+        src={lang === 'de' || lang.startsWith('de-') ? erasmusDe : erasmusEn}
         alt={t(lang, 'eu-funding.alt')}
         width={160}
         densities={[1, 2, 3]}

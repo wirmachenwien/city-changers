@@ -26,10 +26,10 @@ export const slug = 'toolbox-city-changer';
 
 /** Every handbook language. The first entry is only a display default;
  *  URL treatment is decided by `defaultLang` below. */
-export const languages = ['de', 'en', 'sl'] as const;
+export const languages = ['de', 'de-x-einfach', 'en', 'sl'] as const;
 
 /** Display names for the CMS config generator (scripts/bin/sync-config.mjs). */
-export const languageNames = { de: 'German', en: 'English', sl: 'Slovene' } as const;
+export const languageNames = { de: 'German', 'de-x-einfach': 'German · Einfache Sprache', en: 'English', sl: 'Slovene' } as const;
 
 export type Language = (typeof languages)[number];
 

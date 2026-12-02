@@ -28,6 +28,7 @@ const width = variant === 'lockup' ? 960 : 256;
 
 <script>
   import { initBrandMascot } from '../scripts/brand-mascot';
+  document.addEventListener('astro:after-swap', initBrandMascot);
   initBrandMascot();
 </script>
 

@@ -10,7 +10,7 @@ const labels = {
   en: { listen: 'Listen to this chapter', play: 'Play chapter', pause: 'Pause playback', speed: 'Speed', highlight: 'Highlight sentences', position: 'Playback position', elapsed: 'Elapsed time', remaining: 'Time remaining', failed: 'Sentence highlighting could not be loaded. You can still listen.', playbackFailed: 'Audio could not be played. Please try again.', noScript: 'Enable JavaScript to listen to this chapter.' },
   de: { listen: 'Dieses Kapitel anhören', play: 'Kapitel abspielen', pause: 'Wiedergabe pausieren', speed: 'Tempo', highlight: 'Sätze hervorheben', position: 'Wiedergabeposition', elapsed: 'Verstrichene Zeit', remaining: 'Verbleibende Zeit', failed: 'Die Satzhervorhebung konnte nicht geladen werden. Du kannst weiterhin zuhören.', playbackFailed: 'Die Wiedergabe ist fehlgeschlagen. Bitte versuche es erneut.', noScript: 'Aktiviere JavaScript, um dieses Kapitel anzuhören.' },
   sl: { listen: 'Poslušajte to poglavje', play: 'Predvajaj poglavje', pause: 'Začasno ustavi predvajanje', speed: 'Hitrost', highlight: 'Označi povedi', position: 'Položaj predvajanja', elapsed: 'Pretečeni čas', remaining: 'Preostali čas', failed: 'Označevanja povedi ni bilo mogoče naložiti. Zvok je še vedno na voljo.', playbackFailed: 'Zvoka ni bilo mogoče predvajati. Poskusite znova.', noScript: 'Za poslušanje tega poglavja omogočite JavaScript.' },
-}[lang];
+}[lang === 'de-x-einfach' ? 'de' : lang];
 const track = audioPublication().chapters.find((c: any) => c.id === `${lang}/${file}`);
 const formatTime = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
 ---

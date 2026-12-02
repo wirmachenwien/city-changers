@@ -40,6 +40,8 @@ _CLOSE_BEFORE = set(".,;:!?…)]}")
 
 
 def normalize_lang(lang: str | None) -> str:
+    if lang and lang.startswith("de-"):
+        return "de"
     return lang if lang in QUOTES else FALLBACK_LANG
 
 

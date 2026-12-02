@@ -75,7 +75,9 @@ export function makePlan() {
   const works = read('src/data/works.json');
   const retained = new Set(assets().map(asset => asset.unit.cacheKey));
   const chapters = [];
-  for (const lang of languages) for (const chapter of works[lang].chapters.filter(c => c.web !== false && c.file !== 'contents')) {
+  // Text editions do not automatically opt in to narration.
+  const audioLanguages = languages.filter(lang => Object.hasOwn(config.voices, lang));
+  for (const lang of audioLanguages) for (const chapter of works[lang].chapters.filter(c => c.web !== false && c.file !== 'contents')) {
     const id = `${lang}/${chapter.file}`;
     const source = readFileSync(path(`src/content/book/${id}.mdx`), 'utf8');
     const parsed = parseSource(source, lang, glossary);
@@ -120,7 +122,7 @@ export function makePlan() {
   if (timing.corrections.some(c => !chapters.some(ch => ch.id === c.chapterId))) throw new Error('Sentence timing correction refers to a missing chapter');
   const planHash = hash({ config, policy: overrides.policy, chapters: chapters.map(c => ({ id: c.id, sourceHash: c.sourceHash, scriptHash: c.scriptHash, assemblyHash: c.assemblyHash })) });
   return { schemaVersion: 1, planHash, config, chapters,
-    characters: chapters.reduce((n, c) => n + c.characters, 0), requiredOutputs: { mp3: chapters.length, cues: chapters.length, m4b: languages.length } };
+    characters: chapters.reduce((n, c) => n + c.characters, 0), requiredOutputs: { mp3: chapters.length, cues: chapters.length, m4b: audioLanguages.length } };
 }
 export function writePlan(plan) {
   write('.cache/audio/plan.json', plan);

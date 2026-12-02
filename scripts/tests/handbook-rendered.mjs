@@ -19,6 +19,36 @@ function page(lang, chapter) {
 }
 
 for (const lang of languages) {
+  test(`${lang}: language picker separates German reading mode from language choices`, () => {
+    const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
+    const { document } = parseHTML(read(`dist/${home}`));
+    const clientRouter = document.querySelector('meta[name="astro-view-transitions-enabled"]');
+    assert.equal(Boolean(clientRouter), lang === 'de' || lang === 'de-x-einfach');
+    if (clientRouter) {
+      assert.equal(document.querySelector('meta[name="astro-view-transitions-fallback"]').getAttribute('content'), 'swap');
+      assert.equal(document.body.dataset.editionPage, 'page/index');
+    }
+    const controls = [...document.querySelectorAll('.language-controls')];
+    assert.ok(controls.length > 0);
+    for (const control of controls) {
+      const options = [...control.querySelectorAll('option')];
+      assert.equal(options.length, languages.length - 1);
+      assert.ok(options.every(option => !option.textContent.includes('Einfache Sprache')));
+      const toggle = control.querySelector('input[data-simple-language]');
+      if (lang === 'de' || lang === 'de-x-einfach') {
+        assert.ok(toggle);
+        assert.equal(toggle.getAttribute('type'), 'checkbox');
+        assert.equal(toggle.hasAttribute('checked'), lang === 'de-x-einfach');
+        assert.equal(control.querySelector('option[selected]').textContent, 'Deutsch');
+        assert.ok(toggle.closest('label').textContent.includes('Einfache Sprache'));
+        assert.ok(toggle.closest('label').querySelector('svg'));
+        assert.ok(control.querySelector('noscript a'));
+      } else {
+        assert.equal(toggle, null, 'simple German mode only appears for German');
+      }
+    }
+  });
+
   test(`${lang}: homepage raster logos and figures use right-sized WebP variants`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
@@ -95,13 +125,16 @@ for (const lang of languages) {
 }
 
 for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
+  // Einfache Sprache adapts the German report/current German edition, while
+  // the other translations continue to track the English editorial source.
+  const editorialSource = lang === 'de-x-einfach' ? 'de' : SOURCE_LANG;
   test(`${lang}: every English source chapter has a translation`, () => {
     assert.deepEqual(chapters(lang), sourceChapters);
   });
 
-  test(`${lang}: updated chapters retain English section and interactive component coverage`, () => {
+  test(`${lang}: updated chapters retain ${editorialSource} section and interactive component coverage`, () => {
     for (const chapter of sourceChapters) {
-      const source = page(SOURCE_LANG, chapter).querySelector('[data-prose]');
+      const source = page(editorialSource, chapter).querySelector('[data-prose]');
       const translated = page(lang, chapter).querySelector('[data-prose]');
       for (const selector of ['h1', 'h2', 'h3', 'h4', 'li', 'table', 'tr', 'details', 'figure.figure', '.question', '.mascot-box', '.feature-box']) {
         assert.equal(translated.querySelectorAll(selector).length, source.querySelectorAll(selector).length,
@@ -115,12 +148,14 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
       // author-supplied inline definitions must have one-to-one coverage.
       const definitions = candidate => (read(`src/content/book/${candidate}/${chapter}.mdx`)
         .replace(/\{\/\*[\s\S]*?\*\/\}/g, '').match(/<DefinitionTerm\b/g) ?? []).length;
-      assert.equal(definitions(lang), definitions(SOURCE_LANG), `${chapter}: inline definitions`);
+      assert.equal(definitions(lang), definitions(editorialSource), `${chapter}: inline definitions`);
     }
   });
 
-  test(`${lang}: chapter references and external sources match English`, () => {
-    const targets = main => [...main.querySelectorAll('[data-prose] a[href]')]
+  test(`${lang}: chapter references and external sources match ${editorialSource}`, () => {
+    // Automatic glossary links depend on wording and inflection, not authored
+    // reference coverage (they used to be buttons, outside this link check).
+    const targets = main => [...main.querySelectorAll('[data-prose] a[href]:not([data-definition])')]
       .map(link => link.getAttribute('href')).filter(href => !href.startsWith('#'))
       .map(href => {
         const url = new URL(href, site);
@@ -128,13 +163,13 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
           // Download translations can arrive independently. These are checked
           // for existence by check-site, not for cross-language source parity.
           if (url.pathname.startsWith(`${base}resources/`)) return null;
-          const chapter = url.pathname.match(/\/book\/(?:de\/|sl\/|en\/)?(\d+)-[^/]+\.html$/)?.[1];
+          const chapter = url.pathname.match(/\/book\/(?:[a-z]+(?:-[a-z]+)*\/)?(\d+)-[^/]+\.html$/)?.[1];
           if (chapter) return `chapter:${chapter}`;
         }
         return url.href;
       }).filter(Boolean).sort();
     for (const chapter of sourceChapters) {
-      assert.deepEqual(targets(page(lang, chapter)), targets(page(SOURCE_LANG, chapter)), `${chapter}: reference targets`);
+      assert.deepEqual(targets(page(lang, chapter)), targets(page(editorialSource, chapter)), `${chapter}: reference targets`);
     }
   });
 }
@@ -142,6 +177,7 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
 for (const [lang, href] of [
   ['en', '/resources/awesome-street-radar-en.pdf'],
   ['de', '/resources/leiwande-strassenradar.pdf'],
+  ['de-x-einfach', '/resources/leiwande-strassenradar.pdf'],
 ]) test(`${lang}: Radar download is linked from chapter two and the rendered glossary`, () => {
   assert.ok(existsSync(new URL(`../../dist${href}`, import.meta.url)));
   for (const chapter of ['02', 'glossary']) {
@@ -149,6 +185,15 @@ for (const [lang, href] of [
     assert.ok(link, `${chapter}: clickable Radar download`);
     assert.match(link.textContent, /PDF/);
   }
+});
+
+test('de-x-einfach: text adaptation never exposes the original German audio', () => {
+  for (const chapter of sourceChapters) {
+    assert.equal(page('de-x-einfach', chapter).querySelector('.chapter-audio'), null);
+  }
+  const { document } = parseHTML(read('dist/de-x-einfach/index.html'));
+  assert.match(document.querySelector('main').textContent, /keine geprüfte Fassung in Leichter Sprache/);
+  assert.equal(document.querySelector('a[href$=".m4b"]'), null);
 });
 
 test('downloads publish only final PDF/EPUB files', () => {

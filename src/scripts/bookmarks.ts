@@ -524,6 +524,7 @@ function initBookmarkGutter(): void {
   }
 
   function reposition(): void {
+    if (!proseEl.isConnected) return;
     targets = collectTargets(proseEl);
     if (pendingIndex !== null && targets[pendingIndex]) parkPin(pendingIndex);
     positionSaved();
@@ -535,9 +536,11 @@ function initBookmarkGutter(): void {
   if (typeof ResizeObserver !== 'undefined') {
     const observer = new ResizeObserver(() => reposition());
     observer.observe(articleEl);
+    document.addEventListener('astro:before-swap', () => observer.disconnect(), { once: true });
   }
   if (document.fonts?.ready) {
     void document.fonts.ready.then(() => {
+      if (!proseEl.isConnected) return;
       reposition();
       scrollToCurrentHash();
     });
@@ -553,7 +556,7 @@ function initBookmarkGutter(): void {
   }
   scrollToCurrentHash();
 
-  document.addEventListener('click', (event) => {
+  const onBookmarkClick = (event: MouseEvent) => {
     const link = (event.target as Element | null)?.closest<HTMLAnchorElement>('[data-bookmark-list] a');
     if (!link) return;
     const url = new URL(link.href);
@@ -561,11 +564,20 @@ function initBookmarkGutter(): void {
     event.preventDefault();
     history.pushState(null, '', `${url.pathname}${url.hash}`);
     scrollToAnchor(anchorFromUrl(url.hash));
-  });
+  };
+  document.addEventListener('click', onBookmarkClick);
 
   // Navigation never latches a highlight; only gutter hover/focus owns it.
-  window.addEventListener('hashchange', () => setHighlight(null));
-  window.addEventListener('popstate', () => setHighlight(null));
+  const clearHighlight = () => setHighlight(null);
+  window.addEventListener('hashchange', clearHighlight);
+  window.addEventListener('popstate', clearHighlight);
+  document.addEventListener('astro:before-swap', () => {
+    window.removeEventListener('resize', reposition);
+    window.removeEventListener('load', reposition);
+    document.removeEventListener('click', onBookmarkClick);
+    window.removeEventListener('hashchange', clearHighlight);
+    window.removeEventListener('popstate', clearHighlight);
+  }, { once: true });
 }
 
 export function initBookmarks(): void {

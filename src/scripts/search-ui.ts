@@ -15,6 +15,7 @@ interface PagefindResult {
 
 interface Pagefind {
   init: () => Promise<void>;
+  destroy?: () => Promise<void>;
   search: (term: string) => Promise<{ results: { data: () => Promise<PagefindResult> }[] }>;
 }
 
@@ -23,6 +24,8 @@ declare global {
     pagefind?: Pagefind;
   }
 }
+
+const searchLanguages = new WeakMap<Pagefind, Language>();
 
 function basePath(): string {
   const base = import.meta.env.BASE_URL as string;
@@ -61,6 +64,13 @@ export async function initSearchUI(lang: Language): Promise<void> {
   }
   status.textContent = t(lang, 'search.placeholder-searching', 'Searching...');
   try {
+    // Pagefind chooses its language when initialized. A reading-edition swap
+    // changes that language without reloading its cached module.
+    const previousLanguage = window.pagefind && searchLanguages.get(window.pagefind);
+    if (previousLanguage && previousLanguage !== lang) {
+      await window.pagefind?.destroy?.();
+      await window.pagefind?.init();
+    }
     if (!window.pagefind) {
       const module = (await import(
         /* @vite-ignore */ `${basePath()}/pagefind/pagefind.js`
@@ -68,6 +78,7 @@ export async function initSearchUI(lang: Language): Promise<void> {
       await module.init();
       window.pagefind = module;
     }
+    searchLanguages.set(window.pagefind, lang);
     const response = await window.pagefind.search(query);
     const items: PagefindResult[] = [];
     // Apply the language filter before the display cap. Pagefind's global

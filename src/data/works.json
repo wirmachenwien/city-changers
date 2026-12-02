@@ -1,4 +1,25 @@
 {
+  "de-x-einfach": {
+    "title": "Toolbox für City Changer in einfacher Sprache",
+    "subtitle": "Ein Handbuch von Wir machen Wien, Changing Cities & Prostorož",
+    "description": "Du möchtest deine Nachbarschaft verbessern? Dieses Handbuch in Einfacher Sprache hilft dir dabei. Es zeigt Wege zu sicheren Straßen, mehr Grün und Platz für alle.",
+    "credit": "Ein Handbuch von <a href=\"https://wirmachen.wien\">Wir machen Wien</a>, <a href=\"https://changing-cities.org\">Changing Cities</a> & <a href=\"https://www.prostoroz.org\">Prostorož</a>. <a href=\"https://wirmachen.wien/impressum/\">Impressum</a>. <a href=\"https://github.com/wirmachenwien/city-changers\">GitHub</a>.",
+    "language": "de-x-einfach",
+    "type": "Handbuch in Einfacher Sprache",
+    "subject": "Stadtentwicklung; Aktivismus; Verkehrsberuhigung; Beteiligung",
+    "chapters": [
+      { "file": "0-0-cover", "web": false },
+      { "file": "0-1-titlepage", "web": false },
+      { "file": "contents" },
+      { "file": "01" },
+      { "file": "02" },
+      { "file": "03" },
+      { "file": "04" },
+      { "file": "05" },
+      { "file": "06" },
+      { "file": "glossary" }
+    ]
+  },
   "de": {
     "title": "Toolbox für City Changer",
     "subtitle": "Ein Handbuch von Wir machen Wien, Changing Cities & Prostorož",

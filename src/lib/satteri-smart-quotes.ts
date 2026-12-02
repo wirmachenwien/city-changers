@@ -48,15 +48,16 @@ function readFrontmatterLang(data: unknown): string | undefined {
  * Hast plugin entry factory. Called once per compiled document, so the
  * open/close toggle state starts fresh for every page.
  */
-export function smartQuotesHastPlugin(defaultLang: QuoteLang = 'en'): HastPluginEntry {
+export function smartQuotesHastPlugin(defaultLang: string = 'en'): HastPluginEntry {
+  const fallback = normalizeLang(defaultLang);
   return () => {
-    let lang: QuoteLang = defaultLang;
+    let lang: QuoteLang = fallback;
     let state: QuoteState = createQuoteState();
 
     return {
       name: 'smart-quotes',
       before(_root, ctx) {
-        lang = normalizeLang(readFrontmatterLang(ctx.data), defaultLang);
+        lang = normalizeLang(readFrontmatterLang(ctx.data), fallback);
         state = createQuoteState();
       },
       text(node, ctx) {
@@ -74,10 +75,11 @@ export function smartQuotesHastPlugin(defaultLang: QuoteLang = 'en'): HastPlugin
   };
 }
 
-export function smartQuotesRehypePlugin(defaultLang: QuoteLang = 'en') {
+export function smartQuotesRehypePlugin(defaultLang: string = 'en') {
+  const fallback = normalizeLang(defaultLang);
   return () => {
     return (tree: unknown, file: unknown) => {
-      let lang = normalizeLang(readFrontmatterLang((file as { data?: unknown }).data), defaultLang);
+      let lang = normalizeLang(readFrontmatterLang((file as { data?: unknown }).data), fallback);
       let state = createQuoteState();
 
       function walk(node: any, skip = false): void {

@@ -1,7 +1,7 @@
 ---
  // Compact language dropdown for navigation and footer: globe icon plus a native
  // select that navigates on change (wired by the shared select enhancer).
- // The full link list in the footer stays the no-JS fallback.
+ // German reading editions share one language option and a separate toggle.
 import { alternates } from '../lib/alternates';
 import { locales } from '../data/locales';
 import { t } from '../lib/i18n';
@@ -18,12 +18,17 @@ interface Props {
 
 const { lang, kind, file, id = 'language-select' } = Astro.props;
 const targets = await alternates(kind, file);
-const options = targets.map(target => ({
-  href: target.url,
+const simple = lang === 'de-x-einfach';
+const german = lang === 'de' || simple;
+const standardTarget = targets.find(target => target.lang === 'de');
+const simpleTarget = targets.find(target => target.lang === 'de-x-einfach');
+const options = targets.filter(target => target.lang !== 'de-x-einfach').map(target => ({
+  href: target.lang === 'de' && simple ? simpleTarget?.url ?? target.url : target.url,
   label: (locales[target.lang] as { 'local-name'?: string })['local-name'] ?? target.lang,
-  selected: target.lang === lang,
+  selected: target.lang === lang || (target.lang === 'de' && simple),
 }));
 ---
+<div class="language-controls">
 <span class="lang-menu" data-select-list>
   <label class="visually-hidden" for={id}>
     {t(lang, 'controls.language-select', 'Select language')}
@@ -31,8 +36,36 @@ const options = targets.map(target => ({
   <Icon name="globe" />
   <DrawnSelect {id} {options} />
   <noscript>
-    <a href={targets.find((target) => target.lang !== lang)?.url}>
+    <a href={options.find(option => !option.selected)?.href}>
       {t(lang, 'controls.language-select', 'Select language')}
     </a>
   </noscript>
 </span>
+{german && standardTarget && simpleTarget && (
+  <div class="language-edition">
+    <label class="language-edition__toggle" hidden>
+      <input
+        id={`${id}-simple`}
+        class="visually-hidden"
+        type="checkbox"
+        checked={simple}
+        autocomplete="off"
+        data-simple-language
+        data-standard-url={standardTarget.url}
+        data-simple-url={simpleTarget.url}
+      />
+      <span class="language-edition__pebble" aria-hidden="true">
+        <Icon name="pebble-outline" />
+        <span class="language-edition__mark"><Icon name="x" /></span>
+      </span>
+      <span>Einfache Sprache</span>
+    </label>
+    <span class="visually-hidden" data-edition-status role="status"></span>
+    <noscript>
+      <a href={simple ? standardTarget.url : simpleTarget.url}>
+        {simple ? 'Einfache Sprache ausschalten' : 'Einfache Sprache einschalten'}
+      </a>
+    </noscript>
+  </div>
+)}
+</div>

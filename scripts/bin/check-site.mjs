@@ -38,7 +38,7 @@ const HAS_DOWNLOADS = downloadsBuilt();
 const WORKS = JSON.parse(readFileSync('src/data/works.json', 'utf8'));
 const NAV = JSON.parse(readFileSync('src/data/nav.json', 'utf8'));
 const PAGE_FILES = ['index', 'search'];
-const SEARCH_TERMS = { de: 'Superblocks', en: 'superblocks', sl: 'superbloki' };
+const SEARCH_TERMS = { de: 'Superblocks', 'de-x-einfach': 'Superblocks', en: 'superblocks', sl: 'superbloki' };
 
 const reporter = createReporter();
 const fail = (message) => reporter.fail(message);

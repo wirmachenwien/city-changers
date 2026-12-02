@@ -1,6 +1,9 @@
 interface Cue { start: number; end: number; blockIds: string[]; }
 interface SentenceCue extends Cue { sentenceId: string; }
+function initChapterAudio(): void {
 for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]')) {
+  if (root.dataset.audioWired) continue;
+  root.dataset.audioWired = 'true';
   const audio = root.querySelector('audio')!;
   const play = root.querySelector<HTMLButtonElement>('[data-play-toggle]')!;
   const timeline = root.querySelector<HTMLElement>('[data-timeline]')!;
@@ -216,6 +219,13 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
   // on play as well, without fetching anything when highlighting is off.
   const restoreHighlight = () => { if (activated && highlight.checked) void load(); else clear(); };
   window.addEventListener('pageshow', restoreHighlight);
+  document.addEventListener('astro:before-swap', () => {
+    audio.pause();
+    save();
+    clear();
+    window.removeEventListener('pagehide', save);
+    window.removeEventListener('pageshow', restoreHighlight);
+  }, { once: true });
   audio.addEventListener('play', restoreHighlight);
   restoreHighlight();
   audio.addEventListener('timeupdate', () => {
@@ -228,3 +238,6 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
   root.hidden = false;
   // No forced scrolling, focus movement, autoplay or cross-page player.
 }
+}
+document.addEventListener('astro:after-swap', initChapterAudio);
+initChapterAudio();

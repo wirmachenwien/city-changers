@@ -45,5 +45,6 @@ function label(entry: NeighbourEntry, direction: 'prev' | 'next'): string {
 )}
 <script>
   import { initPaginationUnderlines } from '../scripts/pagination-underlines';
+  document.addEventListener('astro:after-swap', initPaginationUnderlines);
   initPaginationUnderlines();
 </script>

@@ -24,6 +24,8 @@ export function initDrawer(): void {
   const close = (): void => {
     if (!isOpen()) return;
     drawer.setAttribute('hidden', '');
+    document.querySelectorAll<HTMLElement>('.drawer, .drawer-toggle-float, .theme-toggle--float')
+      .forEach(node => node.style.removeProperty('animation'));
     backdrop?.setAttribute('hidden', '');
     document.body.classList.remove('drawer-open');
     for (const landmark of page) landmark.removeAttribute('inert');
@@ -58,14 +60,20 @@ export function initDrawer(): void {
   drawer.addEventListener('click', (event) => {
     if ((event.target as Element | null)?.closest('a')) close();
   });
-  document.addEventListener('keydown', (event) => {
+  const onKeyDown = (event: KeyboardEvent) => {
     if (event.key === 'Escape') close();
-  });
+  };
+  document.addEventListener('keydown', onKeyDown);
 
   // A resize past the mobile breakpoint strands an open sheet over the
   // side navigation: close it instead.
   const wide = window.matchMedia('(min-width: 60rem)');
-  wide.addEventListener('change', (event) => {
+  const onResize = (event: MediaQueryListEvent) => {
     if (event.matches) close();
-  });
+  };
+  wide.addEventListener('change', onResize);
+  document.addEventListener('astro:before-swap', () => {
+    document.removeEventListener('keydown', onKeyDown);
+    wide.removeEventListener('change', onResize);
+  }, { once: true });
 }

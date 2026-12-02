@@ -40,6 +40,19 @@ function player({ saved = {}, fail = false, failPlayback = false, highlighted = 
   return { document, window, Event, audio, play, position, speed, storage, metadata, setCueFailure: value => { fail = value; }, loads: () => loads, counts: () => ({ plays, fetches }) };
 }
 const settle = () => new Promise(resolve => setImmediate(resolve));
+test('reading-edition swaps pause playback, save the cursor and clear highlighting', async () => {
+  const p = player();
+  p.play.click();
+  await settle();
+  p.audio.currentTime = 7;
+  p.audio.dispatchEvent(new p.Event('timeupdate'));
+  p.document.dispatchEvent(new p.Event('astro:before-swap'));
+  assert.equal(p.audio.paused, true);
+  assert.equal(JSON.parse(p.storage.get('chapter-audio:en/01:new')).position, 7);
+  assert.equal(p.document.querySelector('[data-audio-active]'), null);
+  p.document.dispatchEvent(new p.Event('astro:after-swap'));
+  assert.equal(p.counts().plays, 1, 'reinitialization never autoplays audio');
+});
 test('player defers loading and the timeline until play; no native volume or removed controls', () => {
   const p = player();
   assert.deepEqual(p.counts(), { plays: 0, fetches: 0 });

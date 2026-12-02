@@ -119,6 +119,7 @@ FRONTMATTER_FILES = {"0-0-cover", "0-1-titlepage", "contents"}
 # Print-only sheets have no MDX source file, so their TOC labels live here
 # (works.json carries only the ordered file list, mirroring src/data/works.ts).
 PRINT_SHEET_LABELS: dict[str, dict[str, str]] = {
+    "de-x-einfach": {"0-0-cover": "Umschlag", "0-1-titlepage": "Titelseite"},
     "de": {"0-0-cover": "Cover", "0-1-titlepage": "Titel"},
     "en": {"0-0-cover": "Cover", "0-1-titlepage": "Title page"},
     "sl": {"0-0-cover": "Naslovnica", "0-1-titlepage": "Naslovna stran"},
@@ -307,6 +308,11 @@ def glossary_lang_html(lang: str, data: dict, escape_fn: EscapeFn = _identity) -
 # (src/content/pages/<lang>/index.mdx), which the web keeps; print reuses
 # them here because the About page that carried them was removed.
 LICENCE_TEXT: dict[str, dict[str, str]] = {
+    "de-x-einfach": {
+        "deed": "https://creativecommons.org/licenses/by/4.0/deed.de",
+        "pre": "Für die Inhalte gilt in der Regel die Lizenz ",
+        "post": " von Wir machen Wien, Changing Cities und Prostorož. Ihr dürft die Inhalte teilen und bearbeiten. Dabei müsst ihr die Urheber nennen und die Bedingungen der Lizenz beachten. Für manche Inhalte gelten andere Angaben.",
+    },
     "de": {
         "deed": "https://creativecommons.org/licenses/by/4.0/deed.de",
         "pre": "Sofern nicht anders angegeben, stehen die Inhalte dieses Handbuchs unter der Creative-Commons-Lizenz ",

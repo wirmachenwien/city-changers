@@ -60,12 +60,18 @@ export function initBrandMascot(): void {
       if (event.pointerType !== 'touch') void replay();
     });
     logo.closest('a')?.addEventListener('focus', () => void replay());
-    reduced.addEventListener('change', () => {
+    const onReducedMotion = () => {
       if (reduced.matches) {
         logo.removeAttribute('data-brand-ready');
         for (const animation of animations) animation.pause();
       } else void replay();
-    });
+    };
+    reduced.addEventListener('change', onReducedMotion);
+    document.addEventListener('astro:before-swap', () => {
+      reduced.removeEventListener('change', onReducedMotion);
+      for (const animation of animations) animation.destroy();
+      animations.length = 0;
+    }, { once: true });
     void replay();
   }
 }

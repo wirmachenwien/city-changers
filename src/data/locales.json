@@ -1,4 +1,30 @@
 {
+  "de-x-einfach": {
+    "direction": "ltr",
+    "local-name": "Deutsch · Einfache Sprache",
+    "eu-funding": { "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+", "disclaimer": "Die Europäische Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen." },
+    "external-link-notice": "Link zu einer anderen Website. Öffnet einen neuen Tab.",
+    "nav": { "breadcrumb": "Dein Weg zur Seite", "menu": "Menü", "next": "Weiter", "previous": "Zurück", "toc": "Inhalt" },
+    "input": { "submit": "Absenden", "close": "Schließen" },
+    "errors": { "page-not-found": "Diese Seite gibt es nicht" },
+    "search": { "search-title": "Suche", "placeholder": "Suchen…", "placeholder-searching": "Suche...", "search-results": "Suchergebnisse", "results-for-singular": "Ergebnis gefunden für", "results-for-plural": "Ergebnisse gefunden für", "results-for-none": "Keine Ergebnisse gefunden für" },
+    "questions": { "check-answers-button": "Antworten prüfen", "correct-answers": "Richtige Antworten", "feedback-correct": "Richtig!", "feedback-incorrect": "Das stimmt noch nicht.", "feedback-unfinished": "Fast! Es gibt noch weitere richtige Antworten.", "feedback-empty": "Bitte wähle mindestens eine Antwort aus." },
+    "cross-references": { "pre-page-number": "(Seite ", "post-page-number": ")" },
+    "bookmarks": { "bookmark": "Lesezeichen", "set-bookmark": "Lesezeichen setzen", "remove-bookmark": "Lesezeichen entfernen", "bookmarks": "Lesezeichen", "last-location-prompt": "Weiterlesen?", "delete-bookmark": "Löschen", "component-labels": { "video": "Video", "image": "Bild", "slideshow": "Bildergalerie", "table": "Tabelle", "quote": "Zitat", "tip": "Tipp", "accordion": "Mehr erfahren", "copy": "Text zum Kopieren", "qr": "QR-Code" } },
+    "controls": { "language-select": "Sprache auswählen", "choose-chapter": "Kapitel wählen…" },
+    "theme": { "theme": "Farben der Seite", "system": "Wie auf deinem Gerät", "light": "Hell", "dark": "Dunkel" },
+    "metadata": { "title": "Titel", "subtitle": "Untertitel", "creator": "Verfasst von", "contributor": "Mitwirkende", "publisher": "Herausgegeben von", "language": "Sprache", "identifier": "Kennung", "description": "Beschreibung" },
+    "video": { "video-title": "Video", "play-video": "Video abspielen" },
+    "copy": { "copy": "Kopieren", "copied": "Kopiert", "copy-failed": "Das hat nicht geklappt. Versuche es noch einmal." },
+    "share": { "share": "Teilen", "link": "Link", "email": "E-Mail", "bluesky": "Bluesky", "facebook": "Facebook", "linkedin": "LinkedIn", "reddit": "Reddit", "twitter": "Twitter", "whatsapp": "WhatsApp" },
+    "expandable-box": { "read-more": "Mehr lesen" },
+    "mascot-box": { "replay": "Die Figur noch einmal bewegen lassen" },
+    "spoiler": { "show": "Antwort anzeigen", "hide": "Antwort verbergen" },
+    "headings": { "link-to-section": "Link zu diesem Abschnitt" },
+    "footnotes": { "notes": "Anmerkungen", "back-to-text": "Zurück zum Text", "jump-to-note": "Zur Anmerkung", "open": "Anmerkung öffnen", "close": "Anmerkung schließen" },
+    "slideshow": { "slides": "Bilder" },
+    "visual-toc": { "link-to-page-assistive-text": "Link zur Seite" }
+  },
   "de": {
     "direction": "ltr",
     "eu-funding": {
