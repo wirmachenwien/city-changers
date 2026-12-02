@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "c86e057e122e62c74a56",
+  "revision": "6b0419fe8ef3a1c9a8b8",
   "chapterId": "de/03",
   "cues": [
     {
@@ -13,252 +13,252 @@
     },
     {
       "start": 4,
-      "end": 26.72,
+      "end": 27.04,
       "blockIds": [
         "b-096d7e07d50588e4"
       ]
     },
     {
-      "start": 26.72,
-      "end": 28.32,
+      "start": 27.04,
+      "end": 28.64,
       "blockIds": [
         "b-0c6a71ee1ec1fb5c"
       ]
     },
     {
-      "start": 28.32,
-      "end": 33.6,
+      "start": 28.64,
+      "end": 33.92,
       "blockIds": [
         "b-abde34706f79d06d"
       ]
     },
     {
-      "start": 33.6,
-      "end": 38,
+      "start": 33.92,
+      "end": 38.32,
       "blockIds": [
         "b-a112a73024075dc2"
       ]
     },
     {
-      "start": 38,
-      "end": 41.2,
+      "start": 38.32,
+      "end": 41.52,
       "blockIds": [
         "b-3b127f4ac04bb00d"
       ]
     },
     {
-      "start": 41.2,
-      "end": 44.720000000000006,
+      "start": 41.52,
+      "end": 45.040000000000006,
       "blockIds": [
         "b-d7b26a5ef924bc44"
       ]
     },
     {
-      "start": 44.720000000000006,
-      "end": 50.56,
+      "start": 45.040000000000006,
+      "end": 50.88000000000001,
       "blockIds": [
         "b-b0f2b60fa9f27124"
       ]
     },
     {
-      "start": 50.56,
-      "end": 57.36,
+      "start": 50.88000000000001,
+      "end": 57.68000000000001,
       "blockIds": [
         "b-cee9d8ff9a7803b1"
       ]
     },
     {
-      "start": 57.36,
-      "end": 59.76,
+      "start": 57.68000000000001,
+      "end": 60.080000000000005,
       "blockIds": [
         "b-f4b62de5d52e87ae"
       ]
     },
     {
-      "start": 59.76,
-      "end": 69.03999999999999,
+      "start": 60.080000000000005,
+      "end": 69.52000000000001,
       "blockIds": [
         "b-98c000a3a4954722"
       ]
     },
     {
-      "start": 69.03999999999999,
-      "end": 70.39999999999999,
+      "start": 69.52000000000001,
+      "end": 70.88000000000001,
       "blockIds": [
         "b-8412cae2c04ef39e"
       ]
     },
     {
-      "start": 70.39999999999999,
-      "end": 76.16,
+      "start": 70.88000000000001,
+      "end": 76.64000000000001,
       "blockIds": [
         "b-5b6c56e309c524ce"
       ]
     },
     {
-      "start": 76.16,
-      "end": 80.64,
+      "start": 76.64000000000001,
+      "end": 81.12000000000002,
       "blockIds": [
         "b-b7de46221faf3456"
       ]
     },
     {
-      "start": 80.64,
-      "end": 83.04,
+      "start": 81.12000000000002,
+      "end": 83.52000000000002,
       "blockIds": [
         "b-04e55071f5cdd51e"
       ]
     },
     {
-      "start": 83.04,
-      "end": 84.24000000000001,
+      "start": 83.52000000000002,
+      "end": 84.72000000000003,
       "blockIds": [
         "b-50b48479ca64de20"
       ]
     },
     {
-      "start": 84.24000000000001,
-      "end": 86.64000000000001,
+      "start": 84.72000000000003,
+      "end": 87.12000000000003,
       "blockIds": [
         "b-56884da579807242"
       ]
     },
     {
-      "start": 86.64000000000001,
-      "end": 88.64000000000001,
+      "start": 87.12000000000003,
+      "end": 89.12000000000003,
       "blockIds": [
         "b-925547059cfdeb04"
       ]
     },
     {
-      "start": 88.64000000000001,
-      "end": 90.08000000000001,
+      "start": 89.12000000000003,
+      "end": 90.56000000000003,
       "blockIds": [
         "b-0b242bebc3825edd"
       ]
     },
     {
-      "start": 90.08000000000001,
-      "end": 102.80000000000001,
+      "start": 90.56000000000003,
+      "end": 103.28000000000003,
       "blockIds": [
         "b-70584292c88dfcc8"
       ]
     },
     {
-      "start": 102.80000000000001,
-      "end": 107.68,
+      "start": 103.28000000000003,
+      "end": 108.16000000000003,
       "blockIds": [
         "b-d3d67425ce567ca8"
       ]
     },
     {
-      "start": 107.68,
-      "end": 109.52000000000001,
+      "start": 108.16000000000003,
+      "end": 110.00000000000003,
       "blockIds": [
         "b-02927327de9f5579"
       ]
     },
     {
-      "start": 109.52000000000001,
-      "end": 113.12,
+      "start": 110.00000000000003,
+      "end": 113.60000000000002,
       "blockIds": [
         "b-031707fc15a560c6"
       ]
     },
     {
-      "start": 113.12,
-      "end": 127.84,
+      "start": 113.60000000000002,
+      "end": 128.32000000000002,
       "blockIds": [
         "b-a1489e93414f3480"
       ]
     },
     {
-      "start": 127.84,
-      "end": 133.12,
+      "start": 128.32000000000002,
+      "end": 133.60000000000002,
       "blockIds": [
         "b-1bb149241b811e04"
       ]
     },
     {
-      "start": 133.12,
-      "end": 150.56,
+      "start": 133.60000000000002,
+      "end": 151.04000000000002,
       "blockIds": [
         "b-f5278100bfc161ea"
       ]
     },
     {
-      "start": 150.56,
-      "end": 154.72,
+      "start": 151.04000000000002,
+      "end": 155.20000000000002,
       "blockIds": [
         "b-ae17cb6c833a1512"
       ]
     },
     {
-      "start": 154.72,
-      "end": 176.72,
+      "start": 155.20000000000002,
+      "end": 177.20000000000002,
       "blockIds": [
         "b-7c8e058d56015de4"
       ]
     },
     {
-      "start": 176.72,
-      "end": 180.56,
+      "start": 177.20000000000002,
+      "end": 212.72000000000003,
       "blockIds": [
         "b-6358ffc9c980176a"
       ]
     },
     {
-      "start": 180.56,
-      "end": 200.48000000000002,
+      "start": 212.72000000000003,
+      "end": 232.64000000000004,
       "blockIds": [
         "b-74c603126930ac72"
       ]
     },
     {
-      "start": 200.48000000000002,
-      "end": 204.00000000000003,
+      "start": 232.64000000000004,
+      "end": 236.16000000000005,
       "blockIds": [
         "b-156ac7b6f07dec2a"
       ]
     },
     {
-      "start": 204.00000000000003,
-      "end": 219.12000000000003,
+      "start": 236.16000000000005,
+      "end": 251.28000000000006,
       "blockIds": [
         "b-efe0fd118f20e502"
       ]
     },
     {
-      "start": 219.12000000000003,
-      "end": 222.24000000000004,
+      "start": 251.28000000000006,
+      "end": 254.40000000000006,
       "blockIds": [
         "b-35b7d6d3e68bb17c"
       ]
     },
     {
-      "start": 222.24000000000004,
-      "end": 254.24000000000004,
+      "start": 254.40000000000006,
+      "end": 286.4000000000001,
       "blockIds": [
         "b-c85edbad8659c507"
       ]
     },
     {
-      "start": 254.24000000000004,
-      "end": 271.6,
+      "start": 286.4000000000001,
+      "end": 303.7600000000001,
       "blockIds": [
         "b-b9839056cf073ced"
       ]
     },
     {
-      "start": 271.6,
-      "end": 273.36,
+      "start": 303.7600000000001,
+      "end": 305.5200000000001,
       "blockIds": [
         "b-b91eb5f078c7d07c"
       ]
     },
     {
-      "start": 273.36,
-      "end": 303.6,
+      "start": 305.5200000000001,
+      "end": 335.7600000000001,
       "blockIds": [
         "b-d0bff774d5c0de50"
       ]
@@ -282,20 +282,20 @@
         "b-096d7e07d50588e4"
       ],
       "start": 4,
-      "end": 10.8,
+      "end": 11.04,
       "startOffset": 0,
-      "endOffset": 101,
-      "text": "Tactical Urbanism umfasst kostengünstige, meist temporäre Eingriffe an der Oberfläche des Stadtraums."
+      "endOffset": 103,
+      "text": "Tactical Urbanism bezeichnet kostengünstige, oft temporäre Maßnahmen auf der Oberfläche des Stadtraums."
     },
     {
       "sentenceId": "b-096d7e07d50588e4-s2",
       "blockIds": [
         "b-096d7e07d50588e4"
       ],
-      "start": 11.04,
-      "end": 18.72,
-      "startOffset": 102,
-      "endOffset": 235,
+      "start": 11.280000000000001,
+      "end": 19.04,
+      "startOffset": 104,
+      "endOffset": 237,
       "text": "Sie machen Alternativen sichtbar und können dauerhaft werden, indem sie politischen Druck für eine dauerhafte Neugestaltung aufbauen."
     },
     {
@@ -303,19 +303,19 @@
       "blockIds": [
         "b-096d7e07d50588e4"
       ],
-      "start": 18.8,
-      "end": 26.72,
-      "startOffset": 236,
-      "endOffset": 369,
-      "text": "Sie können Gespräche anstoßen, Gemeinschaften beim Testen von Ideen helfen und Unterstützung für langfristige Veränderungen aufbauen."
+      "start": 19.08,
+      "end": 27.04,
+      "startOffset": 238,
+      "endOffset": 374,
+      "text": "Sie können Gespräche anstoßen, der Nachbarschaft beim Testen von Ideen helfen und Unterstützung für langfristige Veränderungen aufbauen."
     },
     {
       "sentenceId": "b-0c6a71ee1ec1fb5c-s1",
       "blockIds": [
         "b-0c6a71ee1ec1fb5c"
       ],
-      "start": 26.72,
-      "end": 28.32,
+      "start": 27.04,
+      "end": 28.64,
       "startOffset": 0,
       "endOffset": 15,
       "text": "Grundprinzipien"
@@ -325,8 +325,8 @@
       "blockIds": [
         "b-abde34706f79d06d"
       ],
-      "start": 28.32,
-      "end": 33.6,
+      "start": 28.64,
+      "end": 33.92,
       "startOffset": 0,
       "endOffset": 83,
       "text": "Tactical Urbanism funktioniert besonders gut, wenn fünf Bedingungen zusammenkommen:"
@@ -336,8 +336,8 @@
       "blockIds": [
         "b-a112a73024075dc2"
       ],
-      "start": 33.6,
-      "end": 38,
+      "start": 33.92,
+      "end": 38.32,
       "startOffset": 0,
       "endOffset": 64,
       "text": "Die Maßnahme ist lokal verankert und löst ein konkretes Problem."
@@ -347,8 +347,8 @@
       "blockIds": [
         "b-3b127f4ac04bb00d"
       ],
-      "start": 38,
-      "end": 41.2,
+      "start": 38.32,
+      "end": 41.52,
       "startOffset": 0,
       "endOffset": 42,
       "text": "Sie ist kurzfristig machbar und risikoarm."
@@ -358,8 +358,8 @@
       "blockIds": [
         "b-d7b26a5ef924bc44"
       ],
-      "start": 41.2,
-      "end": 44.720000000000006,
+      "start": 41.52,
+      "end": 45.040000000000006,
       "startOffset": 0,
       "endOffset": 53,
       "text": "Sie zeigt eine längerfristige Veränderung im Kleinen."
@@ -369,8 +369,8 @@
       "blockIds": [
         "b-b0f2b60fa9f27124"
       ],
-      "start": 44.720000000000006,
-      "end": 50.56,
+      "start": 45.040000000000006,
+      "end": 50.88000000000001,
       "startOffset": 0,
       "endOffset": 85,
       "text": "Sie baut Beziehungen zwischen Nachbarschaft, Initiativen, Verwaltung und Politik auf."
@@ -380,8 +380,8 @@
       "blockIds": [
         "b-cee9d8ff9a7803b1"
       ],
-      "start": 50.56,
-      "end": 57.36,
+      "start": 50.88000000000001,
+      "end": 57.68000000000001,
       "startOffset": 0,
       "endOffset": 101,
       "text": "Sie erzeugt verwertbare Erfahrungen: Was funktioniert, was muss angepasst werden, wer nutzt den Raum?"
@@ -391,8 +391,8 @@
       "blockIds": [
         "b-f4b62de5d52e87ae"
       ],
-      "start": 57.36,
-      "end": 59.76,
+      "start": 57.68000000000001,
+      "end": 60.080000000000005,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Prüffrage vor jeder Aktion"
@@ -402,19 +402,19 @@
       "blockIds": [
         "b-98c000a3a4954722"
       ],
-      "start": 59.76,
-      "end": 69.03999999999999,
+      "start": 60.080000000000005,
+      "end": 69.52000000000001,
       "startOffset": 0,
-      "endOffset": 156,
-      "text": "Kann eine Person, die zufällig vorbeikommt, innerhalb von einer Minute erkennen, welches Problem die Aktion zeigt und welche bessere Nutzung sie vorschlägt?"
+      "endOffset": 157,
+      "text": "Kann eine Person, die zufällig vorbeikommt, innerhalb einer Minute erkennen, welches Problem die Maßnahme aufzeigt und welche bessere Nutzung sie vorschlägt?"
     },
     {
       "sentenceId": "b-8412cae2c04ef39e-s1",
       "blockIds": [
         "b-8412cae2c04ef39e"
       ],
-      "start": 69.03999999999999,
-      "end": 70.39999999999999,
+      "start": 69.52000000000001,
+      "end": 70.88000000000001,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Werkzeuge"
@@ -424,8 +424,8 @@
       "blockIds": [
         "b-5b6c56e309c524ce"
       ],
-      "start": 70.39999999999999,
-      "end": 75.11999999999999,
+      "start": 70.88000000000001,
+      "end": 75.60000000000001,
       "startOffset": 0,
       "endOffset": 67,
       "text": "Tactical-Urbanism-Werkzeuge verändern die Straße an der Oberfläche."
@@ -435,8 +435,8 @@
       "blockIds": [
         "b-5b6c56e309c524ce"
       ],
-      "start": 75.22699999999999,
-      "end": 76.16,
+      "start": 75.70700000000001,
+      "end": 76.64000000000001,
       "startOffset": 68,
       "endOffset": 81,
       "text": "Dazu gehören:"
@@ -446,8 +446,8 @@
       "blockIds": [
         "b-b7de46221faf3456"
       ],
-      "start": 76.16,
-      "end": 80.64,
+      "start": 76.64000000000001,
+      "end": 81.12000000000002,
       "startOffset": 0,
       "endOffset": 52,
       "text": "Barrieren wie Poller, Betonelemente oder Pflanzringe"
@@ -457,8 +457,8 @@
       "blockIds": [
         "b-04e55071f5cdd51e"
       ],
-      "start": 80.64,
-      "end": 83.04,
+      "start": 81.12000000000002,
+      "end": 83.52000000000002,
       "startOffset": 0,
       "endOffset": 28,
       "text": "Begrünung und Pflanzelemente"
@@ -468,8 +468,8 @@
       "blockIds": [
         "b-50b48479ca64de20"
       ],
-      "start": 83.04,
-      "end": 84.24000000000001,
+      "start": 83.52000000000002,
+      "end": 84.72000000000003,
       "startOffset": 0,
       "endOffset": 10,
       "text": "Möblierung"
@@ -479,8 +479,8 @@
       "blockIds": [
         "b-56884da579807242"
       ],
-      "start": 84.24000000000001,
-      "end": 86.64000000000001,
+      "start": 84.72000000000003,
+      "end": 87.12000000000003,
       "startOffset": 0,
       "endOffset": 31,
       "text": "Oberflächengestaltung mit Farbe"
@@ -490,8 +490,8 @@
       "blockIds": [
         "b-925547059cfdeb04"
       ],
-      "start": 86.64000000000001,
-      "end": 88.64000000000001,
+      "start": 87.12000000000003,
+      "end": 89.12000000000003,
       "startOffset": 0,
       "endOffset": 25,
       "text": "Zeichen und Beschilderung"
@@ -501,8 +501,8 @@
       "blockIds": [
         "b-0b242bebc3825edd"
       ],
-      "start": 88.64000000000001,
-      "end": 90.08000000000001,
+      "start": 89.12000000000003,
+      "end": 90.56000000000003,
       "startOffset": 0,
       "endOffset": 15,
       "text": "Veranstaltungen"
@@ -512,8 +512,8 @@
       "blockIds": [
         "b-70584292c88dfcc8"
       ],
-      "start": 90.08000000000001,
-      "end": 102.80000000000001,
+      "start": 90.56000000000003,
+      "end": 103.28000000000003,
       "startOffset": 0,
       "endOffset": 201,
       "text": "Die Qualität liegt nicht im Objekt selbst, sondern im passenden Einsatz: Eine bemalte Fläche ist nur dann gut, wenn sie Verhalten verändert, Orientierung schafft oder eine neue Nutzung plausibel macht."
@@ -523,8 +523,8 @@
       "blockIds": [
         "b-d3d67425ce567ca8"
       ],
-      "start": 102.80000000000001,
-      "end": 107.68,
+      "start": 103.28000000000003,
+      "end": 108.16000000000003,
       "startOffset": 0,
       "endOffset": 60,
       "text": "Tactical Urbanism in der Praxis: Beispiele aus Graz und Wien"
@@ -534,8 +534,8 @@
       "blockIds": [
         "b-02927327de9f5579"
       ],
-      "start": 107.68,
-      "end": 109.52000000000001,
+      "start": 108.16000000000003,
+      "end": 110.00000000000003,
       "startOffset": 0,
       "endOffset": 22,
       "text": "Ein praktischer Ablauf"
@@ -545,8 +545,8 @@
       "blockIds": [
         "b-031707fc15a560c6"
       ],
-      "start": 109.52000000000001,
-      "end": 110.16000000000001,
+      "start": 110.00000000000003,
+      "end": 110.64000000000003,
       "startOffset": 0,
       "endOffset": 2,
       "text": "1."
@@ -556,8 +556,8 @@
       "blockIds": [
         "b-031707fc15a560c6"
       ],
-      "start": 110.64000000000001,
-      "end": 113.12,
+      "start": 111.12000000000003,
+      "end": 113.60000000000002,
       "startOffset": 3,
       "endOffset": 45,
       "text": "Mit den Erfahrungen der Menschen beginnen."
@@ -567,8 +567,8 @@
       "blockIds": [
         "b-a1489e93414f3480"
       ],
-      "start": 113.12,
-      "end": 117.68,
+      "start": 113.60000000000002,
+      "end": 118.16000000000003,
       "startOffset": 0,
       "endOffset": 61,
       "text": "Fragt, was eine Straße einladend, sicher oder nützlich macht."
@@ -578,8 +578,8 @@
       "blockIds": [
         "b-a1489e93414f3480"
       ],
-      "start": 117.92,
-      "end": 127.84,
+      "start": 118.40000000000002,
+      "end": 128.32000000000002,
       "startOffset": 62,
       "endOffset": 236,
       "text": "Persönliche Erinnerungen – etwa an die Straßen, in denen Menschen als Kinder gespielt haben – können ein Gespräch darüber eröffnen, was öffentlicher Raum heute bieten könnte."
@@ -589,8 +589,8 @@
       "blockIds": [
         "b-1bb149241b811e04"
       ],
-      "start": 127.84,
-      "end": 128.48,
+      "start": 128.32000000000002,
+      "end": 128.96,
       "startOffset": 0,
       "endOffset": 2,
       "text": "2."
@@ -600,8 +600,8 @@
       "blockIds": [
         "b-1bb149241b811e04"
       ],
-      "start": 128.8,
-      "end": 133.12,
+      "start": 129.28000000000003,
+      "end": 133.60000000000002,
       "startOffset": 3,
       "endOffset": 70,
       "text": "Herausfinden, wer die Straße nutzt und was diese Menschen brauchen."
@@ -611,8 +611,8 @@
       "blockIds": [
         "b-f5278100bfc161ea"
       ],
-      "start": 133.12,
-      "end": 143.6,
+      "start": 133.60000000000002,
+      "end": 144.08,
       "startOffset": 0,
       "endOffset": 142,
       "text": "Denkt an Kinder, ältere Menschen, Rollstuhlnutzer:innen, Radfahrer:innen, Fußgänger:innen, lokale Geschäfte, Lieferdienste und Anrainer:innen."
@@ -622,8 +622,8 @@
       "blockIds": [
         "b-f5278100bfc161ea"
       ],
-      "start": 143.84,
-      "end": 150.56,
+      "start": 144.32000000000002,
+      "end": 151.04000000000002,
       "startOffset": 143,
       "endOffset": 251,
       "text": "Auch Bäume und andere Elemente der städtischen Umwelt haben Bedürfnisse, etwa ausreichend Platz zum Wachsen."
@@ -633,8 +633,8 @@
       "blockIds": [
         "b-ae17cb6c833a1512"
       ],
-      "start": 150.56,
-      "end": 151.04,
+      "start": 151.04000000000002,
+      "end": 151.52,
       "startOffset": 0,
       "endOffset": 2,
       "text": "3."
@@ -644,8 +644,8 @@
       "blockIds": [
         "b-ae17cb6c833a1512"
       ],
-      "start": 151.44,
-      "end": 154.72,
+      "start": 151.92000000000002,
+      "end": 155.20000000000002,
       "startOffset": 3,
       "endOffset": 48,
       "text": "Die Straße gemeinsam beobachten und bewerten."
@@ -655,8 +655,8 @@
       "blockIds": [
         "b-7c8e058d56015de4"
       ],
-      "start": 154.72,
-      "end": 159.84,
+      "start": 155.20000000000002,
+      "end": 160.32000000000002,
       "startOffset": 0,
       "endOffset": 82,
       "text": "Ein einfacher Straßencheck hilft, Fragen zu besprechen: Gibt es Sitzgelegenheiten?"
@@ -666,8 +666,8 @@
       "blockIds": [
         "b-7c8e058d56015de4"
       ],
-      "start": 160.16,
-      "end": 161.16,
+      "start": 160.64000000000001,
+      "end": 161.64000000000001,
       "startOffset": 83,
       "endOffset": 95,
       "text": "Ist es laut?"
@@ -677,8 +677,8 @@
       "blockIds": [
         "b-7c8e058d56015de4"
       ],
-      "start": 161.35999999999999,
-      "end": 163.76,
+      "start": 161.84,
+      "end": 164.24,
       "startOffset": 96,
       "endOffset": 136,
       "text": "Wie leicht lässt sich die Straße queren?"
@@ -688,8 +688,8 @@
       "blockIds": [
         "b-7c8e058d56015de4"
       ],
-      "start": 163.84,
-      "end": 166.84,
+      "start": 164.32000000000002,
+      "end": 167.32000000000002,
       "startOffset": 137,
       "endOffset": 191,
       "text": "Wie ist der Platz zwischen den Verkehrsarten verteilt?"
@@ -699,8 +699,8 @@
       "blockIds": [
         "b-7c8e058d56015de4"
       ],
-      "start": 167.12,
-      "end": 176.72,
+      "start": 167.60000000000002,
+      "end": 177.20000000000002,
       "startOffset": 192,
       "endOffset": 344,
       "text": "Der von Wir machen Wien vorgestellte Leiwande Straßen Radar ist ein Beispiel für ein Werkzeug, das eine Straße anhand verschiedener Kategorien bewertet."
@@ -710,8 +710,8 @@
       "blockIds": [
         "b-6358ffc9c980176a"
       ],
-      "start": 176.72,
-      "end": 177.52,
+      "start": 177.20000000000002,
+      "end": 177.68,
       "startOffset": 0,
       "endOffset": 2,
       "text": "4."
@@ -721,19 +721,19 @@
       "blockIds": [
         "b-6358ffc9c980176a"
       ],
-      "start": 177.76,
-      "end": 180.56,
+      "start": 177.76000000000002,
+      "end": 212.72000000000003,
       "startOffset": 3,
-      "endOffset": 42,
-      "text": "Eine gemeinsame Vision greifbar machen."
+      "endOffset": 194,
+      "text": "Eine gemeinsame Vision greifbar machen [(siehe Kapitel 2: Street Design Tools)](https://toolbox.wirmachen.wien/book/de/02-die-kraft-der-superblocks.html#gestaltet-eure-stra%C3%9Fe-gemeinsam)."
     },
     {
       "sentenceId": "b-74c603126930ac72-s1",
       "blockIds": [
         "b-74c603126930ac72"
       ],
-      "start": 180.56,
-      "end": 189.76,
+      "start": 212.72000000000003,
+      "end": 221.92000000000002,
       "startOffset": 0,
       "endOffset": 144,
       "text": "Mit einem maßstabsgetreuen Modell oder einem Gestaltungstisch können Teilnehmende eine Straße neu anordnen und gemeinsam Möglichkeiten erkunden."
@@ -743,8 +743,8 @@
       "blockIds": [
         "b-74c603126930ac72"
       ],
-      "start": 190.32,
-      "end": 200.48000000000002,
+      "start": 222.48000000000002,
+      "end": 232.64000000000004,
       "startOffset": 145,
       "endOffset": 296,
       "text": "Temporäre Farbe, bewegliche Sitzgelegenheiten, Pflanzkübel oder Banner in Originalgröße zeigen, wie sich eine andere Straßenaufteilung anfühlen könnte."
@@ -754,8 +754,8 @@
       "blockIds": [
         "b-156ac7b6f07dec2a"
       ],
-      "start": 200.48000000000002,
-      "end": 200.88000000000002,
+      "start": 232.64000000000004,
+      "end": 233.04000000000005,
       "startOffset": 0,
       "endOffset": 2,
       "text": "5."
@@ -765,8 +765,8 @@
       "blockIds": [
         "b-156ac7b6f07dec2a"
       ],
-      "start": 201.04000000000002,
-      "end": 204.00000000000003,
+      "start": 233.20000000000005,
+      "end": 236.16000000000005,
       "startOffset": 3,
       "endOffset": 35,
       "text": "Testen, zuhören und dranbleiben."
@@ -776,8 +776,8 @@
       "blockIds": [
         "b-efe0fd118f20e502"
       ],
-      "start": 204.00000000000003,
-      "end": 209.60000000000002,
+      "start": 236.16000000000005,
+      "end": 241.76000000000005,
       "startOffset": 0,
       "endOffset": 93,
       "text": "Sammelt mit einer temporären Intervention Rückmeldungen von Anrainer:innen und Passant:innen."
@@ -787,8 +787,8 @@
       "blockIds": [
         "b-efe0fd118f20e502"
       ],
-      "start": 210.08000000000004,
-      "end": 219.12000000000003,
+      "start": 242.24000000000007,
+      "end": 251.28000000000006,
       "startOffset": 94,
       "endOffset": 255,
       "text": "Teilt eure Erkenntnisse, erklärt den Einfluss der Rückmeldungen auf die nächsten Schritte und verknüpft das Experiment mit Gesprächen mit der lokalen Verwaltung."
@@ -798,8 +798,8 @@
       "blockIds": [
         "b-35b7d6d3e68bb17c"
       ],
-      "start": 219.12000000000003,
-      "end": 222.24000000000004,
+      "start": 251.28000000000006,
+      "end": 254.40000000000006,
       "startOffset": 0,
       "endOffset": 46,
       "text": "Was kann eine temporäre Intervention bewirken?"
@@ -809,8 +809,8 @@
       "blockIds": [
         "b-c85edbad8659c507"
       ],
-      "start": 222.24000000000004,
-      "end": 234.08000000000004,
+      "start": 254.40000000000006,
+      "end": 266.24000000000007,
       "startOffset": 0,
       "endOffset": 173,
       "text": "Die Beispiele von Prostorož aus Ljubljana zeigen, wie einfache Materialien und vorübergehende Veränderungen neue Orte zum Sitzen, Begegnen oder Verweilen im Freien schaffen."
@@ -820,8 +820,8 @@
       "blockIds": [
         "b-c85edbad8659c507"
       ],
-      "start": 234.40000000000003,
-      "end": 241.84000000000003,
+      "start": 266.56000000000006,
+      "end": 274.00000000000006,
       "startOffset": 174,
       "endOffset": 294,
       "text": "In einem Projekt wurde eine Straße mit Sitzgelegenheiten, Farbe und Pflanzen als kleiner öffentlicher Platz neu gedacht."
@@ -831,8 +831,8 @@
       "blockIds": [
         "b-c85edbad8659c507"
       ],
-      "start": 242.32000000000005,
-      "end": 254.24000000000004,
+      "start": 274.4800000000001,
+      "end": 286.4000000000001,
       "startOffset": 295,
       "endOffset": 503,
       "text": "In einem anderen schuf eine temporäre Umgestaltung in der Nähe von Schulen eine sicherere Route und einen Aufenthaltsort für Kinder nach der Schule, während noch über eine dauerhafte Lösung entschieden wurde."
@@ -842,8 +842,8 @@
       "blockIds": [
         "b-b9839056cf073ced"
       ],
-      "start": 254.24000000000004,
-      "end": 258.64000000000004,
+      "start": 286.4000000000001,
+      "end": 290.80000000000007,
       "startOffset": 0,
       "endOffset": 68,
       "text": "Die Beispiele zeigen auch, dass temporär trotzdem lange dauern kann."
@@ -853,8 +853,8 @@
       "blockIds": [
         "b-b9839056cf073ced"
       ],
-      "start": 259.20000000000005,
-      "end": 271.6,
+      "start": 291.36000000000007,
+      "end": 303.7600000000001,
       "startOffset": 69,
       "endOffset": 262,
       "text": "Wählt Materialien passend zum Zweck: Leichte Elemente eignen sich für einen kurzen Test, während ein Pilotprojekt, das vielleicht jahrelang bleibt, robuste und reparierbare Materialien braucht."
@@ -864,8 +864,8 @@
       "blockIds": [
         "b-b91eb5f078c7d07c"
       ],
-      "start": 271.6,
-      "end": 273.36,
+      "start": 303.7600000000001,
+      "end": 305.5200000000001,
       "startOffset": 0,
       "endOffset": 24,
       "text": "Was ihr beachten solltet"
@@ -875,8 +875,8 @@
       "blockIds": [
         "b-d0bff774d5c0de50"
       ],
-      "start": 273.36,
-      "end": 277.36,
+      "start": 305.5200000000001,
+      "end": 309.5200000000001,
       "startOffset": 0,
       "endOffset": 62,
       "text": "Der Prozess ist genauso wichtig wie die bauliche Intervention."
@@ -886,8 +886,8 @@
       "blockIds": [
         "b-d0bff774d5c0de50"
       ],
-      "start": 277.44,
-      "end": 286.28000000000003,
+      "start": 309.6000000000001,
+      "end": 318.4400000000001,
       "startOffset": 63,
       "endOffset": 221,
       "text": "Wenn Menschen nur nach ihrer Meinung gefragt werden und dann nie erfahren, wie ihre Rückmeldungen genutzt wurden, kann Beteiligung wie eine Alibiübung wirken."
@@ -897,8 +897,8 @@
       "blockIds": [
         "b-d0bff774d5c0de50"
       ],
-      "start": 286.56,
-      "end": 293.2,
+      "start": 318.7200000000001,
+      "end": 325.36000000000007,
       "startOffset": 222,
       "endOffset": 345,
       "text": "Seid transparent darüber, was sich verändern lässt, bindet Betroffene früh ein und informiert sie über die weitere Planung."
@@ -908,8 +908,8 @@
       "blockIds": [
         "b-d0bff774d5c0de50"
       ],
-      "start": 293.68,
-      "end": 303.6,
+      "start": 325.8400000000001,
+      "end": 335.7600000000001,
       "startOffset": 346,
       "endOffset": 504,
       "text": "Tactical Urbanism wirkt am besten, wenn ein Experiment zu Erkenntnissen führt – und diese einen klaren Weg zu dauerhaften, inklusiven Verbesserungen eröffnen."

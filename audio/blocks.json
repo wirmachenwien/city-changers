@@ -2648,63 +2648,63 @@
         "kind": "paragraph",
         "fingerprint": "7c807c9aba7f27e2e3488c879ce25898d94d5135080f957fb0d5cc68df95ecd4",
         "bindingKey": "7c807c9aba7f27e2e3488c879ce25898d94d5135080f957fb0d5cc68df95ecd4:1",
-        "line": 123
+        "line": 129
       },
       {
         "id": "b-315157f5c1fc517b",
         "kind": "list",
         "fingerprint": "d39c682f8540bc8a7b3fa92a42f4e5b2dafb67793e06a1cc32e70c496d22b404",
         "bindingKey": "d39c682f8540bc8a7b3fa92a42f4e5b2dafb67793e06a1cc32e70c496d22b404:1",
-        "line": 125
+        "line": 131
       },
       {
         "id": "b-9f90bd8cd6fbebae",
         "kind": "list",
         "fingerprint": "fa033d548219efabe9feeee0e09c75ceeaaf2de10adfcf1d086d400cca676dd8",
         "bindingKey": "fa033d548219efabe9feeee0e09c75ceeaaf2de10adfcf1d086d400cca676dd8:1",
-        "line": 127
+        "line": 133
       },
       {
         "id": "b-cc425114843bb978",
         "kind": "list",
         "fingerprint": "3ce5fdfc29d9110acaa1bc5a983aa77ba6412d20c0b70d17be5ef2370eb602dc",
         "bindingKey": "3ce5fdfc29d9110acaa1bc5a983aa77ba6412d20c0b70d17be5ef2370eb602dc:1",
-        "line": 131
+        "line": 137
       },
       {
         "id": "b-f6013c57114a49f6",
         "kind": "list",
         "fingerprint": "be3bd03bb9848e44abead45eafbe6f0f07ef5c8059ffcb4e1aba3cf1bac61b98",
         "bindingKey": "be3bd03bb9848e44abead45eafbe6f0f07ef5c8059ffcb4e1aba3cf1bac61b98:1",
-        "line": 133
+        "line": 139
       },
       {
         "id": "b-c3c51ffb7482324b",
         "kind": "list",
         "fingerprint": "24c56445122f1a766c08b8ac80b1f357efa4de7b49b736cf138f58640599a87c",
         "bindingKey": "24c56445122f1a766c08b8ac80b1f357efa4de7b49b736cf138f58640599a87c:1",
-        "line": 138
+        "line": 144
       },
       {
         "id": "b-ad53d7fbdc47edf1",
         "kind": "list",
         "fingerprint": "01ae631d5c24c8e25a7550dc144cc6f4d47964c2c0d21e22bffb75e2796604f7",
         "bindingKey": "01ae631d5c24c8e25a7550dc144cc6f4d47964c2c0d21e22bffb75e2796604f7:1",
-        "line": 140
+        "line": 146
       },
       {
         "id": "b-889c99321b269c3d",
         "kind": "list",
         "fingerprint": "6d3c6b39b352f8bcaca1e8fcf7ebcc3a481d3622f0284db474ddc581fb2768ec",
         "bindingKey": "6d3c6b39b352f8bcaca1e8fcf7ebcc3a481d3622f0284db474ddc581fb2768ec:1",
-        "line": 142
+        "line": 148
       },
       {
         "id": "b-cfe5a96de15e9bb2",
         "kind": "quiz",
         "fingerprint": "01e9660e8ccf5f79395cb77caa32b725a9b9db739761dfa93b28e44c4bd3aef5",
         "bindingKey": "01e9660e8ccf5f79395cb77caa32b725a9b9db739761dfa93b28e44c4bd3aef5:1",
-        "line": 145
+        "line": 151
       }
     ],
     "en/03": [
