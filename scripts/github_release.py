@@ -75,7 +75,16 @@ def find_release(repository, tag, command=gh, run=subprocess.run):
         pages = json.loads(command("api", f"repos/{repository}/releases?per_page=100", "--paginate", "--slurp"))
         remote = next((release for page in pages for release in page if release["tag_name"] == tag), None)
         if remote is None:
-            return None
+            # REST /releases can omit draft releases; fall back to `gh release view` which resolves drafts via GraphQL.
+            view = run(["gh", "release", "view", tag, "--repo", repository, "--json", "databaseId"],
+                       text=True, encoding="utf-8", capture_output=True)
+            if view.returncode == 0:
+                release_id = json.loads(view.stdout)["databaseId"]
+                remote = json.loads(command("api", f"repos/{repository}/releases/{release_id}"))
+            elif "release not found" in view.stderr.lower() or "HTTP 404" in view.stderr:
+                return None
+            else:
+                raise RuntimeError(view.stderr)
     else:
         raise RuntimeError(result.stderr)
     pages = json.loads(command("api", f"repos/{repository}/releases/{remote['id']}/assets?per_page=100", "--paginate", "--slurp"))

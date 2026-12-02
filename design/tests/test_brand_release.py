@@ -286,12 +286,26 @@ class BrandReleaseTest(unittest.TestCase):
             self.assertIn("/releases/42/assets?per_page=100", gh.call_args_list[1].args[1])
             self.assertTrue(all("--paginate" in call.args for call in gh.call_args_list))
 
+    def test_draft_lookup_falls_back_to_release_view_when_rest_listing_omits_drafts(self):
+        not_found = Mock(returncode=1, stderr="HTTP 404: Not Found")
+        view_found = Mock(returncode=0, stdout=json.dumps({"databaseId": 42}), stderr="")
+        draft = {"id": 42, "tag_name": "test", "draft": True}
+        with patch.object(PUBLISH.subprocess, "run", side_effect=[not_found, view_found]) as run, \
+             patch.object(PUBLISH, "gh", side_effect=["[[]]", json.dumps(draft), json.dumps([[{"name": "one"}]])]) as gh:
+            remote = PUBLISH.find_release("test")
+            self.assertEqual(remote["id"], 42)
+            self.assertTrue(remote["draft"])
+            self.assertEqual(len(remote["assets"]), 1)
+            self.assertEqual(run.call_args_list[1].args[0][:4], ["gh", "release", "view", "test"])
+            self.assertIn("/releases/42", gh.call_args_list[1].args[1])
+
     def test_missing_release_requires_successful_draft_lookup(self):
-        response = Mock(returncode=1, stderr="HTTP 404: Not Found")
-        with patch.object(PUBLISH.subprocess, "run", return_value=response), \
+        not_found = Mock(returncode=1, stderr="HTTP 404: Not Found")
+        view_missing = Mock(returncode=1, stdout="", stderr="release not found\n")
+        with patch.object(PUBLISH.subprocess, "run", side_effect=[not_found, view_missing]), \
              patch.object(PUBLISH, "gh", return_value="[[]]"):
             self.assertIsNone(PUBLISH.find_release("test"))
-        with patch.object(PUBLISH.subprocess, "run", return_value=response), \
+        with patch.object(PUBLISH.subprocess, "run", return_value=not_found), \
              patch.object(PUBLISH, "gh", side_effect=RuntimeError("HTTP 403: forbidden")), self.assertRaises(RuntimeError):
             PUBLISH.find_release("test")
 
