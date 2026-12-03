@@ -27,6 +27,9 @@ import { basename, join } from 'node:path';
 import { languages, slug } from '../../handbook.config.ts';
 import settings from '../../src/data/settings.json' with { type: 'json' };
 import { cacheFingerprint, sha256File, validCached } from '../lib/downloads-cache.mjs';
+import { resolvePython } from '../lib/python.mjs';
+
+const python = resolvePython();
 
 const OUT_DIR = 'dist/downloads';
 const HTML_DIR = 'dist-pdf';
@@ -56,6 +59,7 @@ const INPUTS = [
   'scripts/bin/build-downloads.mjs',
   'scripts/bin/drawn-paths.mjs',
   'scripts/bin/render-math.mjs',
+  'scripts/lib/python.mjs',
   'design/elements',
   'design/colors.json',
   'handbook.config.ts',
@@ -71,10 +75,10 @@ function toolchainFingerprint() {
     'for d in sorted(m.distributions(), key=lambda d: (d.metadata["Name"] or "").lower()):',
     '    print(d.metadata["Name"], d.version)',
   ].join('\n');
-  const python = spawnSync('python3', ['-c', script], { encoding: 'utf8' });
-  const details = python.status === 0
-    ? python.stdout
-    : `python unavailable: ${python.error?.message || python.stderr || 'unknown error'}`;
+  const result = spawnSync(python, ['-c', script], { encoding: 'utf8' });
+  const details = result.status === 0
+    ? result.stdout
+    : `python unavailable: ${result.error?.message || result.stderr || 'unknown error'}`;
   return `${process.version}\n${details}`;
 }
 
@@ -181,8 +185,8 @@ if (!CACHE_DISABLED && cacheValid(root)) {
 }
 
 function probe() {
-  const cmd = spawnSync('python3', ['-c', 'import markdown, weasyprint'], { encoding: 'utf8' });
-  if (cmd.error) return `python3 not found (${cmd.error.message})`;
+  const cmd = spawnSync(python, ['-c', 'import markdown, PIL, weasyprint'], { encoding: 'utf8' });
+  if (cmd.error) return `${python} not found (${cmd.error.message})`;
   if (cmd.status !== 0) {
     return (cmd.stderr || '').trim()
       || 'required Python modules missing (pip install -r requirements.txt)';
@@ -204,7 +208,7 @@ if (problem) {
 }
 
 for (const job of enabledJobs) {
-  const run = spawnSync('python3', job.args, { stdio: 'inherit' });
+  const run = spawnSync(python, job.args, { stdio: 'inherit' });
   if (run.status !== 0) process.exit(run.status ?? 1);
 }
 

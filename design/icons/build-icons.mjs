@@ -5,6 +5,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from 
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { resolvePython } from '../../scripts/lib/python.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const design = join(root, 'design/icons');
@@ -65,7 +66,7 @@ for (const [path, content] of outputs) {
 }
 if (check && !pngFresh) { console.error('Stale icon PNGs; run npm run icons:build'); stale = true; }
 if (!check && !pngFresh) {
-  const result = spawnSync('python3', [join(design, 'render-pngs.py')], { cwd: root, stdio: 'inherit' });
+  const result = spawnSync(resolvePython(process.env, root), [join(design, 'render-pngs.py')], { cwd: root, stdio: 'inherit' });
   if (result.status !== 0) process.exit(result.status ?? 1);
   const pngs = Object.fromEntries(pngPaths.map(path => [path, sha(readFileSync(join(root, path)))]));
   writeFileSync(statePath, JSON.stringify({ inputs: fingerprint, pngs }, null, 2) + '\n');

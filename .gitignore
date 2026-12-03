@@ -26,8 +26,9 @@ pnpm-debug.log*
 public/audio/**/*.mp3
 public/audio/**/*.m4b
 
-# python bytecode (scripts/handbook/ is imported by the builders in scripts/bin/)
+# python bytecode and local virtualenv
 __pycache__/
+.venv/
 
 # macOS-specific files
 .DS_Store

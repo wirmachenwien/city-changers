@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+When a local `.venv/` exists, use `.venv/bin/python3` (or `source .venv/bin/activate`)
+when running Python scripts, Python tests, or `npm` commands that invoke `python3`.
+Do not silently fall back to skipping exports when `.venv/` has the dependencies installed.
+
 ## Design assets
 
 Do not re-render mascot videos unless the user explicitly instructs you to do so.
