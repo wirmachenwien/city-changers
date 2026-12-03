@@ -2,8 +2,12 @@
 // Site footer: credits, language dropdown, and EU funding notice.
 import { projectText, t } from '../lib/i18n';
 import { Image } from 'astro:assets';
-import erasmusDe from '../assets/book/erasmus-plus_de.png';
-import erasmusEn from '../assets/book/erasmus-plus_en.png';
+import coFundedDe from '../assets/site/co-funded-eu-de.png';
+import coFundedDeDark from '../assets/site/co-funded-eu-de-dark.png';
+import coFundedEn from '../assets/site/co-funded-eu-en.png';
+import coFundedEnDark from '../assets/site/co-funded-eu-en-dark.png';
+import coFundedSl from '../assets/site/co-funded-eu-sl.png';
+import coFundedSlDark from '../assets/site/co-funded-eu-sl-dark.png';
 import type { Language } from '../data/locales';
 import LanguageMenu from './LanguageMenu.astro';
 import PartnerLogos from './PartnerLogos.astro';
@@ -19,6 +23,13 @@ const { lang, kind, file } = Astro.props;
 // The entire footer line is a single HTML string (project credit per
 // language, falling back to the default project metadata).
 const credit = textLinkMarkup(projectText(lang).credit);
+
+const euLogos = lang === 'de' || lang.startsWith('de-')
+  ? { light: coFundedDe, dark: coFundedDeDark }
+  : lang === 'sl' || lang.startsWith('sl-')
+    ? { light: coFundedSl, dark: coFundedSlDark }
+    : { light: coFundedEn, dark: coFundedEnDark };
+const euAlt = t(lang, 'eu-funding.alt');
 ---
 <footer class="site-footer">
   <div class="shell">
@@ -29,8 +40,17 @@ const credit = textLinkMarkup(projectText(lang).credit);
     <LanguageMenu lang={lang} kind={kind} file={file} id="foot-language" />
     <div class="footer-eu-notice">
       <Image
-        src={lang === 'de' || lang.startsWith('de-') ? erasmusDe : erasmusEn}
-        alt={t(lang, 'eu-funding.alt')}
+        class="footer-eu-logo footer-eu-logo--light"
+        src={euLogos.light}
+        alt={euAlt}
+        width={160}
+        densities={[1, 2, 3]}
+        loading="lazy"
+      />
+      <Image
+        class="footer-eu-logo footer-eu-logo--dark"
+        src={euLogos.dark}
+        alt={euAlt}
         width={160}
         densities={[1, 2, 3]}
         loading="lazy"

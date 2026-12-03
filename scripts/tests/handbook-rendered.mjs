@@ -67,6 +67,17 @@ for (const lang of languages) {
     assert.match(erasmus.getAttribute('srcset'), / 266w/);
     assert.match(erasmus.getAttribute('srcset'), / 532w/);
     assert.equal(Number(erasmus.getAttribute('width')), 266);
+    const euStem = lang.startsWith('de') ? 'de' : lang === 'sl' ? 'sl' : 'en';
+    const euLight = document.querySelector('.footer-eu-notice .footer-eu-logo--light');
+    const euDark = document.querySelector('.footer-eu-notice .footer-eu-logo--dark');
+    assert.ok(euLight && euDark);
+    assert.match(euLight.getAttribute('src'), new RegExp(`co-funded-eu-${euStem}\\.[^/]+\\.webp$`));
+    assert.match(euDark.getAttribute('src'), new RegExp(`co-funded-eu-${euStem}-dark\\.[^/]+\\.webp$`));
+    for (const euLogo of [euLight, euDark]) {
+      assert.match(euLogo.getAttribute('srcset'), /1x,.*2x,.*3x/);
+      assert.equal(Number(euLogo.getAttribute('width')), 160);
+      assert.equal(euLogo.getAttribute('loading'), 'lazy');
+    }
   });
 
   test(`${lang}: glossary is chapter seven and the final reading-order entry`, () => {
