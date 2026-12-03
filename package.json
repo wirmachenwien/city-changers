@@ -36,7 +36,7 @@
     "astro": "astro",
     "sync:config": "node scripts/bin/sync-config.mjs",
     "check:config": "node scripts/bin/sync-config.mjs --check",
-    "check:site": "node scripts/bin/check-site.mjs && node --test scripts/tests/handbook-rendered.mjs scripts/tests/brand-release-rendered.mjs scripts/tests/simple-german.test.mjs scripts/tests/language-edition.test.mjs scripts/tests/reading-position.test.mjs scripts/tests/figure-pair.test.mjs scripts/tests/figure-pair-rendered.mjs scripts/tests/frontpage-downloads.test.mjs",
+    "check:site": "node scripts/bin/check-site.mjs && node --test scripts/tests/handbook-rendered.mjs scripts/tests/brand-release-rendered.mjs scripts/tests/simple-german.test.mjs scripts/tests/language-edition.test.mjs scripts/tests/reading-position.test.mjs scripts/tests/figure-pair.test.mjs scripts/tests/figure-pair-rendered.mjs scripts/tests/frontpage-downloads.test.mjs scripts/tests/meta.test.mjs",
     "check:glossary": "node scripts/bin/check-glossary.mjs"
   },
   "dependencies": {

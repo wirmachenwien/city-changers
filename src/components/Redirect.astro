@@ -3,7 +3,7 @@
 // used for the book landings (/book/, /book/<lang>/), which have no content
 // of their own since the print-only cover/title sheets have no web version.
 import { alternates } from '../lib/alternates';
-import { canonical } from '../lib/site';
+import { canonical, DEFAULT_LANG } from '../lib/site';
 import { smartQuotes } from '../lib/smart-quotes';
 import type { Language } from '../data/locales';
 
@@ -17,6 +17,7 @@ interface Props {
 
 const { lang, kind, file, target, title } = Astro.props;
 const alternateLinks = await alternates(kind, file);
+const fallback = alternateLinks.find((entry) => entry.lang === DEFAULT_LANG) ?? alternateLinks[0];
 // Catalogue/frontmatter titles bypass the markdown pipeline, so quotes
 // are localised here to match the hast-transformed prose.
 const displayTitle = smartQuotes(title, lang);
@@ -26,10 +27,12 @@ const displayTitle = smartQuotes(title, lang);
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <meta name="robots" content="noindex" />
     <link rel="canonical" href={canonical(target)} />
     {alternateLinks.map((entry) => (
-      <link rel="alternate" hreflang={entry.lang} href={entry.url} />
+      <link rel="alternate" hreflang={entry.lang} href={canonical(entry.url)} />
     ))}
+    <link rel="alternate" hreflang="x-default" href={canonical(fallback.url)} />
     <title>{displayTitle}</title>
   </head>
   <body>

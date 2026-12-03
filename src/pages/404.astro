@@ -15,7 +15,7 @@ const homes = languages.map((lang) => ({
   label: nav[lang][0]?.label ?? lang,
 }));
 ---
-<BaseLayout lang="en" title={title} kind="page" file="index" currentUrl={withBase('/404.html')} noindex hreflang={false}>
+<BaseLayout lang="en" title={title} kind="page" file="index" currentUrl={withBase('/404.html')} noindex hreflang={false} includeCanonical={false} includeOpenGraph={false}>
   <div class="prose">
     <h1>{title}</h1>
     <p>

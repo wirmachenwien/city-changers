@@ -12,6 +12,7 @@ import Redirect from '../../components/Redirect.astro';
 import { bookToc } from '../../data/book-toc';
 import { contentsLabel } from '../../data/nav';
 import { bookUrl } from '../../lib/site';
+import { extractMetaDescription } from '../../lib/meta';
 import { defaultLang } from '../../../handbook.config.ts';
 
 export async function getStaticPaths() {
@@ -34,6 +35,7 @@ if (chapter && chapter.file !== 'contents' && !entry) {
   throw new Error(`Missing ${defaultLang} chapter: ${chapter.file}`);
 }
 const title = chapter?.label ?? contentsLabel(defaultLang);
+const description = entry ? (entry.data.description ?? extractMetaDescription(entry.body)) : undefined;
 const url = file === 'index' ? bookUrl(defaultLang, 'contents') : (chapter?.url ?? bookUrl(defaultLang, file));
 ---
 {file === 'index' ? (
@@ -49,6 +51,7 @@ const url = file === 'index' ? bookUrl(defaultLang, 'contents') : (chapter?.url 
     lang={defaultLang}
     file={chapter?.file ?? file}
     title={title}
+    description={description}
     layout={entry?.data.template ?? 'section'}
     currentUrl={url}
   >

@@ -20,6 +20,7 @@ interface Props {
   lang: Language;
   file: string;
   title: string;
+  description?: string;
   layout: 'home' | 'page' | 'search';
   currentUrl: string;
   openerImage?: string;
@@ -27,7 +28,7 @@ interface Props {
   openerImageCaption?: string;
 }
 
-const { lang, file, title, layout, currentUrl, openerImage, openerImageAlt, openerImageCaption } = Astro.props;
+const { lang, file, title, description, layout, currentUrl, openerImage, openerImageAlt, openerImageCaption } = Astro.props;
 // The frontmatter title bypasses the markdown pipeline, so quotes are
 // localised once here and reused below.
 const displayTitle = smartQuotes(title, lang);
@@ -46,9 +47,11 @@ const renderedHome = rawHome
 <BaseLayout
   lang={lang}
   title={title}
+  description={description}
   kind="page"
   file={file}
   currentUrl={currentUrl}
+  ogType={isHome || layout === 'search' ? 'website' : 'article'}
 >
   {!isHome && <Breadcrumbs items={crumbs} lang={lang} />}
   {isHome && openerImage && (

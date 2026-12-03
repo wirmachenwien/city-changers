@@ -13,6 +13,7 @@ import Redirect from '../../../components/Redirect.astro';
 import { bookToc } from '../../../data/book-toc';
 import { contentsLabel } from '../../../data/nav';
 import { bookUrl } from '../../../lib/site';
+import { extractMetaDescription } from '../../../lib/meta';
 import { defaultLang, languages } from '../../../../handbook.config.ts';
 import type { Language } from '../../../data/locales';
 
@@ -47,6 +48,7 @@ if (chapter && chapter.file !== 'contents' && !entry) {
   throw new Error(`Missing ${language} chapter: ${chapter.file}`);
 }
 const title = chapter?.label ?? contentsLabel(language);
+const description = entry ? (entry.data.description ?? extractMetaDescription(entry.body)) : undefined;
 const url = file === 'index' ? bookUrl(language, 'contents') : (chapter?.url ?? bookUrl(language, file));
 ---
 {file === 'index' ? (
@@ -62,6 +64,7 @@ const url = file === 'index' ? bookUrl(language, 'contents') : (chapter?.url ?? 
     lang={language}
     file={chapter?.file ?? file}
     title={title}
+    description={description}
     layout={entry?.data.template ?? 'section'}
     currentUrl={url}
   >

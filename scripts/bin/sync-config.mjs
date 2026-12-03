@@ -39,6 +39,9 @@ function pagesCollection(lang) {
           - name: title
             type: string
             required: true
+          - name: description
+            label: Meta description (optional)
+            type: text
           - name: lang
             component: language
           - name: template
@@ -77,6 +80,9 @@ function chaptersCollection(lang) {
             label: Page title
             type: string
             required: true
+          - name: description
+            label: Meta description (optional)
+            type: text
           - name: lang
             component: language
           - name: template

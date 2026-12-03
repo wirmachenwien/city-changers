@@ -4,11 +4,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import MdxContent from '../../components/MdxContent.astro';
 import ReadingProgress from '../../components/ReadingProgress.astro';
 import Prose from '../../components/Prose.astro';
+import { extractMetaDescription } from '../../lib/meta';
 
 const guide = await getEntry('brand', 'brand-guide');
 if (!guide) throw new Error('Missing brand guide');
+const description = guide.data.description ?? extractMetaDescription(guide.body);
 ---
-<BaseLayout lang={guide.data.lang} title={guide.data.title} kind="page" file="index" currentUrl="/brand" noindex hreflang={false} sidebarToc>
+<BaseLayout lang={guide.data.lang} title={guide.data.title} description={description} kind="page" file="index" currentUrl="/brand" ogType="article" noindex hreflang={false} sidebarToc>
   <ReadingProgress />
   <Prose lang={guide.data.lang} class="brand-guide" externalLinks={false}>
     <MdxContent entry={guide} />
