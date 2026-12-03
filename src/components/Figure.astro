@@ -53,6 +53,7 @@ const {
 const displayAlt = lang ? smartQuotes(alt ?? '', lang) : alt ?? '';
 const displayCaption = caption && lang ? smartQuotes(caption, lang) : caption;
 const hasCaption = Boolean(displayCaption || Astro.slots.has('default'));
+const hasCover = Astro.slots.has('cover');
 
 if (!src?.trim()) throw new Error('Figure: src must be provided');
 const parsedVideo = resolveFigureVideo(src, customPoster);
@@ -91,6 +92,7 @@ const pairFraction = secondImage ? ratio / (ratio + secondRatio) : undefined;
 <figure
   class:list={[
     'figure',
+    hasCover && 'figure--cover',
     parsedVideo && 'figure--video',
     secondImage && 'figure--pair',
     frame === 'white' && 'figure--framed',
@@ -122,14 +124,24 @@ const pairFraction = secondImage ? ratio / (ratio + secondRatio) : undefined;
           </a>
         </noscript>
       ) : (
-        <Image
-          src={image!}
-          alt={displayAlt}
-          title={displayAlt || undefined}
-          {...figureImageProps(image!, { size, float, frame, wide, pairFraction })}
-          loading={eager ? 'eager' : 'lazy'}
-          decoding="async"
-        />
+        <>
+          <Image
+            src={image!}
+            alt={displayAlt}
+            title={displayAlt || undefined}
+            {...figureImageProps(image!, { size, float, frame, wide, pairFraction })}
+            loading={eager ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+          {hasCover && (
+            <>
+              <div class="cover-scrim" aria-hidden="true" />
+              <div class="cover-content">
+                <slot name="cover" />
+              </div>
+            </>
+          )}
+        </>
       )}
     </div>
   </div>

@@ -12,9 +12,10 @@ interface Props {
   class?: string;
   externalLinks?: boolean;
   audioChapter?: string;
+  html?: string;
 }
-const { lang, glossary = false, class: className, externalLinks = true, audioChapter } = Astro.props;
-const content = renderProse(await Astro.slots.render('default'), {
+const { lang, glossary = false, class: className, externalLinks = true, audioChapter, html } = Astro.props;
+const content = html ?? renderProse(await Astro.slots.render('default'), {
   lang,
   glossary,
   audioBlocks: audioChapter ? audioScriptChapter(audioChapter)?.blocks : undefined,

@@ -1403,6 +1403,116 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   background: var(--white);
 }
 
+/* Frontpage hero cover: keeps the image's natural aspect ratio as a minimum
+   height on wide screens while allowing the overlaid intro block to expand
+   smoothly on narrow viewports without clipping or overflowing. */
+.figure--cover {
+  margin-block: 0 2rem;
+}
+
+.figure--cover .figure__media--image {
+  aspect-ratio: auto;
+}
+
+.figure--cover .figure__media--image > .figure__stage {
+  position: relative;
+  inset: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+}
+
+.figure--cover .figure__stage::before {
+  content: '';
+  grid-area: 1 / 1;
+  inline-size: 100%;
+  aspect-ratio: var(--figure-image-ratio);
+  pointer-events: none;
+}
+
+.figure--cover .figure__media--image > .figure__stage > img {
+  position: absolute;
+  inset: 0;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.figure--cover .cover-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    var(--cover-shadow-mid) 0%,
+    var(--cover-shadow-faint) 65%,
+    transparent 100%
+  );
+}
+
+.figure--cover .cover-content {
+  position: relative;
+  z-index: 1;
+  grid-area: 1 / 1;
+  align-self: end;
+  padding-block: clamp(3rem, 8vw, 5.5rem) clamp(1.25rem, 3.5vw, 2.25rem);
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+  color: var(--white);
+  background: linear-gradient(
+    to top,
+    var(--video-scrim) 0%,
+    var(--video-scrim) 82%,
+    transparent 100%
+  );
+}
+
+.figure--cover .cover-content h1 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+  font-variation-settings: var(--fraunces-vars);
+  font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+  color: var(--white);
+  margin-block: 0 0.75rem;
+  max-inline-size: var(--measure);
+  text-shadow: 0 1px 2px var(--cover-shadow-mid);
+}
+
+.figure--cover .cover-content p {
+  margin-block: 0 0.85rem;
+  max-inline-size: var(--measure);
+  color: var(--white);
+  text-shadow: 0 1px 2px var(--cover-shadow-mid);
+}
+
+.figure--cover .cover-content p:last-of-type {
+  margin-block-end: 0;
+}
+
+.figure--cover .cover-content .button-link {
+  margin-block: 1.25rem 0;
+}
+
+.figure--cover .cover-content .button-link:focus-visible {
+  outline-color: var(--white);
+}
+
+@media print {
+  .figure--cover .cover-scrim,
+  .figure--cover .cover-content {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+@media (forced-colors: active) {
+  .figure--cover .cover-content {
+    background: Canvas;
+    color: CanvasText;
+    text-shadow: none;
+  }
+}
+
 /* Partner logos (home page): equal-height marks on the page background. */
 .partner-logos {
   display: flex;

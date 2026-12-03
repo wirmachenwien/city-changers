@@ -8,7 +8,11 @@ import Pagination from '../components/Pagination.astro';
 import { settings } from '../data/settings';
 import { paginationNeighbours } from '../data/book-toc';
 import { pageCrumbs } from '../lib/nav';
+import { t } from '../lib/i18n';
+import { renderProse } from '../lib/render-prose.mjs';
+import { splitHomeIntro } from '../lib/home-cover';
 import { smartQuotes } from '../lib/smart-quotes';
+import { site } from '../../handbook.config';
 import type { Language } from '../data/locales';
 import Prose from '../components/Prose.astro';
 
@@ -30,6 +34,14 @@ const displayTitle = smartQuotes(title, lang);
 const crumbs = pageCrumbs(lang, displayTitle);
 const isHome = layout === 'home';
 const neighbours = await paginationNeighbours(lang, 'page', file);
+const rawHome = isHome && openerImage ? await Astro.slots.render('default') : '';
+const renderedHome = rawHome
+  ? splitHomeIntro(renderProse(rawHome, {
+      lang,
+      anchorLabel: t(lang, 'headings.link-to-section', 'Link to this section'),
+      external: { site, notice: t(lang, 'external-link-notice') },
+    }))
+  : null;
 ---
 <BaseLayout
   lang={lang}
@@ -39,8 +51,12 @@ const neighbours = await paginationNeighbours(lang, 'page', file);
   currentUrl={currentUrl}
 >
   {!isHome && <Breadcrumbs items={crumbs} lang={lang} />}
-  {isHome && openerImage && <Figure src={openerImage} alt={openerImageAlt ?? ''} caption={openerImageCaption} lang={lang} eager wide />}
-  <Prose lang={lang}><slot /></Prose>
+  {isHome && openerImage && (
+    <Figure src={openerImage} alt={openerImageAlt ?? ''} caption={openerImageCaption} lang={lang} eager wide>
+      {renderedHome?.intro && <Fragment slot="cover" set:html={renderedHome.intro} />}
+    </Figure>
+  )}
+  {renderedHome ? <Prose lang={lang} html={renderedHome.rest} /> : <Prose lang={lang}><slot /></Prose>}
   {isHome && <LastVisit lang={lang} />}
   {neighbours && settings.web.pagination && <Pagination lang={lang} prev={neighbours.prev} next={neighbours.next} />}
 </BaseLayout>
