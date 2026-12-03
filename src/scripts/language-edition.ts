@@ -45,7 +45,7 @@ export function initLanguageEdition(navigate: Navigate): void {
       const state = restore;
       restore = undefined;
       if (state.drawer) {
-        document.body.classList.add('drawer-open');
+        document.body.classList.add('drawer-open', 'drawer-restored');
         document.querySelector('[data-drawer]')?.removeAttribute('hidden');
         document.querySelector('[data-drawer-backdrop]')?.removeAttribute('hidden');
         document.querySelectorAll('[data-drawer-toggle]').forEach(toggle => toggle.setAttribute('aria-expanded', 'true'));

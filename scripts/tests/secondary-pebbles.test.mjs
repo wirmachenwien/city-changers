@@ -105,14 +105,17 @@ test('front pages do not duplicate the language switcher above the opening image
 
 test('mobile drawer language picker shares the theme and close control row', () => {
   const css = read('src/styles/global.css');
+  const drawer = css.match(/@media \(max-width: 59\.99rem\) \{\s*\.drawer\s*\{([^}]+)\}/)[1];
   const language = css.match(/\.drawer \.nav-language\s*\{([^}]+)\}/)[1];
   const theme = css.match(/body\.drawer-open \.theme-toggle--float\s*\{([^}]+)\}/)[1];
   const close = css.match(/body\.drawer-open \.drawer-toggle-float\s*\{([^}]+)\}/)[1];
   const top = rule => rule.match(/inset-block-start:\s*([^;]+)/)[1];
   assert.equal(top(language), top(theme));
   assert.equal(top(language), top(close));
+  assert.match(top(close), /--drawer-controls-top/);
+  assert.match(drawer, /transform: translateX\(0\)/);
   assert.match(language, /position: fixed/);
-  assert.match(language, /inset-inline-start: calc\(100dvw - min\(22rem, 85dvw\) \+ 1\.25rem\)/);
+  assert.match(language, /inset-inline-start: 1\.25rem/);
   assert.match(language, /inset-inline-end: auto/);
   assert.match(language, /max-inline-size: calc\(min\(22rem, 85dvw\) - 2\.5rem\)/);
   const picker = css.match(/\.drawer \.nav-language \.lang-menu\s*\{([^}]+)\}/)[1];

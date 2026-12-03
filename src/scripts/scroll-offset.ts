@@ -19,6 +19,16 @@ export function initScrollOffset(): void {
     // Exact height for the modeless nav drawer, whose full-height sheet
     // covers the sticky masthead (only the toggle floats above it).
     root.style.setProperty('--site-head-height', `${height}px`);
+    // Match the open drawer's top controls (language, theme, close) to the
+    // vertically centered mobile hamburger inside the masthead.
+    const menuToggle = headerEl.querySelector<HTMLElement>('.menu-toggle');
+    if (menuToggle && menuToggle.offsetHeight > 0) {
+      const headerTop = headerEl.getBoundingClientRect().top;
+      const toggleTop = menuToggle.getBoundingClientRect().top;
+      root.style.setProperty('--drawer-controls-top', `${Math.round(toggleTop - headerTop)}px`);
+    } else {
+      root.style.removeProperty('--drawer-controls-top');
+    }
   }
 
   update();

@@ -358,6 +358,12 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
   transform: rotate(0deg);
 }
 
+/* On mobile, .drawer-toggle-float renders the close X in place over the
+   sheet so the header's own X icon does not ghost underneath during the slide. */
+.site-head .menu-toggle[aria-expanded="true"] .menu-icon--close {
+  opacity: 0;
+}
+
 /* The drawer toggle is redundant once the side navigation is visible. */
 @media (min-width: 60rem) {
   .menu-toggle {
@@ -601,23 +607,29 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
     max-block-size: none;
     block-size: 100dvb;
     inline-size: min(22rem, 85dvw);
+    /* Keep .drawer as the fixed containing block at rest so .nav-language
+       and .theme-toggle--float stay locked to the sheet throughout its slide. */
+    transform: translateX(0);
   }
 
-  .drawer:not([hidden]) {
-    animation: drawer-in 0.2s ease-out;
+  body.drawer-open:not(.drawer-restored) .drawer:not([hidden]) {
+    animation: drawer-in 0.26s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  [dir="rtl"] .drawer:not([hidden]) {
+  [dir="rtl"] body.drawer-open:not(.drawer-restored) .drawer:not([hidden]) {
     animation-name: drawer-in-rtl;
   }
 
+  body.drawer-open:not(.drawer-restored) .drawer-backdrop:not([hidden]) {
+    animation: float-in 0.22s ease-out;
+  }
+
   /* Floating close toggle: hidden until the drawer opens, then pinned with
-     position: fixed at the header hamburger's exact spot (matching
-     .site-head-inner's 0.6rem block / 1rem inline padding and the toggle's
-     2.75rem touch target). Fixed at body level it never joins the sheet's
-     slide-in — the panel glides underneath while the icon morphs in place,
-     preserving the same-button illusion. Borderless like the header toggle
-     on mobile. */
+     position: fixed at the header hamburger's exact spot (vertically centered
+     with the brand mark via --drawer-controls-top). Fixed at body level it
+     never joins the sheet's slide-in — the panel glides underneath while the
+     icon morphs in place, preserving the same-button illusion. Borderless like
+     the header toggle on mobile. */
   .drawer-toggle-float {
     display: none;
   }
@@ -626,14 +638,21 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
     display: inline-flex;
     position: fixed;
     z-index: 60;
-    inset-block-start: calc(0.6rem + env(safe-area-inset-top, 0px));
+    inset-block-start: var(--drawer-controls-top, calc(1.6rem + env(safe-area-inset-top, 0px)));
     inset-inline-end: max(1rem, env(safe-area-inset-right, 0px));
     border: 0;
     padding: 0.45rem;
     min-inline-size: 2.75rem;
     min-block-size: 2.75rem;
     justify-content: center;
-    animation: float-in 0.18s ease-out;
+  }
+
+  body.drawer-open:not(.drawer-restored) .drawer-toggle-float::before {
+    animation: float-in 0.14s ease-out 0.03s backwards;
+  }
+
+  body.drawer-open:not(.drawer-restored) .drawer-toggle-float .menu-icon--close {
+    animation: close-icon-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) backwards;
   }
 
   body.drawer-open .drawer-toggle-float:is(:hover, :focus-visible) {
@@ -641,33 +660,39 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
     color: var(--ink);
   }
 
-  /* Theme float: same side as the close float, one row, directly beside
-     it — both sit on the drawer paper. Anchored to inset-inline-end (the
-     drawer's side, mirrored automatically for RTL) offset by the close
-     button's 2.75rem width plus a 0.5rem gap, so it never strands over the
-     dimmed backdrop. Like the close float it only exists while the drawer
-     is open; the masthead toggle hides on mobile so there is exactly one
-     visible theme button. */
+  /* Theme float: lives inside the drawer so it rides in with the sheet,
+     sharing the close toggle's vertical alignment directly beside it.
+     Anchored to inset-inline-end (the drawer's outer edge, mirrored
+     automatically for RTL) offset by the close button's 2.75rem width
+     plus a 0.5rem gap. */
   body.drawer-open .theme-toggle--float {
     display: inline-flex;
     position: fixed;
     z-index: 60;
-    inset-block-start: calc(0.6rem + env(safe-area-inset-top, 0px));
+    inset-block-start: var(--drawer-controls-top, calc(1.6rem + env(safe-area-inset-top, 0px)));
     inset-inline-end: calc(max(1rem, env(safe-area-inset-right, 0px)) + 2.75rem + 0.5rem);
-    animation: float-in 0.18s ease-out;
+  }
+
+  body.drawer-open:not(.drawer-restored) .theme-toggle--float {
+    animation: drawer-control-in 0.2s cubic-bezier(0.22, 1, 0.36, 1) 0.06s backwards;
   }
 
   /* Language, theme and close controls share the same top row. Keep the
-     picker inside the dialog, but out of the scrolling TOC's layout. */
+     picker inside the dialog, anchored to .drawer's fixed containing block
+     so it stays clear of the scrolling TOC without snapping after the slide. */
   .drawer .nav-language {
     position: fixed;
     z-index: 60;
-    inset-block-start: calc(0.6rem + env(safe-area-inset-top, 0px));
-    inset-inline-start: calc(100dvw - min(22rem, 85dvw) + 1.25rem);
+    inset-block-start: var(--drawer-controls-top, calc(1.6rem + env(safe-area-inset-top, 0px)));
+    inset-inline-start: 1.25rem;
     inset-inline-end: auto;
     max-inline-size: calc(min(22rem, 85dvw) - 2.5rem);
     margin: 0;
     padding: 0;
+  }
+
+  body.drawer-open:not(.drawer-restored) .drawer .nav-language {
+    animation: drawer-control-in 0.2s cubic-bezier(0.22, 1, 0.36, 1) 0.1s backwards;
   }
 
   .drawer .nav-language .lang-menu {
@@ -677,7 +702,7 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
 
   .drawer .nav-language:has(.language-edition) { background: var(--paper); }
   .drawer:has(.language-edition) .drawer-inner {
-    padding-block-start: calc(max(var(--site-head-height, 5rem), 7rem) + env(safe-area-inset-top, 0px));
+    padding-block-start: calc(max(var(--site-head-height, 5rem), 8.25rem) + env(safe-area-inset-top, 0px));
   }
 
   .site-head .theme-toggle {
@@ -691,15 +716,43 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
   }
 }
 
+@keyframes close-icon-in {
+  from {
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@keyframes drawer-control-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.25rem) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @keyframes drawer-in {
   from {
     transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
   }
 }
 
 @keyframes drawer-in-rtl {
   from {
     transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
   }
 }
 
@@ -3570,6 +3623,15 @@ input[type="search"]::placeholder {
 
   .theme-toggle-icon {
     animation: none;
+  }
+
+  .drawer,
+  .drawer-backdrop,
+  .drawer-toggle-float::before,
+  .drawer-toggle-float .menu-icon--close,
+  .theme-toggle--float,
+  .drawer .nav-language {
+    animation: none !important;
   }
 
   .spoiler-text {

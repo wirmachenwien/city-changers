@@ -27,7 +27,7 @@ export function initDrawer(): void {
     document.querySelectorAll<HTMLElement>('.drawer, .drawer-toggle-float, .theme-toggle--float')
       .forEach(node => node.style.removeProperty('animation'));
     backdrop?.setAttribute('hidden', '');
-    document.body.classList.remove('drawer-open');
+    document.body.classList.remove('drawer-open', 'drawer-restored');
     for (const landmark of page) landmark.removeAttribute('inert');
     setExpanded(false);
     toggles[0]?.focus({ preventScroll: true });

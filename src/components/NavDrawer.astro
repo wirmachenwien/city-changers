@@ -78,6 +78,7 @@ const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
         ),
     )}
   </div>
+  <ThemeToggle lang={lang} float />
 </div>
 <div class="drawer-backdrop" data-drawer-backdrop hidden></div>
 <button type="button" class="menu-toggle drawer-toggle-float" data-drawer-toggle aria-expanded="false" aria-label={t(lang, 'input.close', 'Close')}>
@@ -85,4 +86,3 @@ const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
   <span class="menu-icon menu-icon--close"><Icon name="x" /></span>
   <span class="menu-label">{t(lang, 'input.close', 'Close')}</span>
 </button>
-<ThemeToggle lang={lang} float />
