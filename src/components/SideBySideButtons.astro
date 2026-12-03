@@ -2,23 +2,28 @@
 import DownloadLink from './DownloadLink.astro';
 import ButtonLink from './ButtonLink.astro';
 import type { IconName } from '../lib/icons';
-import { downloadEnabled } from '../lib/downloads';
+import { downloadBytes, downloadEnabled, downloadFormat } from '../lib/downloads';
+import { formatDownloadSize } from '../lib/download-size';
 import { audioPublication } from '../lib/audio-publication.mjs';
 import type { Language } from '../data/locales';
+import { DEFAULT_LANG } from '../lib/site';
 
 interface Link {
   href: string;
   label: string;
   iconBefore?: IconName;
   iconAfter?: IconName;
+  showMeta?: boolean;
 }
 
 interface Props {
   links: Link[];
   audioLang?: Language;
+  lang?: Language;
 }
 
-const { links, audioLang } = Astro.props;
+const { links, audioLang, lang: explicitLang } = Astro.props;
+const lang = explicitLang ?? audioLang ?? DEFAULT_LANG;
 const visibleLinks = links.filter((link) => downloadEnabled(link.href));
 const audiobook = audioLang && audioPublication().audiobooks.find((book: any) => book.lang === audioLang);
 const audioLabels = audioLang && {
@@ -26,10 +31,41 @@ const audioLabels = audioLang && {
   de: { download: 'Hörbuch herunterladen' },
   sl: { download: 'Prenesi zvočno knjigo' },
 }[audioLang === 'de-x-einfach' ? 'de' : audioLang];
+
+function formatMeta(format: string | undefined, bytes: number | null | undefined): string | null {
+  if (!format) return null;
+  return typeof bytes === 'number' && Number.isFinite(bytes) && bytes > 0
+    ? `${format} · ${formatDownloadSize(bytes, lang)}`
+    : format;
+}
+
+function linkMeta(link: Link): string | null {
+  if (!link.showMeta) return null;
+  return formatMeta(downloadFormat(link.href)?.toUpperCase(), downloadBytes(link.href));
+}
+
+function audiobookMeta(book: { file?: string; url?: string; bytes?: number }): string | null {
+  const source = book.file ?? book.url ?? '';
+  const ext = source.split(/[?#]/)[0]?.split('.').pop()?.toUpperCase();
+  return formatMeta(ext, book.bytes);
+}
 ---
 {(visibleLinks.length > 0 || audiobook) && (
   <div class="download-buttons">
-    {visibleLinks.map((link) => <DownloadLink href={link.href} iconBefore={link.iconBefore} iconAfter={link.iconAfter}>{link.label}</DownloadLink>)}
-    {audiobook && audioLabels && <ButtonLink href={audiobook.url} iconBefore="play-out-loud" download>{audioLabels.download}</ButtonLink>}
+    {visibleLinks.map((link) => {
+      const meta = linkMeta(link);
+      return (
+        <div class="download-buttons__item">
+          <DownloadLink href={link.href} iconBefore={link.iconBefore} iconAfter={link.iconAfter}>{link.label}</DownloadLink>
+          {meta && <span class="download-buttons__meta">{meta}</span>}
+        </div>
+      );
+    })}
+    {audiobook && audioLabels && (
+      <div class="download-buttons__item">
+        <ButtonLink href={audiobook.url} iconBefore="play-out-loud" download>{audioLabels.download}</ButtonLink>
+        {audiobookMeta(audiobook) && <span class="download-buttons__meta">{audiobookMeta(audiobook)}</span>}
+      </div>
+    )}
   </div>
 )}

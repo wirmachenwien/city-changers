@@ -1513,7 +1513,23 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   flex-wrap: wrap;
   gap: 0.75rem;
   justify-content: center;
+  align-items: flex-start;
   margin-block: 1.5rem;
+}
+
+.prose .download-buttons__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.prose .download-buttons__meta {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  text-align: center;
 }
 
 .prose .download-buttons .button-link {

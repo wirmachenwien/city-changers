@@ -26,15 +26,22 @@ import {
 import { basename, join } from 'node:path';
 import { languages, slug } from '../../handbook.config.ts';
 import settings from '../../src/data/settings.json' with { type: 'json' };
-import { cacheFingerprint, sha256File, validCached } from '../lib/downloads-cache.mjs';
+import {
+  DOWNLOAD_CACHE_DIR as CACHE_DIR,
+  downloadCacheRoot,
+  sha256File,
+  validCached,
+} from '../lib/downloads-cache.mjs';
 import { resolvePython } from '../lib/python.mjs';
-
-const python = resolvePython();
 
 const OUT_DIR = 'dist/downloads';
 const HTML_DIR = 'dist-pdf';
-const CACHE_DIR = 'design/.cache/downloads';
 const CACHE_DISABLED = process.env.DOWNLOADS_CACHE === 'off';
+const MODE = process.argv.includes('--prepare')
+  ? 'prepare'
+  : process.argv.includes('--publish')
+    ? 'publish'
+    : 'default';
 const jobs = [
   { enabled: settings.downloads.pdf, ext: '.pdf', args: ['scripts/bin/build-pdf.py', '--all'] },
   { enabled: settings.downloads.epub, ext: '.epub', args: ['scripts/bin/build-epub.py', '--all'] },
@@ -44,47 +51,6 @@ const expectedDownloads = languages.flatMap((lang) => [
   ...(settings.downloads.epub ? [`${slug}-${lang}.epub`] : []),
 ]);
 const expectedHtml = settings.downloads.pdf ? languages.map((lang) => `${slug}-${lang}.html`) : [];
-
-// Everything the builders read. Tests and unrelated website code are excluded
-// so prose-only changes still reuse an existing export.
-const INPUTS = [
-  'src/content/book',
-  'src/content/pages',
-  'src/data',
-  'src/assets',
-  'src/styles',
-  'scripts/handbook',
-  'scripts/bin/build-pdf.py',
-  'scripts/bin/build-epub.py',
-  'scripts/bin/build-downloads.mjs',
-  'scripts/bin/drawn-paths.mjs',
-  'scripts/bin/render-math.mjs',
-  'scripts/lib/python.mjs',
-  'design/elements',
-  'design/colors.json',
-  'handbook.config.ts',
-  'package-lock.json',
-  'requirements.txt',
-  'design/requirements.txt',
-];
-
-function toolchainFingerprint() {
-  const script = [
-    'import sys, importlib.metadata as m',
-    'print(sys.version)',
-    'for d in sorted(m.distributions(), key=lambda d: (d.metadata["Name"] or "").lower()):',
-    '    print(d.metadata["Name"], d.version)',
-  ].join('\n');
-  const result = spawnSync(python, ['-c', script], { encoding: 'utf8' });
-  const details = result.status === 0
-    ? result.stdout
-    : `python unavailable: ${result.error?.message || result.stderr || 'unknown error'}`;
-  return `${process.version}\n${details}`;
-}
-
-function cacheRoot() {
-  return join(CACHE_DIR, cacheFingerprint(INPUTS, toolchainFingerprint()));
-}
 
 function cacheValid(root) {
   let manifest;
@@ -167,22 +133,43 @@ function removeDisabledPrintHtml() {
   rmSync(HTML_DIR, { recursive: true, force: true });
 }
 
+const enabledJobs = jobs.filter((job) => job.enabled);
+const root = downloadCacheRoot();
+
+if (MODE === 'publish') {
+  if (enabledJobs.length === 0) process.exit(0);
+  if (cacheValid(root)) {
+    restoreCache(root);
+    console.log(`build:downloads: restored ${expectedDownloads.length} export(s) from content cache`);
+    process.exit(0);
+  }
+  if (process.env.CI === 'true') {
+    console.error('build:downloads: expected prepared downloads cache for release build');
+    process.exit(1);
+  }
+  process.exit(0);
+}
+
 removeStalePrintHtml();
 removeDisabledDownloads();
 removeDisabledPrintHtml();
 
-const enabledJobs = jobs.filter((job) => job.enabled);
 if (enabledJobs.length === 0) {
   console.log('build:downloads: PDF and EPUB downloads disabled in src/data/settings.json');
   process.exit(0);
 }
 
-const root = cacheRoot();
 if (!CACHE_DISABLED && cacheValid(root)) {
-  restoreCache(root);
-  console.log(`build:downloads: restored ${expectedDownloads.length} export(s) from content cache`);
+  if (MODE === 'prepare') {
+    console.log(`build:downloads: prepared ${expectedDownloads.length} export(s) from content cache`);
+  } else {
+    restoreCache(root);
+    console.log(`build:downloads: restored ${expectedDownloads.length} export(s) from content cache`);
+  }
   process.exit(0);
 }
+
+const python = resolvePython();
 
 function probe() {
   const cmd = spawnSync(python, ['-c', 'import markdown, PIL, weasyprint'], { encoding: 'utf8' });
@@ -218,7 +205,7 @@ if (missing.length) {
   process.exit(1);
 }
 
-if (!CACHE_DISABLED) {
+if (!CACHE_DISABLED || MODE === 'prepare') {
   saveCache(root);
-  console.log(`build:downloads: cached exports for the current inputs`);
+  console.log('build:downloads: cached exports for the current inputs');
 }

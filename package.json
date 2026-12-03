@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "npm run colors:check && npm run icons:check && npm run elements:check && npm run design:prepare && astro dev",
-    "build": "npm run colors:check && npm run icons:check && npm run elements:check && npm run design:prepare && astro build && npm run build:downloads && node scripts/bin/fix-dist.mjs && npm run build:search",
+    "build": "npm run colors:check && npm run icons:check && npm run elements:check && npm run design:prepare && node scripts/bin/build-downloads.mjs --prepare && astro build && node scripts/bin/build-downloads.mjs --publish && node scripts/bin/fix-dist.mjs && npm run build:search",
     "colors:generate": "node scripts/bin/sync-colors.mjs",
     "colors:check": "node scripts/bin/sync-colors.mjs --check",
     "icons:build": "node design/icons/build-icons.mjs",
@@ -36,7 +36,7 @@
     "astro": "astro",
     "sync:config": "node scripts/bin/sync-config.mjs",
     "check:config": "node scripts/bin/sync-config.mjs --check",
-    "check:site": "node scripts/bin/check-site.mjs && node --test scripts/tests/handbook-rendered.mjs scripts/tests/brand-release-rendered.mjs scripts/tests/simple-german.test.mjs scripts/tests/language-edition.test.mjs scripts/tests/reading-position.test.mjs scripts/tests/figure-pair.test.mjs scripts/tests/figure-pair-rendered.mjs",
+    "check:site": "node scripts/bin/check-site.mjs && node --test scripts/tests/handbook-rendered.mjs scripts/tests/brand-release-rendered.mjs scripts/tests/simple-german.test.mjs scripts/tests/language-edition.test.mjs scripts/tests/reading-position.test.mjs scripts/tests/figure-pair.test.mjs scripts/tests/figure-pair-rendered.mjs scripts/tests/frontpage-downloads.test.mjs",
     "check:glossary": "node scripts/bin/check-glossary.mjs"
   },
   "dependencies": {
