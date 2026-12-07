@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "4c0873c5b277aef951d7",
+  "revision": "03d748d0e7adf6583a3a",
   "chapterId": "sl/glossary",
   "cues": [
     {
@@ -69,147 +69,147 @@
     },
     {
       "start": 72.32,
-      "end": 82.16,
+      "end": 88,
       "blockIds": [
         "b-78c09cf48e1ca109"
       ]
     },
     {
-      "start": 82.16,
-      "end": 90.47999999999999,
+      "start": 88,
+      "end": 96.32,
       "blockIds": [
         "b-ecd8812bcd4e593b"
       ]
     },
     {
-      "start": 90.47999999999999,
-      "end": 100.24,
+      "start": 96.32,
+      "end": 106.08,
       "blockIds": [
         "b-6deab8e13a93815c"
       ]
     },
     {
-      "start": 100.24,
-      "end": 108.32,
+      "start": 106.08,
+      "end": 114.16,
       "blockIds": [
         "b-ef05aa6abe8f5a07"
       ]
     },
     {
-      "start": 108.32,
-      "end": 117.52,
+      "start": 114.16,
+      "end": 123.36,
       "blockIds": [
         "b-1efaebb8caa95324"
       ]
     },
     {
-      "start": 117.52,
-      "end": 124.16,
+      "start": 123.36,
+      "end": 130,
       "blockIds": [
         "b-c7e052ce4c80948b"
       ]
     },
     {
-      "start": 124.16,
-      "end": 131.76,
+      "start": 130,
+      "end": 137.6,
       "blockIds": [
         "b-065e8507d197a186"
       ]
     },
     {
-      "start": 131.76,
-      "end": 141.76,
+      "start": 137.6,
+      "end": 147.6,
       "blockIds": [
         "b-87c6efb22deee7ff"
       ]
     },
     {
-      "start": 141.76,
-      "end": 150.32,
+      "start": 147.6,
+      "end": 156.16,
       "blockIds": [
         "b-7674646c1424783c"
       ]
     },
     {
-      "start": 150.32,
-      "end": 160.48,
+      "start": 156.16,
+      "end": 166.32,
       "blockIds": [
         "b-a99508a072ee3501"
       ]
     },
     {
-      "start": 160.48,
-      "end": 169.67999999999998,
+      "start": 166.32,
+      "end": 175.51999999999998,
       "blockIds": [
         "b-84dcb45dc44540e9"
       ]
     },
     {
-      "start": 169.67999999999998,
-      "end": 177.67999999999998,
+      "start": 175.51999999999998,
+      "end": 183.51999999999998,
       "blockIds": [
         "b-4faa80f7d025b2e0"
       ]
     },
     {
-      "start": 177.67999999999998,
-      "end": 186.55999999999997,
+      "start": 183.51999999999998,
+      "end": 192.39999999999998,
       "blockIds": [
         "b-a460b4d6b5ea6d5c"
       ]
     },
     {
-      "start": 186.55999999999997,
-      "end": 195.99999999999997,
+      "start": 192.39999999999998,
+      "end": 201.83999999999997,
       "blockIds": [
         "b-82cdf807d976ded4"
       ]
     },
     {
-      "start": 195.99999999999997,
-      "end": 207.91999999999996,
+      "start": 201.83999999999997,
+      "end": 213.75999999999996,
       "blockIds": [
         "b-4cc3bc19382191dc"
       ]
     },
     {
-      "start": 207.91999999999996,
-      "end": 219.11999999999995,
+      "start": 213.75999999999996,
+      "end": 224.95999999999995,
       "blockIds": [
         "b-683e9502ee86cee9"
       ]
     },
     {
-      "start": 219.11999999999995,
-      "end": 226.39999999999995,
+      "start": 224.95999999999995,
+      "end": 232.23999999999995,
       "blockIds": [
         "b-f2f561087400b8c9"
       ]
     },
     {
-      "start": 226.39999999999995,
-      "end": 233.35999999999996,
+      "start": 232.23999999999995,
+      "end": 239.19999999999996,
       "blockIds": [
         "b-0a075f450d9259f0"
       ]
     },
     {
-      "start": 233.35999999999996,
-      "end": 241.27999999999994,
+      "start": 239.19999999999996,
+      "end": 247.11999999999995,
       "blockIds": [
         "b-6811fe3eab0a2407"
       ]
     },
     {
-      "start": 241.27999999999994,
-      "end": 250.55999999999995,
+      "start": 247.11999999999995,
+      "end": 256.3999999999999,
       "blockIds": [
         "b-e18ea320f5417384"
       ]
     },
     {
-      "start": 250.55999999999995,
-      "end": 257.59999999999997,
+      "start": 256.3999999999999,
+      "end": 263.43999999999994,
       "blockIds": [
         "b-76051edfac068d69"
       ]
@@ -409,7 +409,7 @@
         "b-78c09cf48e1ca109"
       ],
       "start": 72.32,
-      "end": 74.08,
+      "end": 73.91999999999999,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Soseska z malo prometa."
@@ -419,19 +419,19 @@
       "blockIds": [
         "b-78c09cf48e1ca109"
       ],
-      "start": 74.55999999999999,
-      "end": 82.16,
+      "start": 74.32,
+      "end": 88,
       "startOffset": 24,
-      "endOffset": 132,
-      "text": "Cenejša oblika umirjanja prometa z malo tranzitnega prometa, o kateri razpravljajo kot o dunajski različici."
+      "endOffset": 219,
+      "text": "Pristop umirjanja prometa, izvirno iz Združenega kraljestva, ki z modalnimi filtri in manjšimi posegi omejuje tranzitni promet; na Dunaju o njem razpravljajo kot o različici »Low-Traffic-Grätzl«."
     },
     {
       "sentenceId": "b-ecd8812bcd4e593b-s1",
       "blockIds": [
         "b-ecd8812bcd4e593b"
       ],
-      "start": 82.16,
-      "end": 83.32,
+      "start": 88,
+      "end": 89.16,
       "startOffset": 0,
       "endOffset": 12,
       "text": "Spremljanje."
@@ -441,8 +441,8 @@
       "blockIds": [
         "b-ecd8812bcd4e593b"
       ],
-      "start": 83.6,
-      "end": 90.47999999999999,
+      "start": 89.44,
+      "end": 96.32,
       "startOffset": 13,
       "endOffset": 102,
       "text": "Sistematično opazovanje in dokumentiranje prometa, rabe, podpore in političnega napredka."
@@ -452,8 +452,8 @@
       "blockIds": [
         "b-6deab8e13a93815c"
       ],
-      "start": 90.47999999999999,
-      "end": 91.35999999999999,
+      "start": 96.32,
+      "end": 97.19999999999999,
       "startOffset": 0,
       "endOffset": 10,
       "text": "Superblok."
@@ -463,8 +463,8 @@
       "blockIds": [
         "b-6deab8e13a93815c"
       ],
-      "start": 91.75999999999999,
-      "end": 100.24,
+      "start": 97.6,
+      "end": 106.08,
       "startOffset": 11,
       "endOffset": 139,
       "text": "Območje, kjer je tranzitni promet sistematično prekinjen, da se ulice v notranjosti lahko uporabljajo varneje in bolj raznoliko."
@@ -474,8 +474,8 @@
       "blockIds": [
         "b-ef05aa6abe8f5a07"
       ],
-      "start": 100.24,
-      "end": 101.88,
+      "start": 106.08,
+      "end": 107.72,
       "startOffset": 0,
       "endOffset": 19,
       "text": "Taktični urbanizem."
@@ -485,8 +485,8 @@
       "blockIds": [
         "b-ef05aa6abe8f5a07"
       ],
-      "start": 102.08,
-      "end": 108.32,
+      "start": 107.92,
+      "end": 114.16,
       "startOffset": 20,
       "endOffset": 104,
       "text": "Začasni, poceni posegi v mestni prostor, s katerimi pokažemo in testiramo spremembe."
@@ -496,8 +496,8 @@
       "blockIds": [
         "b-1efaebb8caa95324"
       ],
-      "start": 108.32,
-      "end": 109.67999999999999,
+      "start": 114.16,
+      "end": 115.52,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Teorija sprememb."
@@ -507,8 +507,8 @@
       "blockIds": [
         "b-1efaebb8caa95324"
       ],
-      "start": 110.16,
-      "end": 117.52,
+      "start": 116,
+      "end": 123.36,
       "startOffset": 18,
       "endOffset": 122,
       "text": "Predpostavka o tem, kako nastajajo družbene in politične spremembe, ki pomaga zavestno izbirati taktike."
@@ -518,8 +518,8 @@
       "blockIds": [
         "b-c7e052ce4c80948b"
       ],
-      "start": 117.52,
-      "end": 118.96,
+      "start": 123.36,
+      "end": 124.8,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Tranzitni promet."
@@ -529,8 +529,8 @@
       "blockIds": [
         "b-c7e052ce4c80948b"
       ],
-      "start": 119.36,
-      "end": 124.16,
+      "start": 125.2,
+      "end": 130,
       "startOffset": 18,
       "endOffset": 84,
       "text": "Promet, ki območje le prečka, ne da bi imel v njem cilj ali izvor."
@@ -540,8 +540,8 @@
       "blockIds": [
         "b-065e8507d197a186"
       ],
-      "start": 124.16,
-      "end": 125.11999999999999,
+      "start": 130,
+      "end": 130.96,
       "startOffset": 0,
       "endOffset": 12,
       "text": "Uokvirjanje."
@@ -551,8 +551,8 @@
       "blockIds": [
         "b-065e8507d197a186"
       ],
-      "start": 125.6,
-      "end": 131.76,
+      "start": 131.44,
+      "end": 137.6,
       "startOffset": 13,
       "endOffset": 101,
       "text": "Poimenovanje in pripoved problema ter njegove rešitve tako, da ju razumemo na nov način."
@@ -562,8 +562,8 @@
       "blockIds": [
         "b-87c6efb22deee7ff"
       ],
-      "start": 131.76,
-      "end": 132.5,
+      "start": 137.6,
+      "end": 138.34,
       "startOffset": 0,
       "endOffset": 7,
       "text": "Zgodba."
@@ -573,8 +573,8 @@
       "blockIds": [
         "b-87c6efb22deee7ff"
       ],
-      "start": 132.81,
-      "end": 135.84,
+      "start": 138.65,
+      "end": 141.68,
       "startOffset": 8,
       "endOffset": 59,
       "text": "Zgodba, s katero se iniciativa predstavlja navzven."
@@ -584,8 +584,8 @@
       "blockIds": [
         "b-87c6efb22deee7ff"
       ],
-      "start": 135.92,
-      "end": 141.76,
+      "start": 141.76,
+      "end": 147.6,
       "startOffset": 60,
       "endOffset": 124,
       "text": "Ta jasno pove cilj, priložnost, zavezništva in želeno spremembo."
@@ -595,8 +595,8 @@
       "blockIds": [
         "b-7674646c1424783c"
       ],
-      "start": 141.76,
-      "end": 143.44,
+      "start": 147.6,
+      "end": 149.28,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Leiwande Straßen Radar."
@@ -606,8 +606,8 @@
       "blockIds": [
         "b-7674646c1424783c"
       ],
-      "start": 143.84,
-      "end": 150.32,
+      "start": 149.68,
+      "end": 156.16,
       "startOffset": 24,
       "endOffset": 115,
       "text": "Popisni list za ocenjevanje kakovosti življenja, varnosti in potrebe po ukrepanju na ulici."
@@ -617,8 +617,8 @@
       "blockIds": [
         "b-a99508a072ee3501"
       ],
-      "start": 150.32,
-      "end": 151.84,
+      "start": 156.16,
+      "end": 157.68,
       "startOffset": 0,
       "endOffset": 18,
       "text": "Street Shit Bingo."
@@ -628,8 +628,8 @@
       "blockIds": [
         "b-a99508a072ee3501"
       ],
-      "start": 152.32,
-      "end": 160.48,
+      "start": 158.16,
+      "end": 166.32,
       "startOffset": 19,
       "endOffset": 135,
       "text": "Orodje za skupni sprehod, na katerem udeleženci odkrivajo ovire, nevarnosti in presenetljive rabe uličnega prostora."
@@ -639,8 +639,8 @@
       "blockIds": [
         "b-84dcb45dc44540e9"
       ],
-      "start": 160.48,
-      "end": 162.16,
+      "start": 166.32,
+      "end": 168,
       "startOffset": 0,
       "endOffset": 20,
       "text": "Street Design Table."
@@ -650,8 +650,8 @@
       "blockIds": [
         "b-84dcb45dc44540e9"
       ],
-      "start": 162.39999999999998,
-      "end": 169.67999999999998,
+      "start": 168.23999999999998,
+      "end": 175.51999999999998,
       "startOffset": 21,
       "endOffset": 123,
       "text": "Orodje za prilagajanje načrta ulice s papirnatimi elementi in raziskovanje alternativnih rab prostora."
@@ -661,8 +661,8 @@
       "blockIds": [
         "b-4faa80f7d025b2e0"
       ],
-      "start": 169.67999999999998,
-      "end": 170.79999999999998,
+      "start": 175.51999999999998,
+      "end": 176.64,
       "startOffset": 0,
       "endOffset": 14,
       "text": "Tree Love Set."
@@ -672,8 +672,8 @@
       "blockIds": [
         "b-4faa80f7d025b2e0"
       ],
-      "start": 171.2,
-      "end": 177.67999999999998,
+      "start": 177.04,
+      "end": 183.51999999999998,
       "startOffset": 15,
       "endOffset": 107,
       "text": "Komplet kostumov v obliki dreves, s katerimi pokažemo, kje sta potrebni senca in ozelenitev."
@@ -683,8 +683,8 @@
       "blockIds": [
         "b-a460b4d6b5ea6d5c"
       ],
-      "start": 177.67999999999998,
-      "end": 179.04,
+      "start": 183.51999999999998,
+      "end": 184.88,
       "startOffset": 0,
       "endOffset": 15,
       "text": "Načrt za zmago."
@@ -694,8 +694,8 @@
       "blockIds": [
         "b-a460b4d6b5ea6d5c"
       ],
-      "start": 179.51999999999998,
-      "end": 186.55999999999997,
+      "start": 185.35999999999999,
+      "end": 192.39999999999998,
       "startOffset": 16,
       "endOffset": 112,
       "text": "Načrt za doseganje spremembe, na primer zbrati 1.000 podpisov in jih predati lokalnim politikom."
@@ -705,8 +705,8 @@
       "blockIds": [
         "b-82cdf807d976ded4"
       ],
-      "start": 186.55999999999997,
-      "end": 188.07999999999998,
+      "start": 192.39999999999998,
+      "end": 193.92,
       "startOffset": 0,
       "endOffset": 21,
       "text": "izhlapevanje prometa."
@@ -716,8 +716,8 @@
       "blockIds": [
         "b-82cdf807d976ded4"
       ],
-      "start": 188.47999999999996,
-      "end": 195.99999999999997,
+      "start": 194.31999999999996,
+      "end": 201.83999999999997,
       "startOffset": 22,
       "endOffset": 136,
       "text": "Ko se cestni prostor za avtomobile zmanjša, se skupni promet pogosto zmanjša, namesto da bi se le preselil drugam."
@@ -727,8 +727,8 @@
       "blockIds": [
         "b-4cc3bc19382191dc"
       ],
-      "start": 195.99999999999997,
-      "end": 197.75999999999996,
+      "start": 201.83999999999997,
+      "end": 203.59999999999997,
       "startOffset": 0,
       "endOffset": 23,
       "text": "kartiranje vročih točk."
@@ -738,8 +738,8 @@
       "blockIds": [
         "b-4cc3bc19382191dc"
       ],
-      "start": 198.23999999999998,
-      "end": 207.91999999999996,
+      "start": 204.07999999999998,
+      "end": 213.75999999999996,
       "startOffset": 24,
       "endOffset": 158,
       "text": "Zbiranje izkušenj ljudi z določenimi kraji na skupnem zemljevidu, da se pokažejo vzorci, na primer toplotni otoki ali nevarni prehodi."
@@ -749,8 +749,8 @@
       "blockIds": [
         "b-683e9502ee86cee9"
       ],
-      "start": 207.91999999999996,
-      "end": 209.83999999999995,
+      "start": 213.75999999999996,
+      "end": 215.67999999999995,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Public Life Data Protocol."
@@ -760,8 +760,8 @@
       "blockIds": [
         "b-683e9502ee86cee9"
       ],
-      "start": 210.31999999999996,
-      "end": 219.11999999999995,
+      "start": 216.15999999999997,
+      "end": 224.95999999999995,
       "startOffset": 27,
       "endOffset": 156,
       "text": "Odprt standard inštituta Gehl za zbiranje primerljivih podatkov o tem, kako se ljudje premikajo in zadržujejo v javnih prostorih."
@@ -771,8 +771,8 @@
       "blockIds": [
         "b-f2f561087400b8c9"
       ],
-      "start": 219.11999999999995,
-      "end": 220.31999999999994,
+      "start": 224.95999999999995,
+      "end": 226.15999999999994,
       "startOffset": 0,
       "endOffset": 12,
       "text": "Supergrätzl."
@@ -782,8 +782,8 @@
       "blockIds": [
         "b-f2f561087400b8c9"
       ],
-      "start": 220.55999999999995,
-      "end": 226.39999999999995,
+      "start": 226.39999999999995,
+      "end": 232.23999999999995,
       "startOffset": 13,
       "endOffset": 85,
       "text": "Dunajsko poimenovanje za superblok, dobesedno približno 'super soseska'."
@@ -793,8 +793,8 @@
       "blockIds": [
         "b-0a075f450d9259f0"
       ],
-      "start": 226.39999999999995,
-      "end": 227.67999999999995,
+      "start": 232.23999999999995,
+      "end": 233.51999999999995,
       "startOffset": 0,
       "endOffset": 14,
       "text": "Igralna ulica."
@@ -804,8 +804,8 @@
       "blockIds": [
         "b-0a075f450d9259f0"
       ],
-      "start": 228.15999999999994,
-      "end": 233.35999999999996,
+      "start": 233.99999999999994,
+      "end": 239.19999999999996,
       "startOffset": 15,
       "endOffset": 82,
       "text": "Ulica, začasno zaprta za promet, da se lahko na njej igrajo otroci."
@@ -815,8 +815,8 @@
       "blockIds": [
         "b-6811fe3eab0a2407"
       ],
-      "start": 233.35999999999996,
-      "end": 235.03999999999996,
+      "start": 239.19999999999996,
+      "end": 240.87999999999997,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Kakovost zadrževanja."
@@ -826,8 +826,8 @@
       "blockIds": [
         "b-6811fe3eab0a2407"
       ],
-      "start": 235.59999999999997,
-      "end": 241.27999999999994,
+      "start": 241.43999999999997,
+      "end": 247.11999999999995,
       "startOffset": 22,
       "endOffset": 106,
       "text": "Kazalnik, kako prijeten in uporaben je javni prostor za ljudi, ki se tam zadržujejo."
@@ -837,8 +837,8 @@
       "blockIds": [
         "b-e18ea320f5417384"
       ],
-      "start": 241.27999999999994,
-      "end": 243.31999999999994,
+      "start": 247.11999999999995,
+      "end": 249.15999999999994,
       "startOffset": 0,
       "endOffset": 24,
       "text": "Prostori za zadrževanje."
@@ -848,8 +848,8 @@
       "blockIds": [
         "b-e18ea320f5417384"
       ],
-      "start": 243.59999999999994,
-      "end": 250.55999999999995,
+      "start": 249.43999999999994,
+      "end": 256.3999999999999,
       "startOffset": 25,
       "endOffset": 120,
       "text": "Javni prostori, kjer se ljudje lahko ustavijo, usedejo, srečajo ali sodelujejo pri dejavnostih."
@@ -859,8 +859,8 @@
       "blockIds": [
         "b-76051edfac068d69"
       ],
-      "start": 250.55999999999995,
-      "end": 251.67999999999995,
+      "start": 256.3999999999999,
+      "end": 257.5199999999999,
       "startOffset": 0,
       "endOffset": 4,
       "text": "LTN."
@@ -870,8 +870,8 @@
       "blockIds": [
         "b-76051edfac068d69"
       ],
-      "start": 252.07999999999996,
-      "end": 257.59999999999997,
+      "start": 257.9199999999999,
+      "end": 263.43999999999994,
       "startOffset": 5,
       "endOffset": 82,
       "text": "Kratica za Low-Traffic-Neighbourhood, pristop k umirjanju prometa v soseskah."

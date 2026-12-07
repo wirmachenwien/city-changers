@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "4c0873c5b277aef951d7",
+  "revision": "03d748d0e7adf6583a3a",
   "chapterId": "sl/04",
   "cues": [
     {
@@ -48,518 +48,518 @@
     },
     {
       "start": 76.24000000000001,
-      "end": 83.52000000000001,
+      "end": 83.60000000000001,
       "blockIds": [
         "b-0160e0607b71e652"
       ]
     },
     {
-      "start": 83.52000000000001,
-      "end": 85.76,
+      "start": 83.60000000000001,
+      "end": 85.84,
       "blockIds": [
         "b-bf19b7f2614d1229"
       ]
     },
     {
-      "start": 85.76,
-      "end": 89.68,
+      "start": 85.84,
+      "end": 89.76,
       "blockIds": [
         "b-4f89c27742366675"
       ]
     },
     {
-      "start": 89.68,
-      "end": 94.32000000000001,
+      "start": 89.76,
+      "end": 94.4,
       "blockIds": [
         "b-d05655effd4fb6e3"
       ]
     },
     {
-      "start": 94.32000000000001,
-      "end": 100.08000000000001,
+      "start": 94.4,
+      "end": 100.16000000000001,
       "blockIds": [
         "b-d4081b8597b37ada"
       ]
     },
     {
-      "start": 100.08000000000001,
-      "end": 110.72000000000001,
+      "start": 100.16000000000001,
+      "end": 110.80000000000001,
       "blockIds": [
         "b-4a6a7639101158cb"
       ]
     },
     {
-      "start": 110.72000000000001,
-      "end": 122.4,
+      "start": 110.80000000000001,
+      "end": 122.48000000000002,
       "blockIds": [
         "b-c94db9d47026e2f6"
       ]
     },
     {
-      "start": 122.4,
-      "end": 126.56,
+      "start": 122.48000000000002,
+      "end": 126.64000000000001,
       "blockIds": [
         "b-6d3a781342fea1fb"
       ]
     },
     {
-      "start": 126.56,
-      "end": 128.16,
+      "start": 126.64000000000001,
+      "end": 128.24,
       "blockIds": [
         "b-a193736b97ad76f6"
       ]
     },
     {
-      "start": 128.16,
-      "end": 138.32,
+      "start": 128.24,
+      "end": 138.4,
       "blockIds": [
         "b-7c0fdac5b3a6f01e"
       ]
     },
     {
-      "start": 138.32,
-      "end": 141.35999999999999,
+      "start": 138.4,
+      "end": 141.44,
       "blockIds": [
         "b-ff61c7dfdea1ffc3"
       ]
     },
     {
-      "start": 141.35999999999999,
-      "end": 154.79999999999998,
+      "start": 141.44,
+      "end": 154.88,
       "blockIds": [
         "b-957feb5002b98d88"
       ]
     },
     {
-      "start": 154.79999999999998,
-      "end": 161.11999999999998,
+      "start": 154.88,
+      "end": 161.2,
       "blockIds": [
         "b-db73f514e1cc26ea"
       ]
     },
     {
-      "start": 161.11999999999998,
-      "end": 174.23999999999998,
+      "start": 161.2,
+      "end": 174.32,
       "blockIds": [
         "b-0a13725b3dd29054"
       ]
     },
     {
-      "start": 174.23999999999998,
-      "end": 210.48,
+      "start": 174.32,
+      "end": 210.56,
       "blockIds": [
         "b-c912e346f21d3b53"
       ]
     },
     {
-      "start": 210.48,
-      "end": 223.6,
+      "start": 210.56,
+      "end": 223.68,
       "blockIds": [
         "b-e131975eca2b4aea"
       ]
     },
     {
-      "start": 223.6,
-      "end": 225.68,
+      "start": 223.68,
+      "end": 225.76000000000002,
       "blockIds": [
         "b-5e12762df5032a34"
       ]
     },
     {
-      "start": 225.68,
-      "end": 241.68,
+      "start": 225.76000000000002,
+      "end": 241.76000000000002,
       "blockIds": [
         "b-4add4b7f92d2f972"
       ]
     },
     {
-      "start": 241.68,
-      "end": 260.32,
+      "start": 241.76000000000002,
+      "end": 260.40000000000003,
       "blockIds": [
         "b-b6ceeb86fea7c70e"
       ]
     },
     {
-      "start": 260.32,
-      "end": 286.36,
+      "start": 260.40000000000003,
+      "end": 286.44000000000005,
       "blockIds": [
         "b-324ada782c0e4ba1"
       ]
     },
     {
-      "start": 286.36,
-      "end": 289.24,
+      "start": 286.44000000000005,
+      "end": 289.32000000000005,
       "blockIds": [
         "b-8feb42c09fdee315"
       ]
     },
     {
-      "start": 289.24,
-      "end": 294.36,
+      "start": 289.32000000000005,
+      "end": 294.44000000000005,
       "blockIds": [
         "b-63c8a7efe9378995"
       ]
     },
     {
-      "start": 294.36,
-      "end": 305.88,
+      "start": 294.44000000000005,
+      "end": 305.96000000000004,
       "blockIds": [
         "b-e7dbf89de30ea87a"
       ]
     },
     {
-      "start": 305.88,
-      "end": 319.48,
+      "start": 305.96000000000004,
+      "end": 319.56000000000006,
       "blockIds": [
         "b-32026066d5875154"
       ]
     },
     {
-      "start": 319.48,
-      "end": 326.12,
+      "start": 319.56000000000006,
+      "end": 326.20000000000005,
       "blockIds": [
         "b-e0bad3bbc5b6bcda"
       ]
     },
     {
-      "start": 326.12,
-      "end": 330.92,
+      "start": 326.20000000000005,
+      "end": 331.00000000000006,
       "blockIds": [
         "b-50cf29824e04f998"
       ]
     },
     {
-      "start": 330.92,
-      "end": 332.52000000000004,
+      "start": 331.00000000000006,
+      "end": 332.6000000000001,
       "blockIds": [
         "b-5eac41264d7fc225"
       ]
     },
     {
-      "start": 332.52000000000004,
-      "end": 341.56000000000006,
+      "start": 332.6000000000001,
+      "end": 341.6400000000001,
       "blockIds": [
         "b-10d1ac5feb16be48"
       ]
     },
     {
-      "start": 341.56000000000006,
-      "end": 344.9200000000001,
+      "start": 341.6400000000001,
+      "end": 345.0000000000001,
       "blockIds": [
         "b-78822c86bb5508af"
       ]
     },
     {
-      "start": 344.9200000000001,
-      "end": 360.36000000000007,
+      "start": 345.0000000000001,
+      "end": 360.4400000000001,
       "blockIds": [
         "b-b94353969a8c1920"
       ]
     },
     {
-      "start": 360.36000000000007,
-      "end": 363.64000000000004,
+      "start": 360.4400000000001,
+      "end": 363.7200000000001,
       "blockIds": [
         "b-618e0b23d0c969dd"
       ]
     },
     {
-      "start": 363.64000000000004,
-      "end": 377.80000000000007,
+      "start": 363.7200000000001,
+      "end": 377.8800000000001,
       "blockIds": [
         "b-35adf47bc985debb"
       ]
     },
     {
-      "start": 377.80000000000007,
-      "end": 380.8400000000001,
+      "start": 377.8800000000001,
+      "end": 380.92000000000013,
       "blockIds": [
         "b-12055aa91d0606ee"
       ]
     },
     {
-      "start": 380.8400000000001,
-      "end": 402.2800000000001,
+      "start": 380.92000000000013,
+      "end": 402.3600000000001,
       "blockIds": [
         "b-329391b341091de8"
       ]
     },
     {
-      "start": 402.2800000000001,
-      "end": 404.7600000000001,
+      "start": 402.3600000000001,
+      "end": 404.84000000000015,
       "blockIds": [
         "b-feb78832ab268b70"
       ]
     },
     {
-      "start": 404.7600000000001,
-      "end": 409.6400000000001,
+      "start": 404.84000000000015,
+      "end": 409.72000000000014,
       "blockIds": [
         "b-387b08a39aea52fd"
       ]
     },
     {
-      "start": 409.6400000000001,
-      "end": 411.8000000000001,
+      "start": 409.72000000000014,
+      "end": 411.88000000000017,
       "blockIds": [
         "b-17bae1cf216a864b"
       ]
     },
     {
-      "start": 411.8000000000001,
-      "end": 419.8000000000001,
+      "start": 411.88000000000017,
+      "end": 419.88000000000017,
       "blockIds": [
         "b-89adc5be4351461a"
       ]
     },
     {
-      "start": 419.8000000000001,
-      "end": 435.0000000000001,
+      "start": 419.88000000000017,
+      "end": 435.08000000000015,
       "blockIds": [
         "b-2549431604b7c407"
       ]
     },
     {
-      "start": 435.0000000000001,
-      "end": 438.04000000000013,
+      "start": 435.08000000000015,
+      "end": 438.1200000000002,
       "blockIds": [
         "b-585b12516c8aef31"
       ]
     },
     {
-      "start": 438.04000000000013,
-      "end": 454.52000000000015,
+      "start": 438.1200000000002,
+      "end": 454.6000000000002,
       "blockIds": [
         "b-820f7c6416c6346f"
       ]
     },
     {
-      "start": 454.52000000000015,
-      "end": 469.40000000000015,
+      "start": 454.6000000000002,
+      "end": 469.4800000000002,
       "blockIds": [
         "b-8b6ded039e4409de"
       ]
     },
     {
-      "start": 469.40000000000015,
-      "end": 472.6800000000001,
+      "start": 469.4800000000002,
+      "end": 472.76000000000016,
       "blockIds": [
         "b-2f21b5cb29fce242"
       ]
     },
     {
-      "start": 472.6800000000001,
-      "end": 477.8800000000001,
+      "start": 472.76000000000016,
+      "end": 477.96000000000015,
       "blockIds": [
         "b-22b56de24abf1cd1"
       ]
     },
     {
-      "start": 477.8800000000001,
-      "end": 483.9600000000001,
+      "start": 477.96000000000015,
+      "end": 484.04000000000013,
       "blockIds": [
         "b-aef22aad65419f43"
       ]
     },
     {
-      "start": 483.9600000000001,
-      "end": 497.8800000000001,
+      "start": 484.04000000000013,
+      "end": 497.96000000000015,
       "blockIds": [
         "b-eff00f108592aab1"
       ]
     },
     {
-      "start": 497.8800000000001,
-      "end": 503.6400000000001,
+      "start": 497.96000000000015,
+      "end": 503.72000000000014,
       "blockIds": [
         "b-52e7f4a9b29b80fd"
       ]
     },
     {
-      "start": 503.6400000000001,
-      "end": 520.2,
+      "start": 503.72000000000014,
+      "end": 520.2800000000001,
       "blockIds": [
         "b-a46463aec41398ad"
       ]
     },
     {
-      "start": 520.2,
-      "end": 521.96,
+      "start": 520.2800000000001,
+      "end": 522.0400000000001,
       "blockIds": [
         "b-cf4bb3c12f935211"
       ]
     },
     {
-      "start": 521.96,
-      "end": 528.84,
+      "start": 522.0400000000001,
+      "end": 528.9200000000001,
       "blockIds": [
         "b-7937fbc72c56a1dd"
       ]
     },
     {
-      "start": 528.84,
-      "end": 536.6,
+      "start": 528.9200000000001,
+      "end": 536.6800000000001,
       "blockIds": [
         "b-b33a496de5ad8d37"
       ]
     },
     {
-      "start": 536.6,
-      "end": 545.8000000000001,
+      "start": 536.6800000000001,
+      "end": 545.8800000000001,
       "blockIds": [
         "b-c5aea23c69aeccb4"
       ]
     },
     {
-      "start": 545.8000000000001,
-      "end": 552.7600000000001,
+      "start": 545.8800000000001,
+      "end": 552.8400000000001,
       "blockIds": [
         "b-f579a64611a61153"
       ]
     },
     {
-      "start": 552.7600000000001,
-      "end": 554.6000000000001,
+      "start": 552.8400000000001,
+      "end": 554.6800000000002,
       "blockIds": [
         "b-323a88e6ede57814"
       ]
     },
     {
-      "start": 554.6000000000001,
-      "end": 557.0800000000002,
+      "start": 554.6800000000002,
+      "end": 557.1600000000002,
       "blockIds": [
         "b-c4d073d887d2a36e"
       ]
     },
     {
-      "start": 557.0800000000002,
-      "end": 565.0000000000001,
+      "start": 557.1600000000002,
+      "end": 565.0800000000002,
       "blockIds": [
         "b-4457184108e465de"
       ]
     },
     {
-      "start": 565.0000000000001,
-      "end": 566.6800000000001,
+      "start": 565.0800000000002,
+      "end": 566.7600000000001,
       "blockIds": [
         "b-8c0754001e0f55cb"
       ]
     },
     {
-      "start": 566.6800000000001,
-      "end": 569.48,
+      "start": 566.7600000000001,
+      "end": 569.5600000000001,
       "blockIds": [
         "b-da95184e9ea36fd6"
       ]
     },
     {
-      "start": 569.48,
-      "end": 572.36,
+      "start": 569.5600000000001,
+      "end": 572.44,
       "blockIds": [
         "b-69d7f24e88eb7cad"
       ]
     },
     {
-      "start": 572.36,
-      "end": 574.92,
+      "start": 572.44,
+      "end": 575,
       "blockIds": [
         "b-0b2dd94a3a18229c"
       ]
     },
     {
-      "start": 574.92,
-      "end": 595.7199999999999,
+      "start": 575,
+      "end": 595.8,
       "blockIds": [
         "b-31e89dd4092d8c09"
       ]
     },
     {
-      "start": 595.7199999999999,
-      "end": 635.8799999999999,
+      "start": 595.8,
+      "end": 635.9599999999999,
       "blockIds": [
         "b-4a59e90e998bd879"
       ]
     },
     {
-      "start": 635.8799999999999,
-      "end": 644.9999999999999,
+      "start": 635.9599999999999,
+      "end": 645.0799999999999,
       "blockIds": [
         "b-f3715b2b99811fde"
       ]
     },
     {
-      "start": 644.9999999999999,
-      "end": 657.2399999999999,
+      "start": 645.0799999999999,
+      "end": 657.3199999999999,
       "blockIds": [
         "b-ba42511d66b3c475"
       ]
     },
     {
-      "start": 657.2399999999999,
-      "end": 693.3999999999999,
+      "start": 657.3199999999999,
+      "end": 693.4799999999999,
       "blockIds": [
         "b-b609852a9916e3c9"
       ]
     },
     {
-      "start": 693.3999999999999,
-      "end": 695.2399999999999,
+      "start": 693.4799999999999,
+      "end": 695.3199999999999,
       "blockIds": [
         "b-8f6feb7028a2b114"
       ]
     },
     {
-      "start": 695.2399999999999,
-      "end": 698.68,
+      "start": 695.3199999999999,
+      "end": 698.76,
       "blockIds": [
         "b-a19232b5e4cb65c1"
       ]
     },
     {
-      "start": 698.68,
-      "end": 702.92,
+      "start": 698.76,
+      "end": 703,
       "blockIds": [
         "b-dc6d3d964cf8bf2b"
       ]
     },
     {
-      "start": 702.92,
-      "end": 708.1999999999999,
+      "start": 703,
+      "end": 708.28,
       "blockIds": [
         "b-0699ce398672ac14"
       ]
     },
     {
-      "start": 708.1999999999999,
-      "end": 717.16,
+      "start": 708.28,
+      "end": 717.24,
       "blockIds": [
         "b-d4b3bf84ac07572d"
       ]
     },
     {
-      "start": 717.16,
-      "end": 722.8399999999999,
+      "start": 717.24,
+      "end": 722.92,
       "blockIds": [
         "b-bb22403a179bdb1c"
       ]
     },
     {
-      "start": 722.8399999999999,
-      "end": 732.8399999999999,
+      "start": 722.92,
+      "end": 732.92,
       "blockIds": [
         "b-b79dfce3d011d9ab"
       ]
     },
     {
-      "start": 732.8399999999999,
-      "end": 740.68,
+      "start": 732.92,
+      "end": 740.76,
       "blockIds": [
         "b-9ff6ea1cd8ad0bc7"
       ]
     },
     {
-      "start": 740.68,
-      "end": 779.4399999999999,
+      "start": 740.76,
+      "end": 779.52,
       "blockIds": [
         "b-f49ff6a44321510e"
       ]
@@ -715,18 +715,18 @@
         "b-0160e0607b71e652"
       ],
       "start": 76.24000000000001,
-      "end": 83.52000000000001,
+      "end": 83.60000000000001,
       "startOffset": 0,
-      "endOffset": 97,
-      "text": "Berlin še ni raj Kiezblockov – a vsaka od teh ulic kaže, kaj lahko dosežejo organizirani sosedje."
+      "endOffset": 96,
+      "text": "Berlin še ni raj Kiezblockov, a vsaka od teh ulic kaže, kaj lahko dosežejo organizirani sosedje."
     },
     {
       "sentenceId": "b-bf19b7f2614d1229-s1",
       "blockIds": [
         "b-bf19b7f2614d1229"
       ],
-      "start": 83.52000000000001,
-      "end": 85.76,
+      "start": 83.60000000000001,
+      "end": 85.84,
       "startOffset": 0,
       "endOffset": 24,
       "text": "Pet orodij za aktivacijo"
@@ -736,8 +736,8 @@
       "blockIds": [
         "b-4f89c27742366675"
       ],
-      "start": 85.76,
-      "end": 89.68,
+      "start": 85.84,
+      "end": 89.76,
       "startOffset": 0,
       "endOffset": 27,
       "text": "Orodje 1: Glava, srce, roka"
@@ -747,8 +747,8 @@
       "blockIds": [
         "b-d05655effd4fb6e3"
       ],
-      "start": 89.68,
-      "end": 94.32000000000001,
+      "start": 89.76,
+      "end": 94.4,
       "startOffset": 0,
       "endOffset": 66,
       "text": "To je načelo, ki ga imejte v mislih vedno, ko aktivirate skupnost."
@@ -758,8 +758,8 @@
       "blockIds": [
         "b-d4081b8597b37ada"
       ],
-      "start": 94.32000000000001,
-      "end": 97.08000000000001,
+      "start": 94.4,
+      "end": 97.16000000000001,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Glava: Kako lahko dosežemo cilj?"
@@ -769,8 +769,8 @@
       "blockIds": [
         "b-d4081b8597b37ada"
       ],
-      "start": 97.28,
-      "end": 100.08000000000001,
+      "start": 97.36,
+      "end": 100.16000000000001,
       "startOffset": 33,
       "endOffset": 64,
       "text": "Strategija, taktike, argumenti."
@@ -780,8 +780,8 @@
       "blockIds": [
         "b-4a6a7639101158cb"
       ],
-      "start": 100.08000000000001,
-      "end": 102.68,
+      "start": 100.16000000000001,
+      "end": 102.76,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Srce: Kaj ljudi gane?"
@@ -791,8 +791,8 @@
       "blockIds": [
         "b-4a6a7639101158cb"
       ],
-      "start": 102.96000000000001,
-      "end": 110.72000000000001,
+      "start": 103.04,
+      "end": 110.80000000000001,
       "startOffset": 22,
       "endOffset": 128,
       "text": "Nevarna pot vnuka v šolo, spomin na otroško igro na ulici, strah pred boleznijo zaradi onesnaženega zraka."
@@ -802,8 +802,8 @@
       "blockIds": [
         "b-c94db9d47026e2f6"
       ],
-      "start": 110.72000000000001,
-      "end": 116.48000000000002,
+      "start": 110.80000000000001,
+      "end": 116.56000000000002,
       "startOffset": 0,
       "endOffset": 74,
       "text": "Roka: S katerim vzvodom lahko dosežemo cilj in kako lahko ljudje ukrepajo?"
@@ -813,8 +813,8 @@
       "blockIds": [
         "b-c94db9d47026e2f6"
       ],
-      "start": 116.80000000000001,
-      "end": 122.4,
+      "start": 116.88000000000001,
+      "end": 122.48000000000002,
       "startOffset": 75,
       "endOffset": 147,
       "text": "Vedno ponudite nekaj konkretnega – nalogo, dogodek, možnost sodelovanja."
@@ -824,8 +824,8 @@
       "blockIds": [
         "b-6d3a781342fea1fb"
       ],
-      "start": 122.4,
-      "end": 126.56,
+      "start": 122.48000000000002,
+      "end": 126.64000000000001,
       "startOffset": 0,
       "endOffset": 56,
       "text": "Gibanje od spodaj lahko raste le, če nagovorite vse tri."
@@ -835,8 +835,8 @@
       "blockIds": [
         "b-a193736b97ad76f6"
       ],
-      "start": 126.56,
-      "end": 128.16,
+      "start": 126.64000000000001,
+      "end": 128.24,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Vzemite si minuto"
@@ -846,8 +846,8 @@
       "blockIds": [
         "b-7c0fdac5b3a6f01e"
       ],
-      "start": 128.16,
-      "end": 129.44,
+      "start": 128.24,
+      "end": 129.52,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Kje je vaše srce?"
@@ -857,8 +857,8 @@
       "blockIds": [
         "b-7c0fdac5b3a6f01e"
       ],
-      "start": 129.52,
-      "end": 135.07999999999998,
+      "start": 129.60000000000002,
+      "end": 135.16,
       "startOffset": 18,
       "endOffset": 90,
       "text": "Kaj vas žene, da se še naprej borite za mesta, prijaznejša za življenje?"
@@ -868,8 +868,8 @@
       "blockIds": [
         "b-7c0fdac5b3a6f01e"
       ],
-      "start": 135.44,
-      "end": 138.32,
+      "start": 135.52,
+      "end": 138.4,
       "startOffset": 91,
       "endOffset": 134,
       "text": "Vrnite se k temu, ko ne veste, kako naprej."
@@ -879,8 +879,8 @@
       "blockIds": [
         "b-ff61c7dfdea1ffc3"
       ],
-      "start": 138.32,
-      "end": 141.35999999999999,
+      "start": 138.4,
+      "end": 141.44,
       "startOffset": 0,
       "endOffset": 28,
       "text": "Orodje 2: Spekter zaveznikov"
@@ -890,8 +890,8 @@
       "blockIds": [
         "b-957feb5002b98d88"
       ],
-      "start": 141.35999999999999,
-      "end": 143.51999999999998,
+      "start": 141.44,
+      "end": 143.6,
       "startOffset": 0,
       "endOffset": 30,
       "text": "Koga pravzaprav želite doseči?"
@@ -901,8 +901,8 @@
       "blockIds": [
         "b-957feb5002b98d88"
       ],
-      "start": 143.99999999999997,
-      "end": 147.51999999999998,
+      "start": 144.07999999999998,
+      "end": 147.6,
       "startOffset": 31,
       "endOffset": 84,
       "text": "Pobude se pogosto preveč osredotočajo na nasprotnike."
@@ -912,8 +912,8 @@
       "blockIds": [
         "b-957feb5002b98d88"
       ],
-      "start": 148.07999999999998,
-      "end": 154.79999999999998,
+      "start": 148.16,
+      "end": 154.88,
       "startOffset": 85,
       "endOffset": 180,
       "text": "Spekter zaveznikov Georgea Lakeyja (Training for Change) ljudi okoli vas razvrsti v pet skupin:"
@@ -923,8 +923,8 @@
       "blockIds": [
         "b-db73f514e1cc26ea"
       ],
-      "start": 154.79999999999998,
-      "end": 161.11999999999998,
+      "start": 154.88,
+      "end": 161.2,
       "startOffset": 0,
       "endOffset": 86,
       "text": "Polkrog s petimi skupinami in puščicami od dejavnega nasprotovanja do dejavne podpore."
@@ -934,8 +934,8 @@
       "blockIds": [
         "b-0a13725b3dd29054"
       ],
-      "start": 161.11999999999998,
-      "end": 164.83999999999997,
+      "start": 161.2,
+      "end": 164.92,
       "startOffset": 0,
       "endOffset": 53,
       "text": "Cilj ni vseh naenkrat spremeniti v dejavne zaveznike."
@@ -945,8 +945,8 @@
       "blockIds": [
         "b-0a13725b3dd29054"
       ],
-      "start": 165.11999999999998,
-      "end": 168.95999999999998,
+      "start": 165.2,
+      "end": 169.04,
       "startOffset": 54,
       "endOffset": 111,
       "text": "Ključno je eno skupino premakniti za en korak bližje vam."
@@ -956,8 +956,8 @@
       "blockIds": [
         "b-0a13725b3dd29054"
       ],
-      "start": 169.43999999999997,
-      "end": 174.23999999999998,
+      "start": 169.51999999999998,
+      "end": 174.32,
       "startOffset": 112,
       "endOffset": 183,
       "text": "Začnite na strani zaveznikov, nasprotnike pa za zdaj pustite ob strani."
@@ -967,8 +967,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 174.23999999999998,
-      "end": 176.48,
+      "start": 174.32,
+      "end": 176.56,
       "startOffset": 0,
       "endOffset": 27,
       "text": "Skupina: Dejavni zavezniki."
@@ -978,8 +978,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 176.71999999999997,
-      "end": 183.55999999999997,
+      "start": 176.79999999999998,
+      "end": 183.64,
       "startOffset": 28,
       "endOffset": 116,
       "text": "Kaj storiti: Gradite trdne odnose, predvsem z osebnimi srečanji, dogodki in delavnicami."
@@ -989,8 +989,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 183.76,
-      "end": 186.07999999999998,
+      "start": 183.84,
+      "end": 186.16,
       "startOffset": 117,
       "endOffset": 148,
       "text": "Ponudite jim konkretno nalogo.."
@@ -1000,8 +1000,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 186.15999999999997,
-      "end": 188.32,
+      "start": 186.23999999999998,
+      "end": 188.4,
       "startOffset": 150,
       "endOffset": 177,
       "text": "Skupina: Pasivni zavezniki."
@@ -1011,8 +1011,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 188.71999999999997,
-      "end": 198.71999999999997,
+      "start": 188.79999999999998,
+      "end": 198.79999999999998,
       "startOffset": 178,
       "endOffset": 317,
       "text": "Kaj storiti: Ugotovite, kaj jih ohranja pasivne, nato ponudite majhen, konkreten korak – na primer peko peciva za naslednjo igralno ulico.."
@@ -1022,8 +1022,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 198.79999999999998,
-      "end": 200.43999999999997,
+      "start": 198.88,
+      "end": 200.51999999999998,
       "startOffset": 319,
       "endOffset": 338,
       "text": "Skupina: Nevtralni."
@@ -1033,8 +1033,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 200.64,
-      "end": 204.2,
+      "start": 200.72,
+      "end": 204.28,
       "startOffset": 339,
       "endOffset": 390,
       "text": "Kaj storiti: Lahko se premaknejo v katerokoli smer."
@@ -1044,8 +1044,8 @@
       "blockIds": [
         "b-c912e346f21d3b53"
       ],
-      "start": 204.39999999999998,
-      "end": 210.48,
+      "start": 204.48,
+      "end": 210.56,
       "startOffset": 391,
       "endOffset": 478,
       "text": "Predstavite se: s trkanjem na vrata, informacijsko stojnico na svoji ulici ali letaki.."
@@ -1055,8 +1055,8 @@
       "blockIds": [
         "b-e131975eca2b4aea"
       ],
-      "start": 210.48,
-      "end": 214.56,
+      "start": 210.56,
+      "end": 214.64000000000001,
       "startOffset": 0,
       "endOffset": 58,
       "text": "Nasprotniki so pogosto glasni, zato se zdijo številčnejši."
@@ -1066,8 +1066,8 @@
       "blockIds": [
         "b-e131975eca2b4aea"
       ],
-      "start": 215.04,
-      "end": 218,
+      "start": 215.12,
+      "end": 218.08,
       "startOffset": 59,
       "endOffset": 100,
       "text": "Toda katera skupina je običajno največja?"
@@ -1077,8 +1077,8 @@
       "blockIds": [
         "b-e131975eca2b4aea"
       ],
-      "start": 218.64,
-      "end": 223.6,
+      "start": 218.72,
+      "end": 223.68,
       "startOffset": 101,
       "endOffset": 164,
       "text": "Nevtralni – zato se osredotočite nanje in na pasivne zaveznike."
@@ -1088,8 +1088,8 @@
       "blockIds": [
         "b-5e12762df5032a34"
       ],
-      "start": 223.6,
-      "end": 225.68,
+      "start": 223.68,
+      "end": 225.76000000000002,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Preizkusite s svojo pobudo"
@@ -1099,8 +1099,8 @@
       "blockIds": [
         "b-4add4b7f92d2f972"
       ],
-      "start": 225.68,
-      "end": 228.96,
+      "start": 225.76000000000002,
+      "end": 229.04000000000002,
       "startOffset": 0,
       "endOffset": 45,
       "text": "Spekter natisnite ali narišite na velik list."
@@ -1110,8 +1110,8 @@
       "blockIds": [
         "b-4add4b7f92d2f972"
       ],
-      "start": 229.44,
-      "end": 239.28,
+      "start": 229.52,
+      "end": 239.36,
       "startOffset": 46,
       "endOffset": 182,
       "text": "Akterje okoli svoje pobude – lokalne politike, šole, kavarne, druge pobude – napišite na samolepilne listke in jih postavite na spekter."
@@ -1121,8 +1121,8 @@
       "blockIds": [
         "b-4add4b7f92d2f972"
       ],
-      "start": 239.52,
-      "end": 241.68,
+      "start": 239.60000000000002,
+      "end": 241.76000000000002,
       "startOffset": 183,
       "endOffset": 208,
       "text": "Nato določite prvi korak."
@@ -1132,8 +1132,8 @@
       "blockIds": [
         "b-b6ceeb86fea7c70e"
       ],
-      "start": 241.68,
-      "end": 253.227,
+      "start": 241.76000000000002,
+      "end": 253.30700000000002,
       "startOffset": 0,
       "endOffset": 152,
       "text": "Primer: Na ustanovni delavnici nemške pobude za superblok je skupina lokalno šolo – starše in otroke – postavila med »pasivne zaveznike« in »nevtralne«."
@@ -1143,8 +1143,8 @@
       "blockIds": [
         "b-b6ceeb86fea7c70e"
       ],
-      "start": 253.44,
-      "end": 256.08,
+      "start": 253.52,
+      "end": 256.16,
       "startOffset": 153,
       "endOffset": 192,
       "text": "Pred šolo so organizirali akcijski dan."
@@ -1154,8 +1154,8 @@
       "blockIds": [
         "b-b6ceeb86fea7c70e"
       ],
-      "start": 256.32,
-      "end": 260.32,
+      "start": 256.40000000000003,
+      "end": 260.40000000000003,
       "startOffset": 193,
       "endOffset": 256,
       "text": "Ljudje so spoznali pobudo in nekateri so se ji nato pridružili."
@@ -1165,8 +1165,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 260.32,
-      "end": 262.24,
+      "start": 260.40000000000003,
+      "end": 262.32000000000005,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Vprašanje za razmislek."
@@ -1176,8 +1176,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 262.56,
-      "end": 264.71999999999997,
+      "start": 262.64000000000004,
+      "end": 264.8,
       "startOffset": 24,
       "endOffset": 55,
       "text": "Kaj je cilj spektra zaveznikov?"
@@ -1187,8 +1187,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 265.36,
-      "end": 268.08,
+      "start": 265.44000000000005,
+      "end": 268.16,
       "startOffset": 56,
       "endOffset": 95,
       "text": "Najprej prepričati dejavne nasprotnike."
@@ -1198,8 +1198,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 268.71999999999997,
-      "end": 272.12,
+      "start": 268.8,
+      "end": 272.20000000000005,
       "startOffset": 96,
       "endOffset": 142,
       "text": "Eno skupino premakniti za en korak bližje vam."
@@ -1209,8 +1209,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 272.4,
-      "end": 275.8,
+      "start": 272.48,
+      "end": 275.88000000000005,
       "startOffset": 143,
       "endOffset": 187,
       "text": "Vse naenkrat spremeniti v dejavne zaveznike."
@@ -1220,8 +1220,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 276.15999999999997,
-      "end": 278.15999999999997,
+      "start": 276.24,
+      "end": 278.24,
       "startOffset": 188,
       "endOffset": 221,
       "text": "Vzemite si trenutek za razmislek."
@@ -1231,8 +1231,8 @@
       "blockIds": [
         "b-324ada782c0e4ba1"
       ],
-      "start": 281.88,
-      "end": 286.36,
+      "start": 281.96000000000004,
+      "end": 286.44000000000005,
       "startOffset": 222,
       "endOffset": 277,
       "text": "Odgovor: Eno skupino premakniti za en korak bližje vam."
@@ -1242,8 +1242,8 @@
       "blockIds": [
         "b-8feb42c09fdee315"
       ],
-      "start": 286.36,
-      "end": 289.24,
+      "start": 286.44000000000005,
+      "end": 289.32000000000005,
       "startOffset": 0,
       "endOffset": 25,
       "text": "Orodje 3: Osebni pogovori"
@@ -1253,8 +1253,8 @@
       "blockIds": [
         "b-63c8a7efe9378995"
       ],
-      "start": 289.24,
-      "end": 294.36,
+      "start": 289.32000000000005,
+      "end": 294.44000000000005,
       "startOffset": 0,
       "endOffset": 68,
       "text": "En pogovor iz oči v oči je vreden več kot pet sporočil na WhatsAppu."
@@ -1264,8 +1264,8 @@
       "blockIds": [
         "b-e7dbf89de30ea87a"
       ],
-      "start": 294.36,
-      "end": 296.84000000000003,
+      "start": 294.44000000000005,
+      "end": 296.9200000000001,
       "startOffset": 0,
       "endOffset": 35,
       "text": "Pogovori ostanejo ljudem v spominu."
@@ -1275,8 +1275,8 @@
       "blockIds": [
         "b-e7dbf89de30ea87a"
       ],
-      "start": 297.24,
-      "end": 305.88,
+      "start": 297.32000000000005,
+      "end": 305.96000000000004,
       "startOffset": 36,
       "endOffset": 154,
       "text": "Pomagajo ugotoviti, kaj jih gane, jezi ali mu daje upanje – in jih navdušiti, da se pridružijo vašemu načrtu za zmago."
@@ -1286,8 +1286,8 @@
       "blockIds": [
         "b-32026066d5875154"
       ],
-      "start": 305.88,
-      "end": 306.6,
+      "start": 305.96000000000004,
+      "end": 306.68000000000006,
       "startOffset": 0,
       "endOffset": 5,
       "text": "Kdaj?"
@@ -1297,8 +1297,8 @@
       "blockIds": [
         "b-32026066d5875154"
       ],
-      "start": 306.84,
-      "end": 311.8,
+      "start": 306.92,
+      "end": 311.88000000000005,
       "startOffset": 6,
       "endOffset": 82,
       "text": "Na začetku pobude, da ugotovite, katera vprašanja so v soseski res pomembna."
@@ -1308,8 +1308,8 @@
       "blockIds": [
         "b-32026066d5875154"
       ],
-      "start": 312.28,
-      "end": 319.48,
+      "start": 312.36,
+      "end": 319.56000000000006,
       "startOffset": 83,
       "endOffset": 181,
       "text": "Pozneje, da pasivne zaveznike spodbudite k dejavnosti, ljudi povabite na zbor ali zberete podpise."
@@ -1319,8 +1319,8 @@
       "blockIds": [
         "b-e0bad3bbc5b6bcda"
       ],
-      "start": 319.48,
-      "end": 326.12,
+      "start": 319.56000000000006,
+      "end": 326.20000000000005,
       "startOffset": 0,
       "endOffset": 82,
       "text": "Kje? – ali v uličnih pogovorih na avtobusni postaji, pred trgovino ali na igrišču."
@@ -1330,8 +1330,8 @@
       "blockIds": [
         "b-50cf29824e04f998"
       ],
-      "start": 326.12,
-      "end": 326.68,
+      "start": 326.20000000000005,
+      "end": 326.76000000000005,
       "startOffset": 0,
       "endOffset": 5,
       "text": "Kako?"
@@ -1341,8 +1341,8 @@
       "blockIds": [
         "b-50cf29824e04f998"
       ],
-      "start": 327.16,
-      "end": 330.92,
+      "start": 327.24000000000007,
+      "end": 331.00000000000006,
       "startOffset": 6,
       "endOffset": 78,
       "text": "Sledite tem šestim korakom s primeri nagovorov (kliknite za razširitev):"
@@ -1352,8 +1352,8 @@
       "blockIds": [
         "b-5eac41264d7fc225"
       ],
-      "start": 330.92,
-      "end": 331.24,
+      "start": 331.00000000000006,
+      "end": 331.32000000000005,
       "startOffset": 0,
       "endOffset": 2,
       "text": "1."
@@ -1363,8 +1363,8 @@
       "blockIds": [
         "b-5eac41264d7fc225"
       ],
-      "start": 331.32,
-      "end": 332.52000000000004,
+      "start": 331.40000000000003,
+      "end": 332.6000000000001,
       "startOffset": 3,
       "endOffset": 15,
       "text": "Predstavitev"
@@ -1374,8 +1374,8 @@
       "blockIds": [
         "b-10d1ac5feb16be48"
       ],
-      "start": 332.52000000000004,
-      "end": 337.8,
+      "start": 332.6000000000001,
+      "end": 337.88000000000005,
       "startOffset": 0,
       "endOffset": 63,
       "text": "»Živjo, ime mi je … Živim v bližini in sem del sosedske pobude."
@@ -1385,8 +1385,8 @@
       "blockIds": [
         "b-10d1ac5feb16be48"
       ],
-      "start": 338.04,
-      "end": 341.56000000000006,
+      "start": 338.12000000000006,
+      "end": 341.6400000000001,
       "startOffset": 64,
       "endOffset": 117,
       "text": "Danes se pogovarjamo z veliko ljudmi v naši soseski.«"
@@ -1396,8 +1396,8 @@
       "blockIds": [
         "b-78822c86bb5508af"
       ],
-      "start": 341.56000000000006,
-      "end": 342.24000000000007,
+      "start": 341.6400000000001,
+      "end": 342.3200000000001,
       "startOffset": 0,
       "endOffset": 2,
       "text": "2."
@@ -1407,8 +1407,8 @@
       "blockIds": [
         "b-78822c86bb5508af"
       ],
-      "start": 342.44000000000005,
-      "end": 344.9200000000001,
+      "start": 342.5200000000001,
+      "end": 345.0000000000001,
       "startOffset": 3,
       "endOffset": 28,
       "text": "Ugotovite, kaj osebo gane"
@@ -1418,8 +1418,8 @@
       "blockIds": [
         "b-b94353969a8c1920"
       ],
-      "start": 344.9200000000001,
-      "end": 350.68000000000006,
+      "start": 345.0000000000001,
+      "end": 350.7600000000001,
       "startOffset": 0,
       "endOffset": 81,
       "text": "Vprašajte, kako doživlja razmere: »Kako se počutite glede prometa v naši soseski?"
@@ -1429,8 +1429,8 @@
       "blockIds": [
         "b-b94353969a8c1920"
       ],
-      "start": 351.1600000000001,
-      "end": 352.9200000000001,
+      "start": 351.2400000000001,
+      "end": 353.0000000000001,
       "startOffset": 82,
       "endOffset": 108,
       "text": "Kaj bi želeli spremeniti?«"
@@ -1440,8 +1440,8 @@
       "blockIds": [
         "b-b94353969a8c1920"
       ],
-      "start": 353.24000000000007,
-      "end": 360.36000000000007,
+      "start": 353.3200000000001,
+      "end": 360.4400000000001,
       "startOffset": 109,
       "endOffset": 203,
       "text": "Nato vprašajte podrobneje: »Kaj to pomeni za vas in vašo družino oziroma vsakdanje življenje?«"
@@ -1451,8 +1451,8 @@
       "blockIds": [
         "b-618e0b23d0c969dd"
       ],
-      "start": 360.36000000000007,
-      "end": 360.9200000000001,
+      "start": 360.4400000000001,
+      "end": 361.0000000000001,
       "startOffset": 0,
       "endOffset": 2,
       "text": "3."
@@ -1462,8 +1462,8 @@
       "blockIds": [
         "b-618e0b23d0c969dd"
       ],
-      "start": 361.32000000000005,
-      "end": 363.64000000000004,
+      "start": 361.4000000000001,
+      "end": 363.7200000000001,
       "startOffset": 3,
       "endOffset": 30,
       "text": "Poudarite nujnost ukrepanja"
@@ -1473,8 +1473,8 @@
       "blockIds": [
         "b-35adf47bc985debb"
       ],
-      "start": 363.64000000000004,
-      "end": 369.72,
+      "start": 363.7200000000001,
+      "end": 369.80000000000007,
       "startOffset": 0,
       "endOffset": 86,
       "text": "Pomagajte prepoznati, da sedanje stanje ni nespremenljivo: »Kdo je po vašem odgovoren?"
@@ -1484,8 +1484,8 @@
       "blockIds": [
         "b-35adf47bc985debb"
       ],
-      "start": 370.12000000000006,
-      "end": 371.80000000000007,
+      "start": 370.2000000000001,
+      "end": 371.8800000000001,
       "startOffset": 87,
       "endOffset": 110,
       "text": "Kaj preprečuje rešitev?"
@@ -1495,8 +1495,8 @@
       "blockIds": [
         "b-35adf47bc985debb"
       ],
-      "start": 372.04,
-      "end": 377.80000000000007,
+      "start": 372.12000000000006,
+      "end": 377.8800000000001,
       "startOffset": 111,
       "endOffset": 195,
       "text": "Se vam ne zdi nepravično, da avtomobili dobijo toliko prostora, pešci pa tako malo?«"
@@ -1506,8 +1506,8 @@
       "blockIds": [
         "b-12055aa91d0606ee"
       ],
-      "start": 377.80000000000007,
-      "end": 378.5200000000001,
+      "start": 377.8800000000001,
+      "end": 378.60000000000014,
       "startOffset": 0,
       "endOffset": 2,
       "text": "4."
@@ -1517,8 +1517,8 @@
       "blockIds": [
         "b-12055aa91d0606ee"
       ],
-      "start": 379.00000000000006,
-      "end": 380.8400000000001,
+      "start": 379.0800000000001,
+      "end": 380.92000000000013,
       "startOffset": 3,
       "endOffset": 21,
       "text": "Vaš načrt za uspeh"
@@ -1528,8 +1528,8 @@
       "blockIds": [
         "b-329391b341091de8"
       ],
-      "start": 380.8400000000001,
-      "end": 382.8400000000001,
+      "start": 380.92000000000013,
+      "end": 382.92000000000013,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Šele zdaj ste na vrsti vi."
@@ -1539,8 +1539,8 @@
       "blockIds": [
         "b-329391b341091de8"
       ],
-      "start": 383.1600000000001,
-      "end": 390.8930000000001,
+      "start": 383.2400000000001,
+      "end": 390.9730000000001,
       "startOffset": 27,
       "endOffset": 123,
       "text": "»Rekli ste … Veliko ljudi, s katerimi smo govorili, čuti enako … Zato smo se odločili ukrepati.«"
@@ -1550,8 +1550,8 @@
       "blockIds": [
         "b-329391b341091de8"
       ],
-      "start": 391.0800000000001,
-      "end": 402.2800000000001,
+      "start": 391.16000000000014,
+      "end": 402.3600000000001,
       "startOffset": 124,
       "endOffset": 268,
       "text": "Pojasnite, kaj vaša pobuda načrtuje – demonstracijo, peticijo, pogovore z lokalnimi politiki – in jasno povejte: to bo uspelo le, če sodelujemo."
@@ -1561,8 +1561,8 @@
       "blockIds": [
         "b-feb78832ab268b70"
       ],
-      "start": 402.2800000000001,
-      "end": 402.7600000000001,
+      "start": 402.3600000000001,
+      "end": 402.84000000000015,
       "startOffset": 0,
       "endOffset": 2,
       "text": "5."
@@ -1572,8 +1572,8 @@
       "blockIds": [
         "b-feb78832ab268b70"
       ],
-      "start": 403.1600000000001,
-      "end": 404.7600000000001,
+      "start": 403.2400000000001,
+      "end": 404.84000000000015,
       "startOffset": 3,
       "endOffset": 21,
       "text": "Konkretno povabilo"
@@ -1583,8 +1583,8 @@
       "blockIds": [
         "b-387b08a39aea52fd"
       ],
-      "start": 404.7600000000001,
-      "end": 407.92000000000013,
+      "start": 404.84000000000015,
+      "end": 408.00000000000017,
       "startOffset": 0,
       "endOffset": 43,
       "text": "Neposredno vprašanje: »Se boste pridružili?"
@@ -1594,8 +1594,8 @@
       "blockIds": [
         "b-387b08a39aea52fd"
       ],
-      "start": 408.1200000000001,
-      "end": 409.6400000000001,
+      "start": 408.20000000000016,
+      "end": 409.72000000000014,
       "startOffset": 44,
       "endOffset": 66,
       "text": "Lahko računam na vas?«"
@@ -1605,8 +1605,8 @@
       "blockIds": [
         "b-17bae1cf216a864b"
       ],
-      "start": 409.6400000000001,
-      "end": 410.4000000000001,
+      "start": 409.72000000000014,
+      "end": 410.48000000000013,
       "startOffset": 0,
       "endOffset": 2,
       "text": "6."
@@ -1616,8 +1616,8 @@
       "blockIds": [
         "b-17bae1cf216a864b"
       ],
-      "start": 410.6000000000001,
-      "end": 411.8000000000001,
+      "start": 410.6800000000001,
+      "end": 411.88000000000017,
       "startOffset": 3,
       "endOffset": 18,
       "text": "Naslednji korak"
@@ -1627,8 +1627,8 @@
       "blockIds": [
         "b-89adc5be4351461a"
       ],
-      "start": 411.8000000000001,
-      "end": 416.42000000000013,
+      "start": 411.88000000000017,
+      "end": 416.50000000000017,
       "startOffset": 0,
       "endOffset": 65,
       "text": "Vedno končajte s konkretnim dogovorom: »Se vidimo na srečanju …?«"
@@ -1638,8 +1638,8 @@
       "blockIds": [
         "b-89adc5be4351461a"
       ],
-      "start": 416.4400000000001,
-      "end": 419.8000000000001,
+      "start": 416.52000000000015,
+      "end": 419.88000000000017,
       "startOffset": 66,
       "endOffset": 98,
       "text": "ali »Dodal/a vas bom v skupino.«"
@@ -1649,8 +1649,8 @@
       "blockIds": [
         "b-2549431604b7c407"
       ],
-      "start": 419.8000000000001,
-      "end": 425.60000000000014,
+      "start": 419.88000000000017,
+      "end": 425.6800000000002,
       "startOffset": 0,
       "endOffset": 48,
       "text": "Zlato pravilo: 20 % govorjenja, 80 % poslušanja."
@@ -1660,8 +1660,8 @@
       "blockIds": [
         "b-2549431604b7c407"
       ],
-      "start": 425.8800000000001,
-      "end": 430.92000000000013,
+      "start": 425.96000000000015,
+      "end": 431.00000000000017,
       "startOffset": 49,
       "endOffset": 120,
       "text": "Hodite v parih, pripravite kratek scenarij in prej vadite s partnerjem."
@@ -1671,8 +1671,8 @@
       "blockIds": [
         "b-2549431604b7c407"
       ],
-      "start": 431.16000000000014,
-      "end": 435.0000000000001,
+      "start": 431.2400000000002,
+      "end": 435.08000000000015,
       "startOffset": 121,
       "endOffset": 172,
       "text": "Vedno si zapisujte – in zbirajte kontaktne podatke."
@@ -1682,8 +1682,8 @@
       "blockIds": [
         "b-585b12516c8aef31"
       ],
-      "start": 435.0000000000001,
-      "end": 438.04000000000013,
+      "start": 435.08000000000015,
+      "end": 438.1200000000002,
       "startOffset": 0,
       "endOffset": 28,
       "text": "Orodje 4: Upravljanje stikov"
@@ -1693,8 +1693,8 @@
       "blockIds": [
         "b-820f7c6416c6346f"
       ],
-      "start": 438.04000000000013,
-      "end": 442.20000000000016,
+      "start": 438.1200000000002,
+      "end": 442.2800000000002,
       "startOffset": 0,
       "endOffset": 60,
       "text": "Upravljanje stikov zveni preprosto, a je pogosto podcenjeno."
@@ -1704,8 +1704,8 @@
       "blockIds": [
         "b-820f7c6416c6346f"
       ],
-      "start": 442.76000000000016,
-      "end": 454.52000000000015,
+      "start": 442.8400000000002,
+      "end": 454.6000000000002,
       "startOffset": 61,
       "endOffset": 219,
       "text": "Zberite več kot e-poštni naslov: telefonsko številko, teme, ki so osebi pomembne (njihovo srce), in posebne spretnosti – morda zna kdo izdelati spletno stran."
@@ -1715,8 +1715,8 @@
       "blockIds": [
         "b-8b6ded039e4409de"
       ],
-      "start": 454.52000000000015,
-      "end": 462.84000000000015,
+      "start": 454.6000000000002,
+      "end": 462.9200000000002,
       "startOffset": 0,
       "endOffset": 119,
       "text": "Nato te informacije uporabite: ljudi osebno povabite na dogodke o njihovih temah ali jih pokličite s konkretno prošnjo."
@@ -1726,8 +1726,8 @@
       "blockIds": [
         "b-8b6ded039e4409de"
       ],
-      "start": 463.32000000000016,
-      "end": 469.40000000000015,
+      "start": 463.4000000000002,
+      "end": 469.4800000000002,
       "startOffset": 120,
       "endOffset": 210,
       "text": "Za začetek zadostuje preglednica; pojavljajo se tudi namenske aplikacije za organiziranje."
@@ -1737,8 +1737,8 @@
       "blockIds": [
         "b-2f21b5cb29fce242"
       ],
-      "start": 469.40000000000015,
-      "end": 472.6800000000001,
+      "start": 469.4800000000002,
+      "end": 472.76000000000016,
       "startOffset": 0,
       "endOffset": 30,
       "text": "Orodje 5: Delitev odgovornosti"
@@ -1748,8 +1748,8 @@
       "blockIds": [
         "b-22b56de24abf1cd1"
       ],
-      "start": 472.6800000000001,
-      "end": 477.8800000000001,
+      "start": 472.76000000000016,
+      "end": 477.96000000000015,
       "startOffset": 0,
       "endOffset": 69,
       "text": "Le tisti, ki prevzamejo odgovornost za izvedbo nalog, so del gibanja."
@@ -1759,8 +1759,8 @@
       "blockIds": [
         "b-aef22aad65419f43"
       ],
-      "start": 477.8800000000001,
-      "end": 483.9600000000001,
+      "start": 477.96000000000015,
+      "end": 484.04000000000013,
       "startOffset": 0,
       "endOffset": 88,
       "text": "Stabilne skupine potrebujejo deljeno odgovornost, ki ne sme sloneti le na peščici ljudi."
@@ -1770,8 +1770,8 @@
       "blockIds": [
         "b-eff00f108592aab1"
       ],
-      "start": 483.9600000000001,
-      "end": 491.9600000000001,
+      "start": 484.04000000000013,
+      "end": 492.04000000000013,
       "startOffset": 0,
       "endOffset": 98,
       "text": "Vprašajte osebno: Če v sobi z 20 ljudmi vprašate, kdo bo prevzel nalogo, nihče ne bo dvignil roke."
@@ -1781,8 +1781,8 @@
       "blockIds": [
         "b-eff00f108592aab1"
       ],
-      "start": 492.0400000000001,
-      "end": 497.8800000000001,
+      "start": 492.1200000000001,
+      "end": 497.96000000000015,
       "startOffset": 99,
       "endOffset": 180,
       "text": "Vprašajte nekoga neposredno pred srečanjem ali po njem in večina vam bo rekla da."
@@ -1792,8 +1792,8 @@
       "blockIds": [
         "b-52e7f4a9b29b80fd"
       ],
-      "start": 497.8800000000001,
-      "end": 503.6400000000001,
+      "start": 497.96000000000015,
+      "end": 503.72000000000014,
       "startOffset": 0,
       "endOffset": 71,
       "text": "Delo v parih: Novo osebo povežite z izkušeno, tudi pri majhnih nalogah."
@@ -1803,8 +1803,8 @@
       "blockIds": [
         "b-a46463aec41398ad"
       ],
-      "start": 503.6400000000001,
-      "end": 520.2,
+      "start": 503.72000000000014,
+      "end": 520.2800000000001,
       "startOffset": 0,
       "endOffset": 228,
       "text": "Delegirajte navzven: Nič ni narobe, če znotraj vaše iniciative obstaja jedrna skupina, a naloge še naprej predajajte manj dejavnim članom, ki redko pridejo na srečanja: razdeljevanje letakov, zbiranje podpisov, risanje plakatov."
@@ -1814,8 +1814,8 @@
       "blockIds": [
         "b-cf4bb3c12f935211"
       ],
-      "start": 520.2,
-      "end": 521.96,
+      "start": 520.2800000000001,
+      "end": 522.0400000000001,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Nauki iz razprave"
@@ -1825,8 +1825,8 @@
       "blockIds": [
         "b-7937fbc72c56a1dd"
       ],
-      "start": 521.96,
-      "end": 528.84,
+      "start": 522.0400000000001,
+      "end": 528.9200000000001,
       "startOffset": 0,
       "endOffset": 91,
       "text": "Bodite dostopni: Predstavite se kot pobuda z jasnim ciljem, ne kot konzorcij strokovnjakov."
@@ -1836,8 +1836,8 @@
       "blockIds": [
         "b-b33a496de5ad8d37"
       ],
-      "start": 528.84,
-      "end": 536.6,
+      "start": 528.9200000000001,
+      "end": 536.6800000000001,
       "startOffset": 0,
       "endOffset": 103,
       "text": "Poiščite skupne koristi: Ločena kolesarska steza lahko izboljša razmere tudi za avtobuse in avtomobile."
@@ -1847,8 +1847,8 @@
       "blockIds": [
         "b-c5aea23c69aeccb4"
       ],
-      "start": 536.6,
-      "end": 545.8000000000001,
+      "start": 536.6800000000001,
+      "end": 545.8800000000001,
       "startOffset": 0,
       "endOffset": 128,
       "text": "Poznajte dejstva: Ob zaporah ulic izhlapevanje prometa pogosto pomeni, da se promet zmanjša, namesto da bi se preusmeril drugam."
@@ -1858,8 +1858,8 @@
       "blockIds": [
         "b-f579a64611a61153"
       ],
-      "start": 545.8000000000001,
-      "end": 552.7600000000001,
+      "start": 545.8800000000001,
+      "end": 552.8400000000001,
       "startOffset": 0,
       "endOffset": 94,
       "text": "Razmišljajte ustvarjalno: Predstavitev akcije kot umetniškega projekta lahko odpre nova vrata."
@@ -1869,8 +1869,8 @@
       "blockIds": [
         "b-323a88e6ede57814"
       ],
-      "start": 552.7600000000001,
-      "end": 554.6000000000001,
+      "start": 552.8400000000001,
+      "end": 554.6800000000002,
       "startOffset": 0,
       "endOffset": 22,
       "text": "Ne bojte se pogovorov."
@@ -1880,8 +1880,8 @@
       "blockIds": [
         "b-c4d073d887d2a36e"
       ],
-      "start": 554.6000000000001,
-      "end": 557.0800000000002,
+      "start": 554.6800000000002,
+      "end": 557.1600000000002,
       "startOffset": 0,
       "endOffset": 27,
       "text": "Lastna zgodba in strategija"
@@ -1891,8 +1891,8 @@
       "blockIds": [
         "b-4457184108e465de"
       ],
-      "start": 557.0800000000002,
-      "end": 560.7600000000001,
+      "start": 557.1600000000002,
+      "end": 560.8400000000001,
       "startOffset": 0,
       "endOffset": 44,
       "text": "Vsak načrt za uspeh temelji na jasni zgodbi."
@@ -1902,8 +1902,8 @@
       "blockIds": [
         "b-4457184108e465de"
       ],
-      "start": 561.0800000000002,
-      "end": 565.0000000000001,
+      "start": 561.1600000000002,
+      "end": 565.0800000000002,
       "startOffset": 45,
       "endOffset": 99,
       "text": "Zgodba o vaši iniciativi odgovarja na štiri vprašanja:"
@@ -1913,8 +1913,8 @@
       "blockIds": [
         "b-8c0754001e0f55cb"
       ],
-      "start": 565.0000000000001,
-      "end": 566.6800000000001,
+      "start": 565.0800000000002,
+      "end": 566.7600000000001,
       "startOffset": 0,
       "endOffset": 20,
       "text": "Za kaj se zavzemamo?"
@@ -1924,8 +1924,8 @@
       "blockIds": [
         "b-da95184e9ea36fd6"
       ],
-      "start": 566.6800000000001,
-      "end": 569.48,
+      "start": 566.7600000000001,
+      "end": 569.5600000000001,
       "startOffset": 0,
       "endOffset": 37,
       "text": "Zakaj je prav zdaj primeren trenutek?"
@@ -1935,8 +1935,8 @@
       "blockIds": [
         "b-69d7f24e88eb7cad"
       ],
-      "start": 569.48,
-      "end": 572.36,
+      "start": 569.5600000000001,
+      "end": 572.44,
       "startOffset": 0,
       "endOffset": 33,
       "text": "V sodelovanju s kom smo močnejši?"
@@ -1946,8 +1946,8 @@
       "blockIds": [
         "b-0b2dd94a3a18229c"
       ],
-      "start": 572.36,
-      "end": 574.92,
+      "start": 572.44,
+      "end": 575,
       "startOffset": 0,
       "endOffset": 35,
       "text": "Za katero spremembo si prizadevamo?"
@@ -1957,8 +1957,8 @@
       "blockIds": [
         "b-31e89dd4092d8c09"
       ],
-      "start": 574.92,
-      "end": 589.9599999999999,
+      "start": 575,
+      "end": 590.04,
       "startOffset": 0,
       "endOffset": 194,
       "text": "Wir machen Wien kot primer opisuje kampanjo Platz für Wien: številni podpisi, močan medijski odziv in dunajske volitve leta 2020 naj bi ustvarili politični pritisk za drugačno prometno politiko."
@@ -1968,8 +1968,8 @@
       "blockIds": [
         "b-31e89dd4092d8c09"
       ],
-      "start": 590.28,
-      "end": 595.7199999999999,
+      "start": 590.36,
+      "end": 595.8,
       "startOffset": 195,
       "endOffset": 271,
       "text": "Lokalna pobuda lahko začne v manjšem obsegu, vendar potrebuje enako jasnost."
@@ -1979,8 +1979,8 @@
       "blockIds": [
         "b-4a59e90e998bd879"
       ],
-      "start": 595.7199999999999,
-      "end": 601.8399999999999,
+      "start": 595.8,
+      "end": 601.92,
       "startOffset": 0,
       "endOffset": 87,
       "text": "Teorije sprememb so predpostavke o tem, kako nastajajo družbene in politične spremembe."
@@ -1990,8 +1990,8 @@
       "blockIds": [
         "b-4a59e90e998bd879"
       ],
-      "start": 602.1199999999999,
-      "end": 607.2399999999999,
+      "start": 602.1999999999999,
+      "end": 607.3199999999999,
       "startOffset": 88,
       "endOffset": 158,
       "text": "Pomagajo zavestno izbirati taktike, namesto da preizkušamo vse hkrati."
@@ -2001,8 +2001,8 @@
       "blockIds": [
         "b-4a59e90e998bd879"
       ],
-      "start": 607.56,
-      "end": 635.8799999999999,
+      "start": 607.64,
+      "end": 635.9599999999999,
       "startOffset": 159,
       "endOffset": 527,
       "text": "Za lokalne pobude so posebej koristni trije pogledi: veliki premiki (bistven napredek postane mogoč, ko problem na novo opredelimo, se pojavijo novi akterji ali se odpre priložnost za ukrepanje), delovanje od spodaj (ljudje s skupnim delovanjem gradijo moč) in oblikovanje skupine (skupne vrednote, identiteta in norme ohranjajo zmožnost za ukrepanje znotraj skupine)."
@@ -2012,8 +2012,8 @@
       "blockIds": [
         "b-f3715b2b99811fde"
       ],
-      "start": 635.8799999999999,
-      "end": 638.2799999999999,
+      "start": 635.9599999999999,
+      "end": 638.3599999999999,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Ni vse primerno za vsako pobudo."
@@ -2023,8 +2023,8 @@
       "blockIds": [
         "b-f3715b2b99811fde"
       ],
-      "start": 638.5199999999999,
-      "end": 644.9999999999999,
+      "start": 638.5999999999999,
+      "end": 645.0799999999999,
       "startOffset": 33,
       "endOffset": 123,
       "text": "Majhna skupina naj raje dosledno uporablja dva ali tri ustrezne vzvode kot deset le napol."
@@ -2034,8 +2034,8 @@
       "blockIds": [
         "b-ba42511d66b3c475"
       ],
-      "start": 644.9999999999999,
-      "end": 649.0799999999999,
+      "start": 645.0799999999999,
+      "end": 649.16,
       "startOffset": 0,
       "endOffset": 64,
       "text": "Spodnja tabela prikazuje praktične pristope za različne potrebe."
@@ -2045,8 +2045,8 @@
       "blockIds": [
         "b-ba42511d66b3c475"
       ],
-      "start": 649.6399999999999,
-      "end": 657.2399999999999,
+      "start": 649.7199999999999,
+      "end": 657.3199999999999,
       "startOffset": 65,
       "endOffset": 165,
       "text": "Ozaveščanje javnosti pomeni, da tema postane javno vidna; to ni isto kot doseganje velikih premikov."
@@ -2056,8 +2056,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 657.2399999999999,
-      "end": 659.9599999999999,
+      "start": 657.3199999999999,
+      "end": 660.04,
       "startOffset": 0,
       "endOffset": 39,
       "text": "Če predvsem potrebujete ...: Pozornost."
@@ -2067,8 +2067,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 660.0399999999998,
-      "end": 663.7199999999999,
+      "start": 660.1199999999999,
+      "end": 663.8,
       "startOffset": 40,
       "endOffset": 85,
       "text": "Potem bolj ustreza ...: Ozaveščanje javnosti."
@@ -2078,8 +2078,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 664.1999999999999,
-      "end": 668.2799999999999,
+      "start": 664.28,
+      "end": 668.3599999999999,
       "startOffset": 86,
       "endOffset": 133,
       "text": "Primer: Medijska slika, peticija, vidna akcija."
@@ -2089,8 +2089,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 668.9199999999998,
-      "end": 672.4399999999999,
+      "start": 668.9999999999999,
+      "end": 672.52,
       "startOffset": 135,
       "endOffset": 184,
       "text": "Če predvsem potrebujete ...: Graditi lokalno moč."
@@ -2100,8 +2100,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 672.8399999999999,
-      "end": 676.2399999999999,
+      "start": 672.92,
+      "end": 676.3199999999999,
       "startOffset": 185,
       "endOffset": 233,
       "text": "Potem bolj ustreza ...: Organiziranje od spodaj."
@@ -2111,8 +2111,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 676.4399999999999,
-      "end": 681.1599999999999,
+      "start": 676.52,
+      "end": 681.2399999999999,
       "startOffset": 234,
       "endOffset": 292,
       "text": "Primer: Osebni pogovori, spekter zaveznikov, delitev vlog."
@@ -2122,8 +2122,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 681.6399999999999,
-      "end": 685.0799999999999,
+      "start": 681.7199999999999,
+      "end": 685.16,
       "startOffset": 294,
       "endOffset": 345,
       "text": "Če predvsem potrebujete ...: Stabilizirati skupino."
@@ -2133,8 +2133,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 685.4799999999999,
-      "end": 688.68,
+      "start": 685.56,
+      "end": 688.76,
       "startOffset": 346,
       "endOffset": 390,
       "text": "Potem bolj ustreza ...: Oblikovanje skupine."
@@ -2144,8 +2144,8 @@
       "blockIds": [
         "b-b609852a9916e3c9"
       ],
-      "start": 688.9199999999998,
-      "end": 693.3999999999999,
+      "start": 688.9999999999999,
+      "end": 693.4799999999999,
       "startOffset": 391,
       "endOffset": 442,
       "text": "Primer: Razjasnitev vrednot, rituali, skupni jezik."
@@ -2155,8 +2155,8 @@
       "blockIds": [
         "b-8f6feb7028a2b114"
       ],
-      "start": 693.3999999999999,
-      "end": 695.2399999999999,
+      "start": 693.4799999999999,
+      "end": 695.3199999999999,
       "startOffset": 0,
       "endOffset": 18,
       "text": "Struktura kampanje"
@@ -2166,8 +2166,8 @@
       "blockIds": [
         "b-a19232b5e4cb65c1"
       ],
-      "start": 695.2399999999999,
-      "end": 698.68,
+      "start": 695.3199999999999,
+      "end": 698.76,
       "startOffset": 0,
       "endOffset": 48,
       "text": "Za začetek zadošča preprosta struktura kampanje:"
@@ -2177,8 +2177,8 @@
       "blockIds": [
         "b-dc6d3d964cf8bf2b"
       ],
-      "start": 698.68,
-      "end": 699.4799999999999,
+      "start": 698.76,
+      "end": 699.56,
       "startOffset": 0,
       "endOffset": 6,
       "text": "Prvič."
@@ -2188,8 +2188,8 @@
       "blockIds": [
         "b-dc6d3d964cf8bf2b"
       ],
-      "start": 699.7199999999999,
-      "end": 702.92,
+      "start": 699.8,
+      "end": 703,
       "startOffset": 7,
       "endOffset": 43,
       "text": "Cilj: Kaj naj bo drugače in do kdaj?"
@@ -2199,8 +2199,8 @@
       "blockIds": [
         "b-0699ce398672ac14"
       ],
-      "start": 702.92,
-      "end": 703.68,
+      "start": 703,
+      "end": 703.76,
       "startOffset": 0,
       "endOffset": 7,
       "text": "Drugič."
@@ -2210,8 +2210,8 @@
       "blockIds": [
         "b-0699ce398672ac14"
       ],
-      "start": 703.88,
-      "end": 708.1999999999999,
+      "start": 703.96,
+      "end": 708.28,
       "startOffset": 8,
       "endOffset": 58,
       "text": "Točka odločanja: Kdo lahko to odobri ali prepreči?"
@@ -2221,8 +2221,8 @@
       "blockIds": [
         "b-d4b3bf84ac07572d"
       ],
-      "start": 708.1999999999999,
-      "end": 709.0799999999999,
+      "start": 708.28,
+      "end": 709.16,
       "startOffset": 0,
       "endOffset": 8,
       "text": "Tretjič."
@@ -2232,8 +2232,8 @@
       "blockIds": [
         "b-d4b3bf84ac07572d"
       ],
-      "start": 709.3199999999999,
-      "end": 714.7599999999999,
+      "start": 709.4,
+      "end": 714.8399999999999,
       "startOffset": 9,
       "endOffset": 80,
       "text": "Ciljne skupine: Koga moramo aktivirati, prepričati ali nanj pritisniti?"
@@ -2243,8 +2243,8 @@
       "blockIds": [
         "b-d4b3bf84ac07572d"
       ],
-      "start": 714.9999999999999,
-      "end": 717.16,
+      "start": 715.0799999999999,
+      "end": 717.24,
       "startOffset": 81,
       "endOffset": 110,
       "text": "Uporabite spekter zaveznikov!"
@@ -2254,8 +2254,8 @@
       "blockIds": [
         "b-bb22403a179bdb1c"
       ],
-      "start": 717.16,
-      "end": 718.16,
+      "start": 717.24,
+      "end": 718.24,
       "startOffset": 0,
       "endOffset": 8,
       "text": "Četrtič."
@@ -2265,8 +2265,8 @@
       "blockIds": [
         "b-bb22403a179bdb1c"
       ],
-      "start": 718.36,
-      "end": 722.8399999999999,
+      "start": 718.44,
+      "end": 722.92,
       "startOffset": 9,
       "endOffset": 60,
       "text": "Mejniki: Kateri vidni vmesni cilji kažejo napredek?"
@@ -2276,8 +2276,8 @@
       "blockIds": [
         "b-b79dfce3d011d9ab"
       ],
-      "start": 722.8399999999999,
-      "end": 723.6399999999999,
+      "start": 722.92,
+      "end": 723.7199999999999,
       "startOffset": 0,
       "endOffset": 6,
       "text": "Petič."
@@ -2287,8 +2287,8 @@
       "blockIds": [
         "b-b79dfce3d011d9ab"
       ],
-      "start": 723.8799999999999,
-      "end": 732.8399999999999,
+      "start": 723.9599999999999,
+      "end": 732.92,
       "startOffset": 7,
       "endOffset": 116,
       "text": "Naloge: Kdo prevzame raziskovanje, nagovarjanje ljudi, akcije, dokumentiranje, medije in pogovore s politiki?"
@@ -2298,8 +2298,8 @@
       "blockIds": [
         "b-9ff6ea1cd8ad0bc7"
       ],
-      "start": 732.8399999999999,
-      "end": 733.8,
+      "start": 732.92,
+      "end": 733.88,
       "startOffset": 0,
       "endOffset": 7,
       "text": "Šestič."
@@ -2309,8 +2309,8 @@
       "blockIds": [
         "b-9ff6ea1cd8ad0bc7"
       ],
-      "start": 734.04,
-      "end": 740.68,
+      "start": 734.12,
+      "end": 740.76,
       "startOffset": 8,
       "endOffset": 90,
       "text": "Ritem: Kdaj se skupina sestaja, kdaj javno komunicira in kdaj vrednoti svoje delo?"
@@ -2320,8 +2320,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 740.68,
-      "end": 742.4799999999999,
+      "start": 740.76,
+      "end": 742.56,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Vprašanje za razmislek."
@@ -2331,8 +2331,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 742.76,
-      "end": 745.5999999999999,
+      "start": 742.84,
+      "end": 745.68,
       "startOffset": 24,
       "endOffset": 62,
       "text": "Kateri koraki sodijo v osebni pogovor?"
@@ -2342,8 +2342,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 745.88,
-      "end": 748.1999999999999,
+      "start": 745.96,
+      "end": 748.28,
       "startOffset": 63,
       "endOffset": 89,
       "text": "Ugotoviti, kaj osebo gane."
@@ -2353,8 +2353,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 748.4399999999999,
-      "end": 750.5999999999999,
+      "start": 748.52,
+      "end": 750.68,
       "startOffset": 90,
       "endOffset": 117,
       "text": "Predstaviti načrt za uspeh."
@@ -2364,8 +2364,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 750.8399999999999,
-      "end": 753.4,
+      "start": 750.92,
+      "end": 753.48,
       "startOffset": 118,
       "endOffset": 151,
       "text": "Večino časa moramo govoriti sami."
@@ -2375,8 +2375,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 753.64,
-      "end": 756.56,
+      "start": 753.72,
+      "end": 756.64,
       "startOffset": 152,
       "endOffset": 192,
       "text": "Končati s konkretnim naslednjim korakom."
@@ -2386,8 +2386,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 756.92,
-      "end": 759.1999999999999,
+      "start": 757,
+      "end": 759.28,
       "startOffset": 193,
       "endOffset": 226,
       "text": "Vzemite si trenutek za razmislek."
@@ -2397,8 +2397,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 762.4799999999999,
-      "end": 765.8399999999999,
+      "start": 762.56,
+      "end": 765.92,
       "startOffset": 227,
       "endOffset": 262,
       "text": "Odgovor: Ugotoviti, kaj osebo gane."
@@ -2408,8 +2408,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 766.0799999999999,
-      "end": 768.1999999999999,
+      "start": 766.16,
+      "end": 768.28,
       "startOffset": 263,
       "endOffset": 290,
       "text": "Predstaviti načrt za uspeh."
@@ -2419,8 +2419,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 768.4,
-      "end": 771.2399999999999,
+      "start": 768.48,
+      "end": 771.3199999999999,
       "startOffset": 291,
       "endOffset": 331,
       "text": "Končati s konkretnim naslednjim korakom."
@@ -2430,8 +2430,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 771.52,
-      "end": 772.4,
+      "start": 771.6,
+      "end": 772.48,
       "startOffset": 332,
       "endOffset": 341,
       "text": "Pravilno!"
@@ -2441,8 +2441,8 @@
       "blockIds": [
         "b-f49ff6a44321510e"
       ],
-      "start": 772.64,
-      "end": 779.4399999999999,
+      "start": 772.72,
+      "end": 779.52,
       "startOffset": 342,
       "endOffset": 440,
       "text": "Najprej prisluhnite, predstavite načrt za uspeh in vedno končajte s konkretnim naslednjim korakom."

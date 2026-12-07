@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "4c0873c5b277aef951d7",
+  "revision": "03d748d0e7adf6583a3a",
   "chapterId": "sl/01",
   "cues": [
     {
@@ -13,140 +13,140 @@
     },
     {
       "start": 3.6,
-      "end": 55.92,
+      "end": 54.24,
       "blockIds": [
         "b-816c0b4943202c9d"
       ]
     },
     {
-      "start": 55.92,
-      "end": 59.04,
+      "start": 54.24,
+      "end": 57.36,
       "blockIds": [
         "b-53b5285ca7791806"
       ]
     },
     {
-      "start": 59.04,
-      "end": 63.04,
+      "start": 57.36,
+      "end": 61.36,
       "blockIds": [
         "b-df720dbbb92ef8fc"
       ]
     },
     {
-      "start": 63.04,
-      "end": 78.08,
+      "start": 61.36,
+      "end": 76.4,
       "blockIds": [
         "b-24328caa803f4801"
       ]
     },
     {
-      "start": 78.08,
-      "end": 80.48,
+      "start": 76.4,
+      "end": 78.80000000000001,
       "blockIds": [
         "b-d33fc38b00a75aca"
       ]
     },
     {
-      "start": 80.48,
-      "end": 94.80000000000001,
+      "start": 78.80000000000001,
+      "end": 93.12,
       "blockIds": [
         "b-1b06e67a6f334fed"
       ]
     },
     {
-      "start": 94.80000000000001,
-      "end": 96.80000000000001,
+      "start": 93.12,
+      "end": 95.12,
       "blockIds": [
         "b-74664cb98e8b56f8"
       ]
     },
     {
-      "start": 96.96000000000001,
-      "end": 102.08000000000001,
+      "start": 95.28,
+      "end": 100.4,
       "blockIds": [
         "b-c4241925dd0a77db"
       ]
     },
     {
-      "start": 102.08000000000001,
-      "end": 111.28000000000002,
+      "start": 100.4,
+      "end": 109.60000000000001,
       "blockIds": [
         "b-c156670fcb566de4"
       ]
     },
     {
-      "start": 111.28000000000002,
-      "end": 117.76000000000002,
+      "start": 109.60000000000001,
+      "end": 116.08000000000001,
       "blockIds": [
         "b-bea2114b718f9401"
       ]
     },
     {
-      "start": 117.76000000000002,
-      "end": 126.24000000000002,
+      "start": 116.08000000000001,
+      "end": 124.56000000000002,
       "blockIds": [
         "b-86ce3b83f786a48c"
       ]
     },
     {
-      "start": 126.24000000000002,
-      "end": 134.8,
+      "start": 124.56000000000002,
+      "end": 133.12,
       "blockIds": [
         "b-1f05436a7e1a67ab"
       ]
     },
     {
-      "start": 134.8,
-      "end": 141.68,
+      "start": 133.12,
+      "end": 140,
       "blockIds": [
         "b-0c1db29171eda810"
       ]
     },
     {
-      "start": 141.68,
-      "end": 153.12,
+      "start": 140,
+      "end": 151.44,
       "blockIds": [
         "b-f14d4ed36193a905"
       ]
     },
     {
-      "start": 153.12,
-      "end": 155.6,
+      "start": 151.44,
+      "end": 153.92,
       "blockIds": [
         "b-daab70fd8983987e"
       ]
     },
     {
-      "start": 155.6,
-      "end": 191.6,
+      "start": 153.92,
+      "end": 189.92,
       "blockIds": [
         "b-5eef76896a95a5f9"
       ]
     },
     {
-      "start": 191.6,
-      "end": 193.12,
+      "start": 189.92,
+      "end": 191.44,
       "blockIds": [
         "b-41978e4d1cff8a00"
       ]
     },
     {
-      "start": 193.12,
-      "end": 206.72,
+      "start": 191.44,
+      "end": 205.04,
       "blockIds": [
         "b-c18ae047d90c235a"
       ]
     },
     {
-      "start": 206.72,
-      "end": 223.12,
+      "start": 205.04,
+      "end": 221.44,
       "blockIds": [
         "b-a5f3bf75a3cfde90"
       ]
     },
     {
-      "start": 223.12,
-      "end": 239.52,
+      "start": 221.44,
+      "end": 237.84,
       "blockIds": [
         "b-164e59a462b5de03"
       ]
@@ -170,7 +170,7 @@
         "b-816c0b4943202c9d"
       ],
       "start": 3.6,
-      "end": 17.400000000000002,
+      "end": 17.8,
       "startOffset": 0,
       "endOffset": 201,
       "text": "»Zbirka orodij za spreminjanje mest« je namenjena ljudem, ki želijo svojo sosesko narediti varnejšo, bolj zeleno, vključujočo in odpornejšo na podnebne spremembe ter za to potrebujejo konkretna orodja."
@@ -180,8 +180,8 @@
       "blockIds": [
         "b-816c0b4943202c9d"
       ],
-      "start": 17.68,
-      "end": 21.44,
+      "start": 18.080000000000002,
+      "end": 22,
       "startOffset": 202,
       "endOffset": 257,
       "text": "Združuje izkušnje iz Berlina, z Dunaja in iz Ljubljane."
@@ -191,21 +191,21 @@
       "blockIds": [
         "b-816c0b4943202c9d"
       ],
-      "start": 21.76,
-      "end": 33.8,
+      "start": 22.32,
+      "end": 32,
       "startOffset": 258,
-      "endOffset": 429,
-      "text": "Berlinska organizacija Changing Cities (spletna stran v nemščini) podpira več kot 70 pobud, ki se zavzemajo za superbloke v svojih soseskah in mesta prijazna za življenje."
+      "endOffset": 392,
+      "text": "Berlinska organizacija Changing Cities (spletna stran v nemščini) podpira več kot 70 pobud, ki v svojih soseskah zahtevajo superbloke."
     },
     {
       "sentenceId": "b-816c0b4943202c9d-s4",
       "blockIds": [
         "b-816c0b4943202c9d"
       ],
-      "start": 34.08,
-      "end": 48.08,
-      "startOffset": 430,
-      "endOffset": 619,
+      "start": 32.32,
+      "end": 46.52,
+      "startOffset": 393,
+      "endOffset": 582,
       "text": "Dunajska organizacija Wir machen Wien (v nemščini) je nastala iz Platz für Wien (v nemščini), doslej največje mestne kampanje za boljše javne prostore, ki je zbrala več kot 57.000 podpisov."
     },
     {
@@ -213,10 +213,10 @@
       "blockIds": [
         "b-816c0b4943202c9d"
       ],
-      "start": 48.56,
-      "end": 55.92,
-      "startOffset": 620,
-      "endOffset": 729,
+      "start": 46.800000000000004,
+      "end": 54.24,
+      "startOffset": 583,
+      "endOffset": 692,
       "text": "Prostorož pa je neprofitni urbanistični studio, ki v Sloveniji utira pot oblikovanju prostorov po meri ljudi."
     },
     {
@@ -224,8 +224,8 @@
       "blockIds": [
         "b-53b5285ca7791806"
       ],
-      "start": 55.92,
-      "end": 59.04,
+      "start": 54.24,
+      "end": 57.36,
       "startOffset": 0,
       "endOffset": 41,
       "text": "Ta priročnik je za vse, ki se sprašujete:"
@@ -235,8 +235,8 @@
       "blockIds": [
         "b-df720dbbb92ef8fc"
       ],
-      "start": 59.04,
-      "end": 63.04,
+      "start": 57.36,
+      "end": 61.36,
       "startOffset": 0,
       "endOffset": 58,
       "text": "Kako lahko naše mesto naredimo bolj prijazno za življenje?"
@@ -246,8 +246,8 @@
       "blockIds": [
         "b-24328caa803f4801"
       ],
-      "start": 63.04,
-      "end": 68.2,
+      "start": 61.36,
+      "end": 66.52,
       "startOffset": 0,
       "endOffset": 76,
       "text": "Vsa naslednja poglavja pomagajo korak za korakom odgovoriti na to vprašanje."
@@ -257,8 +257,8 @@
       "blockIds": [
         "b-24328caa803f4801"
       ],
-      "start": 68.48,
-      "end": 75.52,
+      "start": 66.8,
+      "end": 73.84,
       "startOffset": 77,
       "endOffset": 176,
       "text": "Verjamemo, da je treba mesta oblikovati za ljudi in da ima vsakdo pravico do lepe in varne soseske."
@@ -268,8 +268,8 @@
       "blockIds": [
         "b-24328caa803f4801"
       ],
-      "start": 75.76,
-      "end": 78.08,
+      "start": 74.08,
+      "end": 76.4,
       "startOffset": 177,
       "endOffset": 208,
       "text": "Če se strinjate, berite naprej."
@@ -279,8 +279,8 @@
       "blockIds": [
         "b-d33fc38b00a75aca"
       ],
-      "start": 78.08,
-      "end": 80.48,
+      "start": 76.4,
+      "end": 78.80000000000001,
       "startOffset": 0,
       "endOffset": 29,
       "text": "Kako uporabljati ta priročnik"
@@ -290,8 +290,8 @@
       "blockIds": [
         "b-1b06e67a6f334fed"
       ],
-      "start": 80.48,
-      "end": 83.84,
+      "start": 78.80000000000001,
+      "end": 82.16000000000001,
       "startOffset": 0,
       "endOffset": 49,
       "text": "Če ste že sredi pobude, ne berite vsega po vrsti."
@@ -301,8 +301,8 @@
       "blockIds": [
         "b-1b06e67a6f334fed"
       ],
-      "start": 84.24000000000001,
-      "end": 94.80000000000001,
+      "start": 82.56000000000002,
+      "end": 93.12,
       "startOffset": 50,
       "endOffset": 198,
       "text": "Začnite s poglavjem, ki ustreza vaši naslednji odločitvi: oblikovanje vizije, načrtovanje prve akcije, pridobivanje zaveznikov ali merjenje učinkov."
@@ -312,8 +312,8 @@
       "blockIds": [
         "b-74664cb98e8b56f8"
       ],
-      "start": 94.80000000000001,
-      "end": 96.80000000000001,
+      "start": 93.12,
+      "end": 95.12,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Kaj ponuja ta priročnik"
@@ -323,8 +323,8 @@
       "blockIds": [
         "b-c4241925dd0a77db"
       ],
-      "start": 96.96000000000001,
-      "end": 102.08000000000001,
+      "start": 95.28,
+      "end": 100.4,
       "startOffset": 0,
       "endOffset": 70,
       "text": "Kot bistveni del zbirke orodij za spreminjanje mest priročnik povzema:"
@@ -334,8 +334,8 @@
       "blockIds": [
         "b-c156670fcb566de4"
       ],
-      "start": 102.08000000000001,
-      "end": 111.28000000000002,
+      "start": 100.4,
+      "end": 109.60000000000001,
       "startOffset": 0,
       "endOffset": 118,
       "text": "Kako superbloki delujejo kot načrtovalski koncept za varnejšo, bolj zeleno in ljudem prijaznejšo sosesko (2. poglavje)"
@@ -345,8 +345,8 @@
       "blockIds": [
         "b-bea2114b718f9401"
       ],
-      "start": 111.28000000000002,
-      "end": 117.76000000000002,
+      "start": 109.60000000000001,
+      "end": 116.08000000000001,
       "startOffset": 0,
       "endOffset": 88,
       "text": "Kako lahko s taktičnim urbanizmom te ideje uresničite tudi z omejenimi sredstvi in časom"
@@ -356,8 +356,8 @@
       "blockIds": [
         "b-86ce3b83f786a48c"
       ],
-      "start": 117.76000000000002,
-      "end": 126.24000000000002,
+      "start": 116.08000000000001,
+      "end": 124.56000000000002,
       "startOffset": 0,
       "endOffset": 106,
       "text": "Kako lahko orodja za oblikovanje ulic in intervencije pokažejo boljši javni prostor v praksi (3. poglavje)"
@@ -367,8 +367,8 @@
       "blockIds": [
         "b-1f05436a7e1a67ab"
       ],
-      "start": 126.24000000000002,
-      "end": 134.8,
+      "start": 124.56000000000002,
+      "end": 133.12,
       "startOffset": 0,
       "endOffset": 115,
       "text": "Kaj je potrebno, da za svojo pobudo navdušite čim več ljudi in jih spodbudite k aktivnemu sodelovanju (4. poglavje)"
@@ -378,8 +378,8 @@
       "blockIds": [
         "b-0c1db29171eda810"
       ],
-      "start": 134.8,
-      "end": 141.68,
+      "start": 133.12,
+      "end": 140,
       "startOffset": 0,
       "endOffset": 94,
       "text": "Kako različna orodja za spremljanje zagotavljajo merljive argumente za spremembe (5. poglavje)"
@@ -389,8 +389,8 @@
       "blockIds": [
         "b-f14d4ed36193a905"
       ],
-      "start": 141.68,
-      "end": 150.48000000000002,
+      "start": 140,
+      "end": 148.8,
       "startOffset": 0,
       "endOffset": 108,
       "text": "Priročnik vas korak za korakom vodi od prve zamisli do vizije in naprej do resnične spremembe (6. poglavje)."
@@ -400,8 +400,8 @@
       "blockIds": [
         "b-f14d4ed36193a905"
       ],
-      "start": 150.56,
-      "end": 153.12,
+      "start": 148.88,
+      "end": 151.44,
       "startOffset": 109,
       "endOffset": 144,
       "text": "Na koncu najdete še slovar izrazov."
@@ -411,8 +411,8 @@
       "blockIds": [
         "b-daab70fd8983987e"
       ],
-      "start": 153.12,
-      "end": 155.6,
+      "start": 151.44,
+      "end": 153.92,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Kako je nastala ta zbirka orodij"
@@ -422,8 +422,8 @@
       "blockIds": [
         "b-5eef76896a95a5f9"
       ],
-      "start": 155.6,
-      "end": 169.6,
+      "start": 153.92,
+      "end": 167.92,
       "startOffset": 0,
       "endOffset": 197,
       "text": "Zbirka orodij za spreminjanje mest je projekt, financiran iz programa Erasmus+, ki želi ljudi opremiti z znanjem, praktičnimi spretnostmi in samozavestjo za oblikovanje sprememb v lastnih soseskah."
@@ -433,8 +433,8 @@
       "blockIds": [
         "b-5eef76896a95a5f9"
       ],
-      "start": 169.92,
-      "end": 185.2,
+      "start": 168.23999999999998,
+      "end": 183.51999999999998,
       "startOffset": 198,
       "endOffset": 419,
       "text": "Tri delavnice so povezale prebivalce, lokalne pobude in strokovnjake, ki so si izmenjali izkušnje ter raziskovali, kako zagnati pobudo v soseski, preizkusiti zamisli v javnem prostoru in sodelovati pri lokalnem odločanju."
@@ -444,8 +444,8 @@
       "blockIds": [
         "b-5eef76896a95a5f9"
       ],
-      "start": 185.51999999999998,
-      "end": 191.6,
+      "start": 183.83999999999997,
+      "end": 189.92,
       "startOffset": 420,
       "endOffset": 515,
       "text": "Priročnik ponuja dostop do teh orodij vsem, ki jih želijo prilagoditi svojemu lokalnemu izzivu."
@@ -455,8 +455,8 @@
       "blockIds": [
         "b-41978e4d1cff8a00"
       ],
-      "start": 191.6,
-      "end": 193.12,
+      "start": 189.92,
+      "end": 191.44,
       "startOffset": 0,
       "endOffset": 13,
       "text": "Tri delavnice"
@@ -466,8 +466,8 @@
       "blockIds": [
         "b-c18ae047d90c235a"
       ],
-      "start": 193.12,
-      "end": 206.72,
+      "start": 191.44,
+      "end": 205.04,
       "startOffset": 0,
       "endOffset": 161,
       "text": "Superbloki in igrive intervencije, 5. marca 2026 v Ljubljani: Kako nastajajo lokalne pobude, kako delujejo superbloki in kako igrive akcije pritegnejo pozornost."
@@ -477,8 +477,8 @@
       "blockIds": [
         "b-a5f3bf75a3cfde90"
       ],
-      "start": 206.72,
-      "end": 223.12,
+      "start": 205.04,
+      "end": 221.44,
       "startOffset": 0,
       "endOffset": 190,
       "text": "Taktični urbanizem in oblikovanje ulic, 24. aprila 2026 v Berlinu: Kako začasni, poceni posegi pokažejo drugačne možnosti uporabe uličnega prostora in kako soustvarjati vizije ureditve ulic."
@@ -488,8 +488,8 @@
       "blockIds": [
         "b-164e59a462b5de03"
       ],
-      "start": 223.12,
-      "end": 239.52,
+      "start": 221.44,
+      "end": 237.84,
       "startOffset": 0,
       "endOffset": 208,
       "text": "Orodja za aktivacijo skupnosti in spremljanje učinkov, 30. maja 2026 prek spleta: Kako pobude pridobivajo podpornike, spremljajo napredek in svoje kampanje strukturirajo s cilji, mejniki in skupnimi nalogami."

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "4c0873c5b277aef951d7",
+  "revision": "03d748d0e7adf6583a3a",
   "chapterId": "de/01",
   "cues": [
     {
@@ -13,140 +13,140 @@
     },
     {
       "start": 3.36,
-      "end": 48.4,
+      "end": 46.16,
       "blockIds": [
         "b-3caab5294bfcd7bc"
       ]
     },
     {
-      "start": 48.4,
-      "end": 51.6,
+      "start": 46.16,
+      "end": 49.36,
       "blockIds": [
         "b-bdd760a5d504711b"
       ]
     },
     {
-      "start": 51.6,
-      "end": 54.480000000000004,
+      "start": 49.36,
+      "end": 52.24,
       "blockIds": [
         "b-cf7e2f499dc63e56"
       ]
     },
     {
-      "start": 54.480000000000004,
-      "end": 70.48,
+      "start": 52.24,
+      "end": 68.24000000000001,
       "blockIds": [
         "b-3b4a21091612f67c"
       ]
     },
     {
-      "start": 70.48,
-      "end": 72.32000000000001,
+      "start": 68.24000000000001,
+      "end": 70.08000000000001,
       "blockIds": [
         "b-5dce1567ed3e6d68"
       ]
     },
     {
-      "start": 72.32000000000001,
-      "end": 87.28,
+      "start": 70.08000000000001,
+      "end": 85.04000000000002,
       "blockIds": [
         "b-cf6239e5eb55923d"
       ]
     },
     {
-      "start": 87.28,
-      "end": 89.36,
+      "start": 85.04000000000002,
+      "end": 87.12000000000002,
       "blockIds": [
         "b-850cbd4a58350dcc"
       ]
     },
     {
-      "start": 89.36,
-      "end": 94.32,
+      "start": 87.12000000000002,
+      "end": 92.08000000000001,
       "blockIds": [
         "b-276f1bc3345eee61"
       ]
     },
     {
-      "start": 94.32,
-      "end": 102.08,
+      "start": 92.08000000000001,
+      "end": 99.84000000000002,
       "blockIds": [
         "b-507133df30efae35"
       ]
     },
     {
-      "start": 102.24,
-      "end": 108.64,
+      "start": 100.00000000000001,
+      "end": 106.40000000000002,
       "blockIds": [
         "b-a1c64f4159af0b72"
       ]
     },
     {
-      "start": 108.64,
-      "end": 115.6,
+      "start": 106.40000000000002,
+      "end": 113.36000000000001,
       "blockIds": [
         "b-6fbd2ebd7c701f78"
       ]
     },
     {
-      "start": 115.6,
-      "end": 123.28,
+      "start": 113.36000000000001,
+      "end": 121.04000000000002,
       "blockIds": [
         "b-3d81864084833a9c"
       ]
     },
     {
-      "start": 123.28,
-      "end": 130.24,
+      "start": 121.04000000000002,
+      "end": 128.00000000000003,
       "blockIds": [
         "b-beda986519ade681"
       ]
     },
     {
-      "start": 130.24,
-      "end": 141.92000000000002,
+      "start": 128.00000000000003,
+      "end": 139.68000000000004,
       "blockIds": [
         "b-3a83091f9220dd6b"
       ]
     },
     {
-      "start": 141.92000000000002,
-      "end": 144.4,
+      "start": 139.68000000000004,
+      "end": 142.16000000000003,
       "blockIds": [
         "b-acfc612b8e9871b6"
       ]
     },
     {
-      "start": 144.4,
-      "end": 184,
+      "start": 142.16000000000003,
+      "end": 181.76000000000002,
       "blockIds": [
         "b-ed5ed45820906a61"
       ]
     },
     {
-      "start": 184,
-      "end": 185.52,
+      "start": 181.76000000000002,
+      "end": 183.28000000000003,
       "blockIds": [
         "b-8b4cf82b4e59a940"
       ]
     },
     {
-      "start": 185.52,
-      "end": 199.84,
+      "start": 183.28000000000003,
+      "end": 197.60000000000002,
       "blockIds": [
         "b-364b2bf53ff204cf"
       ]
     },
     {
-      "start": 199.84,
-      "end": 215.84,
+      "start": 197.60000000000002,
+      "end": 213.60000000000002,
       "blockIds": [
         "b-b8e7bda40aa1125d"
       ]
     },
     {
-      "start": 215.84,
-      "end": 232.24,
+      "start": 213.60000000000002,
+      "end": 230.00000000000003,
       "blockIds": [
         "b-df136a639beb16b6"
       ]
@@ -170,7 +170,7 @@
         "b-3caab5294bfcd7bc"
       ],
       "start": 3.36,
-      "end": 14.719999999999999,
+      "end": 14.52,
       "startOffset": 0,
       "endOffset": 180,
       "text": "Die \"Toolbox für City Changer\" richtet sich an Menschen, die ihre Nachbarschaft sicherer, grüner, inklusiver und klimagerechter machen wollen und dafür konkrete Werkzeuge brauchen."
@@ -180,8 +180,8 @@
       "blockIds": [
         "b-3caab5294bfcd7bc"
       ],
-      "start": 14.959999999999999,
-      "end": 18.56,
+      "start": 14.799999999999999,
+      "end": 18.32,
       "startOffset": 181,
       "endOffset": 238,
       "text": "Sie verbindet Erfahrungen aus Berlin, Wien und Ljubljana."
@@ -191,21 +191,21 @@
       "blockIds": [
         "b-3caab5294bfcd7bc"
       ],
-      "start": 19.12,
-      "end": 27.919999999999998,
+      "start": 18.8,
+      "end": 25.36,
       "startOffset": 239,
-      "endOffset": 381,
-      "text": "Changing Cities aus Berlin unterstützt mehr als 70 Initiativen, die Superblocks für ihre Nachbarschaft fordern – für eine lebenswertere Stadt."
+      "endOffset": 350,
+      "text": "Changing Cities aus Berlin unterstützt mehr als 70 Initiativen, die Superblocks für ihre Nachbarschaft fordern."
     },
     {
       "sentenceId": "b-3caab5294bfcd7bc-s4",
       "blockIds": [
         "b-3caab5294bfcd7bc"
       ],
-      "start": 28.24,
-      "end": 38.519999999999996,
-      "startOffset": 382,
-      "endOffset": 540,
+      "start": 25.84,
+      "end": 35.92,
+      "startOffset": 351,
+      "endOffset": 509,
       "text": "Wir machen Wien entstand aus Platz für Wien, der bisher größten Kampagne der Stadt für bessere öffentliche Räume, die mehr als 57.000 Unterschriften sammelte."
     },
     {
@@ -213,10 +213,10 @@
       "blockIds": [
         "b-3caab5294bfcd7bc"
       ],
-      "start": 38.8,
-      "end": 48.4,
-      "startOffset": 541,
-      "endOffset": 696,
+      "start": 36.4,
+      "end": 46.16,
+      "startOffset": 510,
+      "endOffset": 665,
       "text": "Prostorož (Website auf Englisch) ist ein gemeinnütziges slowenisches Stadtgestaltungsbüro, das mit gutem Beispiel vorangeht und Räume für Menschen schafft."
     },
     {
@@ -224,8 +224,8 @@
       "blockIds": [
         "b-bdd760a5d504711b"
       ],
-      "start": 48.4,
-      "end": 51.6,
+      "start": 46.16,
+      "end": 49.36,
       "startOffset": 0,
       "endOffset": 46,
       "text": "Dieses Handbuch ist für alle, die sich fragen:"
@@ -235,8 +235,8 @@
       "blockIds": [
         "b-cf7e2f499dc63e56"
       ],
-      "start": 51.6,
-      "end": 54.480000000000004,
+      "start": 49.36,
+      "end": 52.24,
       "startOffset": 0,
       "endOffset": 48,
       "text": "Wie können wir unsere Stadt lebenswerter machen?"
@@ -246,8 +246,8 @@
       "blockIds": [
         "b-3b4a21091612f67c"
       ],
-      "start": 54.480000000000004,
-      "end": 59.52,
+      "start": 52.24,
+      "end": 57.28,
       "startOffset": 0,
       "endOffset": 83,
       "text": "Die folgenden Kapitel helfen dabei, diese Frage Schritt für Schritt zu beantworten."
@@ -257,8 +257,8 @@
       "blockIds": [
         "b-3b4a21091612f67c"
       ],
-      "start": 59.760000000000005,
-      "end": 67.92,
+      "start": 57.52,
+      "end": 65.68,
       "startOffset": 84,
       "endOffset": 226,
       "text": "Wir sind überzeugt, dass Städte für Menschen gestaltet werden sollten und dass alle das Recht auf eine schöne und sichere Nachbarschaft haben."
@@ -268,8 +268,8 @@
       "blockIds": [
         "b-3b4a21091612f67c"
       ],
-      "start": 68.16,
-      "end": 70.48,
+      "start": 65.92,
+      "end": 68.24000000000001,
       "startOffset": 227,
       "endOffset": 267,
       "text": "Wenn du das auch so siehst, lies weiter."
@@ -279,8 +279,8 @@
       "blockIds": [
         "b-5dce1567ed3e6d68"
       ],
-      "start": 70.48,
-      "end": 72.32000000000001,
+      "start": 68.24000000000001,
+      "end": 70.08000000000001,
       "startOffset": 0,
       "endOffset": 27,
       "text": "So nutzt du dieses Handbuch"
@@ -290,8 +290,8 @@
       "blockIds": [
         "b-cf6239e5eb55923d"
       ],
-      "start": 72.32000000000001,
-      "end": 77.12,
+      "start": 70.08000000000001,
+      "end": 74.88000000000001,
       "startOffset": 0,
       "endOffset": 93,
       "text": "Wenn ihr schon mitten in einer Initiative steckt, müsst ihr nicht alles der Reihe nach lesen."
@@ -301,8 +301,8 @@
       "blockIds": [
         "b-cf6239e5eb55923d"
       ],
-      "start": 77.52000000000001,
-      "end": 87.28,
+      "start": 75.28000000000002,
+      "end": 85.04000000000002,
       "startOffset": 94,
       "endOffset": 259,
       "text": "Beginnt mit dem Kapitel, das zu eurer nächsten Entscheidung passt: eine Vision entwickeln, eine erste Aktion planen, Mitstreiter:innen gewinnen oder Wirkung belegen."
@@ -312,8 +312,8 @@
       "blockIds": [
         "b-850cbd4a58350dcc"
       ],
-      "start": 87.28,
-      "end": 89.36,
+      "start": 85.04000000000002,
+      "end": 87.12000000000002,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Was dieses Handbuch bietet"
@@ -323,8 +323,8 @@
       "blockIds": [
         "b-276f1bc3345eee61"
       ],
-      "start": 89.36,
-      "end": 94.32,
+      "start": 87.12000000000002,
+      "end": 92.08000000000001,
       "startOffset": 0,
       "endOffset": 80,
       "text": "Als essenzieller Teil der Toolbox für City Changers fasst das Handbuch zusammen:"
@@ -334,8 +334,8 @@
       "blockIds": [
         "b-507133df30efae35"
       ],
-      "start": 94.32,
-      "end": 102.08,
+      "start": 92.08000000000001,
+      "end": 99.84000000000002,
       "startOffset": 0,
       "endOffset": 116,
       "text": "Wie Superblocks als Planungskonzept deine Nachbarschaft sicherer, grüner und menschenfreundlicher machen (Kapitel 2)"
@@ -345,8 +345,8 @@
       "blockIds": [
         "b-a1c64f4159af0b72"
       ],
-      "start": 102.24,
-      "end": 108.64,
+      "start": 100.00000000000001,
+      "end": 106.40000000000002,
       "startOffset": 0,
       "endOffset": 93,
       "text": "Wie Tactical Urbanism diese Ideen mit wenig Aufwand und geringen Kosten Realität werden lässt"
@@ -356,8 +356,8 @@
       "blockIds": [
         "b-6fbd2ebd7c701f78"
       ],
-      "start": 108.64,
-      "end": 115.6,
+      "start": 106.40000000000002,
+      "end": 113.36000000000001,
       "startOffset": 0,
       "endOffset": 97,
       "text": "Wie Street-Design-Tools und Interventionen besseren öffentlichen Raum erlebbar machen (Kapitel 3)"
@@ -367,8 +367,8 @@
       "blockIds": [
         "b-3d81864084833a9c"
       ],
-      "start": 115.6,
-      "end": 123.28,
+      "start": 113.36000000000001,
+      "end": 121.04000000000002,
       "startOffset": 0,
       "endOffset": 116,
       "text": "Was es braucht, um möglichst viele Menschen für dein Anliegen zu begeistern und zum Mitmachen zu bewegen (Kapitel 4)"
@@ -378,8 +378,8 @@
       "blockIds": [
         "b-beda986519ade681"
       ],
-      "start": 123.28,
-      "end": 130.24,
+      "start": 121.04000000000002,
+      "end": 128.00000000000003,
       "startOffset": 0,
       "endOffset": 98,
       "text": "Wie verschiedene Monitoring-Werkzeuge messbare Argumente für eine Umgestaltung liefern (Kapitel 5)"
@@ -389,8 +389,8 @@
       "blockIds": [
         "b-3a83091f9220dd6b"
       ],
-      "start": 130.24,
-      "end": 141.92000000000002,
+      "start": 128.00000000000003,
+      "end": 139.68000000000004,
       "startOffset": 0,
       "endOffset": 183,
       "text": "Und schließlich einen Schritt-für-Schritt-Plan, um aus deiner Idee eine Vision und daraus Veränderung zu machen (Kapitel 6); ein Glossar mit wichtigen Begriffen folgt auf die Kapitel."
@@ -400,8 +400,8 @@
       "blockIds": [
         "b-acfc612b8e9871b6"
       ],
-      "start": 141.92000000000002,
-      "end": 144.4,
+      "start": 139.68000000000004,
+      "end": 142.16000000000003,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Wie diese Toolbox entstanden ist"
@@ -411,8 +411,8 @@
       "blockIds": [
         "b-ed5ed45820906a61"
       ],
-      "start": 144.4,
-      "end": 157.24,
+      "start": 142.16000000000003,
+      "end": 155.00000000000003,
       "startOffset": 0,
       "endOffset": 211,
       "text": "Die Toolbox für City Changer ist ein Erasmus+-gefördertes Projekt, das Menschen Wissen, praktische Fähigkeiten und Selbstbewusstsein vermitteln soll, um Veränderungen in ihrer eigenen Nachbarschaft zu gestalten."
@@ -422,8 +422,8 @@
       "blockIds": [
         "b-ed5ed45820906a61"
       ],
-      "start": 157.52,
-      "end": 163.20000000000002,
+      "start": 155.28000000000003,
+      "end": 160.96000000000004,
       "startOffset": 212,
       "endOffset": 307,
       "text": "In drei Workshops brachten wir Bewohner:innen, lokale Initiativen und Praktiker:innen zusammen."
@@ -433,8 +433,8 @@
       "blockIds": [
         "b-ed5ed45820906a61"
       ],
-      "start": 163.68,
-      "end": 174.64000000000001,
+      "start": 161.44000000000003,
+      "end": 172.40000000000003,
       "startOffset": 308,
       "endOffset": 490,
       "text": "Gemeinsam tauschten sie Erfahrungen aus und erkundeten, wie man eine Nachbarschaftsinitiative aufbaut, Ideen im öffentlichen Raum testet und sich an lokalen Entscheidungen beteiligt."
@@ -444,8 +444,8 @@
       "blockIds": [
         "b-ed5ed45820906a61"
       ],
-      "start": 174.88,
-      "end": 184,
+      "start": 172.64000000000001,
+      "end": 181.76000000000002,
       "startOffset": 491,
       "endOffset": 650,
       "text": "Dieses Handbuch macht die Werkzeuge und Ansätze über die Workshops hinaus zugänglich, damit mehr Menschen sie an ihren eigenen lokalen Kontext anpassen können."
@@ -455,8 +455,8 @@
       "blockIds": [
         "b-8b4cf82b4e59a940"
       ],
-      "start": 184,
-      "end": 185.52,
+      "start": 181.76000000000002,
+      "end": 183.28000000000003,
       "startOffset": 0,
       "endOffset": 18,
       "text": "Die drei Workshops"
@@ -466,8 +466,8 @@
       "blockIds": [
         "b-364b2bf53ff204cf"
       ],
-      "start": 185.52,
-      "end": 188.96,
+      "start": 183.28000000000003,
+      "end": 186.72000000000003,
       "startOffset": 0,
       "endOffset": 45,
       "text": "Superblocks & spielerische Interventionen, 5."
@@ -477,8 +477,8 @@
       "blockIds": [
         "b-364b2bf53ff204cf"
       ],
-      "start": 189.04000000000002,
-      "end": 199.84,
+      "start": 186.80000000000004,
+      "end": 197.60000000000002,
       "startOffset": 46,
       "endOffset": 188,
       "text": "März 2026 in Ljubljana: Wie lokale Initiativen entstehen, wie Superblocks funktionieren und wie spielerische Aktionen Aufmerksamkeit schaffen."
@@ -488,8 +488,8 @@
       "blockIds": [
         "b-b8e7bda40aa1125d"
       ],
-      "start": 199.84,
-      "end": 203.28,
+      "start": 197.60000000000002,
+      "end": 201.04000000000002,
       "startOffset": 0,
       "endOffset": 38,
       "text": "Tactical Urbanism & Street Design, 24."
@@ -499,8 +499,8 @@
       "blockIds": [
         "b-b8e7bda40aa1125d"
       ],
-      "start": 203.36,
-      "end": 215.84,
+      "start": 201.12000000000003,
+      "end": 213.60000000000002,
       "startOffset": 39,
       "endOffset": 217,
       "text": "April 2026 in Berlin: Wie temporäre, kostengünstige Eingriffe Straßenräume sichtbar anders nutzbar machen und wie Gruppen gemeinsam Visionen für die Straßengestaltung entwickeln."
@@ -510,8 +510,8 @@
       "blockIds": [
         "b-df136a639beb16b6"
       ],
-      "start": 215.84,
-      "end": 218.8,
+      "start": 213.60000000000002,
+      "end": 216.56000000000003,
       "startOffset": 0,
       "endOffset": 34,
       "text": "Organising & Monitoring-Tools, 30."
@@ -521,8 +521,8 @@
       "blockIds": [
         "b-df136a639beb16b6"
       ],
-      "start": 218.88,
-      "end": 232.24,
+      "start": 216.64000000000001,
+      "end": 230.00000000000003,
       "startOffset": 35,
       "endOffset": 204,
       "text": "Mai 2026 online: Wie Initiativen Unterstützer:innen gewinnen, Fortschritt beobachten und ihre Kampagnen mit Zielen, Meilensteinen und gemeinsamen Aufgaben strukturieren."

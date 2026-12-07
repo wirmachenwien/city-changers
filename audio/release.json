@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "repository": "wirmachenwien/city-changers",
   "edition": {
-    "date": "2026-12-02",
-    "revision": 2
+    "date": "2026-12-07",
+    "revision": 0
   },
-  "fingerprint": "35df390dc6b6f3e6e0cfed62253f50ba25f80d2434bee87907ff71de76f26bbe",
-  "tag": "audio-2026-12-02b",
-  "url": "https://github.com/wirmachenwien/city-changers/releases/tag/audio-2026-12-02b",
+  "fingerprint": "38893f1b45a6ed77f4c06adf959d4b6416175cefdd87099f8cb0be87bf02790a",
+  "tag": "audio-2026-12-07",
+  "url": "https://github.com/wirmachenwien/city-changers/releases/tag/audio-2026-12-07",
   "publication": {
     "schemaVersion": 1,
-    "planHash": "e569cff80553a41294ffaf23a97ddec33ba80af7feb378ad06b9e4d5007d8ab4",
-    "revision": "4c0873c5b277aef951d7",
+    "planHash": "4740b2722f31d952246efec326abf1d8f61707dddd408c306cdaeccd24329565",
+    "revision": "03d748d0e7adf6583a3a",
     "chapters": [
       {
         "id": "de/01",
@@ -19,26 +19,26 @@
         "file": "01",
         "title": "1. Wozu diese Toolbox?",
         "pageUrl": "/book/de/01-wozu-diese-toolbox.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "8b28599edbee8b59cdc8458cd25d6d25a808d60188fd501c7ca7ebf75e571489",
-        "sourceHash": "957a216c5387876a7632d45950cdab04a2b8d186c98469c34b8e6df4e744add9",
-        "scriptHash": "be2754a9d9960a37a84cdcd27ddd4872237dc783963c57949f9b0e3bc8897dee",
+        "recipeHash": "16f300599b4d4121cbd133fe23bee425f1921d55bc1f4288f251c05b5b5c0066",
+        "sourceHash": "0cf5aabf5e48d4b674997200f249cb404ba82f28a6075d8faa7cd76d60bf38c2",
+        "scriptHash": "964e99177187b9a3efc5b3b4c928f5287ce780553a2bfd9761dae5600af9226f",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 232.24,
-        "pcmDuration": 232.24,
+        "duration": 230,
+        "pcmDuration": 230.00000000000003,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--01.mp3",
-          "file": "4c0873c5b277aef951d7/de/01.mp3",
-          "bytes": 3716988,
-          "sha256": "1087b687292a958afefce19a3fe99c47ef96802c6b770b1f90cba80f22fcfdf2"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--01.mp3",
+          "file": "03d748d0e7adf6583a3a/de/01.mp3",
+          "bytes": 3681043,
+          "sha256": "732befb1620dc166885e145d75ed9b61f99f4dc7d2936fcf9e910bc78d9a6378"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/01.cues.json",
-          "file": "4c0873c5b277aef951d7/de/01.cues.json",
-          "bytes": 13908,
-          "sha256": "95f801aabb18654e035126064683199a4f84880ba811b06aa9279d9c81a47b20"
+          "url": "/audio/03d748d0e7adf6583a3a/de/01.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/01.cues.json",
+          "bytes": 14612,
+          "sha256": "8a924a39b1c149de5772030b6c5a2996be5208bfeb76229af6189a4b23e4b31e"
         },
         "blockIds": [
           "b-9fd2624c44000802",
@@ -70,26 +70,26 @@
         "file": "02",
         "title": "2. Die Kraft der Superblocks",
         "pageUrl": "/book/de/02-die-kraft-der-superblocks.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "b22dbbe3df2c7a6b483cd60351582970b8f48e5a1eed30b48020176e81aacdc7",
-        "sourceHash": "b05cb5eb04417eb4865bedfdfe0ccc76a3b0c92ba71295ab9eb20118ca764f4f",
-        "scriptHash": "83ad3ab917571261772a7a9911b7336f5d30c25cefb807adc280163910470848",
+        "recipeHash": "baddc4f5c471369cdce337d2f4992bc5a590e5557950180725861cc4bd27b025",
+        "sourceHash": "b630947df536ffe640281baa4030bd0d2457597b188f3c572b3c9ba1b226578e",
+        "scriptHash": "5c8ae27ffc6ecc9adb84e4fe15c32afd7076c3219a49d26f64b7fc3a39b214f5",
         "assemblyHash": "6a7dbff733c302b3d4315f29eb25128e5b8cab4448e2fbb479a4679d8780f95b",
-        "duration": 484.68,
-        "pcmDuration": 484.6800000000002,
+        "duration": 487.64,
+        "pcmDuration": 487.64000000000016,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--02.mp3",
-          "file": "4c0873c5b277aef951d7/de/02.mp3",
-          "bytes": 7756151,
-          "sha256": "e832196b4b385308ae0036fbf9bb18dd3f47c6bc0dd35e68e58a0df99103d84d"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--02.mp3",
+          "file": "03d748d0e7adf6583a3a/de/02.mp3",
+          "bytes": 7803381,
+          "sha256": "c079eed69483b06820fdfb622379c748b37bb2ccfddfd79b6607f7669322e25f"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/02.cues.json",
-          "file": "4c0873c5b277aef951d7/de/02.cues.json",
-          "bytes": 38717,
-          "sha256": "606aa00b8449efc3db9d5963d80af716c05293b961da4a833214de6998baed5b"
+          "url": "/audio/03d748d0e7adf6583a3a/de/02.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/02.cues.json",
+          "bytes": 38515,
+          "sha256": "15269eb6db30da28fd8fc803e35b74cc2b2da305dec075a4557ce58cfbcf3c24"
         },
         "blockIds": [
           "b-c2819564db0984d4",
@@ -140,26 +140,26 @@
         "file": "03",
         "title": "3. Tactical Urbanism und Street Design",
         "pageUrl": "/book/de/03-tactical-urbanism-und-street-design.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "dfb4b9da97bb9aa0806d2c73b95103dc816bc1f10dbb89fac860f61128aafde5",
-        "sourceHash": "5991cc1e4e3250baac1dca7d14570fad77c2c0d60092d1c7a1797edb06144753",
-        "scriptHash": "c6501e80820746fa58ab09d2be567d8753ddce078d3e374101cb970d86cd98b0",
+        "recipeHash": "7ae73c29e872505fe79836a8aa9627b69d65d769cef3f96ef663df7dd0185cc2",
+        "sourceHash": "8c810b0fc38cbc2eea876a350aa2043a31e1b164219a49054b2ca53d9179d003",
+        "scriptHash": "b756c6dbf3c19eb0e479dbe5f0a65b967684817a3910d0d65e77b2422199e6dd",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 304.72,
-        "pcmDuration": 304.72,
+        "duration": 313.68,
+        "pcmDuration": 313.68,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--03.mp3",
-          "file": "4c0873c5b277aef951d7/de/03.mp3",
-          "bytes": 4876840,
-          "sha256": "abe0b630b68916b7a009070280ecd2aaf4e578d315a7c9ccd5a1139f49b57ec5"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--03.mp3",
+          "file": "03d748d0e7adf6583a3a/de/03.mp3",
+          "bytes": 5020200,
+          "sha256": "82e459bb78aba8b0351c7933747efe03f2b6eb49944d15f4f69c346594c0effc"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/03.cues.json",
-          "file": "4c0873c5b277aef951d7/de/03.cues.json",
-          "bytes": 23333,
-          "sha256": "ffd284fa2a57f1e03f92bd2814d79e0091113d5fa5e29fa83fc17831469bdf06"
+          "url": "/audio/03d748d0e7adf6583a3a/de/03.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/03.cues.json",
+          "bytes": 24571,
+          "sha256": "7bc18930f914a5ab20001c01c234eed96f7314e22b2ceed53832c037e4453390"
         },
         "blockIds": [
           "b-3e4e0cef0abd739b",
@@ -183,6 +183,8 @@
           "b-0b242bebc3825edd",
           "b-70584292c88dfcc8",
           "b-d3d67425ce567ca8",
+          "b-c699d8c5236f0fdb",
+          "b-3c03bb7bc71aded9",
           "b-02927327de9f5579",
           "b-031707fc15a560c6",
           "b-a1489e93414f3480",
@@ -207,26 +209,26 @@
         "file": "04",
         "title": "4. Organising und Strategien des Wandels",
         "pageUrl": "/book/de/04-organising-und-strategien-des-wandels.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "0e2b722b7b83de7bb08c5d49e592deeded6035bef2c6cf1b55a1a56651d5611c",
-        "sourceHash": "f26e3b1dc183f6c2cd55d9cad71cf594d308d8b0ba0155642073842014683e51",
-        "scriptHash": "651ef3f393ce631a49e5e73653d79bfd0c2c7cb921a01a9c81fd58ed5f7602c0",
+        "recipeHash": "8d07cf39009bdeb73e0031e9b64a360a641f52d2fed56a58061cbf19751ebc04",
+        "sourceHash": "afef3d92b37c0927f9b45ca5f71c23f5bd98c1e33ca202afa6d82f788ebf42d1",
+        "scriptHash": "8d035d2cf1d1abe8ee0983cf6e19151da794aa82dd3fd27357c73548e42da8d7",
         "assemblyHash": "ca45d641d5d14f89a2cdf9c045cb4d66f7d9a4740805e0796f4dde4246f8bac3",
-        "duration": 762.16,
-        "pcmDuration": 762.1599999999995,
+        "duration": 762.24,
+        "pcmDuration": 762.2399999999994,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--04.mp3",
-          "file": "4c0873c5b277aef951d7/de/04.mp3",
-          "bytes": 12195726,
-          "sha256": "4358bb0bb7167585287c6dbe1f12fe3369d139dde2cda8d59ce92fb1e93a084f"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--04.mp3",
+          "file": "03d748d0e7adf6583a3a/de/04.mp3",
+          "bytes": 12196979,
+          "sha256": "6bcb91d60998ae80cd94e4747a26f4eb4990c8a46cd22e401dce00ee1efa6cd0"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/04.cues.json",
-          "file": "4c0873c5b277aef951d7/de/04.cues.json",
-          "bytes": 64290,
-          "sha256": "4050f7287cada199bab2c3229c1f54f1a37c4d8522c5000be132cad5e1d003c5"
+          "url": "/audio/03d748d0e7adf6583a3a/de/04.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/04.cues.json",
+          "bytes": 63945,
+          "sha256": "f24ced388adc626b12214a6834b9a19ccf5906f9ee514b7715312d382008530c"
         },
         "blockIds": [
           "b-4e6bdee449b127d1",
@@ -317,26 +319,26 @@
         "file": "05",
         "title": "5. Monitoring: Wirkung sichtbar machen",
         "pageUrl": "/book/de/05-monitoring-wirkung-sichtbar-machen.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "b52e8f069ea3e296b1689561c287e58aa85fe40b8eb8bf181e90906e5e523c77",
-        "sourceHash": "4c751521a7b2f6f23d106dfebb1270a43a3d572530fa70372360dad828580005",
-        "scriptHash": "9fc18f705a2e60a2d0a9b3076c1353fca575d168c1bdc47f572b9d1cf47ae198",
+        "recipeHash": "234bb3a2d09c66a107d5bd1809b5de94e5a8128a94e17e0f3090ef4ac5fc88fb",
+        "sourceHash": "a62672765f87b3c914bc99841f010c313d0aa379539fac504cb1938d33b03aef",
+        "scriptHash": "4cb23739e7196ec994b9177e431b41ee6c11049e93452f46481b27f48b488515",
         "assemblyHash": "f191b080bd62f9e4a239242e4e1ce1716a0bad636d2a07ef6b82558121ed20ce",
-        "duration": 602.12,
-        "pcmDuration": 602.12,
+        "duration": 601.72,
+        "pcmDuration": 601.72,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--05.mp3",
-          "file": "4c0873c5b277aef951d7/de/05.mp3",
-          "bytes": 9634888,
-          "sha256": "39efe06b0bfc0391432f53c1e0bb27443474157df735fd7da1b25c893af6dc30"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--05.mp3",
+          "file": "03d748d0e7adf6583a3a/de/05.mp3",
+          "bytes": 9628618,
+          "sha256": "c093ed00f68cdc9f81bb852cd37b0a2ef601d7cdc81a566e62b07c1410a596a3"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/05.cues.json",
-          "file": "4c0873c5b277aef951d7/de/05.cues.json",
-          "bytes": 46524,
-          "sha256": "9f148ba9ca28bcf97578363edc75e235871916065bfe0229e2637385c6b002ac"
+          "url": "/audio/03d748d0e7adf6583a3a/de/05.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/05.cues.json",
+          "bytes": 46893,
+          "sha256": "869af8699ad54a2e835d3cc2523d85519a24b03a56057df5cf84e2b9b08b0bfd"
         },
         "blockIds": [
           "b-cd7332682587b4e8",
@@ -408,7 +410,7 @@
         "file": "06",
         "title": "6. Arbeitsplan und Quellen",
         "pageUrl": "/book/de/06-arbeitsplan-und-quellen.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
         "recipeHash": "6307fd51e2efac2c1ec64bd9e82d606102d59dcccc8ed1c5136f9465bf3a06ed",
@@ -418,16 +420,16 @@
         "duration": 503.08,
         "pcmDuration": 503.07999999999976,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--06.mp3",
-          "file": "4c0873c5b277aef951d7/de/06.mp3",
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--06.mp3",
+          "file": "03d748d0e7adf6583a3a/de/06.mp3",
           "bytes": 8050392,
           "sha256": "2ffea0a49420ce09fb0dd6e4622ab49e2db1d8963a35cdffc22f33c07c77db3f"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/06.cues.json",
-          "file": "4c0873c5b277aef951d7/de/06.cues.json",
+          "url": "/audio/03d748d0e7adf6583a3a/de/06.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/06.cues.json",
           "bytes": 40127,
-          "sha256": "faaa050a1f91fdc9909e66cc65b90b91d0aa171c214f6dd3ed464bfe87d921b0"
+          "sha256": "2415540e7ffae51d85ecf7cc73e4e0e1794a53bdaffe74b14dec14ff2c89918a"
         },
         "blockIds": [
           "b-ba44d4e84770d6f6",
@@ -491,26 +493,26 @@
         "file": "glossary",
         "title": "7. Glossar",
         "pageUrl": "/book/de/glossary.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "11fab648b8b3b34eeeecde3d193d05f4a398a3e882e8d52580a9540110b30c05",
-        "sourceHash": "807aee9cbae56263fb87e3397671f184e225fe7985b8a3ca319ad624bdfecc47",
-        "scriptHash": "b2b84d15bbc772e2ff1c76ef892977f90e848c0cedf3e8298d3a783ddb0402c3",
+        "recipeHash": "b3e6a6c6b7ee7c17bb5ec6bfcdec9a5d0be65560738f6992bbe2a44a5af64a0e",
+        "sourceHash": "459c2a781f9f06da3b67d5ef88a0c6fba95264cf7b972f056ace74c6d750c1fe",
+        "scriptHash": "ef22d69989108861ce433c3ff16c89cd204214923c198faed7ef0c881970c058",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 251.2,
-        "pcmDuration": 251.2,
+        "duration": 252.64,
+        "pcmDuration": 252.64,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--glossary.mp3",
-          "file": "4c0873c5b277aef951d7/de/glossary.mp3",
-          "bytes": 4020414,
-          "sha256": "1aa4688b7d33162c64ee9d9666b5611eb2ec5f676ab80af9f58dcdd8d9be194d"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--glossary.mp3",
+          "file": "03d748d0e7adf6583a3a/de/glossary.mp3",
+          "bytes": 4043402,
+          "sha256": "03dbd008f8197f393c5f14b18cab9c6f4a458d5c636758f3234a506042fdf56e"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/de/glossary.cues.json",
-          "file": "4c0873c5b277aef951d7/de/glossary.cues.json",
-          "bytes": 21350,
-          "sha256": "b1fc43ebeddad84a9595813c83fd17752203179d9e8b2716b23bd7b0325981b0"
+          "url": "/audio/03d748d0e7adf6583a3a/de/glossary.cues.json",
+          "file": "03d748d0e7adf6583a3a/de/glossary.cues.json",
+          "bytes": 21292,
+          "sha256": "3031a935492308b07412efe40e26f15234ef2a7ea0c89c0cc6043fedee852fac"
         },
         "blockIds": [
           "b-5589b4cede2493e3",
@@ -551,26 +553,26 @@
         "file": "01",
         "title": "1. Why this toolbox?",
         "pageUrl": "/book/01-why-this-toolbox.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "e9c20af88baec232e752857a481a49d4764103a1cd485be25a8910756f239910",
-        "sourceHash": "24285ead57abdb534cc8e4f011914096aa7c150c35047f3a0baf04e05c2a9abb",
-        "scriptHash": "925a3421122bb82a2999c6a997f315a59bcd44da2b66a3d742383ec4f4194dd3",
+        "recipeHash": "c399ff8179282c77cc5f6694869dbfe59049a51bbc44595428d7569e14ca9e5a",
+        "sourceHash": "ef8e894ad3e9e8a271f0fdc26ea6ef9eb3139fb8f9187a39dc8d9421f1018de0",
+        "scriptHash": "c66038486cb91d42783cff29755f8fc929281b74deecc1a8f5768c520b5acca6",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 217.6,
-        "pcmDuration": 217.6,
+        "duration": 215.52,
+        "pcmDuration": 215.51999999999998,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--01.mp3",
-          "file": "4c0873c5b277aef951d7/en/01.mp3",
-          "bytes": 3482510,
-          "sha256": "a17280c4c86b68ef555330de06650690348f928301abd78af5f470292c50b3e3"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--01.mp3",
+          "file": "03d748d0e7adf6583a3a/en/01.mp3",
+          "bytes": 3449492,
+          "sha256": "070824cd09331c7a9d5dbd17a70bded10da1dd5e8f7d1cf4373b4b2b45a28c64"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/01.cues.json",
-          "file": "4c0873c5b277aef951d7/en/01.cues.json",
-          "bytes": 13041,
-          "sha256": "0974ba301210c72e35f3e9e35126ddf3e347084e99db7ae20ece6dd87c85d432"
+          "url": "/audio/03d748d0e7adf6583a3a/en/01.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/01.cues.json",
+          "bytes": 13394,
+          "sha256": "6b833fcde81e299d1ded48b082d2e62dc9b2bb5507bf1816ab134ceeaa5dc60b"
         },
         "blockIds": [
           "b-04c860f5c6b2df34",
@@ -603,26 +605,26 @@
         "file": "02",
         "title": "2. The power of superblocks",
         "pageUrl": "/book/02-the-power-of-superblocks.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "5e27b1b73aa2204d42d0078f67c908c21a639d09f72ff8ceb9b234ec3d5df7bd",
-        "sourceHash": "b9c2893ad62ba8c4fd5ff8f3ca6128953be62c34917c613929f4626af7606a3e",
-        "scriptHash": "e1e361d0b468cf8e0a3710ea73ac0300290da87b743b6b2b23715dc5d562527e",
+        "recipeHash": "d17d193c69fe507e97849377cc7cc412e7584ec150ccf05b47f9908eeaf222cf",
+        "sourceHash": "2e5c95c8d745afe43ef788502ad6cc72890156521d76bf6f180367f35f14b59b",
+        "scriptHash": "7141062d086804d559a8ff77b0b505204a64578f4c2313092f79861e598e5a0e",
         "assemblyHash": "6d901edd21e22148ac1b1933d14d2bba5c6361f7206ff79c40f4c5836b7af523",
-        "duration": 465.320249,
-        "pcmDuration": 465.32000000000005,
+        "duration": 467.24,
+        "pcmDuration": 467.2400000000001,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--02.mp3",
-          "file": "4c0873c5b277aef951d7/en/02.mp3",
-          "bytes": 7446442,
-          "sha256": "b93de26994dd9033b8d5e6bf0057a578158201a21798a66e624a68cb318203e3"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--02.mp3",
+          "file": "03d748d0e7adf6583a3a/en/02.mp3",
+          "bytes": 7476953,
+          "sha256": "58a6a9fce3e892fe806ce78aae4ee3a8edcf9b733c1e9fc7e7e7989fcc98d5e5"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/02.cues.json",
-          "file": "4c0873c5b277aef951d7/en/02.cues.json",
-          "bytes": 36918,
-          "sha256": "6f4417d793dbf854b4d81df043b971a094006f8fc2bddd819e139463340fe226"
+          "url": "/audio/03d748d0e7adf6583a3a/en/02.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/02.cues.json",
+          "bytes": 37172,
+          "sha256": "0acf033ad9ef6dc42c0179f6b25719ebfffe53613dfcb7128184c75ba2036f98"
         },
         "blockIds": [
           "b-a4b08b2ebf0fe935",
@@ -673,26 +675,26 @@
         "file": "03",
         "title": "3. Tactical urbanism and street design",
         "pageUrl": "/book/03-tactical-urbanism-and-street-design.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "cffd49218c0613163618668ab9946d6c2e6c9060cff719e8f08291a07334f981",
-        "sourceHash": "632b0e444059a36c04d07f877dbb7c44335371e32924a531f11baf3d74a9d9c6",
-        "scriptHash": "7e13f3ef8bf9af5af11a1997f3cbaebfacc6dc5cca373a4f00e8cd862ffbe00a",
+        "recipeHash": "8351fc85e314fd26f3a3c973dc1559b3a1b260c288fe3bd3084b218931e25941",
+        "sourceHash": "3279ecd5d35ee00e312dd9c223c4753c7db3a46927262825b1bc85b45dfb3ceb",
+        "scriptHash": "80aa5c22e2f576ca44d3f1b15a4905255eaf1fd62235ce91a5579414e34abb10",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 284,
-        "pcmDuration": 284.00000000000006,
+        "duration": 292.64,
+        "pcmDuration": 292.64,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--03.mp3",
-          "file": "4c0873c5b277aef951d7/en/03.mp3",
-          "bytes": 4544981,
-          "sha256": "9e8585dc5e39f7f145013a7b1f0da9c43e50c5e4811752f6afd8c109d6890d38"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--03.mp3",
+          "file": "03d748d0e7adf6583a3a/en/03.mp3",
+          "bytes": 4683325,
+          "sha256": "138fa3d3c7f40530806033fe7d346d9ee5b75268a9deecbc5e926dc9ce06f684"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/03.cues.json",
-          "file": "4c0873c5b277aef951d7/en/03.cues.json",
-          "bytes": 23343,
-          "sha256": "0a0363fd05e0056afd5cdaee5ec29fabafba214e7e0399d5c70f3d6a35b8ef45"
+          "url": "/audio/03d748d0e7adf6583a3a/en/03.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/03.cues.json",
+          "bytes": 24033,
+          "sha256": "83cef9bc5e48d9300e89825a106f7c4c3f3e77f2542aa67bcc9c939d065b31c1"
         },
         "blockIds": [
           "b-f5dcf1d5a6dfdb2e",
@@ -716,6 +718,8 @@
           "b-5dca27569318b67c",
           "b-d3ffe748b8c05814",
           "b-8430484d895cbf2d",
+          "b-dbb97fce7525c178",
+          "b-ce051662bd835698",
           "b-f2dec508e20e9c9a",
           "b-52492fcbacf6952d",
           "b-5fad34ce3d479fd3",
@@ -740,26 +744,26 @@
         "file": "04",
         "title": "4. Organising and strategies for change",
         "pageUrl": "/book/04-organising-and-strategies-for-change.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "2f20c6c420cda9cd1a5784ef8dedeac0c166a33097be230cf2c7870c42ab342a",
-        "sourceHash": "e406bdb20b5fb83543a95c62f22b3165956bb7b8db875b06c855dda6a4feb1e2",
-        "scriptHash": "6a9b1efeb28616a9b6b43b0193c918efb67555f9323bb98380fad222b6f29442",
+        "recipeHash": "4ba6488f95851cb4fdc8001d416b6f710b083818e7149459393b2b74be875deb",
+        "sourceHash": "da65a49a3cce3d6e9ab7570b5f9e715246d7b7e958f9b857a1c348d3a832192d",
+        "scriptHash": "5d3fd5632ebc8ea55650e7913460e6de63bd647b2248126f44040144a0376837",
         "assemblyHash": "521ac1f617085c5dde994d792d6c5d8fe477ed5307b9d0a4b3ee2f44eb2bc67c",
-        "duration": 722.56,
-        "pcmDuration": 722.5599999999998,
+        "duration": 722.4,
+        "pcmDuration": 722.4,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--04.mp3",
-          "file": "4c0873c5b277aef951d7/en/04.mp3",
-          "bytes": 11562098,
-          "sha256": "42521c9838a014e627fd931dd8b3ad9612a3b881970a1cbd84b71ed64f02394d"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--04.mp3",
+          "file": "03d748d0e7adf6583a3a/en/04.mp3",
+          "bytes": 11559591,
+          "sha256": "b503bb3c568f4c5a629708e8f3f67afa241f9e5d12a77a3bd4f6c1397b0399f1"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/04.cues.json",
-          "file": "4c0873c5b277aef951d7/en/04.cues.json",
-          "bytes": 60145,
-          "sha256": "69697a908e73eae18874909675c927fff0ab1e3e9ead186142af6d18651dbe41"
+          "url": "/audio/03d748d0e7adf6583a3a/en/04.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/04.cues.json",
+          "bytes": 59778,
+          "sha256": "998b3cfee4e2a2f06a653055d1d9edd770cbe67f8e50a11d101667d04fe1d606"
         },
         "blockIds": [
           "b-1e57020fa4d6ccd0",
@@ -850,26 +854,26 @@
         "file": "05",
         "title": "5. Monitoring: making impact visible",
         "pageUrl": "/book/05-monitoring-making-impact-visible.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "a7b602e9fac5762db0796b4a4199fe7566552a2793eb21eb0550977603c4cfb3",
-        "sourceHash": "12553edac187e0b687ab663dc373d07de2ba2ca577f46838e6360be573aca9d0",
-        "scriptHash": "9d208a31325bad76ffec47df42643fdb1a7e2c80391f8ae69ace84b4ec96d377",
+        "recipeHash": "44b31209d4ecac6cf7d8429f64c166e69e49c97295822eeaedb6698a246e9f60",
+        "sourceHash": "973a213ff0bda1efd616d7e80395213b10e0ac4730cb15153334d9f0d9c1c209",
+        "scriptHash": "d40d036d632848754d25cb0699beb0565cc90752ad321e6f93141ded688b33cb",
         "assemblyHash": "aa1e503aa3a1a5890300ecd967499b45df51c5689a6d9127e90454d2c3a1cab6",
-        "duration": 562.36,
-        "pcmDuration": 562.3600000000002,
+        "duration": 562.04,
+        "pcmDuration": 562.0400000000002,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--05.mp3",
-          "file": "4c0873c5b277aef951d7/en/05.mp3",
-          "bytes": 8998752,
-          "sha256": "be708687d3556eda8811a845b013882f613453229a27568936a6cd1730abb657"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--05.mp3",
+          "file": "03d748d0e7adf6583a3a/en/05.mp3",
+          "bytes": 8993736,
+          "sha256": "c549bc628ad3152a49ac06fb792d9461388e9dd5ac625a3945f111d2e5317292"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/05.cues.json",
-          "file": "4c0873c5b277aef951d7/en/05.cues.json",
-          "bytes": 47489,
-          "sha256": "9fa627570cada2dcdc0eb0654c69d3ebbd9f542d30c2d0a9555641a3dfd5769c"
+          "url": "/audio/03d748d0e7adf6583a3a/en/05.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/05.cues.json",
+          "bytes": 47485,
+          "sha256": "05f8c5c25e3d5fd4a915c7015109d00371200e3decc0e7b14065dbd643526358"
         },
         "blockIds": [
           "b-8abdc00a56fada6d",
@@ -942,7 +946,7 @@
         "file": "06",
         "title": "6. Work plan and sources",
         "pageUrl": "/book/06-work-plan-and-sources.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
         "recipeHash": "03d11d7d9e84b46e7a7b98bf98d97cf3b06e5efac3d662f96bb6f190562f49a7",
@@ -952,16 +956,16 @@
         "duration": 445.8,
         "pcmDuration": 445.79999999999995,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--06.mp3",
-          "file": "4c0873c5b277aef951d7/en/06.mp3",
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--06.mp3",
+          "file": "03d748d0e7adf6583a3a/en/06.mp3",
           "bytes": 7133806,
           "sha256": "da9ab678b0b3b34d28ab6f2beb3a52f303df60673cb7aba3dcc63866ba70d472"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/06.cues.json",
-          "file": "4c0873c5b277aef951d7/en/06.cues.json",
+          "url": "/audio/03d748d0e7adf6583a3a/en/06.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/06.cues.json",
           "bytes": 37117,
-          "sha256": "804e07d2f1caaa8a7fe6d476e536b4d1c3243105318421c4a0065afe9304c9b9"
+          "sha256": "98c79a057dd35f28afe64f3ba625e3e2c7afb881dc0adb406eeba9ecd08eac3a"
         },
         "blockIds": [
           "b-6be3fdd1a00666f5",
@@ -1022,26 +1026,26 @@
         "file": "glossary",
         "title": "7. Glossary",
         "pageUrl": "/book/glossary.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "bc0abafbe22985dafc57ee63acd4aa1175784e620196da2b77eaa3d38e2c6f9a",
-        "sourceHash": "0535a06a4dfd2c1464eca41268814f28721c92cdfb13e91c6f04003e4b53197f",
-        "scriptHash": "e60f57bbe952ee8e2d4e00bfef6bdfbd3f6b1e56827b90a246e55b3358892271",
+        "recipeHash": "3593e348462e9dd140c94bd4c4ec3db451b71261160402b3eea11bcb9e2b75ae",
+        "sourceHash": "2986875a48b9fabf4f1099fecaf7fd2dc62a746249a3397b02590df524de14cc",
+        "scriptHash": "c706e69e0e9c2750a5478a79a56eb1fa68c633d9c12756b6ebc47a3dda24cfe1",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 233.68,
-        "pcmDuration": 233.68,
+        "duration": 238,
+        "pcmDuration": 238,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--glossary.mp3",
-          "file": "4c0873c5b277aef951d7/en/glossary.mp3",
-          "bytes": 3739964,
-          "sha256": "12afd906840cf7f10dac159f97e6e1ff2a970411d28ea679e449d0121248d1af"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--glossary.mp3",
+          "file": "03d748d0e7adf6583a3a/en/glossary.mp3",
+          "bytes": 3808928,
+          "sha256": "cfd28b8d52cc4e045ad7b2cdcf3616a4cbe8bf13e77ba8211739370876b7d2a8"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/en/glossary.cues.json",
-          "file": "4c0873c5b277aef951d7/en/glossary.cues.json",
-          "bytes": 20764,
-          "sha256": "0dcb6fee75d453f4ee061a8e9ba6e0ed0fce5e74c025f47cf2178a7fca7f1f87"
+          "url": "/audio/03d748d0e7adf6583a3a/en/glossary.cues.json",
+          "file": "03d748d0e7adf6583a3a/en/glossary.cues.json",
+          "bytes": 20600,
+          "sha256": "7485814ac6c921dbd9e6dcf7cce884578f656212449efa07e1f49f7cbe8e3e9e"
         },
         "blockIds": [
           "b-7a21d60d1b062b38",
@@ -1082,26 +1086,26 @@
         "file": "01",
         "title": "1. Zakaj ta zbirka orodij?",
         "pageUrl": "/book/sl/01-zakaj-ta-zbirka-orodij.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "6963201ad4eecff9bad628f169f3f099aeaef6dab03c37e78116e2752700b550",
-        "sourceHash": "9c1d177bb4a62177e7fd03c60b4a58ae3f8f2d5b7046c173452c3cb5a09c0d3b",
-        "scriptHash": "fcbe29cb4e376582173e105dfb8631da2af4fb94ba8c131e7912b809dc25a880",
+        "recipeHash": "5c8e597e67b000279d77f13c3b31eff67ab2c7675ebf5b3a3a7037ba5a9c5866",
+        "sourceHash": "023661c3ee087bdf4a769d06d249c988376608a0d3985b0eba3dbb57bbcc0247",
+        "scriptHash": "d6a92740937c30ea800e57eb2cc03605887dcb88ecd0642976ddf58fa03a7884",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 239.52,
-        "pcmDuration": 239.52,
+        "duration": 237.84,
+        "pcmDuration": 237.84,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--01.mp3",
-          "file": "4c0873c5b277aef951d7/sl/01.mp3",
-          "bytes": 3833602,
-          "sha256": "cb75f059e9054f0f0b409fdc59a9814ec2457a175258e7b12abd1c1032e1e90f"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--01.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/01.mp3",
+          "bytes": 3806435,
+          "sha256": "0b67a27b557ec76a68b71fee1aff8c0153820d7fb18367601ce06cbacb79e400"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/01.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/01.cues.json",
-          "bytes": 13020,
-          "sha256": "7a757da525be5c9e2e25d1f013995d843061c85b8db9676a208526b6a1daf723"
+          "url": "/audio/03d748d0e7adf6583a3a/sl/01.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/01.cues.json",
+          "bytes": 12910,
+          "sha256": "b7e1a66a0fba872dfe241f769079d4fdc4f9c501c96d7ff2ce109be2d3f9c500"
         },
         "blockIds": [
           "b-cd52bbb50e3520f1",
@@ -1133,26 +1137,26 @@
         "file": "02",
         "title": "2. Moč superblokov",
         "pageUrl": "/book/sl/02-moc-superblokov.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "0f33dba7b727f52e4123c0eaab21b5f632b286d70c9397f32310537b257ae73b",
-        "sourceHash": "0f34ef4ca884ecad537aad2879000d42f68c2ec2d90c84f7a065572b4255e59c",
-        "scriptHash": "4c5af19886c209e11b83ebe5f896f626108ed1547965d1802917dca8ed6ce13f",
+        "recipeHash": "c19eb24035e745e707f900b559bb6deaa20afdfecf8fc73e8c6f0bf93acb63f5",
+        "sourceHash": "af3ab6f1559ac6efe63747c6e86ed79c119e84be6e798eea7000ec48f8627172",
+        "scriptHash": "b7acb85392770c8262b2613af9a808190b50219a87c0d0973d640922b86e4aab",
         "assemblyHash": "30911c988cbfa6992f1941cd7097d88cd03f3951a750a64da149e33443cd9bef",
-        "duration": 512.44,
-        "pcmDuration": 512.44,
+        "duration": 515.240249,
+        "pcmDuration": 515.2400000000001,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--02.mp3",
-          "file": "4c0873c5b277aef951d7/sl/02.mp3",
-          "bytes": 8200015,
-          "sha256": "d1932ffdeaa5925975016d7e9db4415f05d7f09bc173613806576ac5b22256ee"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--02.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/02.mp3",
+          "bytes": 8245154,
+          "sha256": "45697439159aa08d8276ebc71985287d82c27e4495269e8f0e73d1f2210cb45f"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/02.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/02.cues.json",
-          "bytes": 36259,
-          "sha256": "52ba2a3292820f9bbb8972cb6e81fa24e98e6884bea72ff072165dbcc2d20b49"
+          "url": "/audio/03d748d0e7adf6583a3a/sl/02.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/02.cues.json",
+          "bytes": 37407,
+          "sha256": "d0125b2bb52319890277d3da4401c1f71fdad0abc9819364c05865f9bbed5ba9"
         },
         "blockIds": [
           "b-f997b8af83d57a21",
@@ -1203,26 +1207,26 @@
         "file": "03",
         "title": "3. Taktični urbanizem in oblikovanje ulic",
         "pageUrl": "/book/sl/03-takticni-urbanizem-in-oblikovanje-ulic.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "30372b803db714f9d18598ce4294868c3dab3d40d32ff62b54c8cf3b3471c2a3",
-        "sourceHash": "2f17143004c9e8aa13983e82c4a2872fa6b8a3f62c1ce5f746cff5f25552b681",
-        "scriptHash": "b1a94a9a40fb952716216f74ab58156e943ecc11f1380deb95818401c1707fa5",
+        "recipeHash": "87973831f7d1639a486313f6a7167395c8ea325c72fc875ad134d48c0250ac4f",
+        "sourceHash": "c4b4ce47cc12c5c720afd3276091b44fbf072f061d7d0e47205e329736dc0ef8",
+        "scriptHash": "8ccd9c9228e9b21bd2786d0090388cfdfeb469fb322373a3b0034c3730554ff8",
         "assemblyHash": "3aee2cfd07368486ac34cf39500f4c7af751c19ab777a5a948800e9aed72be69",
-        "duration": 295.92,
-        "pcmDuration": 295.9200000000001,
+        "duration": 305.2,
+        "pcmDuration": 305.20000000000005,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--03.mp3",
-          "file": "4c0873c5b277aef951d7/sl/03.mp3",
-          "bytes": 4735992,
-          "sha256": "8f7436f06bbc2f1f69e07b08e0449248819d99597a002cd93e5ab7663ebdad5f"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--03.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/03.mp3",
+          "bytes": 4884368,
+          "sha256": "2b3272a7fc68c2549bfb2624a8a79f7a7a63d7728393c83a4ef8dcd412bec2ed"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/03.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/03.cues.json",
-          "bytes": 22628,
-          "sha256": "5a65acd2008116c1a0040dc5a37a91e892ef5bf4a464c97502fa4fd933db1f9a"
+          "url": "/audio/03d748d0e7adf6583a3a/sl/03.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/03.cues.json",
+          "bytes": 23334,
+          "sha256": "54e026edb4e9e0250779b0d6177d3fc77667fdaff95d6331c40fa248c0363b0d"
         },
         "blockIds": [
           "b-80f47e49bd67788f",
@@ -1246,6 +1250,8 @@
           "b-5a96e5e6a2ca2139",
           "b-c915e0e3a0702d64",
           "b-efbfff99677b41df",
+          "b-2cb2441d754de1a8",
+          "b-fe541334114dba67",
           "b-96e1204522765c83",
           "b-37dd8f92bab340cd",
           "b-39fbadf31926c397",
@@ -1270,26 +1276,26 @@
         "file": "04",
         "title": "4. Aktivacija skupnosti in strategije za spremembe",
         "pageUrl": "/book/sl/04-aktivacija-skupnosti-in-strategije-za-spremembe.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "794285ddda5176884d016a7c6a1eb16abd1d36fa31abd8324c2b6b27a86bedac",
-        "sourceHash": "1e2a6f407c535840e345e41a8df83fa8ff3caaa1791473cb02562e5889d6353e",
-        "scriptHash": "70a3b57215a9332d36d7bf58695f605b53fc6af405b8625afa1c6f79d2ddbcc7",
+        "recipeHash": "d3eabb48836c8a07959ca3464cf6c14ff64c7634764a2667fd68299f354126c1",
+        "sourceHash": "71349fbf32e6d7dbba519dd8d404187b15f8c979866e9ac258174e6213aef2d1",
+        "scriptHash": "403b6a99de4aea9f20b32b484a049cf6420a868fcb73b9eadd19dce7e2df1f12",
         "assemblyHash": "0da6ed17b32dfde9d22d2dc2424b69cd6abaeedc55b558c142322b627fae0d50",
-        "duration": 779.44,
-        "pcmDuration": 779.4399999999999,
+        "duration": 779.52,
+        "pcmDuration": 779.52,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--04.mp3",
-          "file": "4c0873c5b277aef951d7/sl/04.mp3",
-          "bytes": 12472007,
-          "sha256": "9afc405a1428d80a86ea76c4ccfe9282ea4a48402bafb4ea90f97c9bb1f4b101"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--04.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/04.mp3",
+          "bytes": 12473260,
+          "sha256": "f0d73f54f3713830237fbec6c75781ef9c13b1136e6306fd65358960ce99c575"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/04.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/04.cues.json",
-          "bytes": 60988,
-          "sha256": "ce00f08591f8ad674471d89cd72019402bc78f199ba1a0ed92f7604087b12e42"
+          "url": "/audio/03d748d0e7adf6583a3a/sl/04.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/04.cues.json",
+          "bytes": 61122,
+          "sha256": "0a239829e7054b215b49d885db98a87a7f09ee27c1500a470a03f6fa83abbdde"
         },
         "blockIds": [
           "b-bdb70424d55e1eeb",
@@ -1380,7 +1386,7 @@
         "file": "05",
         "title": "5. Spremljanje: dokumentiranje in prikaz učinkov",
         "pageUrl": "/book/sl/05-spremljanje-dokumentiranje-in-prikaz-ucinkov.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
         "recipeHash": "e2565775b5830a10b98c0c1638eb956f7c9111b94a15fadd4f2453541bd61709",
@@ -1390,16 +1396,16 @@
         "duration": 631.4,
         "pcmDuration": 631.4,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--05.mp3",
-          "file": "4c0873c5b277aef951d7/sl/05.mp3",
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--05.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/05.mp3",
           "bytes": 10103431,
           "sha256": "93875630b8c649e88bb41f51b7de3bbecad3751d0a129c0fca73ac52d117c759"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/05.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/05.cues.json",
+          "url": "/audio/03d748d0e7adf6583a3a/sl/05.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/05.cues.json",
           "bytes": 46675,
-          "sha256": "c545a0df6bc690a6068268a4248d17bcc8516104d517e9a5c5e606861f9cb652"
+          "sha256": "ba2d6974b9082b161a4936b1e2472c37d117ac288d543ff1233471182d54201b"
         },
         "blockIds": [
           "b-490b3902fff5fb6e",
@@ -1471,7 +1477,7 @@
         "file": "06",
         "title": "6. Delovni načrt in viri",
         "pageUrl": "/book/sl/06-delovni-nacrt-in-viri.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
         "recipeHash": "d9bcb7ef6b4e72b35ec61b70f24cc04881b35fe27ce7c19062e4fe7cd05c0f85",
@@ -1481,16 +1487,16 @@
         "duration": 503.24,
         "pcmDuration": 503.24000000000007,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--06.mp3",
-          "file": "4c0873c5b277aef951d7/sl/06.mp3",
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--06.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/06.mp3",
           "bytes": 8052899,
           "sha256": "91bcabc559c2faf0cbef33612b9ed8ecc3bf3ecacb8c2f84b0fe7c61c25bcc33"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/06.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/06.cues.json",
+          "url": "/audio/03d748d0e7adf6583a3a/sl/06.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/06.cues.json",
           "bytes": 38565,
-          "sha256": "2ae42082a8804f114b05f7404eb41945a8f931348bccc6f624197277cdfc7b86"
+          "sha256": "6fc89d4c4a2671ed6359ec25b9e7d886ab5634ab76827e9daea24f6a9297d1a3"
         },
         "blockIds": [
           "b-f50429431accffcf",
@@ -1554,26 +1560,26 @@
         "file": "glossary",
         "title": "7. Slovar",
         "pageUrl": "/book/sl/glossary.html",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "cueSchemaVersion": 2,
-        "recipeHash": "0eaaa811d4833465629b27a18f7c59bb79cc4165cd80409c92d51c161dbd4c81",
-        "sourceHash": "f225ff297b4d5cb5f467c4a05e11a86615083d13dc9f7b23cf7912d5d6529724",
-        "scriptHash": "f2af9b2b27f907a9ea759b70ada6aa940387e3acb837f0d18876272dae290a52",
+        "recipeHash": "dc72d4c37dd2f90fa10df64160f6bf852ab63c38e5cf25fc47259fb5da8776ec",
+        "sourceHash": "70629f980101b9abed57b928027e76521d78611fa5d658cc56ace07d5c138c0f",
+        "scriptHash": "e18e0c011fcfa33be6f7b59d0157f21eae2155300959f29e2c96a040bb171649",
         "assemblyHash": "2154ace63ada144b55c5f35725c49fdbc9a5bc02755577912fa3f7ea05763049",
-        "duration": 257.6,
-        "pcmDuration": 257.59999999999997,
+        "duration": 263.44,
+        "pcmDuration": 263.43999999999994,
         "track": {
-          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--glossary.mp3",
-          "file": "4c0873c5b277aef951d7/sl/glossary.mp3",
-          "bytes": 4122813,
-          "sha256": "e9d7d824b30ab1233eda65362ae264ce38d4c34f60d7e1720eefa7a673034470"
+          "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--glossary.mp3",
+          "file": "03d748d0e7adf6583a3a/sl/glossary.mp3",
+          "bytes": 4216018,
+          "sha256": "41262ffd2c2c76d4f954559ecf7fcb18c508138e306326703777c32e26efdc3b"
         },
         "cues": {
-          "url": "/audio/4c0873c5b277aef951d7/sl/glossary.cues.json",
-          "file": "4c0873c5b277aef951d7/sl/glossary.cues.json",
-          "bytes": 21283,
-          "sha256": "1fa1e0308e5fc349f41bbf89363596c8d3aec421cdc603691651db0a2cc18951"
+          "url": "/audio/03d748d0e7adf6583a3a/sl/glossary.cues.json",
+          "file": "03d748d0e7adf6583a3a/sl/glossary.cues.json",
+          "bytes": 21223,
+          "sha256": "f5cc14be27838758f0ae597776ea4fcc210ab0ec5e22c690bfe3305ef5adbb86"
         },
         "blockIds": [
           "b-24b5b92e64a06b10",
@@ -1612,7 +1618,7 @@
     "audiobooks": [
       {
         "lang": "de",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "chapterIds": [
           "de/01",
@@ -1624,19 +1630,19 @@
           "de/glossary"
         ],
         "title": "Toolbox für City Changer",
-        "recipeHash": "ddc8eabe8dc0c3f9423be24568ccc9067d722d52572c3d682442d25f9f0a6228",
-        "mediaRecipeHash": "890df6ea4744a1d1b7207f0d71ba4d4cd10a63d9e0f370de232425139657805b",
+        "recipeHash": "81b146764c468ff690ff540db7ec69b48750a9a2fc272f67cb637cef9555db65",
+        "mediaRecipeHash": "89cdba44125107bfd96383e0f3aefb418f0118c05e4e6a6432e8e242db32b335",
         "metadataVersion": 2,
         "metadataHash": "03dbc97b1998b89997c309f3b8a7085202059ddd647c8ca15d8b01fbbd1007e0",
-        "duration": 3140.2,
-        "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--toolbox-fur-city-changer-de.m4b",
-        "file": "4c0873c5b277aef951d7/de/toolbox-fur-city-changer-de.m4b",
-        "bytes": 40774756,
-        "sha256": "dd0a7c950d0740517f66cf45c35db51cfab913e19347ef695f2826750e6d800f"
+        "duration": 3151,
+        "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--toolbox-fur-city-changer-de.m4b",
+        "file": "03d748d0e7adf6583a3a/de/toolbox-fur-city-changer-de.m4b",
+        "bytes": 40885090,
+        "sha256": "1f19aa3fc77eec90c26f929a0f40ec1d9603ba6c1ff8bed0be5f7d265d161c52"
       },
       {
         "lang": "en",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "chapterIds": [
           "en/01",
@@ -1648,19 +1654,19 @@
           "en/glossary"
         ],
         "title": "Toolbox for City Changers",
-        "recipeHash": "e9fbbdc7473864faeba31bb3f99b1ff6641a4fabb4b7f584720ee399fd2051c1",
-        "mediaRecipeHash": "5efd7b497f20ad6787c904811695f9be08bd4503182cbe495bd5358566e5f4c7",
+        "recipeHash": "04ff0de282acb56be353274f8e441dfc9e5c24163289e73adffd9e24ade2133d",
+        "mediaRecipeHash": "dc7dd88a23ee2f2f2353b35e9b599e95ca2854500d7f747cf77cb514faabef67",
         "metadataVersion": 2,
         "metadataHash": "8b1bdf34d4d6f9f8cd618a0b108a9a117ef5abb0f20d0b3c6214e2f019c3866d",
-        "duration": 2931.32,
-        "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--toolbox-for-city-changers-en.m4b",
-        "file": "4c0873c5b277aef951d7/en/toolbox-for-city-changers-en.m4b",
-        "bytes": 38187076,
-        "sha256": "0f06a296ab98746c7c4a4e838137a77b9aab218e93776dfacc922ebf54c9193b"
+        "duration": 2943.64,
+        "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--toolbox-for-city-changers-en.m4b",
+        "file": "03d748d0e7adf6583a3a/en/toolbox-for-city-changers-en.m4b",
+        "bytes": 38337074,
+        "sha256": "cb98c6b886b23e96c8ba0f4f8b1e0d4892cfd30b812254fca18fb846d9fc16b8"
       },
       {
         "lang": "sl",
-        "revision": "4c0873c5b277aef951d7",
+        "revision": "03d748d0e7adf6583a3a",
         "processingHash": "db92faaaabd62f32d9a317ea6c00e5c9da31621596945c3a78293aec5ec09925",
         "chapterIds": [
           "sl/01",
@@ -1672,383 +1678,383 @@
           "sl/glossary"
         ],
         "title": "Zbirka orodij za spreminjanje mest",
-        "recipeHash": "467377aeb48e6c63dffa7ae5dc085c6b718d92cad42c1819f5cd7b38fdf8905e",
-        "mediaRecipeHash": "7c84e4454b25b9a9a3551be37f32f877e2ff7051d6a2b3a30efbb2cb400b7117",
+        "recipeHash": "56d21a7259db0961ecc8ada6c42fa090a7fb9d20a32f11c82b54d5f6ec0b76ed",
+        "mediaRecipeHash": "2a9d3f5387c125255e69fafe543e97b7731217e09f5089522d34dd9250caff51",
         "metadataVersion": 2,
         "metadataHash": "552ead1d27d4606f43f72cd1925957540affa660046fd22b18c12c3724c9169f",
-        "duration": 3219.56,
-        "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--zbirka-orodij-za-spreminjanje-mest-sl.m4b",
-        "file": "4c0873c5b277aef951d7/sl/zbirka-orodij-za-spreminjanje-mest-sl.m4b",
-        "bytes": 41964205,
-        "sha256": "13e6a9b406fea6ae96b208d8b5ebaff2d7e48f8f6b2e8d5737de7dc2ac9bca2c"
+        "duration": 3235.88,
+        "url": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--zbirka-orodij-za-spreminjanje-mest-sl.m4b",
+        "file": "03d748d0e7adf6583a3a/sl/zbirka-orodij-za-spreminjanje-mest-sl.m4b",
+        "bytes": 42105700,
+        "sha256": "942ecd0de35a7ec23a6e871aff10dfd27627c47e6fff94bca19109ad8a6ef088"
       }
     ],
     "release": {
-      "fingerprint": "35df390dc6b6f3e6e0cfed62253f50ba25f80d2434bee87907ff71de76f26bbe",
-      "tag": "audio-2026-12-02b",
-      "url": "https://github.com/wirmachenwien/city-changers/releases/tag/audio-2026-12-02b"
+      "fingerprint": "38893f1b45a6ed77f4c06adf959d4b6416175cefdd87099f8cb0be87bf02790a",
+      "tag": "audio-2026-12-07",
+      "url": "https://github.com/wirmachenwien/city-changers/releases/tag/audio-2026-12-07"
     }
   },
   "assets": [
     {
-      "file": "4c0873c5b277aef951d7/de/01.mp3",
-      "bytes": 3716988,
-      "sha256": "1087b687292a958afefce19a3fe99c47ef96802c6b770b1f90cba80f22fcfdf2",
+      "file": "03d748d0e7adf6583a3a/de/01.mp3",
+      "bytes": 3681043,
+      "sha256": "732befb1620dc166885e145d75ed9b61f99f4dc7d2936fcf9e910bc78d9a6378",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--01.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--01.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--01.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--01.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/01.cues.json",
-      "bytes": 13908,
-      "sha256": "95f801aabb18654e035126064683199a4f84880ba811b06aa9279d9c81a47b20",
+      "file": "03d748d0e7adf6583a3a/de/01.cues.json",
+      "bytes": 14612,
+      "sha256": "8a924a39b1c149de5772030b6c5a2996be5208bfeb76229af6189a4b23e4b31e",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--01.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--01.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--01.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--01.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/02.mp3",
-      "bytes": 7756151,
-      "sha256": "e832196b4b385308ae0036fbf9bb18dd3f47c6bc0dd35e68e58a0df99103d84d",
+      "file": "03d748d0e7adf6583a3a/de/02.mp3",
+      "bytes": 7803381,
+      "sha256": "c079eed69483b06820fdfb622379c748b37bb2ccfddfd79b6607f7669322e25f",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--02.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--02.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--02.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--02.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/02.cues.json",
-      "bytes": 38717,
-      "sha256": "606aa00b8449efc3db9d5963d80af716c05293b961da4a833214de6998baed5b",
+      "file": "03d748d0e7adf6583a3a/de/02.cues.json",
+      "bytes": 38515,
+      "sha256": "15269eb6db30da28fd8fc803e35b74cc2b2da305dec075a4557ce58cfbcf3c24",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--02.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--02.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--02.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--02.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/03.mp3",
-      "bytes": 4876840,
-      "sha256": "abe0b630b68916b7a009070280ecd2aaf4e578d315a7c9ccd5a1139f49b57ec5",
+      "file": "03d748d0e7adf6583a3a/de/03.mp3",
+      "bytes": 5020200,
+      "sha256": "82e459bb78aba8b0351c7933747efe03f2b6eb49944d15f4f69c346594c0effc",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--03.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--03.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--03.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--03.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/03.cues.json",
-      "bytes": 23333,
-      "sha256": "ffd284fa2a57f1e03f92bd2814d79e0091113d5fa5e29fa83fc17831469bdf06",
+      "file": "03d748d0e7adf6583a3a/de/03.cues.json",
+      "bytes": 24571,
+      "sha256": "7bc18930f914a5ab20001c01c234eed96f7314e22b2ceed53832c037e4453390",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--03.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--03.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--03.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--03.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/04.mp3",
-      "bytes": 12195726,
-      "sha256": "4358bb0bb7167585287c6dbe1f12fe3369d139dde2cda8d59ce92fb1e93a084f",
+      "file": "03d748d0e7adf6583a3a/de/04.mp3",
+      "bytes": 12196979,
+      "sha256": "6bcb91d60998ae80cd94e4747a26f4eb4990c8a46cd22e401dce00ee1efa6cd0",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--04.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--04.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--04.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--04.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/04.cues.json",
-      "bytes": 64290,
-      "sha256": "4050f7287cada199bab2c3229c1f54f1a37c4d8522c5000be132cad5e1d003c5",
+      "file": "03d748d0e7adf6583a3a/de/04.cues.json",
+      "bytes": 63945,
+      "sha256": "f24ced388adc626b12214a6834b9a19ccf5906f9ee514b7715312d382008530c",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--04.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--04.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--04.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--04.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/05.mp3",
-      "bytes": 9634888,
-      "sha256": "39efe06b0bfc0391432f53c1e0bb27443474157df735fd7da1b25c893af6dc30",
+      "file": "03d748d0e7adf6583a3a/de/05.mp3",
+      "bytes": 9628618,
+      "sha256": "c093ed00f68cdc9f81bb852cd37b0a2ef601d7cdc81a566e62b07c1410a596a3",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--05.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--05.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--05.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--05.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/05.cues.json",
-      "bytes": 46524,
-      "sha256": "9f148ba9ca28bcf97578363edc75e235871916065bfe0229e2637385c6b002ac",
+      "file": "03d748d0e7adf6583a3a/de/05.cues.json",
+      "bytes": 46893,
+      "sha256": "869af8699ad54a2e835d3cc2523d85519a24b03a56057df5cf84e2b9b08b0bfd",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--05.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--05.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--05.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--05.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/06.mp3",
+      "file": "03d748d0e7adf6583a3a/de/06.mp3",
       "bytes": 8050392,
       "sha256": "2ffea0a49420ce09fb0dd6e4622ab49e2db1d8963a35cdffc22f33c07c77db3f",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--06.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--06.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--06.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--06.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/06.cues.json",
+      "file": "03d748d0e7adf6583a3a/de/06.cues.json",
       "bytes": 40127,
-      "sha256": "faaa050a1f91fdc9909e66cc65b90b91d0aa171c214f6dd3ed464bfe87d921b0",
+      "sha256": "2415540e7ffae51d85ecf7cc73e4e0e1794a53bdaffe74b14dec14ff2c89918a",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--06.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--06.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--06.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--06.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/glossary.mp3",
-      "bytes": 4020414,
-      "sha256": "1aa4688b7d33162c64ee9d9666b5611eb2ec5f676ab80af9f58dcdd8d9be194d",
+      "file": "03d748d0e7adf6583a3a/de/glossary.mp3",
+      "bytes": 4043402,
+      "sha256": "03dbd008f8197f393c5f14b18cab9c6f4a458d5c636758f3234a506042fdf56e",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--de--glossary.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--glossary.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--glossary.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--glossary.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/glossary.cues.json",
-      "bytes": 21350,
-      "sha256": "b1fc43ebeddad84a9595813c83fd17752203179d9e8b2716b23bd7b0325981b0",
+      "file": "03d748d0e7adf6583a3a/de/glossary.cues.json",
+      "bytes": 21292,
+      "sha256": "3031a935492308b07412efe40e26f15234ef2a7ea0c89c0cc6043fedee852fac",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--de--glossary.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--glossary.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--glossary.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--glossary.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/01.mp3",
-      "bytes": 3482510,
-      "sha256": "a17280c4c86b68ef555330de06650690348f928301abd78af5f470292c50b3e3",
+      "file": "03d748d0e7adf6583a3a/en/01.mp3",
+      "bytes": 3449492,
+      "sha256": "070824cd09331c7a9d5dbd17a70bded10da1dd5e8f7d1cf4373b4b2b45a28c64",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--01.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--01.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--01.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--01.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/01.cues.json",
-      "bytes": 13041,
-      "sha256": "0974ba301210c72e35f3e9e35126ddf3e347084e99db7ae20ece6dd87c85d432",
+      "file": "03d748d0e7adf6583a3a/en/01.cues.json",
+      "bytes": 13394,
+      "sha256": "6b833fcde81e299d1ded48b082d2e62dc9b2bb5507bf1816ab134ceeaa5dc60b",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--01.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--01.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--01.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--01.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/02.mp3",
-      "bytes": 7446442,
-      "sha256": "b93de26994dd9033b8d5e6bf0057a578158201a21798a66e624a68cb318203e3",
+      "file": "03d748d0e7adf6583a3a/en/02.mp3",
+      "bytes": 7476953,
+      "sha256": "58a6a9fce3e892fe806ce78aae4ee3a8edcf9b733c1e9fc7e7e7989fcc98d5e5",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--02.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--02.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--02.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--02.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/02.cues.json",
-      "bytes": 36918,
-      "sha256": "6f4417d793dbf854b4d81df043b971a094006f8fc2bddd819e139463340fe226",
+      "file": "03d748d0e7adf6583a3a/en/02.cues.json",
+      "bytes": 37172,
+      "sha256": "0acf033ad9ef6dc42c0179f6b25719ebfffe53613dfcb7128184c75ba2036f98",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--02.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--02.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--02.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--02.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/03.mp3",
-      "bytes": 4544981,
-      "sha256": "9e8585dc5e39f7f145013a7b1f0da9c43e50c5e4811752f6afd8c109d6890d38",
+      "file": "03d748d0e7adf6583a3a/en/03.mp3",
+      "bytes": 4683325,
+      "sha256": "138fa3d3c7f40530806033fe7d346d9ee5b75268a9deecbc5e926dc9ce06f684",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--03.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--03.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--03.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--03.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/03.cues.json",
-      "bytes": 23343,
-      "sha256": "0a0363fd05e0056afd5cdaee5ec29fabafba214e7e0399d5c70f3d6a35b8ef45",
+      "file": "03d748d0e7adf6583a3a/en/03.cues.json",
+      "bytes": 24033,
+      "sha256": "83cef9bc5e48d9300e89825a106f7c4c3f3e77f2542aa67bcc9c939d065b31c1",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--03.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--03.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--03.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--03.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/04.mp3",
-      "bytes": 11562098,
-      "sha256": "42521c9838a014e627fd931dd8b3ad9612a3b881970a1cbd84b71ed64f02394d",
+      "file": "03d748d0e7adf6583a3a/en/04.mp3",
+      "bytes": 11559591,
+      "sha256": "b503bb3c568f4c5a629708e8f3f67afa241f9e5d12a77a3bd4f6c1397b0399f1",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--04.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--04.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--04.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--04.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/04.cues.json",
-      "bytes": 60145,
-      "sha256": "69697a908e73eae18874909675c927fff0ab1e3e9ead186142af6d18651dbe41",
+      "file": "03d748d0e7adf6583a3a/en/04.cues.json",
+      "bytes": 59778,
+      "sha256": "998b3cfee4e2a2f06a653055d1d9edd770cbe67f8e50a11d101667d04fe1d606",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--04.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--04.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--04.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--04.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/05.mp3",
-      "bytes": 8998752,
-      "sha256": "be708687d3556eda8811a845b013882f613453229a27568936a6cd1730abb657",
+      "file": "03d748d0e7adf6583a3a/en/05.mp3",
+      "bytes": 8993736,
+      "sha256": "c549bc628ad3152a49ac06fb792d9461388e9dd5ac625a3945f111d2e5317292",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--05.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--05.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--05.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--05.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/05.cues.json",
-      "bytes": 47489,
-      "sha256": "9fa627570cada2dcdc0eb0654c69d3ebbd9f542d30c2d0a9555641a3dfd5769c",
+      "file": "03d748d0e7adf6583a3a/en/05.cues.json",
+      "bytes": 47485,
+      "sha256": "05f8c5c25e3d5fd4a915c7015109d00371200e3decc0e7b14065dbd643526358",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--05.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--05.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--05.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--05.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/06.mp3",
+      "file": "03d748d0e7adf6583a3a/en/06.mp3",
       "bytes": 7133806,
       "sha256": "da9ab678b0b3b34d28ab6f2beb3a52f303df60673cb7aba3dcc63866ba70d472",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--06.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--06.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--06.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--06.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/06.cues.json",
+      "file": "03d748d0e7adf6583a3a/en/06.cues.json",
       "bytes": 37117,
-      "sha256": "804e07d2f1caaa8a7fe6d476e536b4d1c3243105318421c4a0065afe9304c9b9",
+      "sha256": "98c79a057dd35f28afe64f3ba625e3e2c7afb881dc0adb406eeba9ecd08eac3a",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--06.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--06.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--06.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--06.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/glossary.mp3",
-      "bytes": 3739964,
-      "sha256": "12afd906840cf7f10dac159f97e6e1ff2a970411d28ea679e449d0121248d1af",
+      "file": "03d748d0e7adf6583a3a/en/glossary.mp3",
+      "bytes": 3808928,
+      "sha256": "cfd28b8d52cc4e045ad7b2cdcf3616a4cbe8bf13e77ba8211739370876b7d2a8",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--en--glossary.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--glossary.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--glossary.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--glossary.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/glossary.cues.json",
-      "bytes": 20764,
-      "sha256": "0dcb6fee75d453f4ee061a8e9ba6e0ed0fce5e74c025f47cf2178a7fca7f1f87",
+      "file": "03d748d0e7adf6583a3a/en/glossary.cues.json",
+      "bytes": 20600,
+      "sha256": "7485814ac6c921dbd9e6dcf7cce884578f656212449efa07e1f49f7cbe8e3e9e",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--en--glossary.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--glossary.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--glossary.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--glossary.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/01.mp3",
-      "bytes": 3833602,
-      "sha256": "cb75f059e9054f0f0b409fdc59a9814ec2457a175258e7b12abd1c1032e1e90f",
+      "file": "03d748d0e7adf6583a3a/sl/01.mp3",
+      "bytes": 3806435,
+      "sha256": "0b67a27b557ec76a68b71fee1aff8c0153820d7fb18367601ce06cbacb79e400",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--01.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--01.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--01.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--01.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/01.cues.json",
-      "bytes": 13020,
-      "sha256": "7a757da525be5c9e2e25d1f013995d843061c85b8db9676a208526b6a1daf723",
+      "file": "03d748d0e7adf6583a3a/sl/01.cues.json",
+      "bytes": 12910,
+      "sha256": "b7e1a66a0fba872dfe241f769079d4fdc4f9c501c96d7ff2ce109be2d3f9c500",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--01.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--01.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--01.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--01.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/02.mp3",
-      "bytes": 8200015,
-      "sha256": "d1932ffdeaa5925975016d7e9db4415f05d7f09bc173613806576ac5b22256ee",
+      "file": "03d748d0e7adf6583a3a/sl/02.mp3",
+      "bytes": 8245154,
+      "sha256": "45697439159aa08d8276ebc71985287d82c27e4495269e8f0e73d1f2210cb45f",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--02.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--02.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--02.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--02.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/02.cues.json",
-      "bytes": 36259,
-      "sha256": "52ba2a3292820f9bbb8972cb6e81fa24e98e6884bea72ff072165dbcc2d20b49",
+      "file": "03d748d0e7adf6583a3a/sl/02.cues.json",
+      "bytes": 37407,
+      "sha256": "d0125b2bb52319890277d3da4401c1f71fdad0abc9819364c05865f9bbed5ba9",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--02.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--02.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--02.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--02.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/03.mp3",
-      "bytes": 4735992,
-      "sha256": "8f7436f06bbc2f1f69e07b08e0449248819d99597a002cd93e5ab7663ebdad5f",
+      "file": "03d748d0e7adf6583a3a/sl/03.mp3",
+      "bytes": 4884368,
+      "sha256": "2b3272a7fc68c2549bfb2624a8a79f7a7a63d7728393c83a4ef8dcd412bec2ed",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--03.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--03.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--03.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--03.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/03.cues.json",
-      "bytes": 22628,
-      "sha256": "5a65acd2008116c1a0040dc5a37a91e892ef5bf4a464c97502fa4fd933db1f9a",
+      "file": "03d748d0e7adf6583a3a/sl/03.cues.json",
+      "bytes": 23334,
+      "sha256": "54e026edb4e9e0250779b0d6177d3fc77667fdaff95d6331c40fa248c0363b0d",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--03.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--03.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--03.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--03.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/04.mp3",
-      "bytes": 12472007,
-      "sha256": "9afc405a1428d80a86ea76c4ccfe9282ea4a48402bafb4ea90f97c9bb1f4b101",
+      "file": "03d748d0e7adf6583a3a/sl/04.mp3",
+      "bytes": 12473260,
+      "sha256": "f0d73f54f3713830237fbec6c75781ef9c13b1136e6306fd65358960ce99c575",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--04.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--04.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--04.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--04.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/04.cues.json",
-      "bytes": 60988,
-      "sha256": "ce00f08591f8ad674471d89cd72019402bc78f199ba1a0ed92f7604087b12e42",
+      "file": "03d748d0e7adf6583a3a/sl/04.cues.json",
+      "bytes": 61122,
+      "sha256": "0a239829e7054b215b49d885db98a87a7f09ee27c1500a470a03f6fa83abbdde",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--04.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--04.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--04.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--04.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/05.mp3",
+      "file": "03d748d0e7adf6583a3a/sl/05.mp3",
       "bytes": 10103431,
       "sha256": "93875630b8c649e88bb41f51b7de3bbecad3751d0a129c0fca73ac52d117c759",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--05.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--05.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--05.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--05.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/05.cues.json",
+      "file": "03d748d0e7adf6583a3a/sl/05.cues.json",
       "bytes": 46675,
-      "sha256": "c545a0df6bc690a6068268a4248d17bcc8516104d517e9a5c5e606861f9cb652",
+      "sha256": "ba2d6974b9082b161a4936b1e2472c37d117ac288d543ff1233471182d54201b",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--05.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--05.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--05.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--05.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/06.mp3",
+      "file": "03d748d0e7adf6583a3a/sl/06.mp3",
       "bytes": 8052899,
       "sha256": "91bcabc559c2faf0cbef33612b9ed8ecc3bf3ecacb8c2f84b0fe7c61c25bcc33",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--06.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--06.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--06.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--06.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/06.cues.json",
+      "file": "03d748d0e7adf6583a3a/sl/06.cues.json",
       "bytes": 38565,
-      "sha256": "2ae42082a8804f114b05f7404eb41945a8f931348bccc6f624197277cdfc7b86",
+      "sha256": "6fc89d4c4a2671ed6359ec25b9e7d886ab5634ab76827e9daea24f6a9297d1a3",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--06.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--06.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--06.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--06.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/glossary.mp3",
-      "bytes": 4122813,
-      "sha256": "e9d7d824b30ab1233eda65362ae264ce38d4c34f60d7e1720eefa7a673034470",
+      "file": "03d748d0e7adf6583a3a/sl/glossary.mp3",
+      "bytes": 4216018,
+      "sha256": "41262ffd2c2c76d4f954559ecf7fcb18c508138e306326703777c32e26efdc3b",
       "kind": "mp3",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--glossary.mp3",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--glossary.mp3"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--glossary.mp3",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--glossary.mp3"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/glossary.cues.json",
-      "bytes": 21283,
-      "sha256": "1fa1e0308e5fc349f41bbf89363596c8d3aec421cdc603691651db0a2cc18951",
+      "file": "03d748d0e7adf6583a3a/sl/glossary.cues.json",
+      "bytes": 21223,
+      "sha256": "f5cc14be27838758f0ae597776ea4fcc210ab0ec5e22c690bfe3305ef5adbb86",
       "kind": "cues",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--glossary.cues.json",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--glossary.cues.json"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--glossary.cues.json",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--glossary.cues.json"
     },
     {
-      "file": "4c0873c5b277aef951d7/de/toolbox-fur-city-changer-de.m4b",
-      "bytes": 40774756,
-      "sha256": "dd0a7c950d0740517f66cf45c35db51cfab913e19347ef695f2826750e6d800f",
+      "file": "03d748d0e7adf6583a3a/de/toolbox-fur-city-changer-de.m4b",
+      "bytes": 40885090,
+      "sha256": "1f19aa3fc77eec90c26f929a0f40ec1d9603ba6c1ff8bed0be5f7d265d161c52",
       "kind": "m4b",
-      "releaseAsset": "4c0873c5b277aef951d7--de--toolbox-fur-city-changer-de.m4b",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--de--toolbox-fur-city-changer-de.m4b"
+      "releaseAsset": "03d748d0e7adf6583a3a--de--toolbox-fur-city-changer-de.m4b",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--de--toolbox-fur-city-changer-de.m4b"
     },
     {
-      "file": "4c0873c5b277aef951d7/en/toolbox-for-city-changers-en.m4b",
-      "bytes": 38187076,
-      "sha256": "0f06a296ab98746c7c4a4e838137a77b9aab218e93776dfacc922ebf54c9193b",
+      "file": "03d748d0e7adf6583a3a/en/toolbox-for-city-changers-en.m4b",
+      "bytes": 38337074,
+      "sha256": "cb98c6b886b23e96c8ba0f4f8b1e0d4892cfd30b812254fca18fb846d9fc16b8",
       "kind": "m4b",
-      "releaseAsset": "4c0873c5b277aef951d7--en--toolbox-for-city-changers-en.m4b",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--en--toolbox-for-city-changers-en.m4b"
+      "releaseAsset": "03d748d0e7adf6583a3a--en--toolbox-for-city-changers-en.m4b",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--en--toolbox-for-city-changers-en.m4b"
     },
     {
-      "file": "4c0873c5b277aef951d7/sl/zbirka-orodij-za-spreminjanje-mest-sl.m4b",
-      "bytes": 41964205,
-      "sha256": "13e6a9b406fea6ae96b208d8b5ebaff2d7e48f8f6b2e8d5737de7dc2ac9bca2c",
+      "file": "03d748d0e7adf6583a3a/sl/zbirka-orodij-za-spreminjanje-mest-sl.m4b",
+      "bytes": 42105700,
+      "sha256": "942ecd0de35a7ec23a6e871aff10dfd27627c47e6fff94bca19109ad8a6ef088",
       "kind": "m4b",
-      "releaseAsset": "4c0873c5b277aef951d7--sl--zbirka-orodij-za-spreminjanje-mest-sl.m4b",
-      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-02b/4c0873c5b277aef951d7--sl--zbirka-orodij-za-spreminjanje-mest-sl.m4b"
+      "releaseAsset": "03d748d0e7adf6583a3a--sl--zbirka-orodij-za-spreminjanje-mest-sl.m4b",
+      "download": "https://github.com/wirmachenwien/city-changers/releases/download/audio-2026-12-07/03d748d0e7adf6583a3a--sl--zbirka-orodij-za-spreminjanje-mest-sl.m4b"
     }
   ]
 }

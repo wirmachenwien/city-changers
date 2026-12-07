@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "4c0873c5b277aef951d7",
+  "revision": "03d748d0e7adf6583a3a",
   "chapterId": "en/glossary",
   "cues": [
     {
@@ -41,175 +41,175 @@
     },
     {
       "start": 33.519999999999996,
-      "end": 42.959999999999994,
+      "end": 47.279999999999994,
       "blockIds": [
         "b-1a99282bd754b55c"
       ]
     },
     {
-      "start": 42.959999999999994,
-      "end": 49.839999999999996,
+      "start": 47.279999999999994,
+      "end": 54.16,
       "blockIds": [
         "b-d67bcad96072015f"
       ]
     },
     {
-      "start": 49.839999999999996,
-      "end": 57.199999999999996,
+      "start": 54.16,
+      "end": 61.519999999999996,
       "blockIds": [
         "b-ff3836e875132ccb"
       ]
     },
     {
-      "start": 57.199999999999996,
-      "end": 67.19999999999999,
+      "start": 61.519999999999996,
+      "end": 71.52,
       "blockIds": [
         "b-7525cd6f86f9ddb8"
       ]
     },
     {
-      "start": 67.19999999999999,
-      "end": 75.03999999999999,
+      "start": 71.52,
+      "end": 79.36,
       "blockIds": [
         "b-48c531b7b099829d"
       ]
     },
     {
-      "start": 75.03999999999999,
-      "end": 83.19999999999999,
+      "start": 79.36,
+      "end": 87.52,
       "blockIds": [
         "b-77727a64ffb2d708"
       ]
     },
     {
-      "start": 83.19999999999999,
-      "end": 91.19999999999999,
+      "start": 87.52,
+      "end": 95.52,
       "blockIds": [
         "b-412981b2c7126090"
       ]
     },
     {
-      "start": 91.19999999999999,
-      "end": 100.88,
+      "start": 95.52,
+      "end": 105.19999999999999,
       "blockIds": [
         "b-2575cf1d9210612f"
       ]
     },
     {
-      "start": 100.88,
-      "end": 108.64,
+      "start": 105.19999999999999,
+      "end": 112.96,
       "blockIds": [
         "b-6869e345de0975e4"
       ]
     },
     {
-      "start": 108.64,
-      "end": 116.96000000000001,
+      "start": 112.96,
+      "end": 121.28,
       "blockIds": [
         "b-c78ae4a341b47c7e"
       ]
     },
     {
-      "start": 116.96000000000001,
-      "end": 123.52000000000001,
+      "start": 121.28,
+      "end": 127.84,
       "blockIds": [
         "b-7112f3d0c52564f2"
       ]
     },
     {
-      "start": 123.52000000000001,
-      "end": 132,
+      "start": 127.84,
+      "end": 136.32,
       "blockIds": [
         "b-c153b74ca2645ebe"
       ]
     },
     {
-      "start": 132,
-      "end": 139.12,
+      "start": 136.32,
+      "end": 143.44,
       "blockIds": [
         "b-00b69b99edde2036"
       ]
     },
     {
-      "start": 139.12,
-      "end": 148.24,
+      "start": 143.44,
+      "end": 152.56,
       "blockIds": [
         "b-13f3f983fcedd8d1"
       ]
     },
     {
-      "start": 148.24,
-      "end": 156.88,
+      "start": 152.56,
+      "end": 161.2,
       "blockIds": [
         "b-02c153740bfa9106"
       ]
     },
     {
-      "start": 156.88,
-      "end": 162.96,
+      "start": 161.2,
+      "end": 167.28,
       "blockIds": [
         "b-201fa4e92cd1eff7"
       ]
     },
     {
-      "start": 162.96,
-      "end": 168.88,
+      "start": 167.28,
+      "end": 173.2,
       "blockIds": [
         "b-1d27c6dcdde584c1"
       ]
     },
     {
-      "start": 168.88,
-      "end": 174.07999999999998,
+      "start": 173.2,
+      "end": 178.39999999999998,
       "blockIds": [
         "b-001e5be108e16997"
       ]
     },
     {
-      "start": 174.07999999999998,
-      "end": 181.92,
+      "start": 178.39999999999998,
+      "end": 186.23999999999998,
       "blockIds": [
         "b-7fca6fe628d62c7e"
       ]
     },
     {
-      "start": 181.92,
-      "end": 189.76,
+      "start": 186.23999999999998,
+      "end": 194.07999999999998,
       "blockIds": [
         "b-97b3d4587216000a"
       ]
     },
     {
-      "start": 189.76,
-      "end": 196.72,
+      "start": 194.07999999999998,
+      "end": 201.04,
       "blockIds": [
         "b-2bc84d48f806fe83"
       ]
     },
     {
-      "start": 196.72,
-      "end": 203.84,
+      "start": 201.04,
+      "end": 208.16,
       "blockIds": [
         "b-ad3ef21d04096ecd"
       ]
     },
     {
-      "start": 203.84,
-      "end": 212.4,
+      "start": 208.16,
+      "end": 216.72,
       "blockIds": [
         "b-b2634893df58bbc1"
       ]
     },
     {
-      "start": 212.4,
-      "end": 223.28,
+      "start": 216.72,
+      "end": 227.6,
       "blockIds": [
         "b-c58b51cdb1c7b9aa"
       ]
     },
     {
-      "start": 223.28,
-      "end": 233.68,
+      "start": 227.6,
+      "end": 238,
       "blockIds": [
         "b-5013a4091bca4b17"
       ]
@@ -321,7 +321,7 @@
         "b-1a99282bd754b55c"
       ],
       "start": 33.519999999999996,
-      "end": 35.239999999999995,
+      "end": 35.12,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Low-traffic neighbourhood."
@@ -331,19 +331,19 @@
       "blockIds": [
         "b-1a99282bd754b55c"
       ],
-      "start": 35.44,
-      "end": 42.959999999999994,
+      "start": 35.519999999999996,
+      "end": 47.279999999999994,
       "startOffset": 27,
-      "endOffset": 141,
-      "text": "A form of traffic calming that reduces through traffic, discussed as a Viennese variant called Low-Traffic-Grätzl."
+      "endOffset": 211,
+      "text": "A traffic-calming approach, originally from the UK, that uses modal filters to reduce through traffic with minimal street reconstruction; discussed in Vienna as a 'Low-Traffic-Grätzl'."
     },
     {
       "sentenceId": "b-d67bcad96072015f-s1",
       "blockIds": [
         "b-d67bcad96072015f"
       ],
-      "start": 42.959999999999994,
-      "end": 43.839999999999996,
+      "start": 47.279999999999994,
+      "end": 48.16,
       "startOffset": 0,
       "endOffset": 10,
       "text": "Milestone."
@@ -353,8 +353,8 @@
       "blockIds": [
         "b-d67bcad96072015f"
       ],
-      "start": 44.239999999999995,
-      "end": 49.839999999999996,
+      "start": 48.559999999999995,
+      "end": 54.16,
       "startOffset": 11,
       "endOffset": 102,
       "text": "A visible intermediate goal that shows a campaign is making progress and keeps it on track."
@@ -364,8 +364,8 @@
       "blockIds": [
         "b-ff3836e875132ccb"
       ],
-      "start": 49.839999999999996,
-      "end": 50.959999999999994,
+      "start": 54.16,
+      "end": 55.279999999999994,
       "startOffset": 0,
       "endOffset": 13,
       "text": "Mobilisation."
@@ -375,8 +375,8 @@
       "blockIds": [
         "b-ff3836e875132ccb"
       ],
-      "start": 51.44,
-      "end": 57.199999999999996,
+      "start": 55.76,
+      "end": 61.519999999999996,
       "startOffset": 14,
       "endOffset": 105,
       "text": "Work through which people understand why they participate and become ready to act together."
@@ -386,8 +386,8 @@
       "blockIds": [
         "b-7525cd6f86f9ddb8"
       ],
-      "start": 57.199999999999996,
-      "end": 58.16,
+      "start": 61.519999999999996,
+      "end": 62.48,
       "startOffset": 0,
       "endOffset": 13,
       "text": "Modal filter."
@@ -397,8 +397,8 @@
       "blockIds": [
         "b-7525cd6f86f9ddb8"
       ],
-      "start": 58.63999999999999,
-      "end": 67.19999999999999,
+      "start": 62.959999999999994,
+      "end": 71.52,
       "startOffset": 14,
       "endOffset": 145,
       "text": "A barrier such as a bollard, planter ring or concrete element that stops through traffic but lets access and delivery traffic pass."
@@ -408,8 +408,8 @@
       "blockIds": [
         "b-48c531b7b099829d"
       ],
-      "start": 67.19999999999999,
-      "end": 67.99999999999999,
+      "start": 71.52,
+      "end": 72.32,
       "startOffset": 0,
       "endOffset": 11,
       "text": "Monitoring."
@@ -419,8 +419,8 @@
       "blockIds": [
         "b-48c531b7b099829d"
       ],
-      "start": 68.47999999999999,
-      "end": 75.03999999999999,
+      "start": 72.8,
+      "end": 79.36,
       "startOffset": 12,
       "endOffset": 101,
       "text": "Systematic observation and documentation of traffic, use, support and political progress."
@@ -430,8 +430,8 @@
       "blockIds": [
         "b-77727a64ffb2d708"
       ],
-      "start": 75.03999999999999,
-      "end": 75.83999999999999,
+      "start": 79.36,
+      "end": 80.16,
       "startOffset": 0,
       "endOffset": 10,
       "text": "Narrative."
@@ -441,8 +441,8 @@
       "blockIds": [
         "b-77727a64ffb2d708"
       ],
-      "start": 76.24,
-      "end": 83.19999999999999,
+      "start": 80.56,
+      "end": 87.52,
       "startOffset": 11,
       "endOffset": 111,
       "text": "The story an initiative tells about its goal, window of opportunity, alliances, and intended change."
@@ -452,8 +452,8 @@
       "blockIds": [
         "b-412981b2c7126090"
       ],
-      "start": 83.19999999999999,
-      "end": 84.15999999999998,
+      "start": 87.52,
+      "end": 88.47999999999999,
       "startOffset": 0,
       "endOffset": 14,
       "text": "Street design."
@@ -463,8 +463,8 @@
       "blockIds": [
         "b-412981b2c7126090"
       ],
-      "start": 84.63999999999999,
-      "end": 91.19999999999999,
+      "start": 88.96,
+      "end": 95.52,
       "startOffset": 15,
       "endOffset": 112,
       "text": "Jointly designing streets with simple tools such as a street plan, banner, or tree visualisation."
@@ -474,8 +474,8 @@
       "blockIds": [
         "b-2575cf1d9210612f"
       ],
-      "start": 91.19999999999999,
-      "end": 92.07999999999998,
+      "start": 95.52,
+      "end": 96.39999999999999,
       "startOffset": 0,
       "endOffset": 11,
       "text": "Superblock."
@@ -485,8 +485,8 @@
       "blockIds": [
         "b-2575cf1d9210612f"
       ],
-      "start": 92.47999999999999,
-      "end": 100.88,
+      "start": 96.8,
+      "end": 105.19999999999999,
       "startOffset": 12,
       "endOffset": 139,
       "text": "An area where through traffic is systematically interrupted so streets inside can be used more safely and in more diverse ways."
@@ -496,8 +496,8 @@
       "blockIds": [
         "b-6869e345de0975e4"
       ],
-      "start": 100.88,
-      "end": 102.47999999999999,
+      "start": 105.19999999999999,
+      "end": 106.79999999999998,
       "startOffset": 0,
       "endOffset": 18,
       "text": "Tactical urbanism."
@@ -507,8 +507,8 @@
       "blockIds": [
         "b-6869e345de0975e4"
       ],
-      "start": 102.72,
-      "end": 108.64,
+      "start": 107.03999999999999,
+      "end": 112.96,
       "startOffset": 19,
       "endOffset": 108,
       "text": "Temporary, low-cost interventions in urban space that test changes and make them visible."
@@ -518,8 +518,8 @@
       "blockIds": [
         "b-c78ae4a341b47c7e"
       ],
-      "start": 108.64,
-      "end": 110,
+      "start": 112.96,
+      "end": 114.32,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Theory of change."
@@ -529,8 +529,8 @@
       "blockIds": [
         "b-c78ae4a341b47c7e"
       ],
-      "start": 110.48,
-      "end": 116.96000000000001,
+      "start": 114.8,
+      "end": 121.28,
       "startOffset": 18,
       "endOffset": 119,
       "text": "An assumption about how social and political change happens, helping you choose tactics deliberately."
@@ -540,8 +540,8 @@
       "blockIds": [
         "b-7112f3d0c52564f2"
       ],
-      "start": 116.96000000000001,
-      "end": 118.00000000000001,
+      "start": 121.28,
+      "end": 122.32000000000001,
       "startOffset": 0,
       "endOffset": 16,
       "text": "Through traffic."
@@ -551,8 +551,8 @@
       "blockIds": [
         "b-7112f3d0c52564f2"
       ],
-      "start": 118.48,
-      "end": 123.52000000000001,
+      "start": 122.8,
+      "end": 127.84,
       "startOffset": 17,
       "endOffset": 96,
       "text": "Traffic that only crosses an area without having a destination or origin there."
@@ -562,8 +562,8 @@
       "blockIds": [
         "b-c153b74ca2645ebe"
       ],
-      "start": 123.52000000000001,
-      "end": 125.20000000000002,
+      "start": 127.84,
+      "end": 129.52,
       "startOffset": 0,
       "endOffset": 22,
       "text": "Window of opportunity."
@@ -573,8 +573,8 @@
       "blockIds": [
         "b-c153b74ca2645ebe"
       ],
-      "start": 125.68,
-      "end": 132,
+      "start": 130,
+      "end": 136.32,
       "startOffset": 23,
       "endOffset": 116,
       "text": "A favourable moment for change, such as an election, media attention or a political decision."
@@ -584,8 +584,8 @@
       "blockIds": [
         "b-00b69b99edde2036"
       ],
-      "start": 132,
-      "end": 133.8,
+      "start": 136.32,
+      "end": 138.12,
       "startOffset": 0,
       "endOffset": 23,
       "text": "Leiwande Straßen Radar."
@@ -595,8 +595,8 @@
       "blockIds": [
         "b-00b69b99edde2036"
       ],
-      "start": 134,
-      "end": 139.12,
+      "start": 138.32,
+      "end": 143.44,
       "startOffset": 24,
       "endOffset": 97,
       "text": "A tool for assessing quality of life, safety, and where action is needed."
@@ -606,8 +606,8 @@
       "blockIds": [
         "b-13f3f983fcedd8d1"
       ],
-      "start": 139.12,
-      "end": 140.56,
+      "start": 143.44,
+      "end": 144.88,
       "startOffset": 0,
       "endOffset": 18,
       "text": "Street Shit Bingo."
@@ -617,8 +617,8 @@
       "blockIds": [
         "b-13f3f983fcedd8d1"
       ],
-      "start": 140.96,
-      "end": 148.24,
+      "start": 145.28,
+      "end": 152.56,
       "startOffset": 19,
       "endOffset": 129,
       "text": "A tool for a guided walk that helps participants spot obstacles, hazards, and surprising uses of street space."
@@ -628,8 +628,8 @@
       "blockIds": [
         "b-02c153740bfa9106"
       ],
-      "start": 148.24,
-      "end": 149.68,
+      "start": 152.56,
+      "end": 154,
       "startOffset": 0,
       "endOffset": 20,
       "text": "Street Design Table."
@@ -639,8 +639,8 @@
       "blockIds": [
         "b-02c153740bfa9106"
       ],
-      "start": 150.08,
-      "end": 156.88,
+      "start": 154.4,
+      "end": 161.2,
       "startOffset": 21,
       "endOffset": 124,
       "text": "A design tool for adapting a street plan with paper pieces to explore alternative uses of street space."
@@ -650,8 +650,8 @@
       "blockIds": [
         "b-201fa4e92cd1eff7"
       ],
-      "start": 156.88,
-      "end": 157.92,
+      "start": 161.2,
+      "end": 162.23999999999998,
       "startOffset": 0,
       "endOffset": 14,
       "text": "Tree Love Set."
@@ -661,8 +661,8 @@
       "blockIds": [
         "b-201fa4e92cd1eff7"
       ],
-      "start": 158.32,
-      "end": 162.96,
+      "start": 162.64,
+      "end": 167.28,
       "startOffset": 15,
       "endOffset": 89,
       "text": "A set of tree-shaped costumes to show where shade and greenery are needed."
@@ -672,8 +672,8 @@
       "blockIds": [
         "b-1d27c6dcdde584c1"
       ],
-      "start": 162.96,
-      "end": 164.16,
+      "start": 167.28,
+      "end": 168.48,
       "startOffset": 0,
       "endOffset": 12,
       "text": "Supergrätzl."
@@ -683,8 +683,8 @@
       "blockIds": [
         "b-1d27c6dcdde584c1"
       ],
-      "start": 164.4,
-      "end": 168.88,
+      "start": 168.72,
+      "end": 173.2,
       "startOffset": 13,
       "endOffset": 79,
       "text": "Viennese term for a superblock, literally a 'super neighbourhood'."
@@ -694,8 +694,8 @@
       "blockIds": [
         "b-001e5be108e16997"
       ],
-      "start": 168.88,
-      "end": 169.96,
+      "start": 173.2,
+      "end": 174.28,
       "startOffset": 0,
       "endOffset": 12,
       "text": "Play street."
@@ -705,8 +705,8 @@
       "blockIds": [
         "b-001e5be108e16997"
       ],
-      "start": 170.16,
-      "end": 174.07999999999998,
+      "start": 174.48,
+      "end": 178.39999999999998,
       "startOffset": 13,
       "endOffset": 73,
       "text": "A street temporarily closed to traffic so children can play."
@@ -716,8 +716,8 @@
       "blockIds": [
         "b-7fca6fe628d62c7e"
       ],
-      "start": 174.07999999999998,
-      "end": 175.55999999999997,
+      "start": 178.39999999999998,
+      "end": 179.87999999999997,
       "startOffset": 0,
       "endOffset": 16,
       "text": "Quality of stay."
@@ -727,8 +727,8 @@
       "blockIds": [
         "b-7fca6fe628d62c7e"
       ],
-      "start": 175.83999999999997,
-      "end": 181.92,
+      "start": 180.15999999999997,
+      "end": 186.23999999999998,
       "startOffset": 17,
       "endOffset": 117,
       "text": "An indicator describing how comfortable and usable a public space is for people spending time there."
@@ -738,8 +738,8 @@
       "blockIds": [
         "b-97b3d4587216000a"
       ],
-      "start": 181.92,
-      "end": 183.67999999999998,
+      "start": 186.23999999999998,
+      "end": 187.99999999999997,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Places to spend time."
@@ -749,8 +749,8 @@
       "blockIds": [
         "b-97b3d4587216000a"
       ],
-      "start": 183.92,
-      "end": 189.76,
+      "start": 188.23999999999998,
+      "end": 194.07999999999998,
       "startOffset": 22,
       "endOffset": 98,
       "text": "Public spaces where people can pause, sit, meet, or take part in activities."
@@ -760,8 +760,8 @@
       "blockIds": [
         "b-2bc84d48f806fe83"
       ],
-      "start": 189.76,
-      "end": 191.12,
+      "start": 194.07999999999998,
+      "end": 195.44,
       "startOffset": 0,
       "endOffset": 12,
       "text": "Plan to win."
@@ -771,8 +771,8 @@
       "blockIds": [
         "b-2bc84d48f806fe83"
       ],
-      "start": 191.35999999999999,
-      "end": 196.72,
+      "start": 195.67999999999998,
+      "end": 201.04,
       "startOffset": 13,
       "endOffset": 99,
       "text": "An initiative's idea of how change will happen and which actions will help achieve it."
@@ -782,8 +782,8 @@
       "blockIds": [
         "b-ad3ef21d04096ecd"
       ],
-      "start": 196.72,
-      "end": 197.84,
+      "start": 201.04,
+      "end": 202.16,
       "startOffset": 0,
       "endOffset": 4,
       "text": "LTN."
@@ -793,8 +793,8 @@
       "blockIds": [
         "b-ad3ef21d04096ecd"
       ],
-      "start": 198.24,
-      "end": 203.84,
+      "start": 202.56,
+      "end": 208.16,
       "startOffset": 5,
       "endOffset": 92,
       "text": "Abbreviation for low-traffic neighbourhood, a neighbourhood traffic-filtering approach."
@@ -804,8 +804,8 @@
       "blockIds": [
         "b-b2634893df58bbc1"
       ],
-      "start": 203.84,
-      "end": 205.28,
+      "start": 208.16,
+      "end": 209.6,
       "startOffset": 0,
       "endOffset": 20,
       "text": "Traffic evaporation."
@@ -815,8 +815,8 @@
       "blockIds": [
         "b-b2634893df58bbc1"
       ],
-      "start": 205.76,
-      "end": 212.4,
+      "start": 210.07999999999998,
+      "end": 216.72,
       "startOffset": 21,
       "endOffset": 125,
       "text": "When road space for cars is reduced, overall traffic often decreases instead of simply moving elsewhere."
@@ -826,8 +826,8 @@
       "blockIds": [
         "b-c58b51cdb1c7b9aa"
       ],
-      "start": 212.4,
-      "end": 213.52,
+      "start": 216.72,
+      "end": 217.84,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Hot spot mapping."
@@ -837,8 +837,8 @@
       "blockIds": [
         "b-c58b51cdb1c7b9aa"
       ],
-      "start": 214,
-      "end": 223.28,
+      "start": 218.32,
+      "end": 227.6,
       "startOffset": 18,
       "endOffset": 153,
       "text": "Collecting people's experiences of specific places on a shared map to reveal patterns, for example heat islands or dangerous crossings."
@@ -848,8 +848,8 @@
       "blockIds": [
         "b-5013a4091bca4b17"
       ],
-      "start": 223.28,
-      "end": 225.12,
+      "start": 227.6,
+      "end": 229.44,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Public Life Data Protocol."
@@ -859,8 +859,8 @@
       "blockIds": [
         "b-5013a4091bca4b17"
       ],
-      "start": 225.6,
-      "end": 233.68,
+      "start": 229.92,
+      "end": 238,
       "startOffset": 27,
       "endOffset": 150,
       "text": "An open standard by the Gehl Institute for collecting comparable data on how people move through and stay in public spaces."
