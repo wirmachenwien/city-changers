@@ -36,7 +36,7 @@ try {
     siteDir = join(tempRoot, 'site');
     execFileSync(process.execPath, [astroCli, 'build', '--root', ROOT, '--outDir', siteDir], {
       cwd: ROOT,
-      env: { ...process.env, NODE_ENV: 'production' },
+      env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1', NODE_ENV: 'production' },
       stdio: 'inherit',
     });
     fixDist(siteDir, { quiet: true });

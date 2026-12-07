@@ -9,8 +9,8 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "pnpm run colors:check && pnpm run icons:check && pnpm run elements:check && pnpm run design:prepare && astro dev",
-    "build": "pnpm run colors:check && pnpm run icons:check && pnpm run elements:check && pnpm run design:prepare && node scripts/bin/build-downloads.mjs --prepare && astro build && node scripts/bin/build-downloads.mjs --publish && node scripts/bin/fix-dist.mjs && node scripts/bin/build-search.mjs --dist",
+    "dev": "pnpm run colors:check && pnpm run icons:check && pnpm run elements:check && pnpm run design:prepare && node scripts/bin/astro.mjs dev",
+    "build": "pnpm run colors:check && pnpm run icons:check && pnpm run elements:check && pnpm run design:prepare && node scripts/bin/build-downloads.mjs --prepare && node scripts/bin/astro.mjs build && node scripts/bin/build-downloads.mjs --publish && node scripts/bin/fix-dist.mjs && node scripts/bin/build-search.mjs --dist",
     "colors:generate": "node scripts/bin/sync-colors.mjs",
     "colors:check": "node scripts/bin/sync-colors.mjs --check",
     "icons:build": "node design/icons/build-icons.mjs",
@@ -25,7 +25,7 @@
     "build:pdf": "pnpm run colors:check && pnpm run icons:check && python3 scripts/bin/build-pdf.py --all",
     "build:epub": "pnpm run colors:check && pnpm run icons:check && python3 scripts/bin/build-epub.py --all",
     "build:search": "node scripts/bin/build-search.mjs",
-    "preview": "astro preview",
+    "preview": "node scripts/bin/astro.mjs preview",
     "audio:plan": "node scripts/audio/cli.mjs plan",
     "audio:proofread": "node scripts/audio/cli.mjs proofread",
     "audio:preflight": "node --env-file-if-exists=.env scripts/audio/cli.mjs preflight",
@@ -34,7 +34,7 @@
     "audio:check": "node scripts/audio/check-release.mjs",
     "audio:release": "python3 scripts/audio/publish-release.py",
     "audio:test": "node --test scripts/tests/audio.mjs scripts/tests/audio-player.mjs scripts/tests/audio-publication.mjs scripts/tests/audio-media.mjs scripts/tests/audio-generation.mjs scripts/tests/audio-sentences.mjs scripts/tests/audio-proofread.mjs scripts/tests/audio-pauses.mjs scripts/tests/audio-release.mjs && python3 -m unittest discover -s scripts/tests -p 'test*release*.py'",
-    "astro": "astro",
+    "astro": "node scripts/bin/astro.mjs",
     "sync:config": "node scripts/bin/sync-config.mjs",
     "check:config": "node scripts/bin/sync-config.mjs --check",
     "check:site": "node scripts/bin/check-site.mjs && node --test scripts/tests/handbook-rendered.mjs scripts/tests/brand-release-rendered.mjs scripts/tests/simple-german.test.mjs scripts/tests/language-edition.test.mjs scripts/tests/reading-position.test.mjs scripts/tests/figure-pair.test.mjs scripts/tests/figure-pair-rendered.mjs scripts/tests/frontpage-downloads.test.mjs scripts/tests/meta.test.mjs",
