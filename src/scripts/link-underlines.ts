@@ -50,7 +50,7 @@ export function initLinkUnderlines(): void {
     const walker = document.createTreeWalker(link, NodeFilter.SHOW_TEXT);
     const range = document.createRange();
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-      if (!node.textContent?.trim() || node.parentElement?.closest('[aria-hidden="true"], [hidden], .visually-hidden, .external-link-notice, svg, script, style')) continue;
+      if (!node.textContent?.trim() || node.parentElement?.closest('[aria-hidden="true"], [hidden], .visually-hidden, svg, script, style')) continue;
       range.selectNodeContents(node);
       rects.push(...range.getClientRects());
     }

@@ -75,7 +75,7 @@ function highlightGlossary(tree, lang) {
 /**
  * @param {string} html
  * @param {{ lang: import('../data/locales').Language, glossary?: boolean,
- *   anchorLabel?: string, audioBlocks?: any[], external?: { site: string, notice: string } }} options
+ *   anchorLabel?: string, audioBlocks?: any[], external?: { site: string } }} options
  */
 export function renderProse(html, { lang, glossary = false, anchorLabel = 'Link to this section', external, audioBlocks }) {
   const processor = unified().use(rehypeParse, { fragment: true }).use(rehypeStringify);
@@ -109,7 +109,7 @@ export function renderProse(html, { lang, glossary = false, anchorLabel = 'Link 
       children: processor.parse(iconSvg('heading-anchor')).children,
     });
   });
-  if (external) enhanceExternalLinks(tree, processor, external.site, external.notice);
+  if (external) enhanceExternalLinks(tree, processor, external.site);
   enhanceTextLinks(tree);
   return processor.stringify(tree);
 }

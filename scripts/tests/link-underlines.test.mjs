@@ -17,7 +17,7 @@ test('underline fragments merge on the same line, preserving wrapped and RTL lin
 });
 
 function environment({ supported = true, external = false, css = false } = {}) {
-  const { document, window } = parseHTML(`<html><body><a href="/test">Wrapped <em>link</em>${external ? '<span class="external-link-icon" aria-hidden="true">↗</span><span class="external-link-notice"> (opens in a new tab)</span>' : ''}</a><a href="/button" class="button-link">Button</a></body></html>`);
+  const { document, window } = parseHTML(`<html><body><a href="/test">Wrapped <em>link</em>${external ? '<span class="external-link-icon" aria-hidden="true">↗</span>' : ''}</a><a href="/button" class="button-link">Button</a></body></html>`);
   const link = document.querySelector('a');
   if (css) for (const candidate of document.querySelectorAll('a')) candidate.dataset.cssUnderline = 'text';
   let resized, mutated, selected, measurements = 0, textGrowth = 0;
@@ -28,7 +28,7 @@ function environment({ supported = true, external = false, css = false } = {}) {
     selectNodeContents(node) { selected = node; },
     getClientRects() {
       measurements++;
-      if (selected?.parentElement?.matches('.external-link-notice, .external-link-icon')) {
+      if (selected?.parentElement?.matches('.external-link-icon')) {
         return [{ left: 0, right: 500, top: 10, bottom: 30 }];
       }
       return selected?.textContent === 'link'
@@ -246,7 +246,7 @@ test('remeasuring hidden hover paint never uses its zero-sized display:none orig
   } finally { env.cleanup(); }
 });
 
-test('external-link notices and icons never extend the visible text underline', () => {
+test('external-link icons never extend the visible text underline', () => {
   const env = environment({ external: true });
   try {
     initLinkUnderlines();
@@ -255,7 +255,7 @@ test('external-link notices and icons never extend the visible text underline', 
     assert.equal(strokes.length, 2);
     assert.equal(strokes[0].style.width, '70px');
     assert.equal(strokes[1].style.width, '45px');
-    assert.equal(env.link.querySelector('.external-link-notice').textContent, ' (opens in a new tab)', 'the accessible notice is preserved');
+    assert.equal(env.link.querySelector('.external-link-icon').textContent, '↗');
   } finally { env.cleanup(); }
 });
 

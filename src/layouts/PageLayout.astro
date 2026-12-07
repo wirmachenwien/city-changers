@@ -40,7 +40,7 @@ const renderedHome = rawHome
   ? splitHomeIntro(renderProse(rawHome, {
       lang,
       anchorLabel: t(lang, 'headings.link-to-section', 'Link to this section'),
-      external: { site, notice: t(lang, 'external-link-notice') },
+      external: { site },
     }))
   : null;
 ---

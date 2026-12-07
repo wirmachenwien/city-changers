@@ -3,28 +3,26 @@ import assert from 'node:assert/strict';
 import { externalLinks } from '../../src/lib/external-links.mjs';
 
 const site = 'https://toolbox.wirmachen.wien';
-const notice = 'External link, opens in a new tab';
-const enhance = (html) => externalLinks(html, site, notice);
+const enhance = (html) => externalLinks(html, site);
 
-test('external content links receive an arrow, safe new-tab attributes and a notice', () => {
+test('external content links receive an arrow and safe new-tab attributes without hidden notice text', () => {
   for (const href of ['https://example.org', 'http://example.org', '//example.org']) {
     const html = enhance(`<p><a href="${href}"><em>Resource</em></a></p>`);
     assert.match(html, /target="_blank"/);
     assert.match(html, /rel="noopener noreferrer"/);
     assert.match(html, /class="external-link-icon" aria-hidden="true">\u2060<svg/);
     assert.match(html, /stroke-width="1.9"/);
-    assert.match(html, /External link, opens in a new tab/);
+    assert.doesNotMatch(html, /external-link-notice|opens in a new tab/i);
     assert.match(html, /<em>Resource<\/em>/);
   }
 });
 
-test('external buttons omit the arrow but retain safe new-tab attributes and notice', () => {
+test('external buttons omit the arrow and notice text while retaining safe new-tab attributes', () => {
   for (const attributes of ['class="button-link"', 'class="extra button-link" download', 'role="button"', 'class="button-link" aria-label="Download audiobook"']) {
     const html = enhance(`<a href="https://example.org/book.m4b" ${attributes}>Download audiobook</a>`);
-    assert.doesNotMatch(html, /external-link-icon/);
+    assert.doesNotMatch(html, /external-link-icon|external-link-notice/);
     assert.match(html, /target="_blank"/);
     assert.match(html, /rel="noopener noreferrer"/);
-    assert.match(html, /External link, opens in a new tab/);
     assert.equal(enhance(html), html);
   }
 });
@@ -52,13 +50,14 @@ test('internal links, anchors, emails and non-web protocols remain unchanged', (
 test('component links preserve rel tokens, image alt text, labels and existing content', () => {
   const html = enhance('<div><a href="https://example.org" rel="license nofollow" aria-label="Partner"><img src="logo.svg" alt="Partner logo"></a></div>');
   assert.match(html, /rel="license nofollow noopener noreferrer"/);
-  assert.match(html, /aria-label="Partner \(External link, opens in a new tab\)"/);
+  assert.match(html, /aria-label="Partner"/);
+  assert.doesNotMatch(html, /aria-label="Partner \(/);
   assert.match(html, /alt="Partner logo"/);
   assert.equal(enhance(html), html);
 });
 
-test('localised notices are escaped and scripts are preserved', () => {
-  const html = externalLinks('<script>if (a < b) run();</script><a href="https://example.org">Link</a>', site, 'Öffnet <neu>');
-  assert.match(html, /Öffnet &#x3C;neu>/);
+test('scripts are preserved untouched when enhancing external links', () => {
+  const html = externalLinks('<script>if (a < b) run();</script><a href="https://example.org">Link</a>', site);
   assert.match(html, /<script>if \(a < b\) run\(\);<\/script>/);
+  assert.doesNotMatch(html, /external-link-notice/);
 });

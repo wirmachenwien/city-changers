@@ -1,5 +1,5 @@
 // Server-render text-only inline labels. CSS clones their background for each
-// wrapped line; icons, accessible notices and measured controls stay separate.
+// wrapped line; icons and measured controls stay separate.
 import { unified } from 'unified';
 import rehypeParse from 'rehype-parse';
 import rehypeStringify from 'rehype-stringify';
@@ -11,7 +11,7 @@ const hasBlock = node => node.type === 'element' && (blockTags.has(node.tagName)
 const hiddenPaint = node => node.type === 'element' && (
   ['svg', 'img', 'picture', 'script', 'style'].includes(node.tagName)
   || node.properties.ariaHidden === 'true' || node.properties.hidden !== undefined
-  || classes(node).some(name => ['visually-hidden', 'external-link-icon', 'external-link-notice'].includes(name))
+  || classes(node).some(name => ['visually-hidden', 'external-link-icon'].includes(name))
 );
 const hasText = node => node.type === 'text' ? Boolean(node.value.trim())
   : !hiddenPaint(node) && (node.children ?? []).some(hasText);

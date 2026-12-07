@@ -125,13 +125,14 @@ test('word boundaries, longest variants, separators, and repeated matches retain
 test('one pass combines heading, glossary and external-link markup without nesting interactive elements', () => {
   const form = glossaryTerms.en[0].forms[0];
   const document = render(`<h2 id="topic">${form}</h2><p><a href="https://example.org">${form}</a><img src="street.jpg" alt="Street"></p>`, {
-    glossary: true, external: { site: 'https://city.example/', notice: 'Opens in a new tab' },
+    glossary: true, external: { site: 'https://city.example/' },
   });
   assert.ok(document.querySelector('h2 > a[data-definition]'));
   assert.ok(document.querySelector('h2 > a[data-heading-anchor]'));
   assert.equal(document.querySelector('a button, button a, a a'), null);
   assert.equal(document.querySelector('p a').getAttribute('target'), '_blank');
   assert.ok(document.querySelector('p a .external-link-icon'));
+  assert.equal(document.querySelector('p a .external-link-notice'), null);
   assert.ok(document.querySelector('img'));
 });
 

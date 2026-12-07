@@ -23,21 +23,22 @@ test('inline prose labels preserve wrapping markup, text, link semantics and acc
   assert.equal(textLinkMarkup(textLinkMarkup(link.outerHTML)), textLinkMarkup(link.outerHTML));
 });
 
-test('icons, images, hidden notices and measured navigation/control labels stay outside CSS prose paint', () => {
-  const document = documentFor('<a href="/">Read this<svg aria-hidden="true"><path d="M0 0"/></svg><span class="external-link-notice"> (new tab)</span></a><a href="/image"><img src="street.jpg" alt="Street"></a><a class="button-link" href="/go">Go</a><nav><a href="/nav">Nav</a></nav><div class="pagination"><a href="/next">Next</a></div><a href="#title" data-heading-anchor>#</a><a href="/hover" data-link-underline="hover">Hover</a><a href="/card"><div>Card</div></a>');
+test('icons, images, hidden labels and measured navigation/control labels stay outside CSS prose paint', () => {
+  const document = documentFor('<a href="/">Read this<svg aria-hidden="true"><path d="M0 0"/></svg><span class="visually-hidden"> (hidden)</span></a><a href="/image"><img src="street.jpg" alt="Street"></a><a class="button-link" href="/go">Go</a><nav><a href="/nav">Nav</a></nav><div class="pagination"><a href="/next">Next</a></div><a href="#title" data-heading-anchor>#</a><a href="/hover" data-link-underline="hover">Hover</a><a href="/card"><div>Card</div></a>');
   assert.equal(document.querySelectorAll('[data-css-underline="text"]').length, 1);
   const label = document.querySelector('[data-text-link-label]');
   assert.equal(label.textContent, 'Read this');
-  assert.equal(label.querySelector('svg, .external-link-notice'), null);
-  assert.equal(document.querySelector('a').textContent, 'Read this (new tab)');
+  assert.equal(label.querySelector('svg, .visually-hidden'), null);
+  assert.equal(document.querySelector('a').textContent, 'Read this (hidden)');
 });
 
 test('rendered component links receive CSS labels after external-link enhancement', () => {
   const html = renderProse('<aside><p><a href="https://outside.example">Component link</a></p></aside>', {
-    lang: 'en', external: { site: 'https://city.example', notice: 'New tab' },
+    lang: 'en', external: { site: 'https://city.example' },
   });
   const { document } = parseHTML(html);
   assert.equal(document.querySelector('[data-text-link-label]').textContent, 'Component link');
+  assert.equal(document.querySelector('a').textContent, 'Component link\u2060');
   assert.equal(document.querySelector('.external-link-icon').firstChild.textContent, '\u2060');
   assert.equal(document.querySelector('[data-text-link-label] .external-link-icon'), null);
   assert.equal(document.querySelector('a').getAttribute('target'), '_blank');

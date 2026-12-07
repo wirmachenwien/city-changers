@@ -1069,20 +1069,8 @@ a[data-external-link]:has(img) > .external-link-icon .icon {
   }
 }
 
-.external-link-notice {
-  position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 @media print {
-  .external-link-icon,
-  .external-link-notice {
+  .external-link-icon {
     display: none;
   }
 }

@@ -20,7 +20,7 @@ const content = html ?? renderProse(await Astro.slots.render('default'), {
   glossary,
   audioBlocks: audioChapter ? audioScriptChapter(audioChapter)?.blocks : undefined,
   anchorLabel: t(lang, 'headings.link-to-section', 'Link to this section'),
-  external: externalLinks ? { site, notice: t(lang, 'external-link-notice') } : undefined,
+  external: externalLinks ? { site } : undefined,
 });
 // Keep the actual MDX heading (and its read-along hooks) intact, with an optional
 // component slot immediately below it rather than above the chapter title.

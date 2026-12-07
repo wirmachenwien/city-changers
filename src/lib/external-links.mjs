@@ -20,15 +20,15 @@ function trimTrailingWhitespace(node) {
 }
 
 /** Enhance rendered content, including links inside embedded Astro components. */
-export function externalLinks(html, site, notice) {
+export function externalLinks(html, site) {
   const processor = unified().use(rehypeParse, { fragment: true }).use(rehypeStringify);
   const tree = processor.parse(html);
-  enhanceExternalLinks(tree, processor, site, notice);
+  enhanceExternalLinks(tree, processor, site);
   return processor.stringify(tree);
 }
 
 /** Shared by the prose renderer so all enhancements use one HTML parse. */
-export function enhanceExternalLinks(tree, processor, site, notice) {
+export function enhanceExternalLinks(tree, processor, site) {
   const origin = new URL(site).origin;
 
   visit(tree, 'element', (node) => {
@@ -60,15 +60,5 @@ export function enhanceExternalLinks(tree, processor, site, notice) {
         ...processor.parse(iconSvg('external-link')).children,
       ],
     });
-    // An existing aria-label overrides child text, so extend it directly.
-    if (node.properties.ariaLabel) {
-      node.properties.ariaLabel += ` (${notice})`;
-    } else {
-      node.children.push({
-        type: 'element', tagName: 'span',
-        properties: { className: ['external-link-notice'], dataPagefindIgnore: '' },
-        children: [{ type: 'text', value: ` (${notice})` }],
-      });
-    }
   });
 }
