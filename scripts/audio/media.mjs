@@ -81,7 +81,9 @@ export function assemble(plan, { audiobooks = true } = {}) {
   if (!mediaBase.startsWith('/') && !mediaBase.startsWith('https://')) throw new Error('Use a root-relative or HTTPS media base URL');
   const manifest = { schemaVersion: 1, cueSchemaVersion: 2, planHash: plan.planHash, revision, chapters: [], audiobooks: [], processing,
     toolchain: run('ffmpeg', ['-version']).split('\n')[0] };
-  for (const chapter of plan.chapters) {
+  const languages = audiobooks ? [...new Set(plan.chapters.map(c => c.lang))] : [];
+  console.log(`Assembling ${plan.chapters.length} chapter(s)${languages.length ? ` and ${languages.length} M4B(s)` : ''}...`);
+  for (const [chapterIndex, chapter] of plan.chapters.entries()) {
     const dir = `${prefix}/${chapter.lang}`;
     mkdirSync(path(dir), { recursive: true });
     const cues = [], sentenceCues = [], offsets = [], pcmFiles = [];
@@ -135,8 +137,12 @@ export function assemble(plan, { audiobooks = true } = {}) {
     if (old && existsSync(path(`${staging}/${old.track.file}`)) && digest(`${staging}/${old.track.file}`) === old.track.sha256) {
       if (path(`${staging}/${old.track.file}`) !== path(mp3)) copyFileSync(path(`${staging}/${old.track.file}`), path(mp3));
       reusedOutputs++;
-    } else run('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', '44100', '-ac', '1', '-i', path(output),
-      '-c:a', 'libmp3lame', '-b:a', processing.chapterMp3Bitrate, '-map_metadata', '-1', '-metadata', `title=${chapter.title}`, path(mp3)]);
+      console.log(`[${chapterIndex + 1}/${plan.chapters.length}] ${chapter.id}: reused MP3 (${chapter.units.length} units)`);
+    } else {
+      run('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', '44100', '-ac', '1', '-i', path(output),
+        '-c:a', 'libmp3lame', '-b:a', processing.chapterMp3Bitrate, '-map_metadata', '-1', '-metadata', `title=${chapter.title}`, path(mp3)]);
+      console.log(`[${chapterIndex + 1}/${plan.chapters.length}] ${chapter.id}: encoded MP3 (${chapter.units.length} units)`);
+    }
     const measured = duration(mp3);
     if (Math.abs(measured - offset) > 0.15) throw new Error(`Final encode duration mismatch for ${chapter.id}`);
     validateCues(cues, measured, chapter.blocks.map(b => b.id));
@@ -150,7 +156,7 @@ export function assemble(plan, { audiobooks = true } = {}) {
       track: artifact(mp3, `${url}.mp3`), cues: artifact(cueFile, `${url}.cues.json`),
       blockIds: chapter.blocks.map(b => b.id), assembly: offsets });
   }
-  for (const lang of audiobooks ? [...new Set(plan.chapters.map(c => c.lang))] : []) {
+  for (const [langIndex, lang] of languages.entries()) {
     const chapters = manifest.chapters.filter(c => c.lang === lang);
     const metadata = config.metadata;
     const { title, narrator, coverHash } = bookMetadata[lang];
@@ -182,6 +188,7 @@ export function assemble(plan, { audiobooks = true } = {}) {
     if (old?.recipeHash === recipeHash) {
       if (path(`${staging}/${old.file}`) !== path(m4b)) copyFileSync(path(`${staging}/${old.file}`), path(m4b));
       reusedOutputs++;
+      console.log(`[${langIndex + 1}/${languages.length}] ${lang}: reused M4B (${filename})`);
     } else if (old) {
       // Update book metadata without re-encoding retained AAC or cover artwork.
       run('ffmpeg', ['-v', 'error', '-y', '-i', path(`${staging}/${old.file}`), '-i', path(metaFile),
@@ -189,6 +196,7 @@ export function assemble(plan, { audiobooks = true } = {}) {
         '-metadata:s:a:0', `language=${{ en: 'eng', de: 'deu', sl: 'slv' }[lang]}`, '-video_track_timescale', '1000', '-movie_timescale', '1000',
         '-movflags', '+faststart', '-f', 'mp4', path(m4b)]);
       remuxedOutputs++;
+      console.log(`[${langIndex + 1}/${languages.length}] ${lang}: remuxed M4B (${filename})`);
     } else {
       const raw = `${prefix}/${lang}/book.pcm`;
       intermediates.add(raw);
@@ -197,9 +205,11 @@ export function assemble(plan, { audiobooks = true } = {}) {
         '-map', '0:a', '-map', '2:v', '-map_metadata', '1', '-map_chapters', '1', '-c:a', 'aac', '-b:a', processing.audiobookAacBitrate,
         '-c:v', 'mjpeg', '-disposition:v', 'attached_pic', '-metadata:s:a:0', `language=${{ en: 'eng', de: 'deu', sl: 'slv' }[lang]}`,
         '-video_track_timescale', '1000', '-movie_timescale', '1000', '-movflags', '+faststart', '-f', 'mp4', path(m4b)]);
+      console.log(`[${langIndex + 1}/${languages.length}] ${lang}: encoded M4B (${filename})`);
     }
     manifest.audiobooks.push({ lang, revision, processingHash: outputProcessingHash(processing), chapterIds: chapters.map(c => c.id), title, recipeHash, mediaRecipeHash, metadataVersion: 2, metadataHash: hash(bookMetadata[lang]), duration: duration(m4b), ...artifact(m4b, `${mediaBase}/${revision}/${lang}/${filename}`) });
   }
+  console.log('Validating assembled audio, cues, and containers...');
   checkRelease(plan, { candidate: true, strict: true, audiobooks, manifest });
   // Partial preparations keep other encoded outputs available for future reuse.
   // They are not part of this run's candidate or public release inventory.
@@ -239,7 +249,9 @@ export function checkRelease(plan, { strict = false, candidate = false, audioboo
   if (manifest.schemaVersion !== 1) throw new Error('Unsupported audio manifest version');
   if (strict && (manifest.chapters.length !== plan.chapters.length || new Set(manifest.chapters.map(c => c.id)).size !== plan.chapters.length ||
       manifest.audiobooks.length !== (audiobooks ? new Set(plan.chapters.map(c => c.lang)).size : 0))) throw new Error('Manifest has missing, extra or duplicate editions');
-  for (const chapter of plan.chapters) {
+  const languages = audiobooks ? [...new Set(plan.chapters.map(c => c.lang))] : [];
+  console.log(`Assembling ${plan.chapters.length} chapter(s)${languages.length ? ` and ${languages.length} M4B(s)` : ''}...`);
+  for (const [chapterIndex, chapter] of plan.chapters.entries()) {
     const track = manifest.chapters.find(c => c.id === chapter.id);
     if (!track) { issues.push(`${chapter.id}: missing (hidden)`); continue; }
     if (track.cueSchemaVersion !== 2) issues.push(`${chapter.id}: sentence cue upgrade required (hidden)`);
@@ -280,7 +292,7 @@ export function checkRelease(plan, { strict = false, candidate = false, audioboo
       if (inserted.length !== expectedPauses.length || new Set(inserted).size !== inserted.length || expectedPauses.some(id => !inserted.includes(id)) || Math.abs(sampleOffset - track.pcmDuration) > 1 / 44100) throw new Error('Reflection pause coverage mismatch');
     }
   }
-  for (const lang of audiobooks ? [...new Set(plan.chapters.map(c => c.lang))] : []) {
+  for (const [langIndex, lang] of languages.entries()) {
     const book = manifest.audiobooks.find(b => b.lang === lang);
     if (!book) { issues.push(`${lang}: M4B missing`); continue; }
     if (book.metadataHash !== audiobookMetadataHash(plan, lang)) issues.push(`${lang}: M4B metadata stale`);
