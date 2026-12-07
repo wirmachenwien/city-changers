@@ -1,10 +1,12 @@
 """Offline release transport tests; no GitHub credentials, uploads or TTS."""
-from contextlib import contextmanager
+from contextlib import contextmanager, redirect_stdout
+import io
 import importlib.util
 import json
 from pathlib import Path
 import sys
 import tempfile
+import time
 import unittest
 from unittest.mock import Mock, patch
 import copy
@@ -363,6 +365,15 @@ class ReleaseTest(unittest.TestCase):
                 upload.assert_called_once()
                 self.assertEqual(upload.call_args.kwargs["title"], "City Changers audio")
             self.assertFalse((root / ".cache").exists())
+
+    def test_upload_heartbeat_emits_progress_while_upload_runs_and_stops_cleanly(self):
+        output = io.StringIO()
+        with redirect_stdout(output):
+            with RELEASE._upload_heartbeat("Still uploading 2 attachment(s) to audio-test", interval=0.02):
+                time.sleep(0.07)
+        lines = output.getvalue().splitlines()
+        self.assertGreaterEqual(len(lines), 1)
+        self.assertRegex(lines[0], r"^Still uploading 2 attachment\(s\) to audio-test \(\d+s elapsed\)\.\.\.$")
 
 
 if __name__ == "__main__":

@@ -7,6 +7,8 @@ import json
 import subprocess
 import hashlib
 import os
+import threading
+import time
 from contextlib import contextmanager
 from pathlib import Path
 from datetime import date
@@ -111,7 +113,35 @@ def publish_release(*, repository, tag, target, title, notes, marker, lookup, va
                                 marker=marker, lookup=lookup, validate=validate, stage=stage, command=command, verify_staged=verify_staged)
 
 
+def _format_bytes(total_bytes):
+    if total_bytes >= 1024 * 1024:
+        return f"{total_bytes / (1024 * 1024):.1f} MiB"
+    if total_bytes >= 1024:
+        return f"{total_bytes / 1024:.1f} KiB"
+    return f"{total_bytes} B"
+
+
+@contextmanager
+def _upload_heartbeat(label, *, interval=15.0):
+    done = threading.Event()
+    started = time.monotonic()
+
+    def report():
+        while not done.wait(interval):
+            elapsed = int(time.monotonic() - started)
+            print(f"{label} ({elapsed}s elapsed)...", flush=True)
+
+    thread = threading.Thread(target=report, daemon=True)
+    thread.start()
+    try:
+        yield
+    finally:
+        done.set()
+        thread.join(timeout=1.0)
+
+
 def _publish_release(*, repository, tag, target, title, notes, marker, lookup, validate, stage, command, verify_staged=False):
+    print(f"Checking release {tag} on {repository}...", flush=True)
     remote = lookup(tag)
     if remote and marker not in (remote.get("body") or ""):
         raise ValueError("Existing release is not managed by this publisher")
@@ -119,6 +149,7 @@ def _publish_release(*, repository, tag, target, title, notes, marker, lookup, v
         validate(remote)
         return False
     # Validate/stage local attachments before creating a remote draft.
+    print(f"Staging release attachments for {tag}...", flush=True)
     with stage() as attachments:
         expected = {}
         for filename in attachments:
@@ -139,6 +170,7 @@ def _publish_release(*, repository, tag, target, title, notes, marker, lookup, v
             validate(remote)
             return False
         if not remote:
+            print(f"Creating draft release {tag}...", flush=True)
             command("release", "create", tag, "--repo", repository, "--draft", "--latest=false",
                     "--target", target() if callable(target) else target, "--title", title, "--notes", notes + "\n\n" + marker)
         existing = (remote or {}).get("assets", [])
@@ -149,10 +181,15 @@ def _publish_release(*, repository, tag, target, title, notes, marker, lookup, v
         if len(names) != len(existing) or not names <= expected.keys():
             raise ValueError("Draft contains unexpected or duplicate attachments; no files replaced")
         validate_assets({"assets": existing}, {name: expected[name] for name in names})
+        if names:
+            print(f"Resuming draft release {tag}: {len(names)}/{len(expected)} attachment(s) already uploaded.", flush=True)
         missing = [file for file in attachments if Path(file).name not in names]
         try:
             if missing:
-                command("release", "upload", tag, "--repo", repository, *missing)
+                upload_bytes = sum(expected[Path(file).name]["bytes"] for file in missing)
+                print(f"Uploading {len(missing)} attachment(s) ({_format_bytes(upload_bytes)}) to {tag}...", flush=True)
+                with _upload_heartbeat(f"Still uploading {len(missing)} attachment(s) to {tag}"):
+                    command("release", "upload", tag, "--repo", repository, *missing)
         except RuntimeError:
             # A concurrent publisher on another machine may have finished.
             # Reuse only its exact complete publication; otherwise fail closed.
@@ -163,11 +200,13 @@ def _publish_release(*, repository, tag, target, title, notes, marker, lookup, v
                 validate(latest)
                 return False
             raise
+        print(f"Verifying uploaded assets on {tag}...", flush=True)
         verified = lookup(tag)
         if verify_staged:
             validate_assets(verified, expected)
         validate(verified)
         if not verified["draft"]:
             return False
+        print(f"Publishing release {tag}...", flush=True)
         command("release", "edit", tag, "--repo", repository, "--draft=false", "--latest=false")
     return True

@@ -5,7 +5,7 @@ Like brand-kit releases: content-addressed, checksum-verified, resumable drafts,
 never overwrite a publication or replace the latest software release.
 """
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import contextmanager
 import hashlib
 import json
@@ -77,19 +77,24 @@ def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
         args.append("--allow-missing")
     if allow_stale:
         args.append("--allow-stale")
-    print(checked(*args))
+    print(checked(*args), flush=True)
     inventory_file = ROOT / "audio/release.json"
     if not inventory_file.exists():
         return
     metadata_bytes = inventory_file.read_bytes()
     release = json.loads(metadata_bytes)
     if not (publish or verify):
-        for asset in release["assets"]:
+        total = len(release["assets"])
+        print(f"Verifying {total} local attachment(s)...", flush=True)
+        for index, asset in enumerate(release["assets"], start=1):
             source = ROOT / "public/audio" / asset["file"]
             if not source.is_file() or source.stat().st_size != asset["bytes"] or digest(source) != asset["sha256"]:
                 raise ValueError(f"Missing/corrupt public audio artifact: {asset['file']}; run pnpm run audio:prepare")
-        print(f"All {len(release['assets'])} local attachments verified. No upload performed.")
+            if asset["kind"] == "m4b" or index % 10 == 0 or index == total:
+                print(f"Verified local [{index}/{total}] {asset['releaseAsset']}", flush=True)
+        print(f"All {total} local attachments verified. No upload performed.", flush=True)
         return
+    print("Checking committed inputs and repository state...", flush=True)
     target = require_committed()
     repository, tag = release["repository"], release["tag"]
     expected = {a["releaseAsset"]: a for a in release["assets"]}
@@ -108,12 +113,18 @@ def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
     def stage():
         with tempfile.TemporaryDirectory(prefix="city-changers-audio-") as temporary:
             directory = Path(temporary)
-            for asset in release["assets"]:
+            total = len(release["assets"]) + 1
+            total_bytes = sum(asset["bytes"] for asset in release["assets"]) + len(metadata_bytes)
+            print(f"Staging {total} audio attachment(s) ({total_bytes / (1024 * 1024):.1f} MiB)...", flush=True)
+            for index, asset in enumerate(release["assets"], start=1):
                 source = ROOT / "public/audio" / asset["file"]
                 if not source.is_file() or source.stat().st_size != asset["bytes"] or digest(source) != asset["sha256"]:
                     raise ValueError(f"Missing/corrupt public artifact: {asset['file']}; run pnpm run audio:prepare locally")
                 shutil.copyfile(source, directory / asset["releaseAsset"])
+                if asset["kind"] == "m4b" or index % 10 == 0 or index == len(release["assets"]):
+                    print(f"Staged [{index}/{total}] {asset['releaseAsset']}", flush=True)
             (directory / METADATA).write_bytes(metadata_bytes)
+            print(f"Staged [{total}/{total}] {METADATA}", flush=True)
             yield [str(path) for path in sorted(directory.iterdir())]
 
     if publish:
@@ -121,14 +132,21 @@ def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
                                   title="City Changers audio",
                                   notes="Complete audio edition: chapter MP3s, language M4Bs, timing cues and public inventory. Publication uses prepared media; this command does not generate narration.",
                                   marker=marker, lookup=lookup, validate=validate, stage=stage)
-        print("Published audio release." if created else "Unchanged audio; verified existing release without uploads.")
+        print("Published audio release." if created else "Unchanged audio; verified existing release without uploads.", flush=True)
+    print(f"Verifying published release {tag}...", flush=True)
     remote = lookup(tag)
     validate(remote)
     if remote.get("draft") or remote.get("prerelease"):
         raise ValueError("Audio release must be published, not a draft/prerelease")
+    mp3_assets = [a for a in release["assets"] if a["kind"] == "mp3"]
+    print(f"Verifying MP3 byte-range delivery for {len(mp3_assets)} track(s)...", flush=True)
     with ThreadPoolExecutor(max_workers=4) as executor:
-        list(executor.map(range_check, [a for a in release["assets"] if a["kind"] == "mp3"]))
-    print(f"Audio release checksums and MP3 byte-range delivery valid: {release['url']}")
+        futures = [executor.submit(range_check, asset) for asset in mp3_assets]
+        for index, future in enumerate(as_completed(futures), start=1):
+            future.result()
+            if index % 5 == 0 or index == len(mp3_assets):
+                print(f"Verified MP3 byte-range delivery [{index}/{len(mp3_assets)}]", flush=True)
+    print(f"Audio release checksums and MP3 byte-range delivery valid: {release['url']}", flush=True)
 
 
 def main():
