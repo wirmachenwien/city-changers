@@ -6,8 +6,8 @@
 // - public/robots.txt (absolute sitemap URL: site + base)
 // - public/site.webmanifest (icon URLs carry the base subpath)
 //
-// Run `npm run sync:config` after changing handbook.config.ts; CI runs
-// `npm run check:config` (--check) to make sure the committed files are
+// Run `pnpm run sync:config` after changing handbook.config.ts; CI runs
+// `pnpm run check:config` (--check) to make sure the committed files are
 // in sync.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { parseDocument } from 'yaml';
@@ -690,7 +690,7 @@ function brandGuide() {
         readonly: true
       - name: body
         component: markdown_body
-        description: "Published at ${site}${BASE_PATH}/brand. The complete guide, including all live component examples. The Colors section is generated; update design/colors.json and run npm run colors:generate instead of editing that section here."
+        description: "Published at ${site}${BASE_PATH}/brand. The complete guide, including all live component examples. The Colors section is generated; update design/colors.json and run pnpm run colors:generate instead of editing that section here."
     operations:
       create: false
       delete: false
@@ -699,7 +699,7 @@ function brandGuide() {
 
 function pagesYml() {
   return `# GENERATED from handbook.config.ts — do not edit by hand.
-# Run \`npm run sync:config\` to regenerate.
+# Run \`pnpm run sync:config\` to regenerate.
 media:
   - name: book_images
     label: Book images
@@ -891,7 +891,7 @@ for (const { path, render } of targets) {
   }
   dirty += 1;
   if (checkOnly) {
-    console.error(`OUT OF SYNC: ${path} (run npm run sync:config)`);
+    console.error(`OUT OF SYNC: ${path} (run pnpm run sync:config)`);
   } else {
     writeFileSync(path, next);
     console.log(`wrote ${path}`);

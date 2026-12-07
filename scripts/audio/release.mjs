@@ -45,6 +45,6 @@ export function releaseInventory(publication, edition = defaultEdition) {
 
 export function validateReleaseInventory(release, edition = defaultEdition) {
   const expected = releaseInventory(release.publication, edition);
-  if (JSON.stringify(release) !== JSON.stringify(expected)) throw new Error('Audio release inventory is inconsistent; run npm run audio:prepare');
+  if (JSON.stringify(release) !== JSON.stringify(expected)) throw new Error('Audio release inventory is inconsistent; run pnpm run audio:prepare');
   return release;
 }

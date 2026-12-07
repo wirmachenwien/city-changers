@@ -1,4 +1,4 @@
-// Build first: npm run build && node --test scripts/tests/meta.test.mjs
+// Build first: pnpm run build && node --test scripts/tests/meta.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';

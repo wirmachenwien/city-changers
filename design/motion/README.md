@@ -15,8 +15,8 @@ The handbook app has no Remotion dependency.
 From `design/motion/`:
 
 ```sh
-npm ci
-npm run dev
+pnpm install --frozen-lockfile
+pnpm run dev
 ```
 
 Open the URL printed by Studio (it selects a free port automatically), then:
@@ -130,7 +130,7 @@ for translated text. Place platform UI/captions in the reserved outer margins.
 
 ### Canva / Lottie pack
 
-`npm run export:lottie` generates all 12 animations in
+`pnpm run export:lottie` generates all 12 animations in
 `../../src/assets/mascot/lottie/`. Files follow
 `green-fix-{action}-{ink|linen}.json`: all six actions, in Ink and Linen.
 The exporter reads current JSX, path morphs, colors and authored keyframes without
@@ -161,13 +161,13 @@ Use `.mov` for this export. Import it above your footage in your editor.
 Equivalent CLI command, from this folder:
 
 ```sh
-npx remotion render src/index.ts Mascot-Wave out/mascot-wave.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le --image-format=png
+pnpm exec remotion render src/index.ts Mascot-Wave out/mascot-wave.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le --image-format=png
 ```
 
 For a lighter browser overlay, use transparent VP9 WebM:
 
 ```sh
-npx remotion render src/index.ts Mascot-Wave out/mascot-wave.webm --codec=vp9 --pixel-format=yuva420p --image-format=png
+pnpm exec remotion render src/index.ts Mascot-Wave out/mascot-wave.webm --codec=vp9 --pixel-format=yuva420p --image-format=png
 ```
 
 Swap the composition ID for another action. For dark footage, set treatment to
@@ -178,7 +178,7 @@ finished, opaque video. Use your editor to composite the overlay first, or rende
 one of the social templates:
 
 ```sh
-npx remotion render src/index.ts Social-Portrait out/social-portrait.mp4 --codec=h264 --pixel-format=yuv420p
+pnpm exec remotion render src/index.ts Social-Portrait out/social-portrait.mp4 --codec=h264 --pixel-format=yuv420p
 ```
 
 `out/` is ignored. Reusable overlays belong in `../../src/assets/mascot/video/`;
@@ -226,7 +226,7 @@ check all six actions. Preserve the `design/assets/` and `design/motion/` layout
 
 ## Checks and maintenance
 
-From the repository root, `npm run design:build` automatically rebuilds stale
+From the repository root, `pnpm run design:build` automatically rebuilds stale
 stills and animations. An action-local edit rebuilds its two Lotties and two
 MOVs; shared motion/default changes rebuild all affected actions. Run this command
 locally, review the outputs in `src/assets/mascot/`, and commit them alongside
@@ -235,9 +235,9 @@ those committed files and package the ZIP; they never regenerate artwork.
 See [maintenance](../docs/maintenance.md).
 
 ```sh
-npm run lint
-npm run check:motion
-npm audit
+pnpm run lint
+pnpm run check:motion
+pnpm audit
 ```
 
 All Remotion packages are pinned to the same version. Zod is intentionally

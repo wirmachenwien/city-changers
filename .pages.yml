@@ -1,5 +1,5 @@
 # GENERATED from handbook.config.ts — do not edit by hand.
-# Run `npm run sync:config` to regenerate.
+# Run `pnpm run sync:config` to regenerate.
 media:
   - name: book_images
     label: Book images
@@ -1861,7 +1861,7 @@ content:
         readonly: true
       - name: body
         component: markdown_body
-        description: "Published at https://toolbox.wirmachen.wien/brand. The complete guide, including all live component examples. The Colors section is generated; update design/colors.json and run npm run colors:generate instead of editing that section here."
+        description: "Published at https://toolbox.wirmachen.wien/brand. The complete guide, including all live component examples. The Colors section is generated; update design/colors.json and run pnpm run colors:generate instead of editing that section here."
     operations:
       create: false
       delete: false

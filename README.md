@@ -10,21 +10,21 @@ Requires **Node ≥22.23.4** and **Python ≥3.12**. In your Python environment,
 install the asset tooling; add the export dependencies for PDF/EPUB builds:
 
 ```sh
-npm ci
+pnpm install --frozen-lockfile
 python3 -m pip install -r design/requirements.txt
 python3 -m pip install -r requirements.txt  # Optional locally; WeasyPrint also needs platform libraries
 
-npm run dev -- --background  # Local site with hot reload
-npm run build               # Static site, PDF/EPUB exports and search index
-npm run preview             # Serve the production build
+pnpm run dev --background      # Local site with hot reload
+pnpm run build               # Static site, PDF/EPUB exports and search index
+pnpm run preview             # Serve the production build
 ```
 
-Manage the background server with `npx astro dev status`, `npx astro dev logs`
-and `npx astro dev stop`. Dev prepares a search snapshot under `.astro/` without
-changing `dist/`; restart it to refresh search after content edits.
+Manage the background server with `pnpm exec astro dev status`, `pnpm exec astro dev logs`
+and `pnpm exec astro dev stop`.
 
-PDF/EPUB downloads need `npm run build:downloads` or a full build before they work
-in dev. Missing export dependencies produce a warning locally; CI requires them.
+Search (`pnpm run build:search`) and PDF/EPUB downloads (`pnpm run build:downloads`)
+both write into `dist/` and work in dev once built (or after a full `pnpm run build`),
+returning 404 beforehand. Missing export dependencies produce a warning locally; CI requires them.
 Normal dev/build commands never regenerate artwork or narration.
 
 ## Content and configuration
@@ -45,11 +45,11 @@ Normal dev/build commands never regenerate artwork or narration.
   terms. Editorial basis and remaining review: [edition notes](reports/einfache-sprache-de.md).
   It has no narration and is not a certified Leichte Sprache translation.
 - **Site settings:** edit `handbook.config.ts` for the URL, base path, download
-  slug and languages. Run `npm run sync:config` afterward to update `.pages.yml`,
+  slug and languages. Run `pnpm run sync:config` afterward to update `.pages.yml`,
   `public/robots.txt` and `public/site.webmanifest`.
 - **Colors:** `design/colors.json` is the source of truth. Use semantic CSS
-  variables; after registry edits, run `npm run colors:generate` and
-  `npm run colors:check`. Never hand-edit generated color files.
+  variables; after registry edits, run `pnpm run colors:generate` and
+  `pnpm run colors:check`. Never hand-edit generated color files.
 - **Resource PDFs:** upload and replace files in Pages CMS → Documents
   (`public/resources/`). Link to `/resources/filename.pdf` from chapter Markdown
   or glossary definitions. Glossary definitions support inline Markdown links,
@@ -61,7 +61,7 @@ Normal dev/build commands never regenerate artwork or narration.
 See the [brand library guide](design/README.md) for sources, exports and releases.
 The live guide is at `/brand` (unlisted, not access-controlled).
 
-Start with `npm run design:plan`; validate with `npm run design:check`.
+Start with `pnpm run design:plan`; validate with `pnpm run design:check`.
 Regenerate only the requested assets—mascot videos require explicit approval.
 For static mascot edits, use `python3 design/scripts/build-design.py --stills`.
 
@@ -73,14 +73,14 @@ and the complete brand kit live in immutable, checksum-verified GitHub Releases.
 See the [audio guide](audio/README.md) for generation, testing and publication.
 Preparation needs FFmpeg/ffprobe; publishing needs an authenticated GitHub CLI.
 
-- `npm run audio:plan` reports narration readiness and generation cost.
-- `npm run audio:prepare` assembles retained narration without paid calls or uploads.
+- `pnpm run audio:plan` reports narration readiness and generation cost.
+- `pnpm run audio:prepare` assembles retained narration without paid calls or uploads.
   The complete local edition goes into `public/audio/`; stale managed folders
   are pruned after success. Private recordings and API responses stay in `.cache/audio/`.
 - Dev serves local MP3s/M4Bs; Git ignores them and production builds exclude them.
   Production media comes from GitHub Releases; only cue JSON stays on the site.
 - Generation is manual and budget-capped. Commit a reviewed edition on a branch,
-  push that branch, then explicitly publish with `npm run audio:release -- --publish`
+  push that branch, then explicitly publish with `pnpm run audio:release --publish`
   before merging its manifests to `main`. Keep credentials out of Git.
 
 ## Validation
@@ -88,15 +88,15 @@ Preparation needs FFmpeg/ffprobe; publishing needs an authenticated GitHub CLI.
 Run these before merging, and again after rebasing content changes:
 
 ```sh
-npm run check:config    # Generated site/CMS configuration
-npm run check:glossary  # Term coverage and dictionaries
-npm run build
-npm run check:site      # Built pages, translations, links, sitemap and search
-npm run audio:test     # Offline pipeline, player and release tests
+pnpm run check:config    # Generated site/CMS configuration
+pnpm run check:glossary  # Term coverage and dictionaries
+pnpm run build
+pnpm run check:site      # Built pages, translations, links, sitemap and search
+pnpm run audio:test     # Offline pipeline, player and release tests
 ```
 
-For a prepared audio edition, also run `npm run audio:check` and
-`npm run audio:release` (offline attachment verification; no uploads).
+For a prepared audio edition, also run `pnpm run audio:check` and
+`pnpm run audio:release` (offline attachment verification; no uploads).
 
 ## Deployment and analytics
 

@@ -45,5 +45,5 @@ export const GET: APIRoute = async ({ params }) => {
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
   }
-  return new Response('Download not built yet (run npm run build:downloads)', { status: 404 });
+  return new Response('Download not built yet (run pnpm run build:downloads)', { status: 404 });
 };

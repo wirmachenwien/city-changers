@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Reusable Green Fix mascot loops and social layouts",
   "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@11.22.0",
   "engines": {
     "node": ">=22.23.4"
   },

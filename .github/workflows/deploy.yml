@@ -55,7 +55,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: design/.cache/downloads
-          key: handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-${{ steps.export-cache.outputs.toolchain }}-${{ hashFiles('src/content/book/**', 'src/content/pages/**', 'src/data/**', 'src/assets/**', 'src/styles/**', 'scripts/handbook/**', 'scripts/bin/build-pdf.py', 'scripts/bin/build-epub.py', 'scripts/bin/build-downloads.mjs', 'scripts/bin/drawn-paths.mjs', 'scripts/bin/render-math.mjs', 'design/elements/**', 'design/colors.json', 'handbook.config.ts', 'package-lock.json', 'requirements.txt', 'design/requirements.txt') }}
+          key: handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-${{ steps.export-cache.outputs.toolchain }}-${{ hashFiles('src/content/book/**', 'src/content/pages/**', 'src/data/**', 'src/assets/**', 'src/styles/**', 'scripts/handbook/**', 'scripts/bin/build-pdf.py', 'scripts/bin/build-epub.py', 'scripts/bin/build-downloads.mjs', 'scripts/bin/drawn-paths.mjs', 'scripts/bin/render-math.mjs', 'design/elements/**', 'design/colors.json', 'handbook.config.ts', 'pnpm-lock.yaml', 'requirements.txt', 'design/requirements.txt') }}
           restore-keys: |
             handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-
 
@@ -63,7 +63,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Check derived config files are in sync
-        run: npm run check:config
+        run: pnpm run check:config
 
       - name: Check bookmark behavior and titles
         run: node --test scripts/tests/bookmark*.test.mjs
@@ -72,14 +72,14 @@ jobs:
         run: node --test scripts/tests/content-popup.test.mjs scripts/tests/footnote-popups.test.mjs
 
       - name: Check color registry, generated outputs and contrast
-        run: npm run colors:check && node --test scripts/tests/colors.test.mjs
+        run: pnpm run colors:check && node --test scripts/tests/colors.test.mjs
 
       - name: Check committed audio integrity and report freshness (no generation or uploads)
         id: audio-check
-        run: npm run audio:check -- --allow-missing --allow-stale --report
+        run: pnpm run audio:check --allow-missing --allow-stale --report
 
       - name: Build static site, PDFs, EPUBs and search index
-        run: npm run build
+        run: pnpm run build
         env:
           # Plausible analytics (self-hosted): set as repository Variables
           # (Settings → Secrets and variables → Actions → Variables).
@@ -91,13 +91,13 @@ jobs:
           PLAUSIBLE_SCRIPT_SRC: ${{ vars.PLAUSIBLE_SCRIPT_SRC }}
 
       - name: Test audio code and rendered audio availability
-        run: npm run audio:test
+        run: pnpm run audio:test
 
       - name: Check translations, links, sitemap and search index
-        run: npm run check:site
+        run: pnpm run check:site
 
       - name: Check glossary term coverage and dictionary sync
-        run: npm run check:glossary
+        run: pnpm run check:glossary
 
       - name: Publish or reuse matching brand release
         run: python3 design/scripts/publish-brand-release.py
@@ -105,7 +105,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Verify referenced audio release before deployment (no uploads)
-        run: npm run audio:release -- --verify --allow-missing --allow-stale
+        run: pnpm run audio:release --verify --allow-missing --allow-stale
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

@@ -1,4 +1,4 @@
-// Build first: npm run build && node --test scripts/tests/handbook-rendered.mjs
+// Build first: pnpm run build && node --test scripts/tests/handbook-rendered.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';

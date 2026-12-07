@@ -185,7 +185,7 @@ const problem = probe();
 if (problem) {
   const message =
     `build:downloads: skipping enabled PDF/EPUB downloads — ${problem}.\n` +
-    'Install Python ≥ 3.12 with `pip install -r requirements.txt`, then run `npm run build:downloads`.';
+    'Install Python ≥ 3.12 with `pip install -r requirements.txt`, then run `pnpm run build:downloads`.';
   if (process.env.CI === 'true') {
     console.error(message);
     process.exit(1);

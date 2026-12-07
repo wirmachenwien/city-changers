@@ -12,7 +12,7 @@ const page = await fetch(new URL(base, origin));
 assert.equal(page.status, 200, 'Home page must load');
 const html = await page.text();
 const modules = [...html.matchAll(/<script[^>]+src="([^"]+)"/g)]
-  .map(match => match[1].replaceAll('&amp;', '&'))
+  .map(match => match[1].replaceAll('&amp;', '&').replaceAll('&#x26;', '&').replaceAll('&#38;', '&'))
   .filter(path => path.startsWith('/src/') && !path.includes('type=style'));
 assert.ok(modules.length > 0, 'Expected the dev page to reference its UI module');
 const visited = new Set();
@@ -59,4 +59,7 @@ for (const lang of languages) {
     checked++;
   }
 }
-console.log(`Passed: both logo variants and ${checked} PDF/EPUB downloads. Visual layout/theme checks remain manual.`);
+const searchEntry = await fetch(new URL(`${prefix}/pagefind/pagefind-entry.json`, origin));
+assert.equal(searchEntry.status, 200, 'Search index must load (run pnpm run build:search)');
+assert.equal(searchEntry.headers.get('content-type'), 'application/json', 'pagefind-entry.json');
+console.log(`Passed: both logo variants, search index, and ${checked} PDF/EPUB downloads. Visual layout/theme checks remain manual.`);

@@ -7,6 +7,7 @@
 // canonical URLs.)
 import { mkdirSync, renameSync, existsSync } from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { languages } from '../../handbook.config.ts';
 import { DIST_DIR } from '../lib/paths.mjs';
 
@@ -19,12 +20,19 @@ const INDEX_MOVES = [
   ...languages.map((lang) => [`book/${lang}.html`, `book/${lang}/index.html`]),
 ];
 
-for (const [from, to] of INDEX_MOVES) {
-  const src = path.join(DIST_DIR, from);
-  const dest = path.join(DIST_DIR, to);
-  if (existsSync(src)) {
-    mkdirSync(path.dirname(dest), { recursive: true });
-    renameSync(src, dest);
-    console.log(`moved ${from} -> ${to}`);
+/** Move flattened `<lang>.html` and `book*.html` files back to directory indexes. */
+export function fixDist(distDir = DIST_DIR, { quiet = false } = {}) {
+  for (const [from, to] of INDEX_MOVES) {
+    const src = path.join(distDir, from);
+    const dest = path.join(distDir, to);
+    if (existsSync(src)) {
+      mkdirSync(path.dirname(dest), { recursive: true });
+      renameSync(src, dest);
+      if (!quiet) console.log(`moved ${from} -> ${to}`);
+    }
   }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  fixDist();
 }

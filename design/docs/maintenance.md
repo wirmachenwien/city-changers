@@ -38,9 +38,9 @@ rebuilds do not rewrite separately authored animation paths.
 
 ```sh
 pip install -r design/requirements.txt
-npm run design:plan
-npm run design:build
-npm run design:check
+pnpm run design:plan
+pnpm run design:build
+pnpm run design:check
 python3 -m unittest discover -s design/tests -v
 ```
 
@@ -50,14 +50,14 @@ rather than a broad build that includes video groups. Static-only pose overrides
 do not invalidate animations. Existing video exports must remain unchanged.
 
 Node is needed only when an animation product must be rebuilt. The pipeline
-installs the motion project's locked dependencies with `npm ci` on demand.
+installs the motion project's locked dependencies with `pnpm install --frozen-lockfile` on demand.
 Use the root Node engine requirement (22.23.4 or newer, subject to motion's engine
 constraint). Image tools are pinned in `design/requirements.txt`; packaging uses
 Python's standard library and website thumbnails use Pillow. The contact sheet uses our bundled font
 rather than an operating-system font.
 
 The local generator fingerprints both inputs and outputs, rather than modification
-times. `npm run design:build` rebuilds stale products and updates the tracked
+times. `pnpm run design:build` rebuilds stale products and updates the tracked
 `design/build-state.json` record after successful generation. Commit that record
 with the changed sources and generated files, after reviewing the artwork.
 Missing, changed or corrupt outputs are rebuilt locally even if sources did not
@@ -83,8 +83,8 @@ PRs compare the tested merge commit with its base; pushes compare the previous
 tip, fetching that single commit if necessary. Missing history falls back to
 full validation. Manual CI/deploy runs always validate everything.
 
-`npm run design:check` checks the committed record without changing any files.
-`npm run design:prepare` performs the same check, then refreshes release-link
+`pnpm run design:check` checks the committed record without changing any files.
+`pnpm run design:prepare` performs the same check, then refreshes release-link
 metadata and small SVG/WebP previews in `public/brand-assets/`. It neither
 packages a ZIP nor copies original downloads into the website. Install
 `design/requirements.txt` before preparing previews.
@@ -104,7 +104,7 @@ Generated artwork still requires artistic review and rights approval before use.
 
 ## Handbook PDF/EPUB exports
 
-`npm run build:downloads` publishes only the final PDFs and EPUBs in
+`pnpm run build:downloads` publishes only the final PDFs and EPUBs in
 `dist/downloads/`. Intermediate print HTML used by WeasyPrint and the rendered
 regression tests is written to `dist-pdf/` (gitignored); stale `.html` files in
 `dist/downloads/` are removed during every build so they are never uploaded to
@@ -123,7 +123,7 @@ and installed Python toolchain, then validates each cached file's size, SHA-256
 and magic bytes before restoring it; anything stale or corrupt is rebuilt.
 `DOWNLOADS_CACHE=off` forces a rebuild. GitHub Actions restores that directory
 under a `pr` or `prod` namespace, so deployment never consumes a cache written
-by an untrusted pull request. `setup-node` also caches both npm lockfiles and
+by an untrusted pull request. `setup-node` also caches both pnpm lockfiles and
 `setup-python` caches pip downloads for both requirements files.
 
 ## Preview and release

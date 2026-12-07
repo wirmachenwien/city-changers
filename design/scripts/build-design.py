@@ -43,7 +43,8 @@ def groups():
     # modules and imported artwork rather than silently missing their changes.
     shared = [p for p in files("design/motion/src/**/*") if p.is_file() and p not in action_files]
     shared += [DESIGN / "assets/mascot/source/poses.json", DESIGN / "motion/package.json",
-               DESIGN / "motion/package-lock.json", DESIGN / "motion/remotion.config.ts",
+               DESIGN / "motion/pnpm-lock.yaml", DESIGN / "motion/pnpm-workspace.yaml",
+               DESIGN / "motion/remotion.config.ts",
                DESIGN / "motion/tsconfig.json"]
     shared = [p for p in shared if not p.name.endswith((".test.ts", ".test.tsx"))]
     logo_outputs = [ROOT / "src/assets/site" / name for name in
@@ -142,7 +143,7 @@ def publish():
 
 def build(plan_only=False, check=False, prepare=False, stills_only=False):
     if not (plan_only or check or prepare) and os.environ.get("CI", "").lower() in {"true", "1"}:
-        raise SystemExit("CI must not generate artwork. Run npm run design:build locally and commit the results.")
+        raise SystemExit("CI must not generate artwork. Run pnpm run design:build locally and commit the results.")
     state = read_state()
     current = groups()
     changed = [name for name, group in current.items() if dirty(name, group, state)]
@@ -159,7 +160,7 @@ def build(plan_only=False, check=False, prepare=False, stills_only=False):
     if check or prepare:
         if changed:
             raise SystemExit("Stale design outputs: " + ", ".join(changed)
-                             + ". Run npm run design:build locally, review the artwork, and commit"
+                             + ". Run pnpm run design:build locally, review the artwork, and commit"
                                " the sources, generated assets and design/build-state.json together.")
         if prepare:
             publish()
@@ -171,11 +172,11 @@ def build(plan_only=False, check=False, prepare=False, stills_only=False):
         run([sys.executable, "design/scripts/build-mascot-kit.py"])
     motion = [name for name in changed if ":" in name]
     if motion:
-        # npm ci is needed only when a motion product actually needs rebuilding.
-        run(["npm", "ci"], DESIGN / "motion")
+        # pnpm install is needed only when a motion product actually needs rebuilding.
+        run(["pnpm", "install", "--frozen-lockfile"], DESIGN / "motion")
         lotties = [name.split(":")[1] for name in motion if name.startswith("lottie:")]
         if lotties:
-            run(["npm", "run", "export:lottie", "--", *lotties], DESIGN / "motion")
+            run(["pnpm", "run", "export:lottie", *lotties], DESIGN / "motion")
         for name in motion:
             if not name.startswith("video:"):
                 continue
@@ -186,7 +187,7 @@ def build(plan_only=False, check=False, prepare=False, stills_only=False):
                 # Render beside, then atomically replace, the approved working export.
                 temporary = output.with_name(output.stem + ".building.mov")
                 try:
-                    run(["npx", "remotion", "render", "src/index.ts", f"Mascot-{action.title()}", str(temporary),
+                    run(["pnpm", "exec", "remotion", "render", "src/index.ts", f"Mascot-{action.title()}", str(temporary),
                          "--codec=prores", "--prores-profile=4444", "--pixel-format=yuva444p10le",
                          "--image-format=png", "--props=" + json.dumps({"treatment": treatment}),
                          "--concurrency=2"], DESIGN / "motion")

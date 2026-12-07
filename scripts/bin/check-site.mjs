@@ -17,7 +17,7 @@ import { navigationOptionLinks } from '../lib/site-links.mjs';
 
 const BASE = normalizeBase(base);
 const LANGS = [...languages];
-// PDF/EPUB downloads are optional locally (`npm run build` skips them with a
+// PDF/EPUB downloads are optional locally (`pnpm run build` skips them with a
 // warning when Python is unavailable), so missing download targets only warn
 // instead of failing. A present downloads dir is still checked strictly (a
 // wrong filename stem must fail), and CI always builds downloads, so release
@@ -183,7 +183,7 @@ for (const lang of LANGS) {
         // Allow pagefind runtime + hashed asset URLs (checked separately below).
         if (!local.startsWith('_astro/') && !local.startsWith('pagefind/')) {
           if (local.startsWith('downloads/') && !HAS_DOWNLOADS) {
-            console.warn(`WARN: ${rel}: download not built: ${raw} (run npm run build:downloads)`);
+            console.warn(`WARN: ${rel}: download not built: ${raw} (run pnpm run build:downloads)`);
           } else {
             fail(`${rel}: broken local link ${raw} (-> ${local})`);
           }
@@ -230,7 +230,7 @@ for (const lang of LANGS) {
 // Pagefind index must cover every language.
 const entryFile = join(DIST_DIR, 'pagefind/pagefind-entry.json');
 if (!existsSync(entryFile)) {
-  fail('pagefind index missing (run npm run build:search)');
+  fail('pagefind index missing (run pnpm run build:search)');
 } else {
   const entry = JSON.parse(readFileSync(entryFile, 'utf8'));
   for (const lang of LANGS) {

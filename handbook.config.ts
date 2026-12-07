@@ -11,7 +11,7 @@
 // - scripts/bin/sync-config.mjs -> .pages.yml, public/robots.txt, public/site.webmanifest
 //
 // To ship a two-language handbook, shrink `languages` (keeping defaultLang
-// inside it) and run `npm run sync:config`, then rebuild.
+// inside it) and run `pnpm run sync:config`, then rebuild.
 
 import colors from './src/data/colors.generated.json' with { type: 'json' };
 

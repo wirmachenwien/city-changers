@@ -14,7 +14,7 @@ const manifest = JSON.parse(readFileSync(join(design, 'manifest.json'), 'utf8'))
 const palette = JSON.parse(readFileSync(join(root, 'src/data/colors.generated.json'), 'utf8'));
 const sha = value => createHash('sha256').update(value).digest('hex');
 if (palette.registrySha256 !== sha(readFileSync(join(root, 'design/colors.json')))) {
-  throw new Error('Generated colors are outdated; run npm run colors:generate first.');
+  throw new Error('Generated colors are outdated; run pnpm run colors:generate first.');
 }
 const files = readdirSync(join(design, 'drawn')).filter(name => name.endsWith('.svg')).sort();
 const expected = manifest.icons.map(icon => `${icon.id}.svg`).sort();
@@ -64,7 +64,7 @@ for (const [path, content] of outputs) {
     if (!existsSync(target) || !readFileSync(target).equals(data)) writeFileSync(target, data);
   }
 }
-if (check && !pngFresh) { console.error('Stale icon PNGs; run npm run icons:build'); stale = true; }
+if (check && !pngFresh) { console.error('Stale icon PNGs; run pnpm run icons:build'); stale = true; }
 if (!check && !pngFresh) {
   const result = spawnSync(resolvePython(process.env, root), [join(design, 'render-pngs.py')], { cwd: root, stdio: 'inherit' });
   if (result.status !== 0) process.exit(result.status ?? 1);

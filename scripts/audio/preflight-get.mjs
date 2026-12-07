@@ -28,7 +28,7 @@ export async function preflightGet(endpoint, key, check, {
         continue;
       }
       // Do not expose error messages/causes, URLs, credentials or voice IDs.
-      throw new Error(`${check.label} preflight ${reason} (2 attempts). Could not complete the read-only check at api.elevenlabs.io. Check ElevenLabs service status and your network/VPN/proxy, then rerun npm run audio:preflight. No speech was generated.`);
+      throw new Error(`${check.label} preflight ${reason} (2 attempts). Could not complete the read-only check at api.elevenlabs.io. Check ElevenLabs service status and your network/VPN/proxy, then rerun pnpm run audio:preflight. No speech was generated.`);
     }
   }
 }

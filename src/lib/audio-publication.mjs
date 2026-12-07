@@ -46,7 +46,7 @@ export function createAudioPublication({ dev = false, loadPlan = makePlan, resol
         (dev || track.track?.url?.startsWith('https://')) &&
         [track.track, track.cues].every(localArtifactValid);
     });
-    if (chapters.length !== plan.chapters.length) console.warn(`[audio] ${plan.chapters.length - chapters.length}/${plan.chapters.length} missing or stale tracks hidden. Run npm run audio:prepare to prepare retained narration.`);
+    if (chapters.length !== plan.chapters.length) console.warn(`[audio] ${plan.chapters.length - chapters.length}/${plan.chapters.length} missing or stale tracks hidden. Run pnpm run audio:prepare to prepare retained narration.`);
     const localMedia = item => {
       if (!dev || !artifactPattern.test(item.file)) return item;
       const local = path(`public/audio/${item.file}`);

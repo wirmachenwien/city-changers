@@ -80,9 +80,9 @@ sources are not recipient-kit assets.
    uses the footer's warm-soft surface, without a second progress indicator.
    Edge selection reuses the existing progress scheduler, even on pages without
    a reading bar. Native scrolling and print/forced-color fallbacks are retained.
-- Run `npm run elements:build` after changing `geometry.js`. This exports only
+- Run `pnpm run elements:build` after changing `geometry.js`. This exports only
   eight palette-free SVG masks and `frames/frames.css`; it never touches mascot
-  media. `npm run elements:check` verifies freshness of the retained static
+  media. `pnpm run elements:check` verifies freshness of the retained static
   exports. Archived SVG studies remain untouched.
 - Select wrappers and closed-accordion decoration are server-rendered. The
   internal `DrawnSelect.astro` shell is shared by `LanguageMenu` and `SelectList`;
@@ -151,10 +151,10 @@ the selected line sources are still the canonical files outside the archive.
 
 ```sh
 node --test design/elements/elements.test.mjs scripts/tests/drawn-elements.test.mjs
-npm run elements:check
-npx astro build && node --test scripts/tests/figure-rendered.mjs
-npx astro check
-npm run colors:check
+pnpm run elements:check
+pnpm exec astro build && node --test scripts/tests/figure-rendered.mjs
+pnpm exec astro check
+pnpm run colors:check
 ```
 
 `scripts/tests/drawn-browser.mjs` checks the built site with page JavaScript

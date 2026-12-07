@@ -139,7 +139,7 @@ class DesignPipelineTest(unittest.TestCase):
                 self.assertEqual(state.read_bytes(), original)
                 source.write_text("changed source without regenerated output")
                 publish.reset_mock()
-                with self.assertRaisesRegex(SystemExit, "npm run design:build locally"):
+                with self.assertRaisesRegex(SystemExit, "pnpm run design:build locally"):
                     BUILD.build(prepare=True)
                 publish.assert_not_called()
                 run.assert_not_called()
@@ -172,10 +172,10 @@ class DesignPipelineTest(unittest.TestCase):
         scripts = json.loads((ROOT / "package.json").read_text())["scripts"]
         for command in ("dev", "build"):
             steps = [step.strip() for step in scripts[command].split("&&")]
-            self.assertIn("npm run colors:check", steps, command)
-            self.assertIn("npm run design:prepare", steps, command)
-            self.assertLess(steps.index("npm run colors:check"), steps.index(f"astro {command}"), command)
-            self.assertLess(steps.index("npm run design:prepare"), steps.index(f"astro {command}"), command)
+            self.assertIn("pnpm run colors:check", steps, command)
+            self.assertIn("pnpm run design:prepare", steps, command)
+            self.assertLess(steps.index("pnpm run colors:check"), steps.index(f"astro {command}"), command)
+            self.assertLess(steps.index("pnpm run design:prepare"), steps.index(f"astro {command}"), command)
             self.assertNotIn("design:build", scripts[command], command)
         self.assertEqual(scripts["design:prepare"], "python3 design/scripts/prepare-brand-site.py")
         self.assertEqual(scripts["design:build"], "python3 design/scripts/build-design.py")

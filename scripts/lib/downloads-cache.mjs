@@ -30,7 +30,7 @@ export const DOWNLOAD_INPUTS = [
   'design/elements',
   'design/colors.json',
   'handbook.config.ts',
-  'package-lock.json',
+  'pnpm-lock.yaml',
   'requirements.txt',
   'design/requirements.txt',
 ];

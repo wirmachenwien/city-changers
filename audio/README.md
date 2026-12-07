@@ -11,9 +11,9 @@ and ffprobe. Keep ElevenLabs credentials in `.env` or exported environment varia
 ### 1. Check the text and cost
 
 ```sh
-npm run audio:plan
-npm run audio:proofread
-npm run audio:preflight
+pnpm run audio:plan
+pnpm run audio:proofread
+pnpm run audio:preflight
 ```
 
 Open `.cache/audio/proofread/index.html` to compare source and exact narration.
@@ -29,7 +29,7 @@ your network/VPN/proxy; paid generation requests are never automatically retried
 Example: English chapter 1, with a hard 3,200-character cap:
 
 ```sh
-npm run audio:generate -- --chapter en/01 --budget 3200
+pnpm run audio:generate --chapter en/01 --budget 3200
 ```
 
 Preflight and generation load `.env` automatically; exported values take precedence.
@@ -63,9 +63,9 @@ does not expand the prose-only list grammar above.
 ### 3. Prepare a local edition
 
 ```sh
-npm run audio:prepare -- --chapter en/01  # One chapter: MP3 and cues
-npm run audio:prepare -- --language en    # All English chapters + English M4B
-npm run audio:prepare                    # Everything: 21 chapters + three M4Bs
+pnpm run audio:prepare --chapter en/01  # One chapter: MP3 and cues
+pnpm run audio:prepare --language en    # All English chapters + English M4B
+pnpm run audio:prepare                    # Everything: 21 chapters + three M4Bs
 ```
 
 Preparation is offline: it uses retained narration, makes no paid calls and
@@ -144,10 +144,10 @@ brand previews and other public files still ship normally. The real local
 ### 5. Validate and publish the reviewed edition
 
 ```sh
-npm run audio:check           # Offline catalogue/cues/freshness checks
-npm run audio:release         # Also verify every public/audio attachment; no network
-npm run build
-npm run audio:test
+pnpm run audio:check           # Offline catalogue/cues/freshness checks
+pnpm run audio:release         # Also verify every public/audio attachment; no network
+pnpm run build
+pnpm run audio:test
 ```
 
 Review the chapter recordings and manually test M4B import, chapter navigation,
@@ -168,8 +168,8 @@ and the matching `public/audio/` cue JSON on a review branch. Push that
 branch so the target commit exists on GitHub, then explicitly publish:
 
 ```sh
-npm run audio:release -- --publish  # Requires gh authentication and committed inputs
-npm run audio:release -- --verify   # Existing public release + MP3 ranges; no uploads
+pnpm run audio:release --publish  # Requires gh authentication and committed inputs
+pnpm run audio:release --verify   # Existing public release + MP3 ranges; no uploads
 ```
 
 For the next audio edition, set `audio/edition.json` to a committed date and
@@ -208,7 +208,7 @@ Deployment verifies the committed public release and MP3 range responses before
 uploading Pages. Publish an edition **before pushing its manifest to main**;
 the deployment gate deliberately rejects unpublished/mismatched releases.
 Audio **freshness** is not a deployment gate: PR and deployment checks use
-`audio:check -- --allow-missing --allow-stale --report` to show a warning and a
+`audio:check --allow-missing --allow-stale --report` to show a warning and a
 workflow summary listing affected chapters and language audiobooks. Existing
 catalogue, cue checksum/structure and remote release integrity checks still fail
 on corruption, mismatched inventories or unpublished releases. Stale chapter
@@ -220,7 +220,7 @@ chapters/languages, links to the deployment and documents the update procedure.
 It closes when audio is current, and reopens for future updates. PRs never write
 issues. Notification failures produce a warning without blocking deployment;
 check that repository Issues are enabled if the reminder job fails.
-Local `audio:check` and publication remain strict. `audio:release -- --verify
+Local `audio:check` and publication remain strict. `audio:release --verify
 --allow-stale` is only for verifying an older edition, never publishing one.
 Do not delete the release referenced by `audio/published.json`, nor a brand
 release still used by the deployed site. Published release tags are download
@@ -266,8 +266,8 @@ source recording or sentence fails closed. Never edit raw provider alignment.
 - Complete individual chapters can be served independently. Stale or corrupt
   tracks are hidden, and M4Bs require a complete language. Listening never calls ElevenLabs.
 
-Use `npm run audio:plan` for readiness and `npm run audio:test` for offline tests.
+Use `pnpm run audio:plan` for readiness and `pnpm run audio:test` for offline tests.
 Generation/preparation and release commands support `-- --help`. Preparation
 validates selected chapters; `audio:check` requires a complete, fresh edition.
-CI may use `audio:check -- --allow-missing` for a technical-only checkout with no
+CI may use `audio:check --allow-missing` for a technical-only checkout with no
 edition manifests. If either manifest exists, incomplete/stale editions fail.

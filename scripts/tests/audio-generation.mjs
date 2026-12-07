@@ -85,7 +85,7 @@ test('preparation shares the generation lock and releases it after failure', asy
   assert.equal(failed.status, 0, failed.stderr);
 });
 
-test('npm network commands optionally load .env and preserve exported values (temporary fixtures only)', () => {
+test('pnpm network commands optionally load .env and preserve exported values (temporary fixtures only)', () => {
   const scripts = JSON.parse(readFileSync('package.json', 'utf8')).scripts;
   for (const command of ['preflight', 'generate']) {
     assert.equal(scripts[`audio:${command}`], `node --env-file-if-exists=.env scripts/audio/cli.mjs ${command}`);
@@ -210,7 +210,7 @@ test('preflight retries connection failures while reading an HTTP 200 body', asy
   }
 });
 
-test('npm workflow commands offer offline help and reject invalid arguments before loading a plan', () => {
+test('pnpm workflow commands offer offline help and reject invalid arguments before loading a plan', () => {
   const tempRoot = join(tmpdir(), 'opencode');
   mkdirSync(tempRoot, { recursive: true });
   const temp = mkdtempSync(join(tempRoot, 'audio-cli-test-'));
@@ -218,14 +218,14 @@ test('npm workflow commands offer offline help and reject invalid arguments befo
   const scripts = JSON.parse(readFileSync('package.json', 'utf8')).scripts;
   const workflow = Object.keys(scripts).filter(name => name.startsWith('audio:') && !['audio:test', 'audio:check', 'audio:release'].includes(name));
   assert.deepEqual(workflow, ['audio:plan', 'audio:proofread', 'audio:preflight', 'audio:generate', 'audio:prepare']);
-  // Exercise the actual npm commands in an empty fixture, never the real .env.
+  // Exercise the actual pnpm commands in an empty fixture, never the real .env.
   writeFileSync(join(temp, 'package.json'), JSON.stringify({ scripts: Object.fromEntries(workflow.map(name => [name,
     scripts[name].replace('scripts/audio/cli.mjs', JSON.stringify(cli))])) }));
   writeFileSync(join(temp, '.env'), 'ELEVENLABS_API_KEY=fixture-only\nELEVENLABS_VOICE_ID=fixture-only\n');
   for (const name of workflow) {
-    const help = spawnSync('npm', ['run', name, '--', '--help'], { cwd: temp, encoding: 'utf8', env: { PATH: process.env.PATH } });
+    const help = spawnSync('pnpm', ['run', name, '--help'], { cwd: temp, encoding: 'utf8', env: { PATH: process.env.PATH, pnpm_config_verify_deps_before_run: 'false' } });
     assert.equal(help.status, 0, help.stderr);
-    assert.match(help.stdout, new RegExp(`npm run ${name}`));
+    assert.match(help.stdout, new RegExp(`pnpm run ${name}`));
   }
   for (const [args, expected] of [
     [['generate'], /Required: --budget/],

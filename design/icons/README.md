@@ -24,8 +24,8 @@ Generated production files live in **`src/assets/icons/`**:
   attributes for Astro components and JavaScript-created controls.
 
 ```sh
-npm run icons:build  # export SVGs, PNGs, runtime markup and icon catalog
-npm run icons:check  # validate sources, generated outputs and PNG fingerprints
+pnpm run icons:build  # export SVGs, PNGs, runtime markup and icon catalog
+pnpm run icons:check  # validate sources, generated outputs and PNG fingerprints
 ```
 
 Normal dev/build commands only check these committed outputs. They never redraw

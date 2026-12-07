@@ -9,7 +9,7 @@ test('prose/UI edits skip heavy design checks; brand and motion inputs select th
   for (const file of ['design/brand-guide.mdx', 'design/scripts/package-brand-kit.py', 'design/tests/test_brand_handoff.py', 'src/assets/book/photo.jpg', 'design/assets/mascot/source/static-poses.json']) {
     assert.deepEqual(classifyDesignChanges([file]), { motion: false, design: true }, file);
   }
-  for (const file of ['design/motion/src/new/helper.ts', 'design/assets/mascot/source/poses.json', 'package-lock.json', '.github/actions/design/action.yml', 'AGENTS.md', 'scripts/bin/ci-design-scope.mjs']) {
+  for (const file of ['design/motion/src/new/helper.ts', 'design/assets/mascot/source/poses.json', 'pnpm-lock.yaml', '.github/actions/design/action.yml', 'AGENTS.md', 'scripts/bin/ci-design-scope.mjs']) {
     assert.deepEqual(classifyDesignChanges([file]), { motion: true, design: true }, file);
   }
 });

@@ -1,71 +1,87 @@
-import { execFile } from 'node:child_process';
+import { readFile } from 'node:fs/promises';
+import { isAbsolute, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { promisify } from 'node:util';
-import * as pagefind from 'pagefind';
+import { DIST_DIR } from './paths.mjs';
 
-const exec = promisify(execFile);
+const MIME_TYPES = {
+  '.js': 'text/javascript',
+  '.json': 'application/json',
+  '.css': 'text/css',
+  '.wasm': 'application/wasm',
+};
 
-/** Serve only generated index files, without exposing the snapshot HTML. */
-export function searchMiddleware(files, base) {
+function contentType(name) {
+  const dot = name.lastIndexOf('.');
+  return (dot !== -1 && MIME_TYPES[name.slice(dot).toLowerCase()]) || 'application/octet-stream';
+}
+
+/**
+ * Serve prebuilt Pagefind index files directly from dist/pagefind/ in dev,
+ * matching src/pages/downloads/[...file].ts so search can be built or
+ * refreshed without restarting dev and dev startup does no site build.
+ */
+export function searchMiddleware(pagefindDir, base) {
+  const root = resolve(pagefindDir);
   const prefix = `${base.replace(/\/$/, '')}/pagefind/`;
-  const assets = new Map(files.map(file => [file.path, Buffer.from(file.content)]));
   return (req, res, next) => {
-    const path = (req.url ?? '').split('?')[0];
-    if (!path.startsWith(prefix)) return next();
-    const name = path.slice(prefix.length);
-    const content = assets.get(name);
-    if (!content || !['GET', 'HEAD'].includes(req.method)) {
+    const reqPath = (req.url ?? '').split('?')[0];
+    if (!reqPath.startsWith(prefix)) return next();
+    if (!['GET', 'HEAD'].includes(req.method ?? '')) {
       res.statusCode = 404;
       res.end('Not found');
       return;
     }
-    const type = name.endsWith('.js') ? 'text/javascript'
-      : name.endsWith('.json') ? 'application/json'
-        : name.endsWith('.wasm') ? 'application/wasm' : 'application/octet-stream';
-    res.setHeader('Content-Type', type);
-    res.setHeader('Cache-Control', 'no-store');
-    res.end(req.method === 'HEAD' ? undefined : content);
+    let name;
+    try {
+      name = decodeURIComponent(reqPath.slice(prefix.length));
+    } catch {
+      res.statusCode = 404;
+      res.end('Not found');
+      return;
+    }
+    const target = resolve(root, name);
+    const rel = relative(root, target);
+    if (!name || name.includes('\0') || !rel || rel.startsWith('..') || isAbsolute(rel)) {
+      res.statusCode = 404;
+      res.end('Not found');
+      return;
+    }
+    readFile(target).then(
+      (content) => {
+        res.setHeader('Content-Type', contentType(name));
+        res.setHeader('Cache-Control', 'no-store');
+        res.setHeader('Content-Length', String(content.length));
+        res.end(req.method === 'HEAD' ? undefined : content);
+      },
+      (error) => {
+        if (error?.code === 'ENOENT' || error?.code === 'EISDIR' || error?.code === 'ENOTDIR') {
+          res.statusCode = 404;
+          res.end('Search index not built yet (run pnpm run build:search)');
+          return;
+        }
+        next(error);
+      },
+    );
   };
-}
-
-function checked(result) {
-  if (result.errors.length) throw new Error(result.errors.join('\n'));
-  return result;
 }
 
 /** @returns {import('astro').AstroIntegration} */
 export default function devSearch() {
-  let files = [];
+  let active = false;
   let base = '/';
+  let pagefindDir = resolve(DIST_DIR, 'pagefind');
   return {
     name: 'dev-search',
     hooks: {
-      'astro:config:setup': async ({ command, config, createCodegenDir, updateConfig, logger }) => {
+      'astro:config:setup': ({ command, config }) => {
         if (command !== 'dev') return;
-        updateConfig({ vite: { server: { watch: { ignored: ['**/.astro/integrations/dev-search/**'] } } } });
+        active = true;
         base = config.base;
-        const site = new URL('site/', createCodegenDir());
-        logger.info('Building startup search snapshot…');
-        // A child build runs in isolation, skips this dev-only hook, and never
-        // invokes download generation or design/video rendering.
-        const cli = fileURLToPath(new URL('./bin/astro.mjs', import.meta.resolve('astro/package.json')));
-        await exec(process.execPath, [cli, 'build', '--root', fileURLToPath(config.root), '--outDir', fileURLToPath(site)], {
-          cwd: fileURLToPath(config.root),
-          env: { ...process.env, NODE_ENV: 'production' },
-          maxBuffer: 10 * 1024 * 1024,
-        });
-        try {
-          const { index } = checked(await pagefind.createIndex({ rootSelector: 'main[data-pagefind-body]' }));
-          if (!index) throw new Error('Pagefind did not create an index');
-          checked(await index.addDirectory({ path: fileURLToPath(site) }));
-          files = checked(await index.getFiles()).files;
-        } finally {
-          await pagefind.close();
-        }
-        logger.info('Search index ready (restart dev to refresh content).');
+        pagefindDir = join(fileURLToPath(config.root), DIST_DIR, 'pagefind');
       },
       'astro:server:setup': ({ server }) => {
-        server.middlewares.use(searchMiddleware(files, base));
+        if (!active) return;
+        server.middlewares.use(searchMiddleware(pagefindDir, base));
       },
     },
   };

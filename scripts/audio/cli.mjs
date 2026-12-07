@@ -24,7 +24,7 @@ function validateArguments() {
     const argument = args[index];
     const name = argument.slice(2);
     if (!argument.startsWith('--') || (!spec.values.includes(name) && name !== 'help' && !(command === 'generate' && name === 'yes'))) {
-      throw new Error(`Unexpected argument ${argument}. Use npm run audio:${command} -- --help`);
+      throw new Error(`Unexpected argument ${argument}. Use pnpm run audio:${command} --help`);
     }
     if (seen.has(name)) throw new Error(`Duplicate option --${name}`);
     seen.add(name);
@@ -45,7 +45,7 @@ function requireOption(name) {
 function credentials(config, lang) {
   const key = process.env.ELEVENLABS_API_KEY;
   const voice = process.env[config.voices[lang]];
-  if (!key || !voice) throw new Error('Set ELEVENLABS_API_KEY and the configured voice variable in .env or export them, then use npm run audio:preflight or audio:generate.');
+  if (!key || !voice) throw new Error('Set ELEVENLABS_API_KEY and the configured voice variable in .env or export them, then use pnpm run audio:preflight or audio:generate.');
   if (key !== key.trim() || voice !== voice.trim()) throw new Error('A credential has leading/trailing whitespace. Correct it locally; do not share its value.');
   if (/[\r\n]/u.test(key)) throw new Error('The API key contains a line break. Correct it locally; do not share its value.');
   return { key, voice };
@@ -81,7 +81,7 @@ async function preflight(config, langs) {
 async function generate(plan) {
   const budget = Number(requireOption('budget'));
   if (!Number.isSafeInteger(budget) || budget <= 0) throw new Error('Budget must be a positive integer');
-  if (flag('plan') && requireOption('plan') !== plan.planHash) throw new Error('The plan changed; run npm run audio:plan again');
+  if (flag('plan') && requireOption('plan') !== plan.planHash) throw new Error('The plan changed; run pnpm run audio:plan again');
   const all = plan.chapters.flatMap(c => c.units.map(u => ({ ...u, lang: c.lang, chapterId: c.id })));
   let selected;
   if (flag('units')) {
@@ -199,7 +199,7 @@ async function generate(plan) {
 try {
   validateArguments();
   if (flag('help')) {
-    console.log(`npm run audio:${command}${commands[command].usage ? ` -- ${commands[command].usage}` : ''}\n${commands[command].description}`);
+    console.log(`pnpm run audio:${command}${commands[command].usage ? ` ${commands[command].usage}` : ''}\n${commands[command].description}`);
   } else {
     // Reject missing required options before loading source files or credentials.
     if (command === 'generate') requireOption('budget');

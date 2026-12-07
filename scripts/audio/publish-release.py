@@ -52,7 +52,7 @@ def require_committed():
     # Check both the configured path and any in-repository symlink target.
     covers = list(dict.fromkeys([Path(cover).as_posix(), resolved_cover]))
     paths = ["audio", "public/audio", "scripts/audio", "src/content/book", "src/content/pages",
-             "src/data/glossary.json", "src/data/works.json", "src/data/project.json", "handbook.config.ts", "package.json", "package-lock.json", *covers]
+             "src/data/glossary.json", "src/data/works.json", "src/data/project.json", "handbook.config.ts", "package.json", "pnpm-lock.yaml", *covers]
     checked("git", "--literal-pathspecs", "ls-files", "--error-unmatch", "--", "audio/release.json", "audio/published.json", *covers)
     if checked("git", "--literal-pathspecs", "status", "--porcelain", "--untracked-files=all", "--", *paths):
         raise ValueError("Commit the reviewed audio inputs, inventory and website artifacts before publishing/verifying a release")
@@ -87,7 +87,7 @@ def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
         for asset in release["assets"]:
             source = ROOT / "public/audio" / asset["file"]
             if not source.is_file() or source.stat().st_size != asset["bytes"] or digest(source) != asset["sha256"]:
-                raise ValueError(f"Missing/corrupt public audio artifact: {asset['file']}; run npm run audio:prepare")
+                raise ValueError(f"Missing/corrupt public audio artifact: {asset['file']}; run pnpm run audio:prepare")
         print(f"All {len(release['assets'])} local attachments verified. No upload performed.")
         return
     target = require_committed()
@@ -111,7 +111,7 @@ def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
             for asset in release["assets"]:
                 source = ROOT / "public/audio" / asset["file"]
                 if not source.is_file() or source.stat().st_size != asset["bytes"] or digest(source) != asset["sha256"]:
-                    raise ValueError(f"Missing/corrupt public artifact: {asset['file']}; run npm run audio:prepare locally")
+                    raise ValueError(f"Missing/corrupt public artifact: {asset['file']}; run pnpm run audio:prepare locally")
                 shutil.copyfile(source, directory / asset["releaseAsset"])
             (directory / METADATA).write_bytes(metadata_bytes)
             yield [str(path) for path in sorted(directory.iterdir())]

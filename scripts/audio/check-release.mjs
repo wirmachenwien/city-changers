@@ -14,7 +14,7 @@ export function inspectAudioRelease({ allowMissing = false } = {}) {
   const plan = makePlan();
   if (!existsSync(path('audio/release.json'))) {
     if (allowMissing && !existsSync(path('audio/published.json'))) return { release: null, freshness: audioFreshness(plan, null) };
-    throw new Error('Missing audio/release.json; run npm run audio:prepare');
+    throw new Error('Missing audio/release.json; run pnpm run audio:prepare');
   }
   const inventory = read('audio/release.json');
   // Verify the published edition against itself, not today's desired inputs.
@@ -65,14 +65,14 @@ export function audioFreshness(plan, publication, edition) {
 
 export function checkAudioRelease({ allowStale = false, ...options } = {}) {
   const result = inspectAudioRelease(options);
-  if (!allowStale && result.release && result.freshness.stale) throw new Error('Audio release configuration/content changed or stale/incomplete audio release; run npm run audio:prepare');
+  if (!allowStale && result.release && result.freshness.stale) throw new Error('Audio release configuration/content changed or stale/incomplete audio release; run pnpm run audio:prepare');
   return result.release;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
   try {
     const { release, freshness } = inspectAudioRelease({ allowMissing: process.argv.includes('--allow-missing') });
-    if (freshness.stale && release && !process.argv.includes('--allow-stale')) throw new Error('Audio release configuration/content changed or stale/incomplete audio release; run npm run audio:prepare');
+    if (freshness.stale && release && !process.argv.includes('--allow-stale')) throw new Error('Audio release configuration/content changed or stale/incomplete audio release; run pnpm run audio:prepare');
     if (process.argv.includes('--report')) {
       const summary = audioFreshnessSummary(freshness);
       console.log(summary);

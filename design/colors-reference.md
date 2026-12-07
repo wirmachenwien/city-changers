@@ -1,10 +1,10 @@
 # City Changers — technical color reference
 
-<!-- Generated from design/colors.json. Do not edit; run npm run colors:generate. -->
+<!-- Generated from design/colors.json. Do not edit; run pnpm run colors:generate. -->
 The brand guide separates the brand palette, functional UI colors and protected
 artwork colors. This table is an implementation
 reference, not a menu of interchangeable accents. Edit `design/colors.json`,
-run `npm run colors:generate`, then `npm run colors:check`.
+run `pnpm run colors:generate`, then `pnpm run colors:check`.
 ## Theme tokens
 
 Use `var(--token)` in UI styles. Recipes mix opaque bases in sRGB, rounded to
@@ -114,7 +114,7 @@ Changing this registry never regenerates mascot SVGs, Lotties or videos.
 
 ## Enforcement and exceptions
 
-Run `npm run colors:check` before committing. It checks generated-file freshness,
+Run `pnpm run colors:check` before committing. It checks generated-file freshness,
 registered contrast pairs (4.5:1 text; 3:1 essential graphics; 7:1 QR codes), and literal color
 drift in owned source code. CI runs the same check. Decorative separators are
 not tested as control boundaries; image overlays require visual review.

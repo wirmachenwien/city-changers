@@ -19,7 +19,7 @@ It is not authenticated: anyone with its URL can access it.
   brand kit and release fingerprint. Adding or replacing them needs no new brand edition.
 - **`motion/`** — the editable animation project, with independent Studio rigs.
 - **`icons/`** — [hand-drawn icon library and old archive](icons/index.html).
-  Generous idea sparks are selected for lists. `npm run icons:build` exports the
+  Generous idea sparks are selected for lists. `pnpm run icons:build` exports the
   approved SVG/PNG assets into `src/assets/icons/`; it never renders mascot videos.
 - **`elements/`** — [reusable lines and shapes](elements/index.html).
   Approved drawn rules, rails, variable frames, labels and speech outlines power
@@ -27,7 +27,7 @@ It is not authenticated: anyone with its URL can access it.
   remains active, plus a restored open-bracket trial for FeatureBox. Discarded
   studies are preserved separately in `elements/archive/`. See
   `elements/README.md`; these sources are not recipient kit assets.
-  Box/control decoration is CSS-only; `npm run elements:build` exports its
+  Box/control decoration is CSS-only; `pnpm run elements:build` exports its
   nine-slice masks without touching mascot media. Media clipping, table-header
   backgrounds, bracket selection and text underlines use measured JS enhancements.
 - **`docs/`** — [maintenance](docs/maintenance.md) and recipient instructions.
@@ -37,17 +37,17 @@ It is not authenticated: anyone with its URL can access it.
 ## Build and share
 
 ```sh
-npm run design:plan   # list stale asset groups without changing files
-npm run design:build  # explicit local artwork generation; inspect the plan first
-npm run design:check  # fail if any generated artwork is stale
-npm run design:prepare # validate committed artwork; prepare release links and previews
+pnpm run design:plan   # list stale asset groups without changing files
+pnpm run design:build  # explicit local artwork generation; inspect the plan first
+pnpm run design:check  # fail if any generated artwork is stale
+pnpm run design:prepare # validate committed artwork; prepare release links and previews
 ```
 
-After editing design sources, run `npm run design:build` locally, review the
+After editing design sources, run `pnpm run design:build` locally, review the
 results, and commit the sources, generated assets and `design/build-state.json`
 together. That tracked record fingerprints both inputs and outputs.
 
-Normal `npm run build`, `npm run dev`, CI and deployment validate that record and
+Normal `pnpm run build`, `pnpm run dev`, CI and deployment validate that record and
 prepare lightweight website previews (Pillow from `design/requirements.txt` is
 required). They never regenerate artwork or silently repair stale outputs.
 CI restores no artwork cache and makes no bot commits.

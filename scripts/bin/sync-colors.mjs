@@ -18,7 +18,7 @@ const outputs = generateOutputs(registry, resolved, readFileSync(join(root, 'des
 const failures = [...contrast.failures];
 for (const path of generatedDifferences(root, outputs)) {
   const fullPath = join(root, path);
-  if (check) failures.push(`${path} is outdated; run npm run colors:generate`);
+  if (check) failures.push(`${path} is outdated; run pnpm run colors:generate`);
   else { writeFileSync(fullPath, outputs.get(path)); console.log(`Updated ${path}`); }
 }
 if (check) failures.push(...auditColors(root, registry));

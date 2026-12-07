@@ -1,4 +1,4 @@
-// Build first: npx astro build && node --test scripts/tests/figure-rendered.mjs
+// Build first: pnpm exec astro build && node --test scripts/tests/figure-rendered.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';

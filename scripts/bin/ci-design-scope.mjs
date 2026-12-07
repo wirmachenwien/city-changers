@@ -5,7 +5,7 @@ import { appendFileSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 export function classifyDesignChanges(files) {
-  const shared = files.some(file => /^(?:\.github\/|AGENTS\.md$|package(?:-lock)?\.json$|requirements[^/]*$|scripts\/ci\/|scripts\/(?:bin\/ci-design-scope|tests\/ci-design-scope\.test)\.mjs$)/.test(file));
+  const shared = files.some(file => /^(?:\.github\/|AGENTS\.md$|package\.json$|pnpm-lock\.yaml$|requirements[^/]*$|scripts\/ci\/|scripts\/(?:bin\/ci-design-scope|tests\/ci-design-scope\.test)\.mjs$)/.test(file));
   const motion = shared || files.some(file => file.startsWith('design/motion/') || file === 'design/assets/mascot/source/poses.json');
   const design = motion || files.some(file => /^(?:design\/|src\/assets\/|src\/data\/colors\.generated\.json$|public\/|scripts\/)/.test(file));
   return { motion, design };

@@ -24,17 +24,17 @@ runs:
 
     - name: Check freshness and prepare brand release links and previews
       shell: bash
-      run: npm run design:prepare
+      run: pnpm run design:prepare
 
     - name: Check editable motion sources
       if: steps.scope.outputs.motion == 'true'
       shell: bash
       run: |
         if [ ! -d design/motion/node_modules ]; then
-          npm ci --prefix design/motion
+          pnpm --dir design/motion install --frozen-lockfile
         fi
-        npm run lint --prefix design/motion
-        npm run check:motion --prefix design/motion
+        pnpm --dir design/motion run lint
+        pnpm --dir design/motion run check:motion
 
     - name: Full design regression tests
       if: steps.scope.outputs.design == 'true'

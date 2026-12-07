@@ -27,7 +27,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 const colorSource = readFileSync(join(root, 'design/colors.json'));
 const colorOutput = JSON.parse(readFileSync(join(root, 'src/data/colors.generated.json'), 'utf8'));
 if (colorOutput.registrySha256 !== createHash('sha256').update(colorSource).digest('hex')) {
-  throw new Error('Generated colors are outdated; run npm run colors:generate');
+  throw new Error('Generated colors are outdated; run pnpm run colors:generate');
 }
 const readJson = (/** @type {string} */ path) =>
   JSON.parse(readFileSync(join(root, path), 'utf8'));
