@@ -4,7 +4,7 @@
     { "term": "Durchzugsverkehr", "definition": "Fahrzeuge fahren nur durch ein Gebiet. Sie haben dort kein Ziel und starten auch nicht dort.", "forms": ["Durchzugsverkehr", "Durchzugsverkehrs"] },
     { "term": "Framing", "definition": "Ihr beschreibt ein Problem und eine Lösung aus einem bestimmten Blickwinkel. So können andere Menschen das Thema neu verstehen.", "forms": ["Framing", "Framings"] },
     { "term": "Kiezblock", "definition": "So heißt ein Superblock in Berlin. Autos können dort nicht mehr als Abkürzung durchfahren. Gruppen aus der Nachbarschaft setzen sich dafür ein.", "forms": ["Kiezblock", "Kiezblocks"] },
-    { "term": "Low-Traffic-Grätzl", "definition": "Eine Nachbarschaft mit weniger Durchzugsverkehr. Wien diskutiert diesen Ansatz als günstigere Form eines Superblocks. Grätzl ist ein Wiener Wort für Nachbarschaft.", "forms": ["Low-Traffic-Grätzl"] },
+    { "term": "Low-Traffic-Grätzl", "definition": "Eine Nachbarschaft mit weniger Durchzugsverkehr und wenig Umbau. Grätzl ist ein Wiener Wort für Nachbarschaft.", "forms": ["Low-Traffic-Grätzl"] },
     { "term": "Meilenstein", "definition": "Ein wichtiges Zwischenziel auf eurem Weg. Es zeigt euch, dass ihr vorankommt.", "forms": ["Meilenstein", "Meilensteins", "Meilensteine", "Meilensteinen"] },
     { "term": "Mobilisierung", "definition": "Ihr gewinnt Menschen zum gemeinsamen Handeln. Sie verstehen, warum ihr Einsatz wichtig ist. Sie wissen auch, wie sie mitmachen können.", "forms": ["Mobilisierung", "Mobilisierungen"] },
     { "term": "Modalfilter", "definition": "Ein Hindernis stoppt Autos auf einer Durchfahrt. Menschen zu Fuß und auf dem Rad können meist weiter. Beispiele sind Poller oder Pflanzringe. Andere Wege halten die Ziele im Gebiet erreichbar.", "forms": ["Modalfilter", "Modalfilters", "Modalfiltern"] },
@@ -61,7 +61,7 @@
     },
     {
       "term": "Low-Traffic-Grätzl",
-      "definition": "Günstigere Form der Verkehrsberuhigung mit wenig Durchzugsverkehr, diskutiert als Wiener Variante.",
+      "definition": "Verkehrsberuhigte Nachbarschaft mit wenig Durchzugsverkehr und geringen baulichen Eingriffen, diskutiert als Wiener Variante.",
       "forms": ["Low-Traffic-Grätzl"]
     },
     {
@@ -244,7 +244,7 @@
     },
     {
       "term": "Low-traffic neighbourhood",
-      "definition": "A form of traffic calming that reduces through traffic, discussed as a Viennese variant called Low-Traffic-Grätzl.",
+      "definition": "A traffic-calming approach, originally from the UK, that uses modal filters to reduce through traffic with minimal street reconstruction; discussed in Vienna as a 'Low-Traffic-Grätzl'.",
       "forms": [
         "Low-traffic neighbourhood",
         "Low-traffic neighbourhoods",
@@ -482,7 +482,7 @@
     },
     {
       "term": "Soseska z malo prometa",
-      "definition": "Cenejša oblika umirjanja prometa z malo tranzitnega prometa, o kateri razpravljajo kot o dunajski različici.",
+      "definition": "Pristop umirjanja prometa, izvirno iz Združenega kraljestva, ki z modalnimi filtri in manjšimi posegi omejuje tranzitni promet; na Dunaju o njem razpravljajo kot o različici »Low-Traffic-Grätzl«.",
       "forms": [
         "Soseska z malo prometa",
         "Soseske z malo prometa",
