@@ -339,6 +339,12 @@ class ReleaseTest(unittest.TestCase):
             metadata = json.dumps(release).encode()
             (root / "audio/release.json").write_bytes(metadata)
             complete = [{"name": AUDIO.METADATA, "size": len(metadata), "digest": "sha256:" + hashlib.sha256(metadata).hexdigest()}]
+            with patch.object(AUDIO, "ROOT", root), patch.object(AUDIO, "checked", return_value="valid"), \
+                 patch.object(AUDIO, "require_committed", return_value="commit"), patch.object(AUDIO, "find_release", return_value=None), \
+                 patch.object(AUDIO, "publish_release") as publish:
+                with self.assertRaisesRegex(ValueError, "not publicly available.*rerun PR checks before merging"):
+                    AUDIO.run(verify=True, allow_stale=True)
+                publish.assert_not_called()
             for assets in [[], complete]:
                 for draft, prerelease in [(True, False), (False, True)]:
                     remote = {"draft": draft, "prerelease": prerelease, "body": "Audio inventory SHA-256: test", "assets": assets}

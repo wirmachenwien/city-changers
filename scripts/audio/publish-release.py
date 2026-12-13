@@ -135,6 +135,8 @@ def run(*, publish=False, verify=False, allow_missing=False, allow_stale=False):
         print("Published audio release." if created else "Unchanged audio; verified existing release without uploads.", flush=True)
     print(f"Verifying published release {tag}...", flush=True)
     remote = lookup(tag)
+    if remote is None:
+        raise ValueError(f"Audio release {tag} is not publicly available (missing or private draft). Finish pnpm run audio:release --publish and rerun PR checks before merging; no uploads performed by verification")
     if remote and (remote.get("draft") or remote.get("prerelease")):
         raise ValueError(f"Audio release {tag} is still a draft/prerelease. Finish pnpm run audio:release --publish and rerun PR checks before merging; no uploads performed by verification")
     validate(remote)
