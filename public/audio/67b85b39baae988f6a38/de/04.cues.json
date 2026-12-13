@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "03d748d0e7adf6583a3a",
+  "revision": "67b85b39baae988f6a38",
   "chapterId": "de/04",
   "cues": [
     {
@@ -13,555 +13,569 @@
     },
     {
       "start": 4.4,
-      "end": 29.68,
+      "end": 29.04,
       "blockIds": [
         "b-e5358c3b021df78d"
       ]
     },
     {
-      "start": 29.68,
-      "end": 34.8,
+      "start": 29.04,
+      "end": 34.16,
       "blockIds": [
         "b-a02f4bb5038e4f82"
       ]
     },
     {
-      "start": 34.8,
-      "end": 37.519999999999996,
+      "start": 34.16,
+      "end": 36.879999999999995,
       "blockIds": [
         "b-5c44d2c1dbf7c6e1"
       ]
     },
     {
-      "start": 37.519999999999996,
-      "end": 40.16,
+      "start": 36.879999999999995,
+      "end": 39.519999999999996,
       "blockIds": [
         "b-d20cbfa55f88edb1"
       ]
     },
     {
-      "start": 40.16,
-      "end": 72.4,
+      "start": 39.519999999999996,
+      "end": 71.75999999999999,
       "blockIds": [
         "b-d472eb14a0969d27"
       ]
     },
     {
-      "start": 72.4,
-      "end": 80.16000000000001,
+      "start": 71.75999999999999,
+      "end": 79.52,
       "blockIds": [
         "b-d25a5bd9209a95ab"
       ]
     },
     {
-      "start": 80.16000000000001,
-      "end": 82.64000000000001,
+      "start": 79.52,
+      "end": 82,
       "blockIds": [
         "b-a92d4cdca9e9c6e6"
       ]
     },
     {
-      "start": 82.64000000000001,
-      "end": 86.32000000000002,
+      "start": 82,
+      "end": 85.68,
       "blockIds": [
         "b-041e2e4ba990a865"
       ]
     },
     {
-      "start": 86.32000000000002,
-      "end": 93.20000000000002,
+      "start": 85.68,
+      "end": 92.56,
       "blockIds": [
         "b-a631b27e8454c9c0"
       ]
     },
     {
-      "start": 93.20000000000002,
-      "end": 98.24000000000002,
+      "start": 92.56,
+      "end": 97.60000000000001,
       "blockIds": [
         "b-11f41c2ac7fd76e5"
       ]
     },
     {
-      "start": 98.24000000000002,
-      "end": 109.76000000000002,
+      "start": 97.60000000000001,
+      "end": 109.12,
       "blockIds": [
         "b-32d9258e19190f24"
       ]
     },
     {
-      "start": 109.76000000000002,
-      "end": 121.52000000000002,
+      "start": 109.12,
+      "end": 120.88000000000001,
       "blockIds": [
         "b-c71a73326306486a"
       ]
     },
     {
-      "start": 121.52000000000002,
-      "end": 126.24000000000002,
+      "start": 120.88000000000001,
+      "end": 125.60000000000001,
       "blockIds": [
         "b-f686685383f70f23"
       ]
     },
     {
-      "start": 126.24000000000002,
-      "end": 127.92000000000003,
+      "start": 125.60000000000001,
+      "end": 127.28000000000002,
       "blockIds": [
         "b-49588ac0b6f410ac"
       ]
     },
     {
-      "start": 127.92000000000003,
-      "end": 137.20000000000002,
+      "start": 127.28000000000002,
+      "end": 136.56,
       "blockIds": [
         "b-783d9126cbcf2af7"
       ]
     },
     {
-      "start": 137.20000000000002,
-      "end": 140.8,
+      "start": 136.56,
+      "end": 140.16,
       "blockIds": [
         "b-d0bfe662436d5655"
       ]
     },
     {
-      "start": 140.8,
-      "end": 154.16000000000003,
+      "start": 140.16,
+      "end": 153.51999999999998,
       "blockIds": [
         "b-2180680a262d2ffb"
       ]
     },
     {
-      "start": 154.16000000000003,
-      "end": 160.40000000000003,
+      "start": 153.51999999999998,
+      "end": 159.76,
       "blockIds": [
         "b-0c175274277b8011"
       ]
     },
     {
-      "start": 160.40000000000003,
-      "end": 173.60000000000002,
+      "start": 159.76,
+      "end": 172.95999999999998,
       "blockIds": [
         "b-f76ba0fe0a5362c8"
       ]
     },
     {
-      "start": 173.60000000000002,
-      "end": 211.36,
+      "start": 172.95999999999998,
+      "end": 210.71999999999997,
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ]
     },
     {
-      "start": 211.36,
-      "end": 222.96,
+      "start": 210.71999999999997,
+      "end": 222.31999999999996,
       "blockIds": [
         "b-38dda626882ac6ec"
       ]
     },
     {
-      "start": 222.96,
-      "end": 225.36,
+      "start": 222.31999999999996,
+      "end": 224.71999999999997,
       "blockIds": [
         "b-73e09ec4f533af5a"
       ]
     },
     {
-      "start": 225.36,
-      "end": 242.72000000000003,
+      "start": 224.71999999999997,
+      "end": 242.07999999999998,
       "blockIds": [
         "b-2a5ce3557e579885"
       ]
     },
     {
-      "start": 242.72000000000003,
-      "end": 262.8,
+      "start": 242.07999999999998,
+      "end": 262.15999999999997,
       "blockIds": [
         "b-5d33c2f8d9558099"
       ]
     },
     {
-      "start": 262.8,
-      "end": 287.48,
+      "start": 262.15999999999997,
+      "end": 286.84,
       "blockIds": [
         "b-826ba372e40c53f1"
       ]
     },
     {
-      "start": 287.48,
-      "end": 290.44,
+      "start": 286.84,
+      "end": 289.79999999999995,
       "blockIds": [
         "b-e5ff7f847da08c89"
       ]
     },
     {
-      "start": 290.44,
-      "end": 295,
+      "start": 289.79999999999995,
+      "end": 294.35999999999996,
       "blockIds": [
         "b-e84092bf0c88e46d"
       ]
     },
     {
-      "start": 295,
-      "end": 305.96,
+      "start": 294.35999999999996,
+      "end": 305.31999999999994,
       "blockIds": [
         "b-97c2a5b2ee3873e4"
       ]
     },
     {
-      "start": 305.96,
-      "end": 320.59999999999997,
+      "start": 305.31999999999994,
+      "end": 319.9599999999999,
       "blockIds": [
         "b-d08a8a818d619b79"
       ]
     },
     {
-      "start": 320.59999999999997,
-      "end": 328.43999999999994,
+      "start": 319.9599999999999,
+      "end": 327.7999999999999,
       "blockIds": [
         "b-4352518455ee968a"
       ]
     },
     {
-      "start": 328.43999999999994,
-      "end": 332.2799999999999,
+      "start": 327.7999999999999,
+      "end": 331.6399999999999,
       "blockIds": [
         "b-7873a4ffca2eae68"
       ]
     },
     {
-      "start": 332.2799999999999,
-      "end": 333.7999999999999,
+      "start": 331.6399999999999,
+      "end": 333.15999999999985,
       "blockIds": [
         "b-da0ee4178c4e93b4"
       ]
     },
     {
-      "start": 333.7999999999999,
-      "end": 343.07999999999987,
+      "start": 333.15999999999985,
+      "end": 342.4399999999998,
       "blockIds": [
         "b-f7d6387874885274"
       ]
     },
     {
-      "start": 343.07999999999987,
-      "end": 346.83999999999986,
+      "start": 342.4399999999998,
+      "end": 346.1999999999998,
       "blockIds": [
         "b-670e92803d57d4c3"
       ]
     },
     {
-      "start": 346.83999999999986,
-      "end": 360.59999999999985,
+      "start": 346.1999999999998,
+      "end": 359.9599999999998,
       "blockIds": [
         "b-986cc0414338f8e7"
       ]
     },
     {
-      "start": 360.59999999999985,
-      "end": 362.67999999999984,
+      "start": 359.9599999999998,
+      "end": 362.0399999999998,
       "blockIds": [
         "b-6873af6efa6bac12"
       ]
     },
     {
-      "start": 362.67999999999984,
-      "end": 376.7599999999998,
+      "start": 362.0399999999998,
+      "end": 376.1199999999998,
       "blockIds": [
         "b-37adf808c8f0e862"
       ]
     },
     {
-      "start": 376.7599999999998,
-      "end": 379.3999999999998,
+      "start": 376.1199999999998,
+      "end": 378.75999999999976,
       "blockIds": [
         "b-fb0ccebc8139a41f"
       ]
     },
     {
-      "start": 379.3999999999998,
-      "end": 401.7199999999998,
+      "start": 378.75999999999976,
+      "end": 401.07999999999976,
       "blockIds": [
         "b-fd4e6688489de6e5"
       ]
     },
     {
-      "start": 401.7199999999998,
-      "end": 404.1999999999998,
+      "start": 401.07999999999976,
+      "end": 403.5599999999998,
       "blockIds": [
         "b-5cb7e39c37fca3d4"
       ]
     },
     {
-      "start": 404.1999999999998,
-      "end": 408.4399999999998,
+      "start": 403.5599999999998,
+      "end": 407.7999999999998,
       "blockIds": [
         "b-ee09032e00134dfa"
       ]
     },
     {
-      "start": 408.4399999999998,
-      "end": 410.8399999999998,
+      "start": 407.7999999999998,
+      "end": 410.19999999999976,
       "blockIds": [
         "b-6961c36969e1ab25"
       ]
     },
     {
-      "start": 410.8399999999998,
-      "end": 418.9199999999998,
+      "start": 410.19999999999976,
+      "end": 418.27999999999975,
       "blockIds": [
         "b-5db952c8ca5a1a01"
       ]
     },
     {
-      "start": 418.9199999999998,
-      "end": 432.9199999999998,
+      "start": 418.27999999999975,
+      "end": 432.27999999999975,
       "blockIds": [
         "b-f7715be6d7a946a5"
       ]
     },
     {
-      "start": 432.9199999999998,
-      "end": 435.87999999999977,
+      "start": 432.27999999999975,
+      "end": 435.2399999999997,
       "blockIds": [
         "b-9d18ac6aa9a1a397"
       ]
     },
     {
-      "start": 435.87999999999977,
-      "end": 451.31999999999977,
+      "start": 435.2399999999997,
+      "end": 450.6799999999997,
       "blockIds": [
         "b-cd1d4b0a3dea5164"
       ]
     },
     {
-      "start": 451.31999999999977,
-      "end": 465.07999999999976,
+      "start": 450.6799999999997,
+      "end": 464.4399999999997,
       "blockIds": [
         "b-5ffdc3fc6b46dd73"
       ]
     },
     {
-      "start": 465.07999999999976,
-      "end": 468.27999999999975,
+      "start": 464.4399999999997,
+      "end": 467.6399999999997,
       "blockIds": [
         "b-0b58342eaad67ffc"
       ]
     },
     {
-      "start": 468.27999999999975,
-      "end": 472.75999999999976,
+      "start": 467.6399999999997,
+      "end": 472.1199999999997,
       "blockIds": [
         "b-e3a8131881a20c07"
       ]
     },
     {
-      "start": 472.75999999999976,
-      "end": 478.59999999999974,
+      "start": 472.1199999999997,
+      "end": 477.9599999999997,
       "blockIds": [
         "b-62a904c3b9a363c7"
       ]
     },
     {
-      "start": 478.59999999999974,
-      "end": 490.6799999999997,
+      "start": 477.9599999999997,
+      "end": 490.0399999999997,
       "blockIds": [
         "b-5c21d84f047404a6"
       ]
     },
     {
-      "start": 490.6799999999997,
-      "end": 496.91999999999973,
+      "start": 490.0399999999997,
+      "end": 496.2799999999997,
       "blockIds": [
         "b-b460b27d20c099ca"
       ]
     },
     {
-      "start": 496.91999999999973,
-      "end": 513.3199999999997,
+      "start": 496.2799999999997,
+      "end": 512.6799999999997,
       "blockIds": [
         "b-6513765b336bc5a4"
       ]
     },
     {
-      "start": 513.3199999999997,
-      "end": 515.5599999999997,
+      "start": 512.6799999999997,
+      "end": 514.9199999999997,
       "blockIds": [
         "b-cd946327dfb23691"
       ]
     },
     {
-      "start": 515.5599999999997,
-      "end": 522.7599999999998,
+      "start": 514.9199999999997,
+      "end": 522.1199999999998,
       "blockIds": [
         "b-d237f6d5c1453511"
       ]
     },
     {
-      "start": 522.7599999999998,
-      "end": 529.5599999999997,
+      "start": 522.1199999999998,
+      "end": 528.9199999999997,
       "blockIds": [
         "b-4108e8f95b6ad7d8"
       ]
     },
     {
-      "start": 529.5599999999997,
-      "end": 537.3199999999997,
+      "start": 528.9199999999997,
+      "end": 536.6799999999997,
       "blockIds": [
         "b-a7f85f60521427ed"
       ]
     },
     {
-      "start": 537.3199999999997,
-      "end": 543.5599999999997,
+      "start": 536.6799999999997,
+      "end": 542.9199999999997,
       "blockIds": [
         "b-25367eaa786168e2"
       ]
     },
     {
-      "start": 543.5599999999997,
-      "end": 545.7999999999997,
+      "start": 542.9199999999997,
+      "end": 545.1599999999997,
       "blockIds": [
         "b-f9ec0d9d2bcba612"
       ]
     },
     {
-      "start": 545.7999999999997,
-      "end": 548.8399999999997,
+      "start": 545.1599999999997,
+      "end": 548.1999999999997,
       "blockIds": [
         "b-bec5f8198a94ad23"
       ]
     },
     {
-      "start": 548.8399999999997,
-      "end": 556.1999999999997,
+      "start": 548.1999999999997,
+      "end": 555.5599999999997,
       "blockIds": [
         "b-c46fb47b11b3e2cf"
       ]
     },
     {
-      "start": 556.1999999999997,
-      "end": 558.1199999999997,
+      "start": 555.5599999999997,
+      "end": 557.4799999999997,
       "blockIds": [
         "b-0e8fc81fbd9f26e9"
       ]
     },
     {
-      "start": 558.1199999999997,
-      "end": 561.2399999999997,
+      "start": 557.4799999999997,
+      "end": 560.5999999999997,
       "blockIds": [
         "b-d24139a904784fad"
       ]
     },
     {
-      "start": 561.2399999999997,
-      "end": 563.3999999999996,
+      "start": 560.5999999999997,
+      "end": 562.7599999999996,
       "blockIds": [
         "b-b8ed4a22d44a25a8"
       ]
     },
     {
-      "start": 563.3999999999996,
-      "end": 566.5199999999996,
+      "start": 562.7599999999996,
+      "end": 565.8799999999997,
       "blockIds": [
         "b-c9bfe13ee0349a74"
       ]
     },
     {
-      "start": 566.5199999999996,
-      "end": 585.0799999999996,
+      "start": 565.8799999999997,
+      "end": 584.4399999999996,
       "blockIds": [
         "b-9ff8e086898e5042"
       ]
     },
     {
-      "start": 585.0799999999996,
-      "end": 622.8399999999996,
+      "start": 584.4399999999996,
+      "end": 622.1999999999996,
       "blockIds": [
         "b-8f7ffcb2ca4e65cf"
       ]
     },
     {
-      "start": 622.8399999999996,
-      "end": 632.6799999999996,
+      "start": 622.1999999999996,
+      "end": 632.0399999999996,
       "blockIds": [
         "b-6f87b2d837dcb822"
       ]
     },
     {
-      "start": 632.6799999999996,
-      "end": 645.9599999999996,
+      "start": 632.0399999999996,
+      "end": 645.3199999999996,
       "blockIds": [
         "b-699298ddb889ce61"
       ]
     },
     {
-      "start": 645.9599999999996,
-      "end": 678.3599999999996,
+      "start": 645.3199999999996,
+      "end": 677.7199999999996,
       "blockIds": [
         "b-213fea1b1bb74f00"
       ]
     },
     {
-      "start": 678.3599999999996,
-      "end": 680.1199999999995,
+      "start": 677.7199999999996,
+      "end": 679.4799999999996,
       "blockIds": [
         "b-e82d1fc921d56b0c"
       ]
     },
     {
-      "start": 680.1199999999995,
-      "end": 683.3999999999995,
+      "start": 679.4799999999996,
+      "end": 682.7599999999995,
       "blockIds": [
         "b-f2473c822dc75bf4"
       ]
     },
     {
-      "start": 683.3999999999995,
-      "end": 687.4799999999996,
+      "start": 682.7599999999995,
+      "end": 686.8399999999996,
       "blockIds": [
         "b-d0aee2f45c504cb7"
       ]
     },
     {
-      "start": 687.4799999999996,
-      "end": 692.5199999999995,
+      "start": 686.8399999999996,
+      "end": 691.8799999999995,
       "blockIds": [
         "b-556c1235586788b2"
       ]
     },
     {
-      "start": 692.5199999999995,
-      "end": 701.0799999999995,
+      "start": 691.8799999999995,
+      "end": 700.4399999999995,
       "blockIds": [
         "b-18c05293f94054dc"
       ]
     },
     {
-      "start": 701.0799999999995,
-      "end": 706.8399999999995,
+      "start": 700.4399999999995,
+      "end": 706.1999999999995,
       "blockIds": [
         "b-c91fa82a62da45fd"
       ]
     },
     {
-      "start": 706.8399999999995,
-      "end": 715.8799999999994,
+      "start": 706.1999999999995,
+      "end": 715.2399999999994,
       "blockIds": [
         "b-e3ab0644eb7634ec"
       ]
     },
     {
-      "start": 715.8799999999994,
-      "end": 723.4799999999994,
+      "start": 715.2399999999994,
+      "end": 722.8399999999995,
       "blockIds": [
         "b-acc76339a50fcb8d"
       ]
     },
     {
-      "start": 723.4799999999994,
-      "end": 762.2399999999994,
+      "start": 722.8399999999995,
+      "end": 761.5999999999995,
       "blockIds": [
         "b-9733cdff1dd43f24"
+      ]
+    },
+    {
+      "start": 761.5999999999995,
+      "end": 763.4399999999995,
+      "blockIds": [
+        "b-3eb965bc575d6b75"
+      ]
+    },
+    {
+      "start": 763.4399999999995,
+      "end": 779.0399999999995,
+      "blockIds": [
+        "b-48bc506afb656d77"
       ]
     }
   ],
@@ -583,7 +597,7 @@
         "b-e5358c3b021df78d"
       ],
       "start": 4.4,
-      "end": 6.880000000000001,
+      "end": 7,
       "startOffset": 0,
       "endOffset": 35,
       "text": "Organising ist mehr als Reichweite."
@@ -593,8 +607,8 @@
       "blockIds": [
         "b-e5358c3b021df78d"
       ],
-      "start": 7.28,
-      "end": 17.28,
+      "start": 7.2,
+      "end": 17.36,
       "startOffset": 36,
       "endOffset": 193,
       "text": "Es geht nicht nur darum, wie viele Menschen etwas sehen, sondern warum sie bereit sind, gemeinsam zu handeln – und was jede einzelne Person konkret tun kann."
@@ -604,21 +618,21 @@
       "blockIds": [
         "b-e5358c3b021df78d"
       ],
-      "start": 17.759999999999998,
-      "end": 27,
+      "start": 17.92,
+      "end": 26.240000000000002,
       "startOffset": 194,
-      "endOffset": 351,
-      "text": "Große Veränderungen kamen selten von oben: Das Frauenwahlrecht zum Beispiel wurde von Menschen erkämpft, die sich für ein gemeinsames Anliegen organisierten."
+      "endOffset": 336,
+      "text": "Große Veränderungen kamen selten von oben: Das Frauenwahlrecht zum Beispiel wurde von Menschen erkämpft, die sich gemeinsam organisiert haben."
     },
     {
       "sentenceId": "b-e5358c3b021df78d-s4",
       "blockIds": [
         "b-e5358c3b021df78d"
       ],
-      "start": 27.200000000000003,
-      "end": 29.68,
-      "startOffset": 352,
-      "endOffset": 390,
+      "start": 26.64,
+      "end": 29.04,
+      "startOffset": 337,
+      "endOffset": 375,
       "text": "Dasselbe gilt für lebenswerte Straßen."
     },
     {
@@ -626,8 +640,8 @@
       "blockIds": [
         "b-a02f4bb5038e4f82"
       ],
-      "start": 29.68,
-      "end": 34.8,
+      "start": 29.04,
+      "end": 34.16,
       "startOffset": 0,
       "endOffset": 85,
       "text": "Wenn wir wollen, dass sich etwas verändert, müssen wir immer von unten dafür kämpfen."
@@ -637,8 +651,8 @@
       "blockIds": [
         "b-5c44d2c1dbf7c6e1"
       ],
-      "start": 34.8,
-      "end": 37.519999999999996,
+      "start": 34.16,
+      "end": 36.879999999999995,
       "startOffset": 0,
       "endOffset": 35,
       "text": "sagt Valentina von Changing Cities."
@@ -648,8 +662,8 @@
       "blockIds": [
         "b-d20cbfa55f88edb1"
       ],
-      "start": 37.519999999999996,
-      "end": 40.16,
+      "start": 36.879999999999995,
+      "end": 39.519999999999996,
       "startOffset": 0,
       "endOffset": 33,
       "text": "Von einer Initiative zur Bewegung"
@@ -659,8 +673,8 @@
       "blockIds": [
         "b-d472eb14a0969d27"
       ],
-      "start": 40.16,
-      "end": 42.879999999999995,
+      "start": 39.519999999999996,
+      "end": 42.239999999999995,
       "startOffset": 0,
       "endOffset": 45,
       "text": "Changing Cities zeigt, wie das aussehen kann."
@@ -670,8 +684,8 @@
       "blockIds": [
         "b-d472eb14a0969d27"
       ],
-      "start": 43.36,
-      "end": 51.36,
+      "start": 42.72,
+      "end": 50.72,
       "startOffset": 46,
       "endOffset": 168,
       "text": "Seit 2019 unterstützt die Berliner Organisation Bewohner:innen dabei, Nachbarschaftsinitiativen für Kiezblocks zu gründen."
@@ -681,8 +695,8 @@
       "blockIds": [
         "b-d472eb14a0969d27"
       ],
-      "start": 51.599999999999994,
-      "end": 56.72,
+      "start": 50.959999999999994,
+      "end": 56.08,
       "startOffset": 169,
       "endOffset": 250,
       "text": "In Workshops, Veranstaltungen und Onlineformaten gab sie ihr Wissen offen weiter."
@@ -692,8 +706,8 @@
       "blockIds": [
         "b-d472eb14a0969d27"
       ],
-      "start": 56.959999999999994,
-      "end": 65.6,
+      "start": 56.31999999999999,
+      "end": 64.96,
       "startOffset": 251,
       "endOffset": 378,
       "text": "Rund 70 Initiativen entstanden, über 30 Kiezblocks wurden politisch beschlossen und 13 werden bereits auf der Straße umgesetzt."
@@ -703,8 +717,8 @@
       "blockIds": [
         "b-d472eb14a0969d27"
       ],
-      "start": 65.67999999999999,
-      "end": 72.4,
+      "start": 65.03999999999999,
+      "end": 71.75999999999999,
       "startOffset": 379,
       "endOffset": 472,
       "text": "Zahlen laut Präsentation von Changing Cities beim Workshop der Toolbox für City Changer 2026."
@@ -714,8 +728,8 @@
       "blockIds": [
         "b-d25a5bd9209a95ab"
       ],
-      "start": 72.4,
-      "end": 80.16000000000001,
+      "start": 71.75999999999999,
+      "end": 79.52,
       "startOffset": 0,
       "endOffset": 121,
       "text": "Berlin ist noch kein Kiezblock-Paradies, aber jede dieser Straßen zeigt, was organisierte Nachbar:innen erreichen können."
@@ -725,8 +739,8 @@
       "blockIds": [
         "b-a92d4cdca9e9c6e6"
       ],
-      "start": 80.16000000000001,
-      "end": 82.64000000000001,
+      "start": 79.52,
+      "end": 82,
       "startOffset": 0,
       "endOffset": 29,
       "text": "Fünf Werkzeuge für Organising"
@@ -736,8 +750,8 @@
       "blockIds": [
         "b-041e2e4ba990a865"
       ],
-      "start": 82.64000000000001,
-      "end": 86.32000000000002,
+      "start": 82,
+      "end": 85.68,
       "startOffset": 0,
       "endOffset": 28,
       "text": "Werkzeug 1: Kopf, Herz, Hand"
@@ -747,8 +761,8 @@
       "blockIds": [
         "b-a631b27e8454c9c0"
       ],
-      "start": 86.32000000000002,
-      "end": 93.20000000000002,
+      "start": 85.68,
+      "end": 92.56,
       "startOffset": 0,
       "endOffset": 111,
       "text": "Weniger ein Werkzeug als ein Grundsatz, den ihr beim Organisieren von Menschen immer im Blick behalten solltet:"
@@ -758,8 +772,8 @@
       "blockIds": [
         "b-11f41c2ac7fd76e5"
       ],
-      "start": 93.20000000000002,
-      "end": 95.44000000000001,
+      "start": 92.56,
+      "end": 94.8,
       "startOffset": 0,
       "endOffset": 30,
       "text": "Kopf: Wie können wir gewinnen?"
@@ -769,8 +783,8 @@
       "blockIds": [
         "b-11f41c2ac7fd76e5"
       ],
-      "start": 95.60000000000002,
-      "end": 98.24000000000002,
+      "start": 94.96000000000001,
+      "end": 97.60000000000001,
       "startOffset": 31,
       "endOffset": 62,
       "text": "Strategie, Taktiken, Argumente."
@@ -780,8 +794,8 @@
       "blockIds": [
         "b-32d9258e19190f24"
       ],
-      "start": 98.24000000000002,
-      "end": 100.76000000000002,
+      "start": 97.60000000000001,
+      "end": 100.12,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Herz: Was bewegt Menschen?"
@@ -791,8 +805,8 @@
       "blockIds": [
         "b-32d9258e19190f24"
       ],
-      "start": 101.04000000000002,
-      "end": 109.76000000000002,
+      "start": 100.4,
+      "end": 109.12,
       "startOffset": 27,
       "endOffset": 163,
       "text": "Der unsichere Schulweg eines Enkelkindes, die Erinnerung ans Spielen auf der Straße, die Angst, durch Luftverschmutzung krank zu werden."
@@ -802,8 +816,8 @@
       "blockIds": [
         "b-c71a73326306486a"
       ],
-      "start": 109.76000000000002,
-      "end": 115.36000000000001,
+      "start": 109.12,
+      "end": 114.72,
       "startOffset": 0,
       "endOffset": 75,
       "text": "Hand: Was ist unser Hebel zum Erfolg, und wie können Menschen aktiv werden?"
@@ -813,8 +827,8 @@
       "blockIds": [
         "b-c71a73326306486a"
       ],
-      "start": 115.46700000000001,
-      "end": 121.52000000000002,
+      "start": 114.827,
+      "end": 120.88000000000001,
       "startOffset": 76,
       "endOffset": 166,
       "text": "Macht immer ein konkretes Angebot – eine Aufgabe, eine Veranstaltung, etwas zum Mitmachen."
@@ -824,8 +838,8 @@
       "blockIds": [
         "b-f686685383f70f23"
       ],
-      "start": 121.52000000000002,
-      "end": 126.24000000000002,
+      "start": 120.88000000000001,
+      "end": 125.60000000000001,
       "startOffset": 0,
       "endOffset": 71,
       "text": "Eine Bewegung von unten kann nur wachsen, wenn ihr alle drei ansprecht."
@@ -835,8 +849,8 @@
       "blockIds": [
         "b-49588ac0b6f410ac"
       ],
-      "start": 126.24000000000002,
-      "end": 127.92000000000003,
+      "start": 125.60000000000001,
+      "end": 127.28000000000002,
       "startOffset": 0,
       "endOffset": 20,
       "text": "Nimm dir eine Minute"
@@ -846,8 +860,8 @@
       "blockIds": [
         "b-783d9126cbcf2af7"
       ],
-      "start": 127.92000000000003,
-      "end": 129.52000000000004,
+      "start": 127.28000000000002,
+      "end": 128.88000000000002,
       "startOffset": 0,
       "endOffset": 18,
       "text": "Was ist dein Herz?"
@@ -857,8 +871,8 @@
       "blockIds": [
         "b-783d9126cbcf2af7"
       ],
-      "start": 129.64000000000004,
-      "end": 133.40000000000003,
+      "start": 129.00000000000003,
+      "end": 132.76000000000002,
       "startOffset": 19,
       "endOffset": 79,
       "text": "Was bewegt dich, weiter für lebenswertere Städte zu kämpfen?"
@@ -868,8 +882,8 @@
       "blockIds": [
         "b-783d9126cbcf2af7"
       ],
-      "start": 133.68000000000004,
-      "end": 137.20000000000002,
+      "start": 133.04000000000002,
+      "end": 136.56,
       "startOffset": 80,
       "endOffset": 149,
       "text": "Kehre dazu zurück, wenn du nicht mehr weißt, wie es weitergehen soll."
@@ -879,8 +893,8 @@
       "blockIds": [
         "b-d0bfe662436d5655"
       ],
-      "start": 137.20000000000002,
-      "end": 140.8,
+      "start": 136.56,
+      "end": 140.16,
       "startOffset": 0,
       "endOffset": 40,
       "text": "Werkzeug 2: Das Spektrum der Verbündeten"
@@ -890,8 +904,8 @@
       "blockIds": [
         "b-2180680a262d2ffb"
       ],
-      "start": 140.8,
-      "end": 142.56,
+      "start": 140.16,
+      "end": 141.92,
       "startOffset": 0,
       "endOffset": 35,
       "text": "Wen wollt ihr eigentlich erreichen?"
@@ -901,8 +915,8 @@
       "blockIds": [
         "b-2180680a262d2ffb"
       ],
-      "start": 143.04000000000002,
-      "end": 147.04000000000002,
+      "start": 142.4,
+      "end": 146.4,
       "startOffset": 36,
       "endOffset": 101,
       "text": "Initiativen konzentrieren sich oft zu sehr auf ihre Gegner:innen."
@@ -912,8 +926,8 @@
       "blockIds": [
         "b-2180680a262d2ffb"
       ],
-      "start": 147.28,
-      "end": 154.16000000000003,
+      "start": 146.64,
+      "end": 153.51999999999998,
       "startOffset": 102,
       "endOffset": 214,
       "text": "Das Spektrum der Verbündeten von George Lakey (Training for Change) ordnet die Menschen um euch in fünf Gruppen:"
@@ -923,8 +937,8 @@
       "blockIds": [
         "b-0c175274277b8011"
       ],
-      "start": 154.16000000000003,
-      "end": 160.40000000000003,
+      "start": 153.51999999999998,
+      "end": 159.76,
       "startOffset": 0,
       "endOffset": 93,
       "text": "Ein Halbkreis mit fünf Gruppen und Pfeilen von aktiver Gegnerschaft zu aktiver Unterstützung."
@@ -934,8 +948,8 @@
       "blockIds": [
         "b-f76ba0fe0a5362c8"
       ],
-      "start": 160.40000000000003,
-      "end": 164.48000000000005,
+      "start": 159.76,
+      "end": 163.84,
       "startOffset": 0,
       "endOffset": 65,
       "text": "Ziel ist nicht, alle auf einmal zu aktiven Verbündeten zu machen."
@@ -945,8 +959,8 @@
       "blockIds": [
         "b-f76ba0fe0a5362c8"
       ],
-      "start": 164.72000000000003,
-      "end": 168.96000000000004,
+      "start": 164.07999999999998,
+      "end": 168.32,
       "startOffset": 66,
       "endOffset": 135,
       "text": "Entscheidend ist, eine Gruppe einen Schritt näher zu euch zu bewegen."
@@ -956,8 +970,8 @@
       "blockIds": [
         "b-f76ba0fe0a5362c8"
       ],
-      "start": 169.20000000000005,
-      "end": 173.60000000000002,
+      "start": 168.56,
+      "end": 172.95999999999998,
       "startOffset": 136,
       "endOffset": 219,
       "text": "Beginnt auf der Seite der Verbündeten und lasst die Gegnerschaft zunächst beiseite."
@@ -967,8 +981,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 173.60000000000002,
-      "end": 175.84000000000003,
+      "start": 172.95999999999998,
+      "end": 175.2,
       "startOffset": 0,
       "endOffset": 26,
       "text": "Gruppe: Aktive Verbündete."
@@ -978,8 +992,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 176.32000000000002,
-      "end": 184.8,
+      "start": 175.67999999999998,
+      "end": 184.15999999999997,
       "startOffset": 27,
       "endOffset": 159,
       "text": "Was ihr tun könnt: Baut starke Beziehungen auf – vor allem durch persönliche Begegnungen bei Treffen, Veranstaltungen und Workshops."
@@ -989,8 +1003,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 185.04000000000002,
-      "end": 187.52,
+      "start": 184.39999999999998,
+      "end": 186.87999999999997,
       "startOffset": 160,
       "endOffset": 194,
       "text": "Gebt ihnen eine konkrete Aufgabe.."
@@ -1000,8 +1014,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 187.76000000000002,
-      "end": 189.84000000000003,
+      "start": 187.11999999999998,
+      "end": 189.2,
       "startOffset": 196,
       "endOffset": 223,
       "text": "Gruppe: Passive Verbündete."
@@ -1011,8 +1025,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 190.24,
-      "end": 200.16000000000003,
+      "start": 189.59999999999997,
+      "end": 199.51999999999998,
       "startOffset": 224,
       "endOffset": 385,
       "text": "Was ihr tun könnt: Findet heraus, was sie passiv hält, und bietet einen kleinen, konkreten Schritt an – etwa einen Kuchen für die nächste Spielstraße zu backen.."
@@ -1022,8 +1036,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 200.24,
-      "end": 201.60000000000002,
+      "start": 199.59999999999997,
+      "end": 200.95999999999998,
       "startOffset": 387,
       "endOffset": 404,
       "text": "Gruppe: Neutrale."
@@ -1033,8 +1047,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 202.00000000000003,
-      "end": 205.68,
+      "start": 201.35999999999999,
+      "end": 205.03999999999996,
       "startOffset": 405,
       "endOffset": 468,
       "text": "Was ihr tun könnt: Sie können sich in beide Richtungen bewegen."
@@ -1044,8 +1058,8 @@
       "blockIds": [
         "b-cf14d4aabbe3b208"
       ],
-      "start": 205.84000000000003,
-      "end": 211.36,
+      "start": 205.2,
+      "end": 210.71999999999997,
       "startOffset": 469,
       "endOffset": 554,
       "text": "Stellt euch vor: mit Haustürgesprächen, einem Infostand in eurer Straße oder Flyern.."
@@ -1055,8 +1069,8 @@
       "blockIds": [
         "b-38dda626882ac6ec"
       ],
-      "start": 211.36,
-      "end": 215.20000000000002,
+      "start": 210.71999999999997,
+      "end": 214.55999999999997,
       "startOffset": 0,
       "endOffset": 53,
       "text": "Die Gegnerschaft ist oft laut und wirkt deshalb groß."
@@ -1066,8 +1080,8 @@
       "blockIds": [
         "b-38dda626882ac6ec"
       ],
-      "start": 215.24,
-      "end": 217.92000000000002,
+      "start": 214.59999999999997,
+      "end": 217.27999999999997,
       "startOffset": 54,
       "endOffset": 94,
       "text": "Aber welche Gruppe ist meist am größten?"
@@ -1077,8 +1091,8 @@
       "blockIds": [
         "b-38dda626882ac6ec"
       ],
-      "start": 218.16000000000003,
-      "end": 222.96,
+      "start": 217.51999999999998,
+      "end": 222.31999999999996,
       "startOffset": 95,
       "endOffset": 172,
       "text": "Die Neutralen – konzentriert euch also auf sie und eure passiven Verbündeten."
@@ -1088,8 +1102,8 @@
       "blockIds": [
         "b-73e09ec4f533af5a"
       ],
-      "start": 222.96,
-      "end": 225.36,
+      "start": 222.31999999999996,
+      "end": 224.71999999999997,
       "startOffset": 0,
       "endOffset": 36,
       "text": "Probiert es mit eurer Initiative aus"
@@ -1099,8 +1113,8 @@
       "blockIds": [
         "b-2a5ce3557e579885"
       ],
-      "start": 225.36,
-      "end": 229.12,
+      "start": 224.71999999999997,
+      "end": 228.47999999999996,
       "startOffset": 0,
       "endOffset": 62,
       "text": "Druckt das Spektrum aus oder zeichnet es auf ein großes Blatt."
@@ -1110,8 +1124,8 @@
       "blockIds": [
         "b-2a5ce3557e579885"
       ],
-      "start": 229.60000000000002,
-      "end": 240,
+      "start": 228.95999999999998,
+      "end": 239.35999999999996,
       "startOffset": 63,
       "endOffset": 223,
       "text": "Schreibt die Akteur:innen rund um eure Initiative auf Klebezettel – lokale Politiker:innen, Schulen, Cafés, andere Initiativen – und ordnet sie im Spektrum ein."
@@ -1121,8 +1135,8 @@
       "blockIds": [
         "b-2a5ce3557e579885"
       ],
-      "start": 240.24,
-      "end": 242.72000000000003,
+      "start": 239.59999999999997,
+      "end": 242.07999999999998,
       "startOffset": 224,
       "endOffset": 267,
       "text": "Entscheidet dann über euren ersten Schritt."
@@ -1132,8 +1146,8 @@
       "blockIds": [
         "b-5d33c2f8d9558099"
       ],
-      "start": 242.72000000000003,
-      "end": 255.16000000000003,
+      "start": 242.07999999999998,
+      "end": 254.51999999999998,
       "startOffset": 0,
       "endOffset": 177,
       "text": "Beispiel: Im Gründungsworkshop einer deutschen Superblock-Initiative ordnete die Gruppe eine örtliche Schule – Eltern und Kinder – zwischen \"passiv verbündet\" und \"neutral\" ein."
@@ -1143,8 +1157,8 @@
       "blockIds": [
         "b-5d33c2f8d9558099"
       ],
-      "start": 255.44000000000003,
-      "end": 258.32000000000005,
+      "start": 254.79999999999998,
+      "end": 257.68,
       "startOffset": 178,
       "endOffset": 227,
       "text": "Sie organisierte einen Aktionstag vor der Schule."
@@ -1154,8 +1168,8 @@
       "blockIds": [
         "b-5d33c2f8d9558099"
       ],
-      "start": 258.56,
-      "end": 262.8,
+      "start": 257.91999999999996,
+      "end": 262.15999999999997,
       "startOffset": 228,
       "endOffset": 300,
       "text": "Menschen lernten die Initiative kennen, einige schlossen sich danach an."
@@ -1165,8 +1179,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 262.8,
-      "end": 264.56,
+      "start": 262.15999999999997,
+      "end": 263.91999999999996,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Frage zum Nachdenken."
@@ -1176,8 +1190,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 264.88,
-      "end": 267.6,
+      "start": 264.23999999999995,
+      "end": 266.96,
       "startOffset": 22,
       "endOffset": 69,
       "text": "Was ist das Ziel des Spektrums der Verbündeten?"
@@ -1187,8 +1201,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 268.16,
-      "end": 271.28000000000003,
+      "start": 267.52,
+      "end": 270.64,
       "startOffset": 70,
       "endOffset": 112,
       "text": "Zuerst die aktive Gegnerschaft überzeugen."
@@ -1198,8 +1212,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 271.52000000000004,
-      "end": 274.32,
+      "start": 270.88,
+      "end": 273.67999999999995,
       "startOffset": 113,
       "endOffset": 161,
       "text": "Eine Gruppe einen Schritt näher zu euch bewegen."
@@ -1209,8 +1223,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 274.8,
-      "end": 277.96000000000004,
+      "start": 274.15999999999997,
+      "end": 277.32,
       "startOffset": 162,
       "endOffset": 208,
       "text": "Alle auf einmal zu aktiven Verbündeten machen."
@@ -1220,8 +1234,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 278.32,
-      "end": 280,
+      "start": 277.67999999999995,
+      "end": 279.35999999999996,
       "startOffset": 209,
       "endOffset": 236,
       "text": "Nimm dir einen Moment Zeit."
@@ -1231,8 +1245,8 @@
       "blockIds": [
         "b-826ba372e40c53f1"
       ],
-      "start": 283.40000000000003,
-      "end": 287.48,
+      "start": 282.76,
+      "end": 286.84,
       "startOffset": 237,
       "endOffset": 294,
       "text": "Antwort: Eine Gruppe einen Schritt näher zu euch bewegen."
@@ -1242,8 +1256,8 @@
       "blockIds": [
         "b-e5ff7f847da08c89"
       ],
-      "start": 287.48,
-      "end": 290.44,
+      "start": 286.84,
+      "end": 289.79999999999995,
       "startOffset": 0,
       "endOffset": 27,
       "text": "Werkzeug 3: Einzelgespräche"
@@ -1253,8 +1267,8 @@
       "blockIds": [
         "b-e84092bf0c88e46d"
       ],
-      "start": 290.44,
-      "end": 295,
+      "start": 289.79999999999995,
+      "end": 294.35999999999996,
       "startOffset": 0,
       "endOffset": 70,
       "text": "Ein persönliches Gespräch ist mehr wert als fünf WhatsApp-Nachrichten."
@@ -1264,8 +1278,8 @@
       "blockIds": [
         "b-97c2a5b2ee3873e4"
       ],
-      "start": 295,
-      "end": 297.12,
+      "start": 294.35999999999996,
+      "end": 296.47999999999996,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Gespräche bleiben in Erinnerung."
@@ -1275,8 +1289,8 @@
       "blockIds": [
         "b-97c2a5b2ee3873e4"
       ],
-      "start": 297.32,
-      "end": 305.96,
+      "start": 296.67999999999995,
+      "end": 305.31999999999994,
       "startOffset": 33,
       "endOffset": 168,
       "text": "Sie helfen herauszufinden, was jemanden bewegt, wütend oder hoffnungsvoll macht – und die Person für euren Plan zum Erfolg zu gewinnen."
@@ -1286,8 +1300,8 @@
       "blockIds": [
         "b-d08a8a818d619b79"
       ],
-      "start": 305.96,
-      "end": 306.44,
+      "start": 305.31999999999994,
+      "end": 305.79999999999995,
       "startOffset": 0,
       "endOffset": 5,
       "text": "Wann?"
@@ -1297,8 +1311,8 @@
       "blockIds": [
         "b-d08a8a818d619b79"
       ],
-      "start": 306.84,
-      "end": 312.96,
+      "start": 306.19999999999993,
+      "end": 312.31999999999994,
       "startOffset": 6,
       "endOffset": 99,
       "text": "Am Beginn einer Initiative, um herauszufinden, welche Themen im Grätzl wirklich wichtig sind."
@@ -1308,8 +1322,8 @@
       "blockIds": [
         "b-d08a8a818d619b79"
       ],
-      "start": 313.23999999999995,
-      "end": 320.59999999999997,
+      "start": 312.5999999999999,
+      "end": 319.9599999999999,
       "startOffset": 100,
       "endOffset": 217,
       "text": "Später, um passive Verbündete zu aktivieren, Menschen zu einer Versammlung einzuladen oder Unterschriften zu sammeln."
@@ -1319,8 +1333,8 @@
       "blockIds": [
         "b-4352518455ee968a"
       ],
-      "start": 320.59999999999997,
-      "end": 321.08,
+      "start": 319.9599999999999,
+      "end": 320.43999999999994,
       "startOffset": 0,
       "endOffset": 3,
       "text": "Wo?"
@@ -1330,8 +1344,8 @@
       "blockIds": [
         "b-4352518455ee968a"
       ],
-      "start": 321.55999999999995,
-      "end": 328.43999999999994,
+      "start": 320.9199999999999,
+      "end": 327.7999999999999,
       "startOffset": 4,
       "endOffset": 109,
       "text": "An der Haustür – oder als Straßengespräch an der Haltestelle, vor dem Supermarkt oder auf dem Spielplatz."
@@ -1341,8 +1355,8 @@
       "blockIds": [
         "b-7873a4ffca2eae68"
       ],
-      "start": 328.43999999999994,
-      "end": 328.91999999999996,
+      "start": 327.7999999999999,
+      "end": 328.2799999999999,
       "startOffset": 0,
       "endOffset": 4,
       "text": "Wie?"
@@ -1352,8 +1366,8 @@
       "blockIds": [
         "b-7873a4ffca2eae68"
       ],
-      "start": 329.47999999999996,
-      "end": 332.2799999999999,
+      "start": 328.8399999999999,
+      "end": 331.6399999999999,
       "startOffset": 5,
       "endOffset": 70,
       "text": "Folgt diesen sechs Schritten mit Beispielsätzen (zum Aufklappen):"
@@ -1363,8 +1377,8 @@
       "blockIds": [
         "b-da0ee4178c4e93b4"
       ],
-      "start": 332.2799999999999,
-      "end": 332.6799999999999,
+      "start": 331.6399999999999,
+      "end": 332.03999999999985,
       "startOffset": 0,
       "endOffset": 2,
       "text": "1."
@@ -1374,8 +1388,8 @@
       "blockIds": [
         "b-da0ee4178c4e93b4"
       ],
-      "start": 332.75999999999993,
-      "end": 333.7999999999999,
+      "start": 332.1199999999999,
+      "end": 333.15999999999985,
       "startOffset": 3,
       "endOffset": 14,
       "text": "Vorstellung"
@@ -1385,8 +1399,8 @@
       "blockIds": [
         "b-f7d6387874885274"
       ],
-      "start": 333.7999999999999,
-      "end": 339.7999999999999,
+      "start": 333.15999999999985,
+      "end": 339.15999999999985,
       "startOffset": 0,
       "endOffset": 86,
       "text": "\"Hallo, ich heiße …, wohne hier in der Nähe und bin Teil der Nachbarschaftsinitiative."
@@ -1396,8 +1410,8 @@
       "blockIds": [
         "b-f7d6387874885274"
       ],
-      "start": 339.8399999999999,
-      "end": 343.07999999999987,
+      "start": 339.1999999999999,
+      "end": 342.4399999999998,
       "startOffset": 87,
       "endOffset": 146,
       "text": "Heute sprechen wir mit vielen Menschen aus unserem Grätzl.\""
@@ -1407,8 +1421,8 @@
       "blockIds": [
         "b-670e92803d57d4c3"
       ],
-      "start": 343.07999999999987,
-      "end": 343.71999999999986,
+      "start": 342.4399999999998,
+      "end": 343.0799999999998,
       "startOffset": 0,
       "endOffset": 2,
       "text": "2."
@@ -1418,8 +1432,8 @@
       "blockIds": [
         "b-670e92803d57d4c3"
       ],
-      "start": 344.03999999999985,
-      "end": 346.83999999999986,
+      "start": 343.3999999999998,
+      "end": 346.1999999999998,
       "startOffset": 3,
       "endOffset": 38,
       "text": "Herausfinden, was die Person bewegt"
@@ -1429,8 +1443,8 @@
       "blockIds": [
         "b-986cc0414338f8e7"
       ],
-      "start": 346.83999999999986,
-      "end": 352.4399999999999,
+      "start": 346.1999999999998,
+      "end": 351.79999999999984,
       "startOffset": 0,
       "endOffset": 88,
       "text": "Fragt, wie sie die Situation erlebt: \"Wie geht es dir mit dem Verkehr in unserem Grätzl?"
@@ -1440,8 +1454,8 @@
       "blockIds": [
         "b-986cc0414338f8e7"
       ],
-      "start": 352.51999999999987,
-      "end": 354.51999999999987,
+      "start": 351.8799999999998,
+      "end": 353.8799999999998,
       "startOffset": 89,
       "endOffset": 121,
       "text": "Was würdest du gerne verändern?\""
@@ -1451,8 +1465,8 @@
       "blockIds": [
         "b-986cc0414338f8e7"
       ],
-      "start": 354.59999999999985,
-      "end": 360.59999999999985,
+      "start": 353.9599999999998,
+      "end": 359.9599999999998,
       "startOffset": 122,
       "endOffset": 212,
       "text": "Fragt dann genauer nach: \"Was bedeutet das für dich und deine Familie oder deinen Alltag?\""
@@ -1462,8 +1476,8 @@
       "blockIds": [
         "b-6873af6efa6bac12"
       ],
-      "start": 360.59999999999985,
-      "end": 360.99999999999983,
+      "start": 359.9599999999998,
+      "end": 360.3599999999998,
       "startOffset": 0,
       "endOffset": 2,
       "text": "3."
@@ -1473,8 +1487,8 @@
       "blockIds": [
         "b-6873af6efa6bac12"
       ],
-      "start": 361.07999999999987,
-      "end": 362.67999999999984,
+      "start": 360.4399999999998,
+      "end": 362.0399999999998,
       "startOffset": 3,
       "endOffset": 27,
       "text": "Dringlichkeit vermitteln"
@@ -1484,8 +1498,8 @@
       "blockIds": [
         "b-37adf808c8f0e862"
       ],
-      "start": 362.67999999999984,
-      "end": 369.27999999999986,
+      "start": 362.0399999999998,
+      "end": 368.6399999999998,
       "startOffset": 0,
       "endOffset": 109,
       "text": "Helft zu erkennen, dass der Status quo nicht unveränderlich ist: \"Wer ist deiner Meinung nach verantwortlich?"
@@ -1495,8 +1509,8 @@
       "blockIds": [
         "b-37adf808c8f0e862"
       ],
-      "start": 369.47999999999985,
-      "end": 371.15999999999985,
+      "start": 368.8399999999998,
+      "end": 370.5199999999998,
       "startOffset": 110,
       "endOffset": 137,
       "text": "Was verhindert eine Lösung?"
@@ -1506,8 +1520,8 @@
       "blockIds": [
         "b-37adf808c8f0e862"
       ],
-      "start": 371.39999999999986,
-      "end": 376.7599999999998,
+      "start": 370.7599999999998,
+      "end": 376.1199999999998,
       "startOffset": 138,
       "endOffset": 233,
       "text": "Findest du es nicht ungerecht, dass Autos so viel Platz bekommen und Fußgänger:innen so wenig?\""
@@ -1517,8 +1531,8 @@
       "blockIds": [
         "b-fb0ccebc8139a41f"
       ],
-      "start": 376.7599999999998,
-      "end": 377.23999999999984,
+      "start": 376.1199999999998,
+      "end": 376.5999999999998,
       "startOffset": 0,
       "endOffset": 2,
       "text": "4."
@@ -1528,8 +1542,8 @@
       "blockIds": [
         "b-fb0ccebc8139a41f"
       ],
-      "start": 377.7199999999998,
-      "end": 379.3999999999998,
+      "start": 377.07999999999976,
+      "end": 378.75999999999976,
       "startOffset": 3,
       "endOffset": 23,
       "text": "Euer Plan zum Erfolg"
@@ -1539,8 +1553,8 @@
       "blockIds": [
         "b-fd4e6688489de6e5"
       ],
-      "start": 379.3999999999998,
-      "end": 381.7999999999998,
+      "start": 378.75999999999976,
+      "end": 381.15999999999974,
       "startOffset": 0,
       "endOffset": 35,
       "text": "Erst jetzt seid ihr mit Reden dran."
@@ -1550,8 +1564,8 @@
       "blockIds": [
         "b-fd4e6688489de6e5"
       ],
-      "start": 382.0399999999998,
-      "end": 390.8399999999998,
+      "start": 381.39999999999975,
+      "end": 390.19999999999976,
       "startOffset": 36,
       "endOffset": 172,
       "text": "\"Du hast gesagt … Viele andere, mit denen wir gesprochen haben, empfinden das genauso … Deshalb haben wir beschlossen, aktiv zu werden.\""
@@ -1561,8 +1575,8 @@
       "blockIds": [
         "b-fd4e6688489de6e5"
       ],
-      "start": 391.0799999999998,
-      "end": 401.7199999999998,
+      "start": 390.43999999999977,
+      "end": 401.07999999999976,
       "startOffset": 173,
       "endOffset": 328,
       "text": "Erklärt, was eure Initiative plant – eine Demonstration, eine Petition, Gespräche mit der lokalen Politik – und macht klar: Das funktioniert nur gemeinsam."
@@ -1572,8 +1586,8 @@
       "blockIds": [
         "b-5cb7e39c37fca3d4"
       ],
-      "start": 401.7199999999998,
-      "end": 402.2799999999998,
+      "start": 401.07999999999976,
+      "end": 401.63999999999976,
       "startOffset": 0,
       "endOffset": 2,
       "text": "5."
@@ -1583,8 +1597,8 @@
       "blockIds": [
         "b-5cb7e39c37fca3d4"
       ],
-      "start": 402.7599999999998,
-      "end": 404.1999999999998,
+      "start": 402.1199999999998,
+      "end": 403.5599999999998,
       "startOffset": 3,
       "endOffset": 21,
       "text": "Die konkrete Bitte"
@@ -1594,8 +1608,8 @@
       "blockIds": [
         "b-ee09032e00134dfa"
       ],
-      "start": 404.1999999999998,
-      "end": 406.67999999999984,
+      "start": 403.5599999999998,
+      "end": 406.0399999999998,
       "startOffset": 0,
       "endOffset": 35,
       "text": "Eine direkte Frage: \"Machst du mit?"
@@ -1605,8 +1619,8 @@
       "blockIds": [
         "b-ee09032e00134dfa"
       ],
-      "start": 407.0799999999998,
-      "end": 408.4399999999998,
+      "start": 406.43999999999977,
+      "end": 407.7999999999998,
       "startOffset": 36,
       "endOffset": 62,
       "text": "Kann ich auf dich zählen?\""
@@ -1616,8 +1630,8 @@
       "blockIds": [
         "b-6961c36969e1ab25"
       ],
-      "start": 408.4399999999998,
-      "end": 408.97299999999984,
+      "start": 407.7999999999998,
+      "end": 408.3329999999998,
       "startOffset": 0,
       "endOffset": 2,
       "text": "6."
@@ -1627,8 +1641,8 @@
       "blockIds": [
         "b-6961c36969e1ab25"
       ],
-      "start": 409.0799999999998,
-      "end": 410.8399999999998,
+      "start": 408.43999999999977,
+      "end": 410.19999999999976,
       "startOffset": 3,
       "endOffset": 22,
       "text": "Der nächste Schritt"
@@ -1638,8 +1652,8 @@
       "blockIds": [
         "b-5db952c8ca5a1a01"
       ],
-      "start": 410.8399999999998,
-      "end": 416.0929999999998,
+      "start": 410.19999999999976,
+      "end": 415.45299999999975,
       "startOffset": 0,
       "endOffset": 80,
       "text": "Endet immer mit einer konkreten Vereinbarung: \"Sehen wir uns beim Treffen am …?\""
@@ -1649,8 +1663,8 @@
       "blockIds": [
         "b-5db952c8ca5a1a01"
       ],
-      "start": 416.1199999999998,
-      "end": 418.9199999999998,
+      "start": 415.47999999999973,
+      "end": 418.27999999999975,
       "startOffset": 81,
       "endOffset": 127,
       "text": "oder \"Ich nehme dich jetzt in die Gruppe auf.\""
@@ -1660,8 +1674,8 @@
       "blockIds": [
         "b-f7715be6d7a946a5"
       ],
-      "start": 418.9199999999998,
-      "end": 423.7999999999998,
+      "start": 418.27999999999975,
+      "end": 423.15999999999974,
       "startOffset": 0,
       "endOffset": 40,
       "text": "Goldene Regel: 20 % reden, 80 % zuhören."
@@ -1671,8 +1685,8 @@
       "blockIds": [
         "b-f7715be6d7a946a5"
       ],
-      "start": 424.0399999999998,
-      "end": 428.8399999999998,
+      "start": 423.39999999999975,
+      "end": 428.19999999999976,
       "startOffset": 41,
       "endOffset": 119,
       "text": "Geht zu zweit, bereitet einen kurzen Leitfaden vor und übt vorher miteinander."
@@ -1682,8 +1696,8 @@
       "blockIds": [
         "b-f7715be6d7a946a5"
       ],
-      "start": 429.2399999999998,
-      "end": 432.9199999999998,
+      "start": 428.59999999999974,
+      "end": 432.27999999999975,
       "startOffset": 120,
       "endOffset": 172,
       "text": "Macht euch immer Notizen – und sammelt Kontaktdaten."
@@ -1693,8 +1707,8 @@
       "blockIds": [
         "b-9d18ac6aa9a1a397"
       ],
-      "start": 432.9199999999998,
-      "end": 435.87999999999977,
+      "start": 432.27999999999975,
+      "end": 435.2399999999997,
       "startOffset": 0,
       "endOffset": 29,
       "text": "Werkzeug 4: Kontaktmanagement"
@@ -1704,8 +1718,8 @@
       "blockIds": [
         "b-cd1d4b0a3dea5164"
       ],
-      "start": 435.87999999999977,
-      "end": 439.51999999999975,
+      "start": 435.2399999999997,
+      "end": 438.8799999999997,
       "startOffset": 0,
       "endOffset": 57,
       "text": "Es klingt selbstverständlich, wird aber oft unterschätzt."
@@ -1715,8 +1729,8 @@
       "blockIds": [
         "b-cd1d4b0a3dea5164"
       ],
-      "start": 439.7999999999998,
-      "end": 451.31999999999977,
+      "start": 439.15999999999974,
+      "end": 450.6799999999997,
       "startOffset": 58,
       "endOffset": 240,
       "text": "Sammelt mehr als eine E-Mail-Adresse: eine Telefonnummer, die Themen, die einer Person wichtig sind (ihr Herz), und besondere Fähigkeiten – vielleicht kann jemand eine Website bauen."
@@ -1726,8 +1740,8 @@
       "blockIds": [
         "b-5ffdc3fc6b46dd73"
       ],
-      "start": 451.31999999999977,
-      "end": 459.87999999999977,
+      "start": 450.6799999999997,
+      "end": 459.2399999999997,
       "startOffset": 0,
       "endOffset": 139,
       "text": "Dann nutzt diese Informationen: Ladet Menschen persönlich zu Veranstaltungen über ihr Thema ein oder ruft sie mit einer konkreten Bitte an."
@@ -1737,8 +1751,8 @@
       "blockIds": [
         "b-5ffdc3fc6b46dd73"
       ],
-      "start": 460.1199999999998,
-      "end": 465.07999999999976,
+      "start": 459.47999999999973,
+      "end": 464.4399999999997,
       "startOffset": 140,
       "endOffset": 222,
       "text": "Eine Tabelle reicht am Anfang; auch spezielle Organising-Apps entstehen zunehmend."
@@ -1748,8 +1762,8 @@
       "blockIds": [
         "b-0b58342eaad67ffc"
       ],
-      "start": 465.07999999999976,
-      "end": 468.27999999999975,
+      "start": 464.4399999999997,
+      "end": 467.6399999999997,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Werkzeug 5: Verantwortung teilen"
@@ -1759,8 +1773,8 @@
       "blockIds": [
         "b-e3a8131881a20c07"
       ],
-      "start": 468.27999999999975,
-      "end": 472.75999999999976,
+      "start": 467.6399999999997,
+      "end": 472.1199999999997,
       "startOffset": 0,
       "endOffset": 68,
       "text": "Nur wer Verantwortung für eine Aufgabe trägt, ist Teil der Bewegung."
@@ -1770,8 +1784,8 @@
       "blockIds": [
         "b-62a904c3b9a363c7"
       ],
-      "start": 472.75999999999976,
-      "end": 478.59999999999974,
+      "start": 472.1199999999997,
+      "end": 477.9599999999997,
       "startOffset": 0,
       "endOffset": 94,
       "text": "Stabile Gruppen brauchen geteilte Verantwortung – sie darf nicht auf wenigen Schultern lasten."
@@ -1781,8 +1795,8 @@
       "blockIds": [
         "b-5c21d84f047404a6"
       ],
-      "start": 478.59999999999974,
-      "end": 485.95999999999975,
+      "start": 477.9599999999997,
+      "end": 485.3199999999997,
       "startOffset": 0,
       "endOffset": 108,
       "text": "Persönlich fragen: Fragt in einem Raum mit 20 Menschen, wer eine Aufgabe übernimmt, und niemand meldet sich."
@@ -1792,8 +1806,8 @@
       "blockIds": [
         "b-5c21d84f047404a6"
       ],
-      "start": 486.19999999999976,
-      "end": 490.6799999999997,
+      "start": 485.5599999999997,
+      "end": 490.0399999999997,
       "startOffset": 109,
       "endOffset": 183,
       "text": "Fragt jemanden direkt vor oder nach dem Treffen, und die meisten sagen ja."
@@ -1803,8 +1817,8 @@
       "blockIds": [
         "b-b460b27d20c099ca"
       ],
-      "start": 490.6799999999997,
-      "end": 496.91999999999973,
+      "start": 490.0399999999997,
+      "end": 496.2799999999997,
       "startOffset": 0,
       "endOffset": 88,
       "text": "Tandems: Stellt einer neuen Person eine erfahrene zur Seite – auch bei kleinen Aufgaben."
@@ -1814,8 +1828,8 @@
       "blockIds": [
         "b-6513765b336bc5a4"
       ],
-      "start": 496.91999999999973,
-      "end": 502.1199999999997,
+      "start": 496.2799999999997,
+      "end": 501.4799999999997,
       "startOffset": 0,
       "endOffset": 83,
       "text": "Nach außen delegieren: Eine Kerngruppe wird es immer geben, und das ist in Ordnung."
@@ -1825,8 +1839,8 @@
       "blockIds": [
         "b-6513765b336bc5a4"
       ],
-      "start": 502.51999999999975,
-      "end": 513.3199999999997,
+      "start": 501.8799999999997,
+      "end": 512.6799999999997,
       "startOffset": 84,
       "endOffset": 261,
       "text": "Gebt aber laufend Aufgaben an weniger Engagierte weiter, etwa Menschen in eurer Chatgruppe, die selten zu Treffen kommen: Flyer verteilen, Unterschriften sammeln, Plakate malen."
@@ -1836,8 +1850,8 @@
       "blockIds": [
         "b-cd946327dfb23691"
       ],
-      "start": 513.3199999999997,
-      "end": 515.5599999999997,
+      "start": 512.6799999999997,
+      "end": 514.9199999999997,
       "startOffset": 0,
       "endOffset": 31,
       "text": "Erkenntnisse aus der Diskussion"
@@ -1847,8 +1861,8 @@
       "blockIds": [
         "b-d237f6d5c1453511"
       ],
-      "start": 515.5599999999997,
-      "end": 522.7599999999998,
+      "start": 514.9199999999997,
+      "end": 522.1199999999998,
       "startOffset": 0,
       "endOffset": 102,
       "text": "Ansprechbar sein: Stellt euch als Initiative mit einem Anliegen vor, nicht als Expert:innenkonsortium."
@@ -1858,8 +1872,8 @@
       "blockIds": [
         "b-4108e8f95b6ad7d8"
       ],
-      "start": 522.7599999999998,
-      "end": 529.5599999999997,
+      "start": 522.1199999999998,
+      "end": 528.9199999999997,
       "startOffset": 0,
       "endOffset": 103,
       "text": "Gemeinsame Vorteile finden: Ein getrennter Radweg kann auch für Busse und Autos Verbesserungen bringen."
@@ -1869,8 +1883,8 @@
       "blockIds": [
         "b-a7f85f60521427ed"
       ],
-      "start": 529.5599999999997,
-      "end": 537.3199999999997,
+      "start": 528.9199999999997,
+      "end": 536.6799999999997,
       "startOffset": 0,
       "endOffset": 120,
       "text": "Fakten kennen: Bei Straßensperren führt Verkehrsverdunstung oft dazu, dass der Verkehr abnimmt, statt sich zu verlagern."
@@ -1880,8 +1894,8 @@
       "blockIds": [
         "b-25367eaa786168e2"
       ],
-      "start": 537.3199999999997,
-      "end": 543.5599999999997,
+      "start": 536.6799999999997,
+      "end": 542.9199999999997,
       "startOffset": 0,
       "endOffset": 85,
       "text": "Kreativ denken: Eine Aktion als Kunstprojekt zu positionieren kann neue Türen öffnen."
@@ -1891,8 +1905,8 @@
       "blockIds": [
         "b-f9ec0d9d2bcba612"
       ],
-      "start": 543.5599999999997,
-      "end": 545.7999999999997,
+      "start": 542.9199999999997,
+      "end": 545.1599999999997,
       "startOffset": 0,
       "endOffset": 33,
       "text": "Keine Angst vor Gesprächen haben."
@@ -1902,8 +1916,8 @@
       "blockIds": [
         "b-bec5f8198a94ad23"
       ],
-      "start": 545.7999999999997,
-      "end": 548.8399999999997,
+      "start": 545.1599999999997,
+      "end": 548.1999999999997,
       "startOffset": 0,
       "endOffset": 37,
       "text": "Das eigene Narrativ und die Strategie"
@@ -1913,8 +1927,8 @@
       "blockIds": [
         "b-c46fb47b11b3e2cf"
       ],
-      "start": 548.8399999999997,
-      "end": 552.5199999999996,
+      "start": 548.1999999999997,
+      "end": 551.8799999999997,
       "startOffset": 0,
       "endOffset": 57,
       "text": "Jeder Plan zum Erfolg beruht auf einer klaren Geschichte."
@@ -1924,8 +1938,8 @@
       "blockIds": [
         "b-c46fb47b11b3e2cf"
       ],
-      "start": 552.7599999999996,
-      "end": 556.1999999999997,
+      "start": 552.1199999999997,
+      "end": 555.5599999999997,
       "startOffset": 58,
       "endOffset": 111,
       "text": "Ein Narrativ des Engagements beantwortet vier Fragen:"
@@ -1935,8 +1949,8 @@
       "blockIds": [
         "b-0e8fc81fbd9f26e9"
       ],
-      "start": 556.1999999999997,
-      "end": 558.1199999999997,
+      "start": 555.5599999999997,
+      "end": 557.4799999999997,
       "startOffset": 0,
       "endOffset": 25,
       "text": "Wofür setzen wir uns ein?"
@@ -1946,8 +1960,8 @@
       "blockIds": [
         "b-d24139a904784fad"
       ],
-      "start": 558.1199999999997,
-      "end": 561.2399999999997,
+      "start": 557.4799999999997,
+      "end": 560.5999999999997,
       "startOffset": 0,
       "endOffset": 45,
       "text": "Warum ist gerade jetzt ein gutes Zeitfenster?"
@@ -1957,8 +1971,8 @@
       "blockIds": [
         "b-b8ed4a22d44a25a8"
       ],
-      "start": 561.2399999999997,
-      "end": 563.3999999999996,
+      "start": 560.5999999999997,
+      "end": 562.7599999999996,
       "startOffset": 0,
       "endOffset": 32,
       "text": "Wer kann mit uns Macht aufbauen?"
@@ -1968,8 +1982,8 @@
       "blockIds": [
         "b-c9bfe13ee0349a74"
       ],
-      "start": 563.3999999999996,
-      "end": 566.5199999999996,
+      "start": 562.7599999999996,
+      "end": 565.8799999999997,
       "startOffset": 0,
       "endOffset": 49,
       "text": "Welche Veränderung soll aus unserem Druck folgen?"
@@ -1979,8 +1993,8 @@
       "blockIds": [
         "b-9ff8e086898e5042"
       ],
-      "start": 566.5199999999996,
-      "end": 579.7199999999997,
+      "start": 565.8799999999997,
+      "end": 579.0799999999997,
       "startOffset": 0,
       "endOffset": 199,
       "text": "Wir machen Wien beschreibt als Beispiel die Kampagne Platz für Wien: Viele Unterschriften, starkes Medienecho und die Wienwahl 2020 sollten politischen Druck für eine andere Verkehrspolitik erzeugen."
@@ -1990,8 +2004,8 @@
       "blockIds": [
         "b-9ff8e086898e5042"
       ],
-      "start": 579.9599999999997,
-      "end": 585.0799999999996,
+      "start": 579.3199999999997,
+      "end": 584.4399999999996,
       "startOffset": 200,
       "endOffset": 277,
       "text": "Eine lokale Initiative kann kleiner beginnen, braucht aber dieselbe Klarheit."
@@ -2001,8 +2015,8 @@
       "blockIds": [
         "b-8f7ffcb2ca4e65cf"
       ],
-      "start": 585.0799999999996,
-      "end": 591.0799999999996,
+      "start": 584.4399999999996,
+      "end": 590.4399999999996,
       "startOffset": 0,
       "endOffset": 87,
       "text": "Theories of Change sind Annahmen darüber, wie sozialer und politischer Wandel entsteht."
@@ -2012,8 +2026,8 @@
       "blockIds": [
         "b-8f7ffcb2ca4e65cf"
       ],
-      "start": 591.3199999999996,
-      "end": 596.2399999999996,
+      "start": 590.6799999999996,
+      "end": 595.5999999999996,
       "startOffset": 88,
       "endOffset": 166,
       "text": "Sie helfen, Taktiken bewusst zu wählen, statt alles gleichzeitig zu versuchen."
@@ -2023,8 +2037,8 @@
       "blockIds": [
         "b-8f7ffcb2ca4e65cf"
       ],
-      "start": 596.5199999999996,
-      "end": 622.8399999999996,
+      "start": 595.8799999999997,
+      "end": 622.1999999999996,
       "startOffset": 167,
       "endOffset": 546,
       "text": "Für lokale Initiativen sind drei Sichtweisen besonders nützlich: große Sprünge (wesentliche Fortschritte werden möglich, wenn ein Problem neu definiert wird, neue Akteur:innen auftreten oder sich ein Zeitfenster öffnet), Grassroots (Menschen bauen durch gemeinsames Handeln Macht auf) und Gruppenbildung (gemeinsame Werte, Identität und Normen halten eine Gruppe handlungsfähig)."
@@ -2034,8 +2048,8 @@
       "blockIds": [
         "b-6f87b2d837dcb822"
       ],
-      "start": 622.8399999999996,
-      "end": 625.3199999999996,
+      "start": 622.1999999999996,
+      "end": 624.6799999999996,
       "startOffset": 0,
       "endOffset": 38,
       "text": "Nicht alles passt zu jeder Initiative."
@@ -2045,8 +2059,8 @@
       "blockIds": [
         "b-6f87b2d837dcb822"
       ],
-      "start": 625.7199999999996,
-      "end": 632.6799999999996,
+      "start": 625.0799999999996,
+      "end": 632.0399999999996,
       "startOffset": 39,
       "endOffset": 143,
       "text": "Eine kleine Gruppe sollte lieber zwei oder drei passende Hebel konsequent einsetzen als zehn halbherzig."
@@ -2056,8 +2070,8 @@
       "blockIds": [
         "b-699298ddb889ce61"
       ],
-      "start": 632.6799999999996,
-      "end": 637.2399999999996,
+      "start": 632.0399999999996,
+      "end": 636.5999999999996,
       "startOffset": 0,
       "endOffset": 79,
       "text": "Die folgende Tabelle zeigt praktische Ansätze für unterschiedliche Bedürfnisse."
@@ -2067,8 +2081,8 @@
       "blockIds": [
         "b-699298ddb889ce61"
       ],
-      "start": 637.7999999999996,
-      "end": 645.9599999999996,
+      "start": 637.1599999999996,
+      "end": 645.3199999999996,
       "startOffset": 80,
       "endOffset": 204,
       "text": "Agenda Setting bedeutet, ein Thema öffentlich sichtbar zu machen; das ist nicht dasselbe wie große Fortschritte zu erzielen."
@@ -2078,8 +2092,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 645.9599999999996,
-      "end": 648.7999999999996,
+      "start": 645.3199999999996,
+      "end": 648.1599999999996,
       "startOffset": 0,
       "endOffset": 47,
       "text": "Wenn ihr vor allem ...: Aufmerksamkeit braucht."
@@ -2089,8 +2103,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 648.9999999999995,
-      "end": 651.3999999999996,
+      "start": 648.3599999999996,
+      "end": 650.7599999999996,
       "startOffset": 48,
       "endOffset": 84,
       "text": "Dann passt eher ...: Agenda Setting."
@@ -2100,8 +2114,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 651.7999999999996,
-      "end": 656.2399999999996,
+      "start": 651.1599999999996,
+      "end": 655.5999999999996,
       "startOffset": 85,
       "endOffset": 134,
       "text": "Beispiel: Medienbild, Petition, sichtbare Aktion."
@@ -2111,8 +2125,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 656.5199999999995,
-      "end": 659.6799999999996,
+      "start": 655.8799999999995,
+      "end": 659.0399999999996,
       "startOffset": 136,
       "endOffset": 188,
       "text": "Wenn ihr vor allem ...: lokale Macht aufbauen wollt."
@@ -2122,8 +2136,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 659.8799999999995,
-      "end": 662.4399999999996,
+      "start": 659.2399999999996,
+      "end": 661.7999999999996,
       "startOffset": 189,
       "endOffset": 232,
       "text": "Dann passt eher ...: Grassroots-Organising."
@@ -2133,8 +2147,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 662.8399999999996,
-      "end": 668.0799999999996,
+      "start": 662.1999999999996,
+      "end": 667.4399999999996,
       "startOffset": 233,
       "endOffset": 303,
       "text": "Beispiel: Einzelgespräche, Spektrum der Verbündeten, Rollen verteilen."
@@ -2144,8 +2158,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 668.3599999999996,
-      "end": 671.3199999999996,
+      "start": 667.7199999999996,
+      "end": 670.6799999999996,
       "startOffset": 305,
       "endOffset": 361,
       "text": "Wenn ihr vor allem ...: eine Gruppe stabilisieren müsst."
@@ -2155,8 +2169,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 671.5599999999996,
-      "end": 673.6399999999995,
+      "start": 670.9199999999996,
+      "end": 672.9999999999995,
       "startOffset": 362,
       "endOffset": 398,
       "text": "Dann passt eher ...: Gruppenbildung."
@@ -2166,8 +2180,8 @@
       "blockIds": [
         "b-213fea1b1bb74f00"
       ],
-      "start": 674.0399999999996,
-      "end": 678.3599999999996,
+      "start": 673.3999999999996,
+      "end": 677.7199999999996,
       "startOffset": 399,
       "endOffset": 451,
       "text": "Beispiel: Werte klären, Rituale, gemeinsame Sprache."
@@ -2177,8 +2191,8 @@
       "blockIds": [
         "b-e82d1fc921d56b0c"
       ],
-      "start": 678.3599999999996,
-      "end": 680.1199999999995,
+      "start": 677.7199999999996,
+      "end": 679.4799999999996,
       "startOffset": 0,
       "endOffset": 17,
       "text": "Kampagnenstruktur"
@@ -2188,8 +2202,8 @@
       "blockIds": [
         "b-f2473c822dc75bf4"
       ],
-      "start": 680.1199999999995,
-      "end": 683.3999999999995,
+      "start": 679.4799999999996,
+      "end": 682.7599999999995,
       "startOffset": 0,
       "endOffset": 54,
       "text": "Eine einfache Kampagnenstruktur reicht für den Anfang:"
@@ -2199,8 +2213,8 @@
       "blockIds": [
         "b-d0aee2f45c504cb7"
       ],
-      "start": 683.3999999999995,
-      "end": 684.1199999999995,
+      "start": 682.7599999999995,
+      "end": 683.4799999999996,
       "startOffset": 0,
       "endOffset": 8,
       "text": "Erstens."
@@ -2210,8 +2224,8 @@
       "blockIds": [
         "b-d0aee2f45c504cb7"
       ],
-      "start": 684.5199999999995,
-      "end": 687.4799999999996,
+      "start": 683.8799999999995,
+      "end": 686.8399999999996,
       "startOffset": 9,
       "endOffset": 45,
       "text": "Ziel: Was soll bis wann anders sein?"
@@ -2221,8 +2235,8 @@
       "blockIds": [
         "b-556c1235586788b2"
       ],
-      "start": 687.4799999999996,
-      "end": 688.1999999999996,
+      "start": 686.8399999999996,
+      "end": 687.5599999999996,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Zweitens."
@@ -2232,8 +2246,8 @@
       "blockIds": [
         "b-556c1235586788b2"
       ],
-      "start": 688.5199999999995,
-      "end": 692.5199999999995,
+      "start": 687.8799999999995,
+      "end": 691.8799999999995,
       "startOffset": 10,
       "endOffset": 71,
       "text": "Entscheidungspunkt: Wer kann das beschließen oder verhindern?"
@@ -2243,8 +2257,8 @@
       "blockIds": [
         "b-18c05293f94054dc"
       ],
-      "start": 692.5199999999995,
-      "end": 693.3599999999996,
+      "start": 691.8799999999995,
+      "end": 692.7199999999996,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Drittens."
@@ -2254,8 +2268,8 @@
       "blockIds": [
         "b-18c05293f94054dc"
       ],
-      "start": 693.5599999999995,
-      "end": 698.4399999999995,
+      "start": 692.9199999999995,
+      "end": 697.7999999999995,
       "startOffset": 10,
       "endOffset": 85,
       "text": "Zielgruppen: Wen müssen wir aktivieren, überzeugen oder unter Druck setzen?"
@@ -2265,8 +2279,8 @@
       "blockIds": [
         "b-18c05293f94054dc"
       ],
-      "start": 698.9199999999995,
-      "end": 701.0799999999995,
+      "start": 698.2799999999995,
+      "end": 700.4399999999995,
       "startOffset": 86,
       "endOffset": 121,
       "text": "Nutzt das Spektrum der Verbündeten!"
@@ -2276,8 +2290,8 @@
       "blockIds": [
         "b-c91fa82a62da45fd"
       ],
-      "start": 701.0799999999995,
-      "end": 701.7999999999995,
+      "start": 700.4399999999995,
+      "end": 701.1599999999995,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Viertens."
@@ -2287,8 +2301,8 @@
       "blockIds": [
         "b-c91fa82a62da45fd"
       ],
-      "start": 702.1999999999995,
-      "end": 706.8399999999995,
+      "start": 701.5599999999995,
+      "end": 706.1999999999995,
       "startOffset": 10,
       "endOffset": 75,
       "text": "Meilensteine: Welche sichtbaren Zwischenziele zeigen Fortschritt?"
@@ -2298,8 +2312,8 @@
       "blockIds": [
         "b-e3ab0644eb7634ec"
       ],
-      "start": 706.8399999999995,
-      "end": 707.7599999999994,
+      "start": 706.1999999999995,
+      "end": 707.1199999999994,
       "startOffset": 0,
       "endOffset": 9,
       "text": "Fünftens."
@@ -2309,8 +2323,8 @@
       "blockIds": [
         "b-e3ab0644eb7634ec"
       ],
-      "start": 707.9599999999995,
-      "end": 715.8799999999994,
+      "start": 707.3199999999995,
+      "end": 715.2399999999994,
       "startOffset": 10,
       "endOffset": 108,
       "text": "Aufgaben: Wer übernimmt Recherche, Outreach, Aktionen, Dokumentation, Medien und Politikgespräche?"
@@ -2320,8 +2334,8 @@
       "blockIds": [
         "b-acc76339a50fcb8d"
       ],
-      "start": 715.8799999999994,
-      "end": 716.6799999999994,
+      "start": 715.2399999999994,
+      "end": 716.0399999999994,
       "startOffset": 0,
       "endOffset": 10,
       "text": "Sechstens."
@@ -2331,8 +2345,8 @@
       "blockIds": [
         "b-acc76339a50fcb8d"
       ],
-      "start": 717.0799999999995,
-      "end": 723.4799999999994,
+      "start": 716.4399999999995,
+      "end": 722.8399999999995,
       "startOffset": 11,
       "endOffset": 105,
       "text": "Rhythmus: Wann trifft sich die Gruppe, wann wird öffentlich kommuniziert, wann wird evaluiert?"
@@ -2342,8 +2356,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 723.4799999999994,
-      "end": 725.2799999999994,
+      "start": 722.8399999999995,
+      "end": 724.6399999999994,
       "startOffset": 0,
       "endOffset": 21,
       "text": "Frage zum Nachdenken."
@@ -2353,8 +2367,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 725.5599999999995,
-      "end": 728.4799999999994,
+      "start": 724.9199999999995,
+      "end": 727.8399999999995,
       "startOffset": 22,
       "endOffset": 70,
       "text": "Welche Schritte gehören zu einem Einzelgespräch?"
@@ -2364,8 +2378,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 728.7599999999994,
-      "end": 731.0799999999995,
+      "start": 728.1199999999994,
+      "end": 730.4399999999995,
       "startOffset": 71,
       "endOffset": 107,
       "text": "Herausfinden, was die Person bewegt."
@@ -2375,8 +2389,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 731.4799999999994,
-      "end": 733.7999999999995,
+      "start": 730.8399999999995,
+      "end": 733.1599999999995,
       "startOffset": 108,
       "endOffset": 141,
       "text": "Euren Plan zum Erfolg vorstellen."
@@ -2386,8 +2400,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 734.0399999999994,
-      "end": 736.3599999999994,
+      "start": 733.3999999999994,
+      "end": 735.7199999999995,
       "startOffset": 142,
       "endOffset": 182,
       "text": "Selbst den Großteil des Gesprächs reden."
@@ -2397,8 +2411,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 736.7599999999994,
-      "end": 739.3199999999995,
+      "start": 736.1199999999994,
+      "end": 738.6799999999995,
       "startOffset": 183,
       "endOffset": 228,
       "text": "Einen konkreten nächsten Schritt vereinbaren."
@@ -2408,8 +2422,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 739.7999999999995,
-      "end": 741.5599999999995,
+      "start": 739.1599999999995,
+      "end": 740.9199999999995,
       "startOffset": 229,
       "endOffset": 256,
       "text": "Nimm dir einen Moment Zeit."
@@ -2419,8 +2433,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 744.8799999999994,
-      "end": 748.3599999999994,
+      "start": 744.2399999999994,
+      "end": 747.7199999999995,
       "startOffset": 257,
       "endOffset": 302,
       "text": "Antwort: Herausfinden, was die Person bewegt."
@@ -2430,8 +2444,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 748.5599999999995,
-      "end": 750.8399999999995,
+      "start": 747.9199999999995,
+      "end": 750.1999999999995,
       "startOffset": 303,
       "endOffset": 336,
       "text": "Euren Plan zum Erfolg vorstellen."
@@ -2441,8 +2455,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 751.0399999999994,
-      "end": 753.5999999999995,
+      "start": 750.3999999999994,
+      "end": 752.9599999999995,
       "startOffset": 337,
       "endOffset": 382,
       "text": "Einen konkreten nächsten Schritt vereinbaren."
@@ -2452,8 +2466,8 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 754.0799999999995,
-      "end": 754.7199999999995,
+      "start": 753.4399999999995,
+      "end": 754.0799999999995,
       "startOffset": 383,
       "endOffset": 391,
       "text": "Richtig!"
@@ -2463,11 +2477,44 @@
       "blockIds": [
         "b-9733cdff1dd43f24"
       ],
-      "start": 755.1199999999994,
-      "end": 762.2399999999994,
+      "start": 754.4799999999994,
+      "end": 761.5999999999995,
       "startOffset": 392,
       "endOffset": 499,
       "text": "Erst zuhören, dann euren Plan zum Erfolg vorstellen und immer einen konkreten nächsten Schritt vereinbaren."
+    },
+    {
+      "sentenceId": "b-3eb965bc575d6b75-s1",
+      "blockIds": [
+        "b-3eb965bc575d6b75"
+      ],
+      "start": 761.5999999999995,
+      "end": 763.4399999999995,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "Wie entsteht Veränderung?"
+    },
+    {
+      "sentenceId": "b-48bc506afb656d77-s1",
+      "blockIds": [
+        "b-48bc506afb656d77"
+      ],
+      "start": 763.4399999999995,
+      "end": 768.5999999999995,
+      "startOffset": 0,
+      "endOffset": 79,
+      "text": "Welche Wege gibt es, politische und gesellschaftliche Veränderungen anzustoßen?"
+    },
+    {
+      "sentenceId": "b-48bc506afb656d77-s2",
+      "blockIds": [
+        "b-48bc506afb656d77"
+      ],
+      "start": 768.8799999999995,
+      "end": 779.0399999999995,
+      "startOffset": 80,
+      "endOffset": 246,
+      "text": "Sebastian Raho und Alec Hager von Wir machen Wien stellen verschiedene Theorien des Wandels vor und zeigen, wie sie bei der Entwicklung einer Strategie helfen können."
     }
   ]
 }

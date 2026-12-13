@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "03d748d0e7adf6583a3a",
+  "revision": "67b85b39baae988f6a38",
   "chapterId": "en/04",
   "cues": [
     {
@@ -562,6 +562,27 @@
       "end": 722.4,
       "blockIds": [
         "b-080a4e956e20de60"
+      ]
+    },
+    {
+      "start": 722.4,
+      "end": 724.24,
+      "blockIds": [
+        "b-35c1316118979923"
+      ]
+    },
+    {
+      "start": 724.24,
+      "end": 736.32,
+      "blockIds": [
+        "b-be9b9be572011f74"
+      ]
+    },
+    {
+      "start": 736.32,
+      "end": 738.1600000000001,
+      "blockIds": [
+        "b-dddb2a08891928f2"
       ]
     }
   ],
@@ -2424,6 +2445,50 @@
       "startOffset": 314,
       "endOffset": 393,
       "text": "Listen first, share your plan to win, and always end with a concrete next step."
+    },
+    {
+      "sentenceId": "b-35c1316118979923-s1",
+      "blockIds": [
+        "b-35c1316118979923"
+      ],
+      "start": 722.4,
+      "end": 724.24,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "How does change happen?"
+    },
+    {
+      "sentenceId": "b-be9b9be572011f74-s1",
+      "blockIds": [
+        "b-be9b9be572011f74"
+      ],
+      "start": 724.24,
+      "end": 727.6,
+      "startOffset": 0,
+      "endOffset": 51,
+      "text": "How can we bring about political and social change?"
+    },
+    {
+      "sentenceId": "b-be9b9be572011f74-s2",
+      "blockIds": [
+        "b-be9b9be572011f74"
+      ],
+      "start": 727.84,
+      "end": 736.32,
+      "startOffset": 52,
+      "endOffset": 186,
+      "text": "Sebastian Raho and Alec Hager from Wir machen Wien introduce different theories of change and show how they can help shape a strategy."
+    },
+    {
+      "sentenceId": "b-dddb2a08891928f2-s1",
+      "blockIds": [
+        "b-dddb2a08891928f2"
+      ],
+      "start": 736.32,
+      "end": 738.1600000000001,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "The video is in German."
     }
   ]
 }

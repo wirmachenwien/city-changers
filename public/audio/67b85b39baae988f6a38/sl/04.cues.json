@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "03d748d0e7adf6583a3a",
+  "revision": "67b85b39baae988f6a38",
   "chapterId": "sl/04",
   "cues": [
     {
@@ -562,6 +562,27 @@
       "end": 779.52,
       "blockIds": [
         "b-f49ff6a44321510e"
+      ]
+    },
+    {
+      "start": 779.52,
+      "end": 781.4399999999999,
+      "blockIds": [
+        "b-65cdaaf8a36e6f1a"
+      ]
+    },
+    {
+      "start": 781.4399999999999,
+      "end": 796.8,
+      "blockIds": [
+        "b-8b8035ddf698f040"
+      ]
+    },
+    {
+      "start": 796.8,
+      "end": 798.4799999999999,
+      "blockIds": [
+        "b-2a97a5e3f1973eb9"
       ]
     }
   ],
@@ -2446,6 +2467,50 @@
       "startOffset": 342,
       "endOffset": 440,
       "text": "Najprej prisluhnite, predstavite načrt za uspeh in vedno končajte s konkretnim naslednjim korakom."
+    },
+    {
+      "sentenceId": "b-65cdaaf8a36e6f1a-s1",
+      "blockIds": [
+        "b-65cdaaf8a36e6f1a"
+      ],
+      "start": 779.52,
+      "end": 781.4399999999999,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "Kako nastanejo spremembe?"
+    },
+    {
+      "sentenceId": "b-8b8035ddf698f040-s1",
+      "blockIds": [
+        "b-8b8035ddf698f040"
+      ],
+      "start": 781.4399999999999,
+      "end": 784.9599999999999,
+      "startOffset": 0,
+      "endOffset": 54,
+      "text": "Kako lahko spodbudimo politične in družbene spremembe?"
+    },
+    {
+      "sentenceId": "b-8b8035ddf698f040-s2",
+      "blockIds": [
+        "b-8b8035ddf698f040"
+      ],
+      "start": 785.4399999999999,
+      "end": 796.8,
+      "startOffset": 55,
+      "endOffset": 218,
+      "text": "Sebastian Raho in Alec Hager iz organizacije Wir machen Wien predstavita različne teorije sprememb in pokažeta, kako nam lahko pomagajo pri oblikovanju strategije."
+    },
+    {
+      "sentenceId": "b-2a97a5e3f1973eb9-s1",
+      "blockIds": [
+        "b-2a97a5e3f1973eb9"
+      ],
+      "start": 796.8,
+      "end": 798.4799999999999,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Posnetek je v nemščini."
     }
   ]
 }

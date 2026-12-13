@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "granularity": "sentence",
-  "revision": "03d748d0e7adf6583a3a",
+  "revision": "67b85b39baae988f6a38",
   "chapterId": "de/05",
   "cues": [
     {
@@ -549,7 +549,7 @@
         "b-417bf01ee93c981c"
       ],
       "start": 47.28,
-      "end": 50.24,
+      "end": 50.28,
       "startOffset": 0,
       "endOffset": 48,
       "text": "Fragt Menschen direkt, wie sie einen Ort nutzen."
@@ -559,11 +559,11 @@
       "blockIds": [
         "b-417bf01ee93c981c"
       ],
-      "start": 50.480000000000004,
+      "start": 50.56,
       "end": 65.52,
       "startOffset": 49,
-      "endOffset": 274,
-      "text": "Als Prostorož Besucher:innen des Universitätsklinikums Ljubljana nach ihrer Anreise fragte, war die Antwort eindeutig: 64 % kamen mit dem Auto – ein starker Ausgangspunkt für eine Diskussion über Erreichbarkeit und Mobilität."
+      "endOffset": 271,
+      "text": "Als Prostorož Besucher:innen des Universitätsklinikums Ljubljana nach ihrer Anreise fragte, war die Antwort eindeutig: 64 % kamen ohne Auto – ein starker Ausgangspunkt für eine Diskussion über Erreichbarkeit und Mobilität."
     },
     {
       "sentenceId": "b-e314b149747b4846-s1",
