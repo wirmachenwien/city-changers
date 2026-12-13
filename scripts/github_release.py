@@ -100,7 +100,10 @@ def validate_assets(remote, expected):
         raise ValueError("Release not found")
     assets = {asset["name"]: asset for asset in remote["assets"]}
     if len(assets) != len(remote["assets"]) or set(assets) != set(expected):
-        raise ValueError("Release attachment inventory does not match")
+        missing = sorted(set(expected) - set(assets))
+        unexpected = sorted(set(assets) - set(expected))
+        duplicates = len(remote["assets"]) - len(assets)
+        raise ValueError(f"Release attachment inventory does not match: missing={missing}, unexpected={unexpected}, duplicates={duplicates}")
     for name, record in expected.items():
         asset = assets[name]
         if asset.get("size") != record["bytes"] or asset.get("digest") != f"sha256:{record['sha256']}":

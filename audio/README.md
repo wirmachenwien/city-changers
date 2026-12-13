@@ -204,9 +204,12 @@ do not republish narration. The brand publisher can use committed originals;
 audio uploads explicitly use the complete local `public/audio/` handoff instead
 (including the ignored MP3/M4B files, not private assembly intermediates).
 There is no paid generation, assembly or upload in normal site builds, dev or CI.
-Deployment verifies the committed public release and MP3 range responses before
-uploading Pages. Publish an edition **before pushing its manifest to main**;
-the deployment gate deliberately rejects unpublished/mismatched releases.
+PR CI and deployment share the same public release and MP3 range verification.
+An unpublished draft or incomplete/mismatched release fails the PR `build` check;
+PR verification never uploads anything or needs private recordings. Publish the
+edition, rerun PR checks and wait for green **before merging its manifest to main**.
+Deployment rechecks immediately before uploading Pages. Do not merge based only
+on local checks or while publication is still running.
 Audio **freshness** is not a deployment gate: PR and deployment checks use
 `audio:check --allow-missing --allow-stale --report` to show a warning and a
 workflow summary listing affected chapters and language audiobooks. Existing

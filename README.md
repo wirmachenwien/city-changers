@@ -100,9 +100,22 @@ For a prepared audio edition, also run `pnpm run audio:check` and
 
 ## Deployment and analytics
 
-Pull requests run CI checks. Pushes to `main` build and deploy GitHub Pages,
-publish or reuse the matching brand release, and verify any referenced audio
-release. Deployment never generates narration or uploads an audio edition.
+Pull requests and pushes to `main` use the same validation pipeline in
+`.github/actions/validate-site/action.yml`: public audio release verification,
+design validation, production build and regression tests. Draft, missing or
+incomplete audio releases fail PR checks before building. Publish audio first,
+then rerun PR checks; a green offline build alone is not release readiness.
+Verification is read-only and uses the workflow's read-only token on PRs,
+including forks; it never requires narration credentials or local recordings.
+Main rechecks the release immediately before uploading Pages, publishes or reuses
+the matching brand release, and deploys. Deployment never generates narration
+or uploads an audio edition.
+
+Protect `main` with required `build` checks (GitHub Actions), strict up-to-date
+branches and required PRs, enforced for administrators too. Do not bypass these
+checks. The parity regression test guards the shared pipeline and deployment
+ordering. These gates prevent the green-PR/unpublished-audio failure; external
+GitHub outages, permissions changes or deleted releases can still fail deployment.
 
 Cookieless [Plausible](https://plausible.io) tracking is production-only. Set the
 repository variables `PLAUSIBLE_DOMAIN` and `PLAUSIBLE_SCRIPT_SRC` (the site's
