@@ -25,7 +25,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      audio_status: ${{ steps.audio-check.outputs.status }}
+      audio_status: ${{ steps.validation.outputs.audio_status }}
     permissions:
       contents: write
       pages: read
@@ -36,68 +36,18 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Set up toolchain
-        uses: ./.github/actions/setup
-
-      - name: Validate committed design assets and prepare previews
-        uses: ./.github/actions/design
-        with:
-          force-full: ${{ inputs.full_design_validation || false }}
-
-      - name: Compute handbook export cache key
-        id: export-cache
-        shell: bash
-        run: |
-          toolchain="$(python3 -V; python3 -m pip freeze | LC_ALL=C sort; node --version)"
-          echo "toolchain=$(printf '%s' "$toolchain" | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
-
-      - name: Restore handbook export cache
-        uses: actions/cache@v4
-        with:
-          path: design/.cache/downloads
-          key: handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-${{ steps.export-cache.outputs.toolchain }}-${{ hashFiles('src/content/book/**', 'src/content/pages/**', 'src/data/**', 'src/assets/**', 'src/styles/**', 'scripts/handbook/**', 'scripts/bin/build-pdf.py', 'scripts/bin/build-epub.py', 'scripts/bin/build-downloads.mjs', 'scripts/bin/drawn-paths.mjs', 'scripts/bin/render-math.mjs', 'design/elements/**', 'design/colors.json', 'handbook.config.ts', 'pnpm-lock.yaml', 'requirements.txt', 'design/requirements.txt') }}
-          restore-keys: |
-            handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-
-
       - name: Set up GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Check derived config files are in sync
-        run: pnpm run check:config
-
-      - name: Check bookmark behavior and titles
-        run: node --test scripts/tests/bookmark*.test.mjs
-
-      - name: Check popup positioning and footnote navigation
-        run: node --test scripts/tests/content-popup.test.mjs scripts/tests/footnote-popups.test.mjs
-
-      - name: Check color registry, generated outputs and contrast
-        run: pnpm run colors:check && node --test scripts/tests/colors.test.mjs
-
-      - name: Check committed audio integrity and report freshness (no generation or uploads)
-        id: audio-check
-        run: pnpm run audio:check --allow-missing --allow-stale --report
-
-      - name: Build static site, PDFs, EPUBs and search index
-        run: pnpm run build
+      - name: Validate production site
+        id: validation
+        uses: ./.github/actions/validate-site
+        with:
+          force-full: ${{ inputs.full_design_validation || false }}
         env:
-          # Plausible analytics (self-hosted): set as repository Variables
-          # (Settings → Secrets and variables → Actions → Variables).
-          # PLAUSIBLE_DOMAIN is the site identifier registered in Plausible
-          # (data-domain); PLAUSIBLE_SCRIPT_SRC is the full script URL on the
-          # self-hosted instance (site-specific pa-….js installation URL).
-          # Unset values leave tracking disabled without failing the build.
+          GH_TOKEN: ${{ github.token }}
           PLAUSIBLE_DOMAIN: ${{ vars.PLAUSIBLE_DOMAIN }}
           PLAUSIBLE_SCRIPT_SRC: ${{ vars.PLAUSIBLE_SCRIPT_SRC }}
-
-      - name: Test audio code and rendered audio availability
-        run: pnpm run audio:test
-
-      - name: Check translations, links, sitemap and search index
-        run: pnpm run check:site
-
-      - name: Check glossary term coverage and dictionary sync
-        run: pnpm run check:glossary
 
       - name: Publish or reuse matching brand release
         run: python3 design/scripts/publish-brand-release.py

@@ -1,0 +1,84 @@
+name: Validate production site
+description: Identical read-only release readiness, build and regression gates for PRs and production
+inputs:
+  force-full:
+    description: Run every design and motion check
+    default: 'false'
+outputs:
+  audio_status:
+    description: Audio freshness report for the post-deploy reminder
+    value: ${{ steps.audio-check.outputs.status }}
+runs:
+  using: composite
+  steps:
+    - name: Set up toolchain
+      uses: ./.github/actions/setup
+
+    - name: Guard PR and production validation parity
+      shell: bash
+      run: node --test scripts/tests/ci-pipeline.test.mjs
+
+    - name: Verify referenced audio release (read-only; no generation or uploads)
+      shell: bash
+      run: pnpm run audio:release --verify --allow-missing --allow-stale
+
+    - name: Validate committed design assets and prepare previews
+      uses: ./.github/actions/design
+      with:
+        force-full: ${{ inputs.force-full }}
+
+    - name: Compute handbook export cache key
+      id: export-cache
+      shell: bash
+      run: |
+        toolchain="$(python3 -V; python3 -m pip freeze | LC_ALL=C sort; node --version)"
+        echo "toolchain=$(printf '%s' "$toolchain" | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+
+    - name: Restore handbook export cache
+      uses: actions/cache@v4
+      with:
+        path: design/.cache/downloads
+        key: handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-${{ steps.export-cache.outputs.toolchain }}-${{ hashFiles('src/content/book/**', 'src/content/pages/**', 'src/data/**', 'src/assets/**', 'src/styles/**', 'scripts/handbook/**', 'scripts/bin/build-pdf.py', 'scripts/bin/build-epub.py', 'scripts/bin/build-downloads.mjs', 'scripts/bin/drawn-paths.mjs', 'scripts/bin/render-math.mjs', 'design/elements/**', 'design/colors.json', 'handbook.config.ts', 'pnpm-lock.yaml', 'requirements.txt', 'design/requirements.txt') }}
+        restore-keys: |
+          handbook-exports-${{ runner.os }}-${{ github.event_name == 'pull_request' && 'pr' || 'prod' }}-
+
+    - name: Check color registry, generated outputs and contrast
+      shell: bash
+      run: pnpm run colors:check && node --test scripts/tests/colors.test.mjs
+
+    - name: Check derived config files are in sync
+      shell: bash
+      run: pnpm run check:config
+
+    - name: Check theme behavior without a browser
+      shell: bash
+      run: node --test scripts/tests/theme.test.mjs
+
+    - name: Check bookmark behavior and titles
+      shell: bash
+      run: node --test scripts/tests/bookmark*.test.mjs
+
+    - name: Check popup positioning and footnote navigation
+      shell: bash
+      run: node --test scripts/tests/content-popup.test.mjs scripts/tests/footnote-popups.test.mjs
+
+    - name: Check committed audio integrity and report freshness
+      id: audio-check
+      shell: bash
+      run: pnpm run audio:check --allow-missing --allow-stale --report
+
+    - name: Build static site, PDFs, EPUBs and search index
+      shell: bash
+      run: pnpm run build
+
+    - name: Test audio code and rendered audio availability
+      shell: bash
+      run: pnpm run audio:test
+
+    - name: Check translations, links, sitemap and search index
+      shell: bash
+      run: pnpm run check:site
+
+    - name: Check glossary term coverage and dictionary sync
+      shell: bash
+      run: pnpm run check:glossary

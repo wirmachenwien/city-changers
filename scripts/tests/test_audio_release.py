@@ -132,6 +132,10 @@ class ReleaseTest(unittest.TestCase):
             self.assertEqual([Path(file).name for file in upload[5:]], ["audio-release.json"])
             self.assertNotIn("--clobber", upload)
 
+    def test_inventory_mismatch_names_missing_and_unexpected_attachments(self):
+        with self.assertRaisesRegex(ValueError, r"missing=\['missing.mp3'\].*unexpected=\['extra.mp3'\].*duplicates=0"):
+            RELEASE.validate_assets({"assets": [{"name": "extra.mp3"}]}, {"missing.mp3": {}})
+
     def test_resume_requires_manual_deletion_of_unfinished_attachments(self):
         for state in ["starter", "uploading", None]:
             with self.subTest(state=state), tempfile.TemporaryDirectory() as directory:
@@ -326,6 +330,26 @@ class ReleaseTest(unittest.TestCase):
                 AUDIO.run(verify=True, allow_stale=True)
                 self.assertIn('--allow-stale', AUDIO.checked.call_args.args)
                 publish.assert_not_called()
+
+    def test_verify_rejects_complete_or_incomplete_drafts_and_prereleases_before_ranges(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "audio").mkdir()
+            release = {"repository": "test/repo", "tag": "audio-test", "edition": {}, "fingerprint": "test", "url": "https://example.com/release", "assets": []}
+            metadata = json.dumps(release).encode()
+            (root / "audio/release.json").write_bytes(metadata)
+            complete = [{"name": AUDIO.METADATA, "size": len(metadata), "digest": "sha256:" + hashlib.sha256(metadata).hexdigest()}]
+            for assets in [[], complete]:
+                for draft, prerelease in [(True, False), (False, True)]:
+                    remote = {"draft": draft, "prerelease": prerelease, "body": "Audio inventory SHA-256: test", "assets": assets}
+                    with self.subTest(draft=draft, assets=assets), patch.object(AUDIO, "ROOT", root), \
+                         patch.object(AUDIO, "checked", return_value="valid"), patch.object(AUDIO, "require_committed", return_value="commit"), \
+                         patch.object(AUDIO, "find_release", return_value=remote), patch.object(AUDIO, "range_check") as ranges, \
+                         patch.object(AUDIO, "publish_release") as publish:
+                        with self.assertRaisesRegex(ValueError, "still a draft/prerelease.*rerun PR checks before merging"):
+                            AUDIO.run(verify=True, allow_stale=True)
+                        publish.assert_not_called()
+                        ranges.assert_not_called()
 
 
     def test_publisher_stages_the_verified_public_audio_handoff_not_private_cache(self):
