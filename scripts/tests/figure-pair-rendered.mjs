@@ -7,8 +7,14 @@ test('chapter two publishes the street-design photos as one captioned responsive
   const html = readFileSync(new URL('../../dist/book/02-the-power-of-superblocks.html', import.meta.url), 'utf8');
   const { document } = parseHTML(html);
   const heading = document.querySelector('#design-your-street-together');
-  const figure = heading.nextElementSibling;
-  assert.ok(figure.matches('figure.figure--pair'));
+  assert.ok(heading, 'street-design section exists');
+  const section = [];
+  for (let node = heading.nextElementSibling; node && !node.matches('h1, h2'); node = node.nextElementSibling) {
+    section.push(node);
+  }
+  const figures = section.filter(node => node.matches('figure.figure--pair'));
+  assert.equal(figures.length, 1, 'street-design section contains one paired figure');
+  const [figure] = figures;
   assert.equal(figure.querySelectorAll('img').length, 2);
   assert.equal(figure.querySelectorAll('figcaption').length, 1);
   assert.match(figure.querySelector('figcaption').textContent, /Photos: Katrina Puke \/ Calle Libre/);
