@@ -51,6 +51,7 @@ from handbook.book import (
     title_page_details_html,
 )
 from handbook.media import figure_video_export_url
+from handbook.config import load_config
 from handbook.drawn import drawn_css, pdf_document
 from handbook.mdx import (
     CCBADGE_RE,
@@ -290,6 +291,15 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
             f'<span class="footnote-marker">{marker}</span> {url}</span>'
         )
 
+    # Resolve public downloads before collecting printed URL notes, using
+    # the same site/base as markdown_to_html's resource link rewrite.
+    config = load_config()
+    resource_base = (config["site"].rstrip("/") + "/" + config["base"].strip("/")).rstrip("/")
+    text = re.sub(
+        r'(?<!!)\[([^\]\n]+)\]\(/resources/',
+        lambda m: f'[{m.group(1)}]({resource_base}/resources/',
+        text,
+    )
     text = LINK_RE.sub(link_note, text)
     text = re.sub(
         r"<figcaption>(.*?)</figcaption>",

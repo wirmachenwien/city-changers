@@ -88,12 +88,27 @@ test('development invalidates on same-size media corruption, deletion and manife
 });
 
 test('missing or stale chapters hide audiobook downloads using the same readiness as the frontpage', () => {
-  for (const change of ['missing', 'sourceHash', 'scriptHash', 'assemblyHash']) {
+  for (const change of ['missing', 'scriptHash', 'assemblyHash', 'title', 'cueSchemaVersion']) {
     const f = fixture();
     if (change === 'missing') f.manifest.chapters = [];
     else f.manifest.chapters[0][change] = 'old';
     f.write('audio/published.json', f.manifest);
     assert.equal(f.audioPublication().audiobooks.length, 0, change);
+  }
+});
+
+test('screen-only source and plan changes preserve existing chapter and audiobook playback', () => {
+  for (const dev of [true, false]) {
+    const f = fixture(dev);
+    f.plan.chapters[0].sourceHash = hash('updated materials, URLs, images and formatting');
+    f.plan.chapters[0].pageUrl = '/book/en/new-route.html';
+    f.plan.planHash = hash('new plan with unchanged narration');
+    const original = JSON.stringify(f.manifest);
+    const publication = f.audioPublication();
+    assert.equal(publication.chapters.length, 1);
+    assert.equal(publication.audiobooks.length, 1);
+    assert.equal(publication.chapters[0].revision, f.chapter.revision);
+    assert.equal(JSON.stringify(f.manifest), original, 'Do not rewrite published provenance');
   }
 });
 

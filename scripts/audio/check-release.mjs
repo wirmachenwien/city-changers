@@ -7,7 +7,7 @@ import { validateReleaseInventory } from './release.mjs';
 import { validateSentenceCues } from './sentence-cues.mjs';
 import { validateCues } from './media.mjs';
 import { audiobookMetadataHash } from './audiobook-metadata.mjs';
-import { outputProcessingValid, audiobookSequenceMatches } from './output-identity.mjs';
+import { outputProcessingValid, audiobookSequenceMatches, chapterOutputMatches } from './output-identity.mjs';
 import { audioFreshnessSummary } from './freshness-report.mjs';
 
 export function inspectAudioRelease({ allowMissing = false } = {}) {
@@ -47,8 +47,7 @@ export function inspectAudioRelease({ allowMissing = false } = {}) {
 export function audioFreshness(plan, publication, edition) {
   const chapters = plan.chapters.filter(chapter => {
     const track = publication?.chapters.find(c => c.id === chapter.id);
-    return !track || track.sourceHash !== chapter.sourceHash || track.scriptHash !== chapter.scriptHash ||
-      track.assemblyHash !== chapter.assemblyHash || track.pageUrl !== chapter.pageUrl || !outputProcessingValid(track, plan.config.processing);
+    return !chapterOutputMatches(track, chapter, plan.config.processing);
   }).map(c => ({ id: c.id, title: c.title, lang: c.lang }));
   const languages = [...new Set(plan.chapters.map(c => c.lang))];
   const audiobooks = languages.filter(lang => {
@@ -57,7 +56,9 @@ export function audioFreshness(plan, publication, edition) {
     return chapters.some(c => c.lang === lang) || !book || book.metadataHash !== audiobookMetadataHash(plan, lang) ||
       !outputProcessingValid(book, plan.config.processing) || !audiobookSequenceMatches(book, expected);
   });
-  const configurationChanged = !publication || publication.planHash !== plan.planHash ||
+  // The detailed output checks above replace the broad plan-hash comparison.
+  // Keep the published hashes intact as a record of what was originally built.
+  const configurationChanged = !publication ||
     JSON.stringify(edition) !== JSON.stringify(read('audio/edition.json')) ||
     publication.chapters.length !== plan.chapters.length || publication.audiobooks.length !== languages.length;
   return { stale: configurationChanged || chapters.length > 0 || audiobooks.length > 0, configurationChanged, chapters, audiobooks };

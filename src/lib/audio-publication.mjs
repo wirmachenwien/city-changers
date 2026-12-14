@@ -5,7 +5,7 @@ import { artifactPattern } from '../../scripts/audio/release.mjs';
 import { base as siteBase } from '../../handbook.config.ts';
 import { audiobookMetadataHash, hasAudiobookMetadata } from '../../scripts/audio/audiobook-metadata.mjs';
 import { audioInputSignature } from '../../scripts/audio/input-signature.mjs';
-import { outputProcessingValid, audiobookSequenceMatches } from '../../scripts/audio/output-identity.mjs';
+import { outputProcessingValid, audiobookSequenceMatches, chapterOutputMatches } from '../../scripts/audio/output-identity.mjs';
 
 // Cached per build, and between development renders until any input changes.
 export function createAudioPublication({ dev = false, loadPlan = makePlan, resolvePath = path,
@@ -40,9 +40,8 @@ export function createAudioPublication({ dev = false, loadPlan = makePlan, resol
     };
     const chapters = manifest.chapters.filter(track => {
       const chapter = plan.chapters.find(c => c.id === track.id);
-      return chapter && track.cueSchemaVersion === 2 && chapter.sourceHash === track.sourceHash && chapter.scriptHash === track.scriptHash && chapter.assemblyHash === track.assemblyHash &&
+      return chapterOutputMatches(track, chapter, plan.config.processing) &&
         Number.isFinite(track.duration) && track.duration > 0 &&
-        outputProcessingValid(track, plan.config.processing) &&
         (dev || track.track?.url?.startsWith('https://')) &&
         [track.track, track.cues].every(localArtifactValid);
     });

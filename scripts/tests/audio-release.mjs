@@ -78,14 +78,71 @@ test('release gate rejects stale encoders even after a global plan-hash update',
   assert.equal(result.status, 0, result.stderr);
 });
 
+test('published audio survives screen-only edits without rewriting any release artifacts', () => {
+  const plan = makePlan();
+  const published = JSON.parse(readFileSync('audio/published.json', 'utf8'));
+  const root = temporary();
+  const files = ['audio/config.json', 'audio/edition.json', 'audio/blocks.json', 'audio/overrides.json',
+    'audio/sentence-timing-corrections.json', 'audio/published.json', 'audio/release.json',
+    'src/data/works.json', 'src/data/glossary.json', plan.config.metadata.cover,
+    ...plan.chapters.map(c => `src/content/book/${c.id}.mdx`), ...published.chapters.map(c => `public/audio/${c.cues.file}`)];
+  for (const file of files) {
+    mkdirSync(join(root, file, '..'), { recursive: true });
+    copyFileSync(file, join(root, file));
+  }
+  const script = `
+    import {makePlan} from ${JSON.stringify(new URL('../audio/plan.mjs', import.meta.url).href)};
+    import {checkAudioRelease} from ${JSON.stringify(new URL('../audio/check-release.mjs', import.meta.url).href)};
+    import {checkRelease} from ${JSON.stringify(new URL('../audio/media.mjs', import.meta.url).href)};
+    import {createAudioPublication} from ${JSON.stringify(new URL('../../src/lib/audio-publication.mjs', import.meta.url).href)};
+    import {readFileSync,writeFileSync} from 'node:fs';
+    import assert from 'node:assert/strict';
+    const original=readFileSync('audio/published.json','utf8');
+    const inventory=readFileSync('audio/release.json','utf8');
+    const before=makePlan();
+    checkAudioRelease();
+    for (const lang of ['de','en','sl']) {
+      const file='src/content/book/'+lang+'/02.mdx';
+      let source=readFileSync(file,'utf8');
+      source=source.replace('\\n# ', '\\n{/* A screen-only editorial comment. */}\\n\\n# ');
+      source=source.replace('https://www.radlobby.at/superblock-grundkarte','https://example.test/updated-map');
+      source+='\\n- [Additional slides](/resources/slideshows/monitoring-en.pdf) (PDF, English)\\n';
+      writeFileSync(file,source);
+    }
+    const after=makePlan();
+    assert.notEqual(after.planHash,before.planHash,'Audit provenance still tracks source changes');
+    for (const chapter of after.chapters) {
+      const prior=before.chapters.find(c=>c.id===chapter.id);
+      assert.equal(chapter.scriptHash,prior.scriptHash);
+      assert.equal(chapter.assemblyHash,prior.assemblyHash);
+    }
+    checkAudioRelease();
+    assert.deepEqual(checkRelease(after),[]);
+    const playback=createAudioPublication().audioPublication();
+    assert.equal(playback.chapters.length,21);
+    assert.equal(playback.audiobooks.length,3);
+    assert.equal(readFileSync('audio/published.json','utf8'),original);
+    assert.equal(readFileSync('audio/release.json','utf8'),inventory);
+    const file='src/content/book/en/02.mdx';
+    writeFileSync(file,readFileSync(file,'utf8').replace('## Materials','A new sentence that must be narrated.\\n\\n## Materials'));
+    assert.throws(()=>checkAudioRelease(),/stale.incomplete audio release/);
+    assert.equal(createAudioPublication().audioPublication().chapters.length,20);
+    const cue='public/audio/'+JSON.parse(original).chapters[0].cues.file;
+    writeFileSync(cue,readFileSync(cue,'utf8')+' ');
+    assert.throws(()=>checkAudioRelease({allowStale:true}),/invalid website artifact/);
+  `;
+  const result = spawnSync(process.execPath, ['--input-type=module', '-e', script], { cwd: root, encoding: 'utf8' });
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+});
+
 test('freshness identifies changed chapters and language books without requiring new recordings', () => {
   const plan = makePlan();
   const edition = JSON.parse(readFileSync('audio/edition.json', 'utf8'));
-  const pub = { planHash: plan.planHash, chapters: plan.chapters.map(c => ({ ...c, revision, processingHash: outputProcessingHash(plan.config.processing) })),
+  const pub = { planHash: plan.planHash, chapters: plan.chapters.map(c => ({ ...c, cueSchemaVersion: 2, revision, processingHash: outputProcessingHash(plan.config.processing) })),
     audiobooks: [...new Set(plan.chapters.map(c => c.lang))].map(lang => ({ lang, revision, metadataHash: audiobookMetadataHash(plan, lang),
       processingHash: outputProcessingHash(plan.config.processing), chapterIds: plan.chapters.filter(c => c.lang === lang).map(c => c.id) })) };
   assert.equal(audioFreshness(plan, pub, edition).stale, false);
-  pub.chapters[0].sourceHash = hash('old source');
+  pub.chapters[0].scriptHash = hash('old narration');
   const stale = audioFreshness(plan, pub, edition);
   assert.deepEqual(stale.chapters.map(c => c.id), [plan.chapters[0].id]);
   assert.deepEqual(stale.audiobooks, [plan.chapters[0].lang]);
@@ -94,6 +151,31 @@ test('freshness identifies changed chapters and language books without requiring
   assert.equal(missing.chapters.length, plan.chapters.length);
   assert.equal(missing.audiobooks.length, 3);
   assert.equal(missing.stale, true);
+});
+
+test('freshness ignores source and plan provenance but still checks every output dependency', () => {
+  const plan = makePlan();
+  const edition = JSON.parse(readFileSync('audio/edition.json', 'utf8'));
+  const pub = { planHash: hash('previous plan'), chapters: plan.chapters.map(c => ({ ...c, sourceHash: hash('previous source'),
+    pageUrl: '/previous-route.html', cueSchemaVersion: 2, revision, processingHash: outputProcessingHash(plan.config.processing) })),
+    audiobooks: [...new Set(plan.chapters.map(c => c.lang))].map(lang => ({ lang, revision, metadataHash: audiobookMetadataHash(plan, lang),
+      processingHash: outputProcessingHash(plan.config.processing), chapterIds: plan.chapters.filter(c => c.lang === lang).map(c => c.id) })) };
+  const original = JSON.stringify(pub);
+  assert.equal(audioFreshness(plan, pub, edition).stale, false);
+  assert.equal(JSON.stringify(pub), original);
+  for (const field of ['scriptHash', 'assemblyHash', 'title', 'cueSchemaVersion', 'processingHash']) {
+    const changed = structuredClone(pub);
+    changed.chapters[0][field] = 'changed';
+    const stale = audioFreshness(plan, changed, edition);
+    assert.deepEqual(stale.chapters.map(c => c.id), [plan.chapters[0].id], field);
+    assert.deepEqual(stale.audiobooks, [plan.chapters[0].lang], field);
+  }
+  for (const field of ['metadataHash', 'processingHash', 'chapterIds']) {
+    const changed = structuredClone(pub);
+    changed.audiobooks[0][field] = field === 'chapterIds' ? [] : 'changed';
+    assert.deepEqual(audioFreshness(plan, changed, edition).audiobooks, [pub.audiobooks[0].lang], field);
+  }
+  assert.equal(audioFreshness(plan, pub, { ...edition, revision: (edition.revision ?? 0) + 1 }).stale, true);
 });
 
 test('CI reporting emits a warning, summary and machine-readable status without bypassing integrity', () => {

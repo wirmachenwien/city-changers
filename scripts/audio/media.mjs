@@ -7,7 +7,7 @@ import { resolveUnitPauses, retimeSentence, insertPcmPauses } from './pauses.mjs
 import { releaseInventory } from './release.mjs';
 import { prunePublicAudio } from './prune.mjs';
 import { audiobookMetadata, audiobookMetadataHash, hasAudiobookMetadata } from './audiobook-metadata.mjs';
-import { outputProcessingHash, outputProcessingValid, audiobookSequenceMatches } from './output-identity.mjs';
+import { outputProcessingHash, outputProcessingValid, audiobookSequenceMatches, chapterOutputMatches } from './output-identity.mjs';
 import { acquireAudioLock } from './lock.mjs';
 
 const staging = '.cache/audio/release';
@@ -255,7 +255,7 @@ export function checkRelease(plan, { strict = false, candidate = false, audioboo
     const track = manifest.chapters.find(c => c.id === chapter.id);
     if (!track) { issues.push(`${chapter.id}: missing (hidden)`); continue; }
     if (track.cueSchemaVersion !== 2) issues.push(`${chapter.id}: sentence cue upgrade required (hidden)`);
-    if (track.sourceHash !== chapter.sourceHash || track.scriptHash !== chapter.scriptHash) issues.push(`${chapter.id}: stale (hidden)`);
+    if (!chapterOutputMatches(track, chapter, plan.config.processing)) issues.push(`${chapter.id}: stale (hidden)`);
     if (track.assemblyHash !== chapter.assemblyHash) issues.push(`${chapter.id}: assembly/pause settings stale (hidden)`);
     if (!outputProcessingValid(track, plan.config.processing)) issues.push(`${chapter.id}: encoder settings stale (hidden)`);
     const artifacts = [track.track, track.cues];
