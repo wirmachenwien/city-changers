@@ -18,7 +18,44 @@ function page(lang, chapter) {
   return parseHTML(read(`dist/${folder}/${chapterUrlSlug(chapter, title)}.html`)).document.querySelector('main');
 }
 
+const chapterSlideshows = {
+  '02': ['start-superblock-initiative-en.pdf', 'playful-interventions-en.pdf'],
+  '03': ['tactical-urbanism-de.pdf', 'street-design-workshop-de.pdf'],
+  '04': ['organising-for-change-en.pdf'],
+  '05': ['monitoring-en.pdf'],
+};
+
+test('all six supplementary slide PDFs are published unchanged', () => {
+  for (const file of Object.values(chapterSlideshows).flat()) {
+    const source = readFileSync(new URL(`../../public/resources/slideshows/${file}`, import.meta.url));
+    const published = readFileSync(new URL(`../../dist/resources/slideshows/${file}`, import.meta.url));
+    assert.equal(source.subarray(0, 5).toString(), '%PDF-');
+    assert.deepEqual(published, source, file);
+  }
+});
+
 for (const lang of languages) {
+  test(`${lang}: supplementary slides remain in chapter materials with PDF and language notes`, () => {
+    const heading = { de: 'Materialien', 'de-x-einfach': 'Materialien', en: 'Materials', sl: 'Gradiva' }[lang];
+    const languageNote = { de: /auf (Deutsch|Englisch)/, 'de-x-einfach': /auf (Deutsch|Englisch)/, en: /in (German|English)/, sl: /v (nemščini|angleščini)/ }[lang];
+    for (const [chapter, files] of Object.entries(chapterSlideshows)) {
+      const main = page(lang, chapter);
+      const materialsHeading = [...main.querySelectorAll('h2')].find(node => node.textContent.trim() === heading);
+      assert.ok(materialsHeading, `${chapter}: materials heading exists`);
+      const materials = materialsHeading.nextElementSibling;
+      assert.equal(materials.tagName, 'UL');
+      const links = [...main.querySelectorAll('a[href^="/resources/slideshows/"]')];
+      assert.deepEqual(links.map(link => link.getAttribute('href')), files.map(file => `/resources/slideshows/${file}`));
+      for (const link of links) {
+        assert.ok(materials.contains(link), 'slides are supplementary materials, not main chapter content');
+        const label = link.closest('li').textContent;
+        assert.match(label, /\(PDF, .+\)/);
+        assert.match(label, languageNote);
+        if (lang === 'de-x-einfach' && chapter === '03') assert.match(label, /nicht in Einfacher Sprache/);
+      }
+    }
+  });
+
   test(`${lang}: language picker separates German reading mode from language choices`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
