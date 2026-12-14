@@ -14,6 +14,17 @@ export function outputProcessingValid(item, processing) {
   return identity === outputProcessingHash(processing);
 }
 
+// sourceHash and planHash are provenance, not output identities: both include
+// screen-only content. Existing releases remain usable when their actual script,
+// timing/cues, embedded title and encoder settings still match. A page URL is
+// website metadata, not embedded audio metadata, so routing edits are safe too.
+export function chapterOutputMatches(track, chapter, processing) {
+  return Boolean(track && chapter && track.cueSchemaVersion === 2 &&
+    track.scriptHash === chapter.scriptHash && track.assemblyHash === chapter.assemblyHash &&
+    track.title === chapter.title &&
+    outputProcessingValid(track, processing));
+}
+
 export function audiobookSequenceMatches(book, chapters) {
   const ids = book.chapterIds ?? (knownLegacyOutput(book) ? legacy.audiobooks[book.lang].chapterIds : []);
   return ids.length === chapters.length && chapters.length > 0 &&

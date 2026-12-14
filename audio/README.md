@@ -37,6 +37,15 @@ Matching retained audio is reused automatically. Choose a budget from the curren
 plan; the example is not permission to spend.
 Footnotes are read in place, including inline `text` props and flow-level content;
 bibliographies and reference/material sections remain text-only.
+
+Audio freshness compares the narration script, cue/timing settings, embedded chapter
+title, encoding settings, audiobook metadata and chapter order. Changes only to
+materials, link destinations, images or formatting do not require preparation or
+republication when those output dependencies stay unchanged. Page URL changes alone
+also do not invalidate audio. Published source and plan hashes remain untouched
+as provenance, not freshness requirements. Real
+spoken-text or output changes still require an updated, verified audio edition.
+
 Standalone download prompts such as `[Download PDF](/resources/radar.pdf)`
 after a prose sentence are screen-only, including in glossary definitions.
 They do not invalidate retained narration; ordinary prose link labels are still read.
