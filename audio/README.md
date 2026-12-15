@@ -1,6 +1,7 @@
 # Book audio
 
-Static narration for 21 chapters (English, German, Slovenian), plus three M4B
+Static narration for 28 chapters (English, German, German in simple language,
+and Slovenian), plus four M4B
 audiobooks. Only explicit generation spends allowance—never builds or playback.
 
 ## Quick guide
@@ -65,7 +66,12 @@ multiple lines. Normalization preserves source positions and is idempotent;
 unknown component names fail instead of silently losing their semantics. This
 does not expand the prose-only list grammar above.
 
-- Omit `--chapter` to select the whole book, or use `--units ID,ID` for exact units.
+- Use `--language de-x-einfach` to select only the simple-German edition,
+  `--chapter ID` for one chapter, or `--units ID,ID` for exact units.
+  Omit all three selectors to select the complete catalogue.
+- Simple German keeps its own edition IDs, glossary, cues and downloads but uses
+  German narration rules and ElevenLabs language code `de`. With the same voice,
+  identical spoken units reuse existing German recordings without paid calls.
 - Add `--plan HASH` to reject unexpected plan changes.
 - Interactive runs ask for confirmation; non-interactive runs need `--yes`.
 
@@ -74,7 +80,8 @@ does not expand the prose-only list grammar above.
 ```sh
 pnpm run audio:prepare --chapter en/01  # One chapter: MP3 and cues
 pnpm run audio:prepare --language en    # All English chapters + English M4B
-pnpm run audio:prepare                    # Everything: 21 chapters + three M4Bs
+pnpm run audio:prepare --language de-x-einfach  # Simple-German chapters + M4B
+pnpm run audio:prepare                    # Everything: 28 chapters + four M4Bs
 ```
 
 Preparation is offline: it uses retained narration, makes no paid calls and
@@ -94,7 +101,7 @@ language's old M4B link; prepare the whole language to rebuild its audiobook.
 Each audiobook also records its metadata identity (localized title, narrator,
 author, rights and cover contents). Partial preparations discard preserved books
 whose metadata no longer matches, without discarding their chapter tracks.
-Releases require the complete catalogue and three audiobooks, not a partial
+Releases require the complete catalogue and four audiobooks, not a partial
 preparation. Unchanged inputs reuse the same revision and release identity.
 Changing a title or replacing cover contents creates a new immutable revision.
 Chapter-only preparation needs no audiobook metadata. If shared metadata is
@@ -259,7 +266,13 @@ Changing `assembly.reflectionPauseSeconds` requires reassembly, not new speech.
 Auditioned timing corrections belong in `audio/sentence-timing-corrections.json`:
 source-relative seconds, exact sentence text/IDs, source audio SHA-256 and a
 review reason. They change edition freshness, not narration cache keys. A changed
-source recording or sentence fails closed. Never edit raw provider alignment.
+  source recording or sentence fails closed. Never edit raw provider alignment.
+
+Terminal provider timestamps may overrun decoded audio by at most 80 ms. Assembly
+bounds those ends to the audio duration and records the adjustment; only trailing
+punctuation/whitespace may also start inside that overrun. Spoken-character starts,
+interior overruns and larger errors still fail closed. Original recordings and
+provider alignments stay unchanged.
 
 ## Safety and useful checks
 

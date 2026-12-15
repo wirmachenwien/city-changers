@@ -1,0 +1,3487 @@
+{
+  "schemaVersion": 2,
+  "granularity": "sentence",
+  "revision": "a42be500bb5d5408b495",
+  "chapterId": "de-x-einfach/04",
+  "cues": [
+    {
+      "start": 0,
+      "end": 4.4,
+      "blockIds": [
+        "b-4e6bdee449b127d1"
+      ]
+    },
+    {
+      "start": 4.4,
+      "end": 17.52,
+      "blockIds": [
+        "b-45e637815e945d12"
+      ]
+    },
+    {
+      "start": 17.52,
+      "end": 29.92,
+      "blockIds": [
+        "b-e0b204f8475d2329"
+      ]
+    },
+    {
+      "start": 29.92,
+      "end": 35.04,
+      "blockIds": [
+        "b-a02f4bb5038e4f82"
+      ]
+    },
+    {
+      "start": 35.04,
+      "end": 37.76,
+      "blockIds": [
+        "b-5c44d2c1dbf7c6e1"
+      ]
+    },
+    {
+      "start": 37.76,
+      "end": 40.4,
+      "blockIds": [
+        "b-d20cbfa55f88edb1"
+      ]
+    },
+    {
+      "start": 40.4,
+      "end": 71.36,
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ]
+    },
+    {
+      "start": 71.36,
+      "end": 79.52,
+      "blockIds": [
+        "b-2fb40f8cf79f540a"
+      ]
+    },
+    {
+      "start": 79.52,
+      "end": 82,
+      "blockIds": [
+        "b-a92d4cdca9e9c6e6"
+      ]
+    },
+    {
+      "start": 82,
+      "end": 85.68,
+      "blockIds": [
+        "b-041e2e4ba990a865"
+      ]
+    },
+    {
+      "start": 85.68,
+      "end": 88.32000000000001,
+      "blockIds": [
+        "b-7b8b035442f0d322"
+      ]
+    },
+    {
+      "start": 88.32000000000001,
+      "end": 96,
+      "blockIds": [
+        "b-451e1c5905b499d6"
+      ]
+    },
+    {
+      "start": 96,
+      "end": 109.2,
+      "blockIds": [
+        "b-cbf2175d54fee5c5"
+      ]
+    },
+    {
+      "start": 109.2,
+      "end": 116.48,
+      "blockIds": [
+        "b-60cba8305086d24e"
+      ]
+    },
+    {
+      "start": 116.48,
+      "end": 121.12,
+      "blockIds": [
+        "b-64ef9be630008bdb"
+      ]
+    },
+    {
+      "start": 121.12,
+      "end": 122.80000000000001,
+      "blockIds": [
+        "b-49588ac0b6f410ac"
+      ]
+    },
+    {
+      "start": 122.80000000000001,
+      "end": 131.04000000000002,
+      "blockIds": [
+        "b-32362489114e17d3"
+      ]
+    },
+    {
+      "start": 131.04000000000002,
+      "end": 134.64000000000001,
+      "blockIds": [
+        "b-d0bfe662436d5655"
+      ]
+    },
+    {
+      "start": 134.64000000000001,
+      "end": 160.88000000000002,
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ]
+    },
+    {
+      "start": 160.88000000000002,
+      "end": 167.60000000000002,
+      "blockIds": [
+        "b-eff701f818bd6763"
+      ]
+    },
+    {
+      "start": 167.60000000000002,
+      "end": 181.04000000000002,
+      "blockIds": [
+        "b-76076dc9498c7813"
+      ]
+    },
+    {
+      "start": 181.04000000000002,
+      "end": 218.56000000000003,
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ]
+    },
+    {
+      "start": 218.56000000000003,
+      "end": 231.60000000000002,
+      "blockIds": [
+        "b-99385e634b5b2c1e"
+      ]
+    },
+    {
+      "start": 231.60000000000002,
+      "end": 234.00000000000003,
+      "blockIds": [
+        "b-73e09ec4f533af5a"
+      ]
+    },
+    {
+      "start": 234.00000000000003,
+      "end": 251.20000000000002,
+      "blockIds": [
+        "b-09a69d1e4c150731"
+      ]
+    },
+    {
+      "start": 251.20000000000002,
+      "end": 269.92,
+      "blockIds": [
+        "b-d620e9c3e4fa1348"
+      ]
+    },
+    {
+      "start": 269.92,
+      "end": 295.16,
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ]
+    },
+    {
+      "start": 295.16,
+      "end": 298.12,
+      "blockIds": [
+        "b-e5ff7f847da08c89"
+      ]
+    },
+    {
+      "start": 298.12,
+      "end": 302.68,
+      "blockIds": [
+        "b-e84092bf0c88e46d"
+      ]
+    },
+    {
+      "start": 302.68,
+      "end": 314.04,
+      "blockIds": [
+        "b-75e58c20ff1a0939"
+      ]
+    },
+    {
+      "start": 314.04,
+      "end": 324.92,
+      "blockIds": [
+        "b-887ad75b5c980f31"
+      ]
+    },
+    {
+      "start": 324.92,
+      "end": 333.24,
+      "blockIds": [
+        "b-5c177b088517b5b8"
+      ]
+    },
+    {
+      "start": 333.24,
+      "end": 338.6,
+      "blockIds": [
+        "b-231bfc892440d2bf"
+      ]
+    },
+    {
+      "start": 338.6,
+      "end": 340.84000000000003,
+      "blockIds": [
+        "b-2db93f505aad6baf"
+      ]
+    },
+    {
+      "start": 340.84000000000003,
+      "end": 350.76000000000005,
+      "blockIds": [
+        "b-34282a62b6df5455"
+      ]
+    },
+    {
+      "start": 350.76000000000005,
+      "end": 354.6,
+      "blockIds": [
+        "b-3d92786e706c03c4"
+      ]
+    },
+    {
+      "start": 354.6,
+      "end": 366.36,
+      "blockIds": [
+        "b-c8a4525fc0be06f2"
+      ]
+    },
+    {
+      "start": 366.36,
+      "end": 369.96000000000004,
+      "blockIds": [
+        "b-8b704da793fe2d5b"
+      ]
+    },
+    {
+      "start": 369.96000000000004,
+      "end": 385.40000000000003,
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ]
+    },
+    {
+      "start": 385.40000000000003,
+      "end": 388.52000000000004,
+      "blockIds": [
+        "b-f091d32dcc53afe9"
+      ]
+    },
+    {
+      "start": 388.52000000000004,
+      "end": 408.84000000000003,
+      "blockIds": [
+        "b-f06717780206aad7"
+      ]
+    },
+    {
+      "start": 408.84000000000003,
+      "end": 411.88000000000005,
+      "blockIds": [
+        "b-5067f051f3ec482b"
+      ]
+    },
+    {
+      "start": 411.88000000000005,
+      "end": 415.80000000000007,
+      "blockIds": [
+        "b-62d9f6cc31c14cad"
+      ]
+    },
+    {
+      "start": 415.80000000000007,
+      "end": 418.36000000000007,
+      "blockIds": [
+        "b-7087285ab5291652"
+      ]
+    },
+    {
+      "start": 418.36000000000007,
+      "end": 428.5200000000001,
+      "blockIds": [
+        "b-0cee9c611570a8b0"
+      ]
+    },
+    {
+      "start": 428.5200000000001,
+      "end": 445.9600000000001,
+      "blockIds": [
+        "b-9a579983f17453a6"
+      ]
+    },
+    {
+      "start": 445.9600000000001,
+      "end": 448.8400000000001,
+      "blockIds": [
+        "b-7754cf31a99b3195"
+      ]
+    },
+    {
+      "start": 448.8400000000001,
+      "end": 465.6400000000001,
+      "blockIds": [
+        "b-eff789149aafa5f0"
+      ]
+    },
+    {
+      "start": 465.6400000000001,
+      "end": 482.5200000000001,
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ]
+    },
+    {
+      "start": 482.5200000000001,
+      "end": 485.7200000000001,
+      "blockIds": [
+        "b-0b58342eaad67ffc"
+      ]
+    },
+    {
+      "start": 485.7200000000001,
+      "end": 490.2000000000001,
+      "blockIds": [
+        "b-e3a8131881a20c07"
+      ]
+    },
+    {
+      "start": 490.2000000000001,
+      "end": 496.5200000000001,
+      "blockIds": [
+        "b-e9409aa5e5ad2932"
+      ]
+    },
+    {
+      "start": 496.5200000000001,
+      "end": 509.1600000000001,
+      "blockIds": [
+        "b-2338d578413e4032"
+      ]
+    },
+    {
+      "start": 509.1600000000001,
+      "end": 518.2800000000001,
+      "blockIds": [
+        "b-765bebf946d0c85e"
+      ]
+    },
+    {
+      "start": 518.2800000000001,
+      "end": 534.3600000000001,
+      "blockIds": [
+        "b-810cef5269d847e6"
+      ]
+    },
+    {
+      "start": 534.3600000000001,
+      "end": 536.6000000000001,
+      "blockIds": [
+        "b-cd946327dfb23691"
+      ]
+    },
+    {
+      "start": 536.6000000000001,
+      "end": 544.8400000000001,
+      "blockIds": [
+        "b-65f4593a7c38c38a"
+      ]
+    },
+    {
+      "start": 544.8400000000001,
+      "end": 551.1600000000002,
+      "blockIds": [
+        "b-8047058262f9f44c"
+      ]
+    },
+    {
+      "start": 551.1600000000002,
+      "end": 561.6400000000002,
+      "blockIds": [
+        "b-a60474242c7e9164"
+      ]
+    },
+    {
+      "start": 561.6400000000002,
+      "end": 569.3200000000002,
+      "blockIds": [
+        "b-db4eca11dd4525c5"
+      ]
+    },
+    {
+      "start": 569.3200000000002,
+      "end": 571.6400000000002,
+      "blockIds": [
+        "b-25634e6b23a212e4"
+      ]
+    },
+    {
+      "start": 571.6400000000002,
+      "end": 574.2000000000002,
+      "blockIds": [
+        "b-6d4ecb12d9b050ed"
+      ]
+    },
+    {
+      "start": 574.2000000000002,
+      "end": 583.0800000000002,
+      "blockIds": [
+        "b-07da4ee402551b66"
+      ]
+    },
+    {
+      "start": 583.0800000000002,
+      "end": 585.0000000000001,
+      "blockIds": [
+        "b-0e8fc81fbd9f26e9"
+      ]
+    },
+    {
+      "start": 585.0000000000001,
+      "end": 587.9600000000002,
+      "blockIds": [
+        "b-76a25b35fb653803"
+      ]
+    },
+    {
+      "start": 587.9600000000002,
+      "end": 591.0800000000002,
+      "blockIds": [
+        "b-d77cb3fad9e729c8"
+      ]
+    },
+    {
+      "start": 591.0800000000002,
+      "end": 594.5200000000002,
+      "blockIds": [
+        "b-f9585fbc6fc4f61d"
+      ]
+    },
+    {
+      "start": 594.5200000000002,
+      "end": 617.8800000000002,
+      "blockIds": [
+        "b-ed632395f322a187"
+      ]
+    },
+    {
+      "start": 617.8800000000002,
+      "end": 628.5200000000002,
+      "blockIds": [
+        "b-4e496b818ca2bc68"
+      ]
+    },
+    {
+      "start": 628.5200000000002,
+      "end": 654.8400000000003,
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ]
+    },
+    {
+      "start": 654.8400000000003,
+      "end": 664.6800000000003,
+      "blockIds": [
+        "b-f8a40591bdff6c12"
+      ]
+    },
+    {
+      "start": 664.6800000000003,
+      "end": 675.8000000000003,
+      "blockIds": [
+        "b-8556861f6627444e"
+      ]
+    },
+    {
+      "start": 675.8000000000003,
+      "end": 712.7600000000003,
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ]
+    },
+    {
+      "start": 712.7600000000003,
+      "end": 714.6800000000003,
+      "blockIds": [
+        "b-f2aaa951207e7e64"
+      ]
+    },
+    {
+      "start": 714.6800000000003,
+      "end": 721.5600000000003,
+      "blockIds": [
+        "b-a2c1e6aeecbe4337"
+      ]
+    },
+    {
+      "start": 721.5600000000003,
+      "end": 725.8000000000003,
+      "blockIds": [
+        "b-06e8b8cd938f3c36"
+      ]
+    },
+    {
+      "start": 725.8000000000003,
+      "end": 731.0000000000003,
+      "blockIds": [
+        "b-3c452a8f3ae89c6b"
+      ]
+    },
+    {
+      "start": 731.0000000000003,
+      "end": 740.6000000000004,
+      "blockIds": [
+        "b-1ae3da1f53df468f"
+      ]
+    },
+    {
+      "start": 740.6000000000004,
+      "end": 746.5200000000003,
+      "blockIds": [
+        "b-3f8604353b86a47f"
+      ]
+    },
+    {
+      "start": 746.5200000000003,
+      "end": 757.5600000000003,
+      "blockIds": [
+        "b-9ba9209ee6132d0d"
+      ]
+    },
+    {
+      "start": 757.5600000000003,
+      "end": 765.8800000000003,
+      "blockIds": [
+        "b-7e57ab96ffa19449"
+      ]
+    },
+    {
+      "start": 765.8800000000003,
+      "end": 805.5200000000003,
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ]
+    },
+    {
+      "start": 805.5200000000003,
+      "end": 807.3600000000004,
+      "blockIds": [
+        "b-3eb965bc575d6b75"
+      ]
+    },
+    {
+      "start": 807.3600000000004,
+      "end": 821.7600000000003,
+      "blockIds": [
+        "b-8eceffc2822158dd"
+      ]
+    },
+    {
+      "start": 821.7600000000003,
+      "end": 825.9200000000003,
+      "blockIds": [
+        "b-f1c1f4fc3092512b"
+      ]
+    }
+  ],
+  "sentenceCues": [
+    {
+      "sentenceId": "b-4e6bdee449b127d1-s1",
+      "blockIds": [
+        "b-4e6bdee449b127d1"
+      ],
+      "start": 0,
+      "end": 4.4,
+      "startOffset": 0,
+      "endOffset": 48,
+      "text": "Kapitel 4: Organising und Strategien des Wandels"
+    },
+    {
+      "sentenceId": "b-45e637815e945d12-s1",
+      "blockIds": [
+        "b-45e637815e945d12"
+      ],
+      "start": 4.4,
+      "end": 9.600000000000001,
+      "startOffset": 0,
+      "endOffset": 76,
+      "text": "Organising bedeutet: Menschen schließen sich zusammen und handeln gemeinsam."
+    },
+    {
+      "sentenceId": "b-45e637815e945d12-s2",
+      "blockIds": [
+        "b-45e637815e945d12"
+      ],
+      "start": 10,
+      "end": 13.16,
+      "startOffset": 77,
+      "endOffset": 134,
+      "text": "Es reicht nicht, dass viele Menschen eure Beiträge sehen."
+    },
+    {
+      "sentenceId": "b-45e637815e945d12-s3",
+      "blockIds": [
+        "b-45e637815e945d12"
+      ],
+      "start": 13.360000000000001,
+      "end": 17.52,
+      "startOffset": 135,
+      "endOffset": 200,
+      "text": "Sie brauchen einen Grund zum Mitmachen und eine konkrete Aufgabe."
+    },
+    {
+      "sentenceId": "b-e0b204f8475d2329-s1",
+      "blockIds": [
+        "b-e0b204f8475d2329"
+      ],
+      "start": 17.52,
+      "end": 21.92,
+      "startOffset": 0,
+      "endOffset": 74,
+      "text": "Große Veränderungen entstehen selten durch Entscheidungen von oben allein."
+    },
+    {
+      "sentenceId": "b-e0b204f8475d2329-s2",
+      "blockIds": [
+        "b-e0b204f8475d2329"
+      ],
+      "start": 22.4,
+      "end": 26.240000000000002,
+      "startOffset": 75,
+      "endOffset": 146,
+      "text": "Zum Beispiel haben Menschen gemeinsam für das Frauenwahlrecht gekämpft."
+    },
+    {
+      "sentenceId": "b-e0b204f8475d2329-s3",
+      "blockIds": [
+        "b-e0b204f8475d2329"
+      ],
+      "start": 26.72,
+      "end": 29.92,
+      "startOffset": 147,
+      "endOffset": 205,
+      "text": "Auch für bessere Straßen müssen Menschen sich zusammentun."
+    },
+    {
+      "sentenceId": "b-a02f4bb5038e4f82-s1",
+      "blockIds": [
+        "b-a02f4bb5038e4f82"
+      ],
+      "start": 29.92,
+      "end": 35.04,
+      "startOffset": 0,
+      "endOffset": 85,
+      "text": "Wenn wir wollen, dass sich etwas verändert, müssen wir immer von unten dafür kämpfen."
+    },
+    {
+      "sentenceId": "b-5c44d2c1dbf7c6e1-s1",
+      "blockIds": [
+        "b-5c44d2c1dbf7c6e1"
+      ],
+      "start": 35.04,
+      "end": 37.76,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "sagt Valentina von Changing Cities."
+    },
+    {
+      "sentenceId": "b-d20cbfa55f88edb1-s1",
+      "blockIds": [
+        "b-d20cbfa55f88edb1"
+      ],
+      "start": 37.76,
+      "end": 40.4,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "Von einer Initiative zur Bewegung"
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s1",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 40.4,
+      "end": 46.28,
+      "startOffset": 0,
+      "endOffset": 81,
+      "text": "Changing Cities hilft seit 2019 beim Gründen von Kiezblock-Initiativen in Berlin."
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s2",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 46.56,
+      "end": 51.48,
+      "startOffset": 82,
+      "endOffset": 162,
+      "text": "Die Organisation teilt ihr Wissen in Workshops, Veranstaltungen und im Internet."
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s3",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 51.76,
+      "end": 54.48,
+      "startOffset": 163,
+      "endOffset": 197,
+      "text": "So entstanden rund 70 Initiativen."
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s4",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 54.56,
+      "end": 57.959999999999994,
+      "startOffset": 198,
+      "endOffset": 254,
+      "text": "Für mehr als 30 Kiezblocks gab es politische Beschlüsse."
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s5",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 58.16,
+      "end": 61.48,
+      "startOffset": 255,
+      "endOffset": 306,
+      "text": "Bei 13 begann bereits die Umsetzung auf der Straße."
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s6",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 61.76,
+      "end": 65.16,
+      "startOffset": 307,
+      "endOffset": 369,
+      "text": "Die Zahlen stammen aus einer Präsentation von Changing Cities."
+    },
+    {
+      "sentenceId": "b-a8802f2e8fb3e12f-s7",
+      "blockIds": [
+        "b-a8802f2e8fb3e12f"
+      ],
+      "start": 65.36,
+      "end": 71.36,
+      "startOffset": 370,
+      "endOffset": 446,
+      "text": "Die Präsentation war Teil eines Workshops der Toolbox für City Changer 2026."
+    },
+    {
+      "sentenceId": "b-2fb40f8cf79f540a-s1",
+      "blockIds": [
+        "b-2fb40f8cf79f540a"
+      ],
+      "start": 71.36,
+      "end": 74.36,
+      "startOffset": 0,
+      "endOffset": 48,
+      "text": "Noch gibt es nicht überall in Berlin Kiezblocks."
+    },
+    {
+      "sentenceId": "b-2fb40f8cf79f540a-s2",
+      "blockIds": [
+        "b-2fb40f8cf79f540a"
+      ],
+      "start": 74.56,
+      "end": 79.52,
+      "startOffset": 49,
+      "endOffset": 125,
+      "text": "Aber diese Straßen zeigen: Gemeinsam kann die Nachbarschaft etwas erreichen."
+    },
+    {
+      "sentenceId": "b-a92d4cdca9e9c6e6-s1",
+      "blockIds": [
+        "b-a92d4cdca9e9c6e6"
+      ],
+      "start": 79.52,
+      "end": 82,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "Fünf Werkzeuge für Organising"
+    },
+    {
+      "sentenceId": "b-041e2e4ba990a865-s1",
+      "blockIds": [
+        "b-041e2e4ba990a865"
+      ],
+      "start": 82,
+      "end": 85.68,
+      "startOffset": 0,
+      "endOffset": 28,
+      "text": "Werkzeug 1: Kopf, Herz, Hand"
+    },
+    {
+      "sentenceId": "b-7b8b035442f0d322-s1",
+      "blockIds": [
+        "b-7b8b035442f0d322"
+      ],
+      "start": 85.68,
+      "end": 88.32000000000001,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Denkt bei eurer Arbeit an drei Dinge:"
+    },
+    {
+      "sentenceId": "b-451e1c5905b499d6-s1",
+      "blockIds": [
+        "b-451e1c5905b499d6"
+      ],
+      "start": 88.32000000000001,
+      "end": 91.44000000000001,
+      "startOffset": 0,
+      "endOffset": 42,
+      "text": "Kopf: Wie können wir unser Ziel erreichen?"
+    },
+    {
+      "sentenceId": "b-451e1c5905b499d6-s2",
+      "blockIds": [
+        "b-451e1c5905b499d6"
+      ],
+      "start": 91.48,
+      "end": 96,
+      "startOffset": 43,
+      "endOffset": 110,
+      "text": "Dafür braucht ihr einen Plan, passende Aktionen und gute Argumente."
+    },
+    {
+      "sentenceId": "b-cbf2175d54fee5c5-s1",
+      "blockIds": [
+        "b-cbf2175d54fee5c5"
+      ],
+      "start": 96,
+      "end": 99.2,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Herz: Was ist den Menschen persönlich wichtig?"
+    },
+    {
+      "sentenceId": "b-cbf2175d54fee5c5-s2",
+      "blockIds": [
+        "b-cbf2175d54fee5c5"
+      ],
+      "start": 99.6,
+      "end": 102.32,
+      "startOffset": 47,
+      "endOffset": 97,
+      "text": "Vielleicht der sichere Schulweg ihres Enkelkindes."
+    },
+    {
+      "sentenceId": "b-cbf2175d54fee5c5-s3",
+      "blockIds": [
+        "b-cbf2175d54fee5c5"
+      ],
+      "start": 102.72,
+      "end": 105.64,
+      "startOffset": 98,
+      "endOffset": 154,
+      "text": "Vielleicht erinnern sie sich ans Spielen auf der Straße."
+    },
+    {
+      "sentenceId": "b-cbf2175d54fee5c5-s4",
+      "blockIds": [
+        "b-cbf2175d54fee5c5"
+      ],
+      "start": 105.84,
+      "end": 109.2,
+      "startOffset": 155,
+      "endOffset": 221,
+      "text": "Oder sie sorgen sich um ihre Gesundheit wegen der schlechten Luft."
+    },
+    {
+      "sentenceId": "b-60cba8305086d24e-s1",
+      "blockIds": [
+        "b-60cba8305086d24e"
+      ],
+      "start": 109.2,
+      "end": 111.84,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "Hand: Wie können Menschen helfen?"
+    },
+    {
+      "sentenceId": "b-60cba8305086d24e-s2",
+      "blockIds": [
+        "b-60cba8305086d24e"
+      ],
+      "start": 112.08,
+      "end": 116.48,
+      "startOffset": 34,
+      "endOffset": 103,
+      "text": "Bietet immer eine konkrete Aufgabe oder ein Treffen zum Mitmachen an."
+    },
+    {
+      "sentenceId": "b-64ef9be630008bdb-s1",
+      "blockIds": [
+        "b-64ef9be630008bdb"
+      ],
+      "start": 116.48,
+      "end": 119.12,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "Sprecht Kopf, Herz und Hand an."
+    },
+    {
+      "sentenceId": "b-64ef9be630008bdb-s2",
+      "blockIds": [
+        "b-64ef9be630008bdb"
+      ],
+      "start": 119.36,
+      "end": 121.12,
+      "startOffset": 32,
+      "endOffset": 60,
+      "text": "So kann eure Gruppe wachsen."
+    },
+    {
+      "sentenceId": "b-49588ac0b6f410ac-s1",
+      "blockIds": [
+        "b-49588ac0b6f410ac"
+      ],
+      "start": 121.12,
+      "end": 122.80000000000001,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "Nimm dir eine Minute"
+    },
+    {
+      "sentenceId": "b-32362489114e17d3-s1",
+      "blockIds": [
+        "b-32362489114e17d3"
+      ],
+      "start": 122.80000000000001,
+      "end": 124.76,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "Was bewegt dich persönlich?"
+    },
+    {
+      "sentenceId": "b-32362489114e17d3-s2",
+      "blockIds": [
+        "b-32362489114e17d3"
+      ],
+      "start": 124.96000000000001,
+      "end": 127.72000000000001,
+      "startOffset": 28,
+      "endOffset": 75,
+      "text": "Warum setzt du dich für eine bessere Stadt ein?"
+    },
+    {
+      "sentenceId": "b-32362489114e17d3-s3",
+      "blockIds": [
+        "b-32362489114e17d3"
+      ],
+      "start": 128,
+      "end": 131.04000000000002,
+      "startOffset": 76,
+      "endOffset": 130,
+      "text": "Erinnere dich daran, wenn du einmal nicht weiterweißt."
+    },
+    {
+      "sentenceId": "b-d0bfe662436d5655-s1",
+      "blockIds": [
+        "b-d0bfe662436d5655"
+      ],
+      "start": 131.04000000000002,
+      "end": 134.64000000000001,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "Werkzeug 2: Das Spektrum der Verbündeten"
+    },
+    {
+      "sentenceId": "b-7ee9660b940a6abe-s1",
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ],
+      "start": 134.64000000000001,
+      "end": 138.72000000000003,
+      "startOffset": 0,
+      "endOffset": 65,
+      "text": "Verbündete sind Menschen und Gruppen, die euer Ziel unterstützen."
+    },
+    {
+      "sentenceId": "b-7ee9660b940a6abe-s2",
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ],
+      "start": 139.28,
+      "end": 143.92000000000002,
+      "startOffset": 66,
+      "endOffset": 142,
+      "text": "Viele Initiativen beschäftigen sich zu sehr mit Menschen gegen ihr Vorhaben."
+    },
+    {
+      "sentenceId": "b-7ee9660b940a6abe-s3",
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ],
+      "start": 144.4,
+      "end": 148.8,
+      "startOffset": 143,
+      "endOffset": 210,
+      "text": "Das „Spektrum der Verbündeten“ hilft euch, andere Gruppen zu sehen."
+    },
+    {
+      "sentenceId": "b-7ee9660b940a6abe-s4",
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ],
+      "start": 149.36,
+      "end": 153.52,
+      "startOffset": 211,
+      "endOffset": 279,
+      "text": "George Lakey von Training for Change hat dieses Werkzeug entwickelt."
+    },
+    {
+      "sentenceId": "b-7ee9660b940a6abe-s5",
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ],
+      "start": 153.76000000000002,
+      "end": 156.16000000000003,
+      "startOffset": 280,
+      "endOffset": 319,
+      "text": "Es ordnet Menschen in fünf Gruppen ein."
+    },
+    {
+      "sentenceId": "b-7ee9660b940a6abe-s6",
+      "blockIds": [
+        "b-7ee9660b940a6abe"
+      ],
+      "start": 156.48000000000002,
+      "end": 160.88000000000002,
+      "startOffset": 320,
+      "endOffset": 386,
+      "text": "Sie reichen von aktiver Gegnerschaft bis zu aktiver Unterstützung."
+    },
+    {
+      "sentenceId": "b-eff701f818bd6763-s1",
+      "blockIds": [
+        "b-eff701f818bd6763"
+      ],
+      "start": 160.88000000000002,
+      "end": 162.88000000000002,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "Ein Halbkreis mit fünf Gruppen."
+    },
+    {
+      "sentenceId": "b-eff701f818bd6763-s2",
+      "blockIds": [
+        "b-eff701f818bd6763"
+      ],
+      "start": 163.36,
+      "end": 167.60000000000002,
+      "startOffset": 32,
+      "endOffset": 96,
+      "text": "Pfeile führen von aktiver Gegnerschaft zu aktiver Unterstützung."
+    },
+    {
+      "sentenceId": "b-76076dc9498c7813-s1",
+      "blockIds": [
+        "b-76076dc9498c7813"
+      ],
+      "start": 167.60000000000002,
+      "end": 170.88000000000002,
+      "startOffset": 0,
+      "endOffset": 60,
+      "text": "Ihr müsst nicht alle Menschen sofort zum Mitmachen gewinnen."
+    },
+    {
+      "sentenceId": "b-76076dc9498c7813-s2",
+      "blockIds": [
+        "b-76076dc9498c7813"
+      ],
+      "start": 171.12000000000003,
+      "end": 175.36,
+      "startOffset": 61,
+      "endOffset": 129,
+      "text": "Versucht zuerst, eine Gruppe einen Schritt näher zu euch zu bewegen."
+    },
+    {
+      "sentenceId": "b-76076dc9498c7813-s3",
+      "blockIds": [
+        "b-76076dc9498c7813"
+      ],
+      "start": 175.60000000000002,
+      "end": 177.84000000000003,
+      "startOffset": 130,
+      "endOffset": 180,
+      "text": "Beginnt bei Menschen, die euch schon unterstützen."
+    },
+    {
+      "sentenceId": "b-76076dc9498c7813-s4",
+      "blockIds": [
+        "b-76076dc9498c7813"
+      ],
+      "start": 178.24,
+      "end": 181.04000000000002,
+      "startOffset": 181,
+      "endOffset": 232,
+      "text": "Beschäftigt euch nicht zuerst mit der Gegnerschaft."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s1",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 181.04000000000002,
+      "end": 185.16000000000003,
+      "startOffset": 0,
+      "endOffset": 49,
+      "text": "Gruppe: Aktive Verbündete: Sie helfen schon mit.."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s2",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 185.44000000000003,
+      "end": 189.72000000000003,
+      "startOffset": 50,
+      "endOffset": 115,
+      "text": "Was ihr tun könnt: Trefft euch persönlich und baut Vertrauen auf."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s3",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 189.92000000000002,
+      "end": 192.32000000000002,
+      "startOffset": 116,
+      "endOffset": 146,
+      "text": "Gebt ihnen konkrete Aufgaben.."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s4",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 192.40000000000003,
+      "end": 198.40000000000003,
+      "startOffset": 148,
+      "endOffset": 226,
+      "text": "Gruppe: Passive Verbündete: Sie finden eure Idee gut, helfen aber noch nicht.."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s5",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 198.48000000000002,
+      "end": 201.32000000000002,
+      "startOffset": 227,
+      "endOffset": 267,
+      "text": "Was ihr tun könnt: Fragt nach dem Grund."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s6",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 201.52,
+      "end": 203.44000000000003,
+      "startOffset": 268,
+      "endOffset": 298,
+      "text": "Bietet eine kleine Aufgabe an."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s7",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 203.60000000000002,
+      "end": 206.96000000000004,
+      "startOffset": 299,
+      "endOffset": 365,
+      "text": "Vielleicht backt jemand einen Kuchen für die nächste Spielstraße.."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s8",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 207.04000000000002,
+      "end": 211.44000000000003,
+      "startOffset": 367,
+      "endOffset": 420,
+      "text": "Gruppe: Neutrale: Sie sind weder dafür noch dagegen.."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s9",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 211.52,
+      "end": 213.92000000000002,
+      "startOffset": 421,
+      "endOffset": 456,
+      "text": "Was ihr tun könnt: Stellt euch vor."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s10",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 214.08,
+      "end": 217.00000000000003,
+      "startOffset": 457,
+      "endOffset": 505,
+      "text": "Sprecht an Haustüren oder macht einen Infostand."
+    },
+    {
+      "sentenceId": "b-64de1a150d858aaf-s11",
+      "blockIds": [
+        "b-64de1a150d858aaf"
+      ],
+      "start": 217.12,
+      "end": 218.56000000000003,
+      "startOffset": 506,
+      "endOffset": 533,
+      "text": "Verteilt auch Flugblätter.."
+    },
+    {
+      "sentenceId": "b-99385e634b5b2c1e-s1",
+      "blockIds": [
+        "b-99385e634b5b2c1e"
+      ],
+      "start": 218.56000000000003,
+      "end": 220.52000000000004,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "Die Gegnerschaft ist oft laut."
+    },
+    {
+      "sentenceId": "b-99385e634b5b2c1e-s2",
+      "blockIds": [
+        "b-99385e634b5b2c1e"
+      ],
+      "start": 220.72000000000003,
+      "end": 223.56000000000003,
+      "startOffset": 31,
+      "endOffset": 78,
+      "text": "Dadurch wirkt sie manchmal größer, als sie ist."
+    },
+    {
+      "sentenceId": "b-99385e634b5b2c1e-s3",
+      "blockIds": [
+        "b-99385e634b5b2c1e"
+      ],
+      "start": 223.84000000000003,
+      "end": 226.24000000000004,
+      "startOffset": 79,
+      "endOffset": 119,
+      "text": "Welche Gruppe ist aber meist am größten?"
+    },
+    {
+      "sentenceId": "b-99385e634b5b2c1e-s4",
+      "blockIds": [
+        "b-99385e634b5b2c1e"
+      ],
+      "start": 226.48000000000002,
+      "end": 227.56000000000003,
+      "startOffset": 120,
+      "endOffset": 134,
+      "text": "Die Neutralen."
+    },
+    {
+      "sentenceId": "b-99385e634b5b2c1e-s5",
+      "blockIds": [
+        "b-99385e634b5b2c1e"
+      ],
+      "start": 227.76000000000002,
+      "end": 231.60000000000002,
+      "startOffset": 135,
+      "endOffset": 198,
+      "text": "Sprecht vor allem mit ihnen und mit euren passiven Verbündeten."
+    },
+    {
+      "sentenceId": "b-73e09ec4f533af5a-s1",
+      "blockIds": [
+        "b-73e09ec4f533af5a"
+      ],
+      "start": 231.60000000000002,
+      "end": 234.00000000000003,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "Probiert es mit eurer Initiative aus"
+    },
+    {
+      "sentenceId": "b-09a69d1e4c150731-s1",
+      "blockIds": [
+        "b-09a69d1e4c150731"
+      ],
+      "start": 234.00000000000003,
+      "end": 237.76000000000002,
+      "startOffset": 0,
+      "endOffset": 62,
+      "text": "Druckt das Spektrum aus oder zeichnet es auf ein großes Blatt."
+    },
+    {
+      "sentenceId": "b-09a69d1e4c150731-s2",
+      "blockIds": [
+        "b-09a69d1e4c150731"
+      ],
+      "start": 238.16000000000003,
+      "end": 240.76000000000002,
+      "startOffset": 63,
+      "endOffset": 109,
+      "text": "Schreibt Menschen und Gruppen auf Klebezettel."
+    },
+    {
+      "sentenceId": "b-09a69d1e4c150731-s3",
+      "blockIds": [
+        "b-09a69d1e4c150731"
+      ],
+      "start": 240.96000000000004,
+      "end": 245.88000000000002,
+      "startOffset": 110,
+      "endOffset": 182,
+      "text": "Denkt etwa an die Bezirkspolitik, Schulen, Cafés und andere Initiativen."
+    },
+    {
+      "sentenceId": "b-09a69d1e4c150731-s4",
+      "blockIds": [
+        "b-09a69d1e4c150731"
+      ],
+      "start": 246.08000000000004,
+      "end": 247.60000000000002,
+      "startOffset": 183,
+      "endOffset": 210,
+      "text": "Ordnet sie im Spektrum ein."
+    },
+    {
+      "sentenceId": "b-09a69d1e4c150731-s5",
+      "blockIds": [
+        "b-09a69d1e4c150731"
+      ],
+      "start": 247.92000000000002,
+      "end": 251.20000000000002,
+      "startOffset": 211,
+      "endOffset": 267,
+      "text": "Entscheidet dann, wen ihr als Nächstes ansprechen wollt."
+    },
+    {
+      "sentenceId": "b-d620e9c3e4fa1348-s1",
+      "blockIds": [
+        "b-d620e9c3e4fa1348"
+      ],
+      "start": 251.20000000000002,
+      "end": 256.96000000000004,
+      "startOffset": 0,
+      "endOffset": 88,
+      "text": "Ein Beispiel: Eine deutsche Superblock-Initiative dachte über eine örtliche Schule nach."
+    },
+    {
+      "sentenceId": "b-d620e9c3e4fa1348-s2",
+      "blockIds": [
+        "b-d620e9c3e4fa1348"
+      ],
+      "start": 257.44,
+      "end": 261.64000000000004,
+      "startOffset": 89,
+      "endOffset": 150,
+      "text": "Eltern und Kinder waren bisher neutral oder passiv verbündet."
+    },
+    {
+      "sentenceId": "b-d620e9c3e4fa1348-s3",
+      "blockIds": [
+        "b-d620e9c3e4fa1348"
+      ],
+      "start": 261.92,
+      "end": 265.44,
+      "startOffset": 151,
+      "endOffset": 211,
+      "text": "Die Initiative organisierte einen Aktionstag vor der Schule."
+    },
+    {
+      "sentenceId": "b-d620e9c3e4fa1348-s4",
+      "blockIds": [
+        "b-d620e9c3e4fa1348"
+      ],
+      "start": 265.92,
+      "end": 268.04,
+      "startOffset": 212,
+      "endOffset": 252,
+      "text": "Dort lernten Menschen die Gruppe kennen."
+    },
+    {
+      "sentenceId": "b-d620e9c3e4fa1348-s5",
+      "blockIds": [
+        "b-d620e9c3e4fa1348"
+      ],
+      "start": 268.24,
+      "end": 269.92,
+      "startOffset": 253,
+      "endOffset": 279,
+      "text": "Einige machten danach mit."
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s1",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 269.92,
+      "end": 271.44,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "Frage zum Nachdenken."
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s2",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 272,
+      "end": 274.8,
+      "startOffset": 22,
+      "endOffset": 69,
+      "text": "Was ist das Ziel des Spektrums der Verbündeten?"
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s3",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 275.44,
+      "end": 278.56,
+      "startOffset": 70,
+      "endOffset": 112,
+      "text": "Zuerst die aktive Gegnerschaft überzeugen."
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s4",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 278.8,
+      "end": 281.68,
+      "startOffset": 113,
+      "endOffset": 161,
+      "text": "Eine Gruppe einen Schritt näher zu euch bewegen."
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s5",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 282.16,
+      "end": 285.68,
+      "startOffset": 162,
+      "endOffset": 214,
+      "text": "Alle Menschen sofort zum aktiven Mitmachen gewinnen."
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s6",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 286,
+      "end": 287.36,
+      "startOffset": 215,
+      "endOffset": 242,
+      "text": "Nimm dir einen Moment Zeit."
+    },
+    {
+      "sentenceId": "b-20998f82dd8b18d9-s7",
+      "blockIds": [
+        "b-20998f82dd8b18d9"
+      ],
+      "start": 291,
+      "end": 295.16,
+      "startOffset": 243,
+      "endOffset": 300,
+      "text": "Antwort: Eine Gruppe einen Schritt näher zu euch bewegen."
+    },
+    {
+      "sentenceId": "b-e5ff7f847da08c89-s1",
+      "blockIds": [
+        "b-e5ff7f847da08c89"
+      ],
+      "start": 295.16,
+      "end": 298.12,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "Werkzeug 3: Einzelgespräche"
+    },
+    {
+      "sentenceId": "b-e84092bf0c88e46d-s1",
+      "blockIds": [
+        "b-e84092bf0c88e46d"
+      ],
+      "start": 298.12,
+      "end": 302.68,
+      "startOffset": 0,
+      "endOffset": 70,
+      "text": "Ein persönliches Gespräch ist mehr wert als fünf WhatsApp-Nachrichten."
+    },
+    {
+      "sentenceId": "b-75e58c20ff1a0939-s1",
+      "blockIds": [
+        "b-75e58c20ff1a0939"
+      ],
+      "start": 302.68,
+      "end": 305.24,
+      "startOffset": 0,
+      "endOffset": 44,
+      "text": "Persönliche Gespräche bleiben in Erinnerung."
+    },
+    {
+      "sentenceId": "b-75e58c20ff1a0939-s2",
+      "blockIds": [
+        "b-75e58c20ff1a0939"
+      ],
+      "start": 305.64,
+      "end": 308.6,
+      "startOffset": 45,
+      "endOffset": 93,
+      "text": "Ihr erfahrt, was eine Person bewegt oder ärgert."
+    },
+    {
+      "sentenceId": "b-75e58c20ff1a0939-s3",
+      "blockIds": [
+        "b-75e58c20ff1a0939"
+      ],
+      "start": 309,
+      "end": 311,
+      "startOffset": 94,
+      "endOffset": 132,
+      "text": "Ihr lernt auch ihre Hoffnungen kennen."
+    },
+    {
+      "sentenceId": "b-75e58c20ff1a0939-s4",
+      "blockIds": [
+        "b-75e58c20ff1a0939"
+      ],
+      "start": 311.24,
+      "end": 314.04,
+      "startOffset": 133,
+      "endOffset": 185,
+      "text": "So könnt ihr sie für euren Plan zum Erfolg gewinnen."
+    },
+    {
+      "sentenceId": "b-887ad75b5c980f31-s1",
+      "blockIds": [
+        "b-887ad75b5c980f31"
+      ],
+      "start": 314.04,
+      "end": 314.76000000000005,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "Wann?"
+    },
+    {
+      "sentenceId": "b-887ad75b5c980f31-s2",
+      "blockIds": [
+        "b-887ad75b5c980f31"
+      ],
+      "start": 315,
+      "end": 318.6,
+      "startOffset": 6,
+      "endOffset": 69,
+      "text": "Am Anfang findet ihr heraus, was der Nachbarschaft wichtig ist."
+    },
+    {
+      "sentenceId": "b-887ad75b5c980f31-s3",
+      "blockIds": [
+        "b-887ad75b5c980f31"
+      ],
+      "start": 318.84000000000003,
+      "end": 321.68,
+      "startOffset": 70,
+      "endOffset": 122,
+      "text": "Später könnt ihr Menschen zu einem Treffen einladen."
+    },
+    {
+      "sentenceId": "b-887ad75b5c980f31-s4",
+      "blockIds": [
+        "b-887ad75b5c980f31"
+      ],
+      "start": 321.88,
+      "end": 324.92,
+      "startOffset": 123,
+      "endOffset": 177,
+      "text": "Ihr könnt auch um Hilfe oder eine Unterschrift bitten."
+    },
+    {
+      "sentenceId": "b-5c177b088517b5b8-s1",
+      "blockIds": [
+        "b-5c177b088517b5b8"
+      ],
+      "start": 324.92,
+      "end": 325.40000000000003,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "Wo?"
+    },
+    {
+      "sentenceId": "b-5c177b088517b5b8-s2",
+      "blockIds": [
+        "b-5c177b088517b5b8"
+      ],
+      "start": 325.8,
+      "end": 328.92,
+      "startOffset": 4,
+      "endOffset": 58,
+      "text": "Zum Beispiel an der Haustür oder an einer Haltestelle."
+    },
+    {
+      "sentenceId": "b-5c177b088517b5b8-s3",
+      "blockIds": [
+        "b-5c177b088517b5b8"
+      ],
+      "start": 329.32,
+      "end": 333.24,
+      "startOffset": 59,
+      "endOffset": 130,
+      "text": "Auch vor dem Supermarkt oder auf dem Spielplatz sind Gespräche möglich."
+    },
+    {
+      "sentenceId": "b-231bfc892440d2bf-s1",
+      "blockIds": [
+        "b-231bfc892440d2bf"
+      ],
+      "start": 333.24,
+      "end": 333.72,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "Wie?"
+    },
+    {
+      "sentenceId": "b-231bfc892440d2bf-s2",
+      "blockIds": [
+        "b-231bfc892440d2bf"
+      ],
+      "start": 334.28000000000003,
+      "end": 335.72,
+      "startOffset": 5,
+      "endOffset": 33,
+      "text": "Diese sechs Schritte helfen."
+    },
+    {
+      "sentenceId": "b-231bfc892440d2bf-s3",
+      "blockIds": [
+        "b-231bfc892440d2bf"
+      ],
+      "start": 336.2,
+      "end": 338.6,
+      "startOffset": 34,
+      "endOffset": 72,
+      "text": "Klappt sie auf, um Beispiele zu lesen:"
+    },
+    {
+      "sentenceId": "b-2db93f505aad6baf-s1",
+      "blockIds": [
+        "b-2db93f505aad6baf"
+      ],
+      "start": 338.6,
+      "end": 339.16,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "1."
+    },
+    {
+      "sentenceId": "b-2db93f505aad6baf-s2",
+      "blockIds": [
+        "b-2db93f505aad6baf"
+      ],
+      "start": 339.64000000000004,
+      "end": 340.84000000000003,
+      "startOffset": 3,
+      "endOffset": 19,
+      "text": "Stellt euch vor."
+    },
+    {
+      "sentenceId": "b-34282a62b6df5455-s1",
+      "blockIds": [
+        "b-34282a62b6df5455"
+      ],
+      "start": 340.84000000000003,
+      "end": 344.52000000000004,
+      "startOffset": 0,
+      "endOffset": 47,
+      "text": "„Hallo, ich heiße … Ich wohne hier in der Nähe."
+    },
+    {
+      "sentenceId": "b-34282a62b6df5455-s2",
+      "blockIds": [
+        "b-34282a62b6df5455"
+      ],
+      "start": 344.6,
+      "end": 347.56000000000006,
+      "startOffset": 48,
+      "endOffset": 94,
+      "text": "Ich bin Teil unserer Nachbarschaftsinitiative."
+    },
+    {
+      "sentenceId": "b-34282a62b6df5455-s3",
+      "blockIds": [
+        "b-34282a62b6df5455"
+      ],
+      "start": 347.6,
+      "end": 350.76000000000005,
+      "startOffset": 95,
+      "endOffset": 157,
+      "text": "Heute sprechen wir mit vielen Menschen aus der Nachbarschaft.“"
+    },
+    {
+      "sentenceId": "b-3d92786e706c03c4-s1",
+      "blockIds": [
+        "b-3d92786e706c03c4"
+      ],
+      "start": 350.76000000000005,
+      "end": 351.72,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "2."
+    },
+    {
+      "sentenceId": "b-3d92786e706c03c4-s2",
+      "blockIds": [
+        "b-3d92786e706c03c4"
+      ],
+      "start": 351.96000000000004,
+      "end": 354.6,
+      "startOffset": 3,
+      "endOffset": 45,
+      "text": "Findet heraus, was der Person wichtig ist."
+    },
+    {
+      "sentenceId": "b-c8a4525fc0be06f2-s1",
+      "blockIds": [
+        "b-c8a4525fc0be06f2"
+      ],
+      "start": 354.6,
+      "end": 358.92,
+      "startOffset": 0,
+      "endOffset": 68,
+      "text": "Fragt nach ihren Erfahrungen: „Wie geht es dir mit dem Verkehr hier?"
+    },
+    {
+      "sentenceId": "b-c8a4525fc0be06f2-s2",
+      "blockIds": [
+        "b-c8a4525fc0be06f2"
+      ],
+      "start": 359,
+      "end": 360.52000000000004,
+      "startOffset": 69,
+      "endOffset": 101,
+      "text": "Was würdest du gerne verändern?“"
+    },
+    {
+      "sentenceId": "b-c8a4525fc0be06f2-s3",
+      "blockIds": [
+        "b-c8a4525fc0be06f2"
+      ],
+      "start": 361,
+      "end": 366.36,
+      "startOffset": 102,
+      "endOffset": 183,
+      "text": "Fragt dann genauer nach: „Was bedeutet das für deinen Alltag oder deine Familie?“"
+    },
+    {
+      "sentenceId": "b-8b704da793fe2d5b-s1",
+      "blockIds": [
+        "b-8b704da793fe2d5b"
+      ],
+      "start": 366.36,
+      "end": 366.68,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "3."
+    },
+    {
+      "sentenceId": "b-8b704da793fe2d5b-s2",
+      "blockIds": [
+        "b-8b704da793fe2d5b"
+      ],
+      "start": 366.76,
+      "end": 369.96000000000004,
+      "startOffset": 3,
+      "endOffset": 49,
+      "text": "Sprecht darüber, warum sich etwas ändern muss."
+    },
+    {
+      "sentenceId": "b-beb95573640f20eb-s1",
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ],
+      "start": 369.96000000000004,
+      "end": 373.32000000000005,
+      "startOffset": 0,
+      "endOffset": 43,
+      "text": "Zeigt: Die Situation muss nicht so bleiben."
+    },
+    {
+      "sentenceId": "b-beb95573640f20eb-s2",
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ],
+      "start": 373.40000000000003,
+      "end": 376.84000000000003,
+      "startOffset": 44,
+      "endOffset": 94,
+      "text": "Fragt zum Beispiel: „Wer ist dafür verantwortlich?"
+    },
+    {
+      "sentenceId": "b-beb95573640f20eb-s3",
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ],
+      "start": 376.92,
+      "end": 379.00000000000006,
+      "startOffset": 95,
+      "endOffset": 125,
+      "text": "Was steht einer Lösung im Weg?"
+    },
+    {
+      "sentenceId": "b-beb95573640f20eb-s4",
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ],
+      "start": 379.12000000000006,
+      "end": 381.32000000000005,
+      "startOffset": 126,
+      "endOffset": 157,
+      "text": "Autos bekommen sehr viel Platz."
+    },
+    {
+      "sentenceId": "b-beb95573640f20eb-s5",
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ],
+      "start": 381.36,
+      "end": 383.84000000000003,
+      "startOffset": 158,
+      "endOffset": 196,
+      "text": "Menschen zu Fuß bekommen viel weniger."
+    },
+    {
+      "sentenceId": "b-beb95573640f20eb-s6",
+      "blockIds": [
+        "b-beb95573640f20eb"
+      ],
+      "start": 384.04,
+      "end": 385.40000000000003,
+      "startOffset": 197,
+      "endOffset": 221,
+      "text": "Findest du das gerecht?“"
+    },
+    {
+      "sentenceId": "b-f091d32dcc53afe9-s1",
+      "blockIds": [
+        "b-f091d32dcc53afe9"
+      ],
+      "start": 385.40000000000003,
+      "end": 385.88000000000005,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "4."
+    },
+    {
+      "sentenceId": "b-f091d32dcc53afe9-s2",
+      "blockIds": [
+        "b-f091d32dcc53afe9"
+      ],
+      "start": 386.28000000000003,
+      "end": 388.52000000000004,
+      "startOffset": 3,
+      "endOffset": 33,
+      "text": "Erklärt euren Plan zum Erfolg."
+    },
+    {
+      "sentenceId": "b-f06717780206aad7-s1",
+      "blockIds": [
+        "b-f06717780206aad7"
+      ],
+      "start": 388.52000000000004,
+      "end": 394.6,
+      "startOffset": 0,
+      "endOffset": 87,
+      "text": "Jetzt stellt ihr euren Plan vor: „Du hast gesagt … Andere Menschen erleben das ähnlich."
+    },
+    {
+      "sentenceId": "b-f06717780206aad7-s2",
+      "blockIds": [
+        "b-f06717780206aad7"
+      ],
+      "start": 394.76000000000005,
+      "end": 396.84000000000003,
+      "startOffset": 88,
+      "endOffset": 126,
+      "text": "Deshalb wollen wir gemeinsam handeln.“"
+    },
+    {
+      "sentenceId": "b-f06717780206aad7-s3",
+      "blockIds": [
+        "b-f06717780206aad7"
+      ],
+      "start": 397.24000000000007,
+      "end": 398.84000000000003,
+      "startOffset": 127,
+      "endOffset": 158,
+      "text": "Erklärt euren nächsten Schritt."
+    },
+    {
+      "sentenceId": "b-f06717780206aad7-s4",
+      "blockIds": [
+        "b-f06717780206aad7"
+      ],
+      "start": 399.16,
+      "end": 404.84000000000003,
+      "startOffset": 159,
+      "endOffset": 255,
+      "text": "Das kann eine Demonstration, eine Unterschriftensammlung oder ein Gespräch mit der Politik sein."
+    },
+    {
+      "sentenceId": "b-f06717780206aad7-s5",
+      "blockIds": [
+        "b-f06717780206aad7"
+      ],
+      "start": 405.08000000000004,
+      "end": 408.84000000000003,
+      "startOffset": 256,
+      "endOffset": 306,
+      "text": "Sagt deutlich: Dafür brauchen wir andere Menschen."
+    },
+    {
+      "sentenceId": "b-5067f051f3ec482b-s1",
+      "blockIds": [
+        "b-5067f051f3ec482b"
+      ],
+      "start": 408.84000000000003,
+      "end": 409.40000000000003,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "5."
+    },
+    {
+      "sentenceId": "b-5067f051f3ec482b-s2",
+      "blockIds": [
+        "b-5067f051f3ec482b"
+      ],
+      "start": 409.96000000000004,
+      "end": 411.88000000000005,
+      "startOffset": 3,
+      "endOffset": 26,
+      "text": "Bittet direkt um Hilfe."
+    },
+    {
+      "sentenceId": "b-62d9f6cc31c14cad-s1",
+      "blockIds": [
+        "b-62d9f6cc31c14cad"
+      ],
+      "start": 411.88000000000005,
+      "end": 414.36000000000007,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "Fragt konkret: „Machst du mit?"
+    },
+    {
+      "sentenceId": "b-62d9f6cc31c14cad-s2",
+      "blockIds": [
+        "b-62d9f6cc31c14cad"
+      ],
+      "start": 414.44000000000005,
+      "end": 415.80000000000007,
+      "startOffset": 31,
+      "endOffset": 57,
+      "text": "Kann ich auf dich zählen?“"
+    },
+    {
+      "sentenceId": "b-7087285ab5291652-s1",
+      "blockIds": [
+        "b-7087285ab5291652"
+      ],
+      "start": 415.80000000000007,
+      "end": 416.2800000000001,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "6."
+    },
+    {
+      "sentenceId": "b-7087285ab5291652-s2",
+      "blockIds": [
+        "b-7087285ab5291652"
+      ],
+      "start": 416.36000000000007,
+      "end": 418.36000000000007,
+      "startOffset": 3,
+      "endOffset": 35,
+      "text": "Vereinbart den nächsten Schritt."
+    },
+    {
+      "sentenceId": "b-0cee9c611570a8b0-s1",
+      "blockIds": [
+        "b-0cee9c611570a8b0"
+      ],
+      "start": 418.36000000000007,
+      "end": 421.56000000000006,
+      "startOffset": 0,
+      "endOffset": 51,
+      "text": "Beendet das Gespräch mit einer klaren Vereinbarung."
+    },
+    {
+      "sentenceId": "b-0cee9c611570a8b0-s2",
+      "blockIds": [
+        "b-0cee9c611570a8b0"
+      ],
+      "start": 421.7200000000001,
+      "end": 425.04800000000006,
+      "startOffset": 52,
+      "endOffset": 100,
+      "text": "Zum Beispiel: „Sehen wir uns beim Treffen am …?“"
+    },
+    {
+      "sentenceId": "b-0cee9c611570a8b0-s3",
+      "blockIds": [
+        "b-0cee9c611570a8b0"
+      ],
+      "start": 425.0640000000001,
+      "end": 428.5200000000001,
+      "startOffset": 101,
+      "endOffset": 156,
+      "text": "Oder fragt: „Darf ich dich in unsere Gruppe aufnehmen?“"
+    },
+    {
+      "sentenceId": "b-9a579983f17453a6-s1",
+      "blockIds": [
+        "b-9a579983f17453a6"
+      ],
+      "start": 428.5200000000001,
+      "end": 433.7200000000001,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Eine wichtige Regel: 20 % reden, 80 % zuhören."
+    },
+    {
+      "sentenceId": "b-9a579983f17453a6-s2",
+      "blockIds": [
+        "b-9a579983f17453a6"
+      ],
+      "start": 434.2000000000001,
+      "end": 438.1200000000001,
+      "startOffset": 47,
+      "endOffset": 105,
+      "text": "Geht zu zweit und bereitet einen kurzen Gesprächsplan vor."
+    },
+    {
+      "sentenceId": "b-9a579983f17453a6-s3",
+      "blockIds": [
+        "b-9a579983f17453a6"
+      ],
+      "start": 438.2000000000001,
+      "end": 439.5600000000001,
+      "startOffset": 106,
+      "endOffset": 129,
+      "text": "Übt vorher miteinander."
+    },
+    {
+      "sentenceId": "b-9a579983f17453a6-s4",
+      "blockIds": [
+        "b-9a579983f17453a6"
+      ],
+      "start": 439.9600000000001,
+      "end": 441.5600000000001,
+      "startOffset": 130,
+      "endOffset": 159,
+      "text": "Schreibt wichtige Punkte auf."
+    },
+    {
+      "sentenceId": "b-9a579983f17453a6-s5",
+      "blockIds": [
+        "b-9a579983f17453a6"
+      ],
+      "start": 441.9600000000001,
+      "end": 445.9600000000001,
+      "startOffset": 160,
+      "endOffset": 230,
+      "text": "Fragt auch, ob ihr Kontaktdaten für weitere Gespräche speichern dürft."
+    },
+    {
+      "sentenceId": "b-7754cf31a99b3195-s1",
+      "blockIds": [
+        "b-7754cf31a99b3195"
+      ],
+      "start": 445.9600000000001,
+      "end": 448.8400000000001,
+      "startOffset": 0,
+      "endOffset": 28,
+      "text": "Werkzeug 4: Kontakte pflegen"
+    },
+    {
+      "sentenceId": "b-eff789149aafa5f0-s1",
+      "blockIds": [
+        "b-eff789149aafa5f0"
+      ],
+      "start": 448.8400000000001,
+      "end": 452.8400000000001,
+      "startOffset": 0,
+      "endOffset": 62,
+      "text": "Eine E-Mail-Adresse allein sagt wenig über einen Menschen aus."
+    },
+    {
+      "sentenceId": "b-eff789149aafa5f0-s2",
+      "blockIds": [
+        "b-eff789149aafa5f0"
+      ],
+      "start": 453.0800000000001,
+      "end": 456.36000000000007,
+      "startOffset": 63,
+      "endOffset": 123,
+      "text": "Fragt auch nach wichtigen Themen und besonderen Fähigkeiten."
+    },
+    {
+      "sentenceId": "b-eff789149aafa5f0-s3",
+      "blockIds": [
+        "b-eff789149aafa5f0"
+      ],
+      "start": 456.7600000000001,
+      "end": 458.9200000000001,
+      "startOffset": 124,
+      "endOffset": 166,
+      "text": "Vielleicht kann jemand eine Website bauen."
+    },
+    {
+      "sentenceId": "b-eff789149aafa5f0-s4",
+      "blockIds": [
+        "b-eff789149aafa5f0"
+      ],
+      "start": 459.1600000000001,
+      "end": 462.4400000000001,
+      "startOffset": 167,
+      "endOffset": 228,
+      "text": "Eine Telefonnummer kann den persönlichen Kontakt erleichtern."
+    },
+    {
+      "sentenceId": "b-eff789149aafa5f0-s5",
+      "blockIds": [
+        "b-eff789149aafa5f0"
+      ],
+      "start": 462.8400000000001,
+      "end": 465.6400000000001,
+      "startOffset": 229,
+      "endOffset": 273,
+      "text": "Speichert solche Angaben nur mit Zustimmung."
+    },
+    {
+      "sentenceId": "b-ca911e6b3906d7bd-s1",
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ],
+      "start": 465.6400000000001,
+      "end": 468.8000000000001,
+      "startOffset": 0,
+      "endOffset": 51,
+      "text": "Nutzt diese Informationen für passende Einladungen."
+    },
+    {
+      "sentenceId": "b-ca911e6b3906d7bd-s2",
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ],
+      "start": 469.0000000000001,
+      "end": 472.0400000000001,
+      "startOffset": 52,
+      "endOffset": 111,
+      "text": "Vielleicht interessiert eine Person besonders der Schulweg."
+    },
+    {
+      "sentenceId": "b-ca911e6b3906d7bd-s3",
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ],
+      "start": 472.4400000000001,
+      "end": 474.8000000000001,
+      "startOffset": 112,
+      "endOffset": 156,
+      "text": "Ladet sie dann zu einem Treffen darüber ein."
+    },
+    {
+      "sentenceId": "b-ca911e6b3906d7bd-s4",
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ],
+      "start": 475.0000000000001,
+      "end": 477.6000000000001,
+      "startOffset": 157,
+      "endOffset": 196,
+      "text": "Oder ruft mit einer konkreten Bitte an."
+    },
+    {
+      "sentenceId": "b-ca911e6b3906d7bd-s5",
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ],
+      "start": 477.8000000000001,
+      "end": 479.4800000000001,
+      "startOffset": 197,
+      "endOffset": 227,
+      "text": "Am Anfang reicht eine Tabelle."
+    },
+    {
+      "sentenceId": "b-ca911e6b3906d7bd-s6",
+      "blockIds": [
+        "b-ca911e6b3906d7bd"
+      ],
+      "start": 479.8000000000001,
+      "end": 482.5200000000001,
+      "startOffset": 228,
+      "endOffset": 273,
+      "text": "Es gibt auch eigene Programme für Organising."
+    },
+    {
+      "sentenceId": "b-0b58342eaad67ffc-s1",
+      "blockIds": [
+        "b-0b58342eaad67ffc"
+      ],
+      "start": 482.5200000000001,
+      "end": 485.7200000000001,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "Werkzeug 5: Verantwortung teilen"
+    },
+    {
+      "sentenceId": "b-e3a8131881a20c07-s1",
+      "blockIds": [
+        "b-e3a8131881a20c07"
+      ],
+      "start": 485.7200000000001,
+      "end": 490.2000000000001,
+      "startOffset": 0,
+      "endOffset": 68,
+      "text": "Nur wer Verantwortung für eine Aufgabe trägt, ist Teil der Bewegung."
+    },
+    {
+      "sentenceId": "b-e9409aa5e5ad2932-s1",
+      "blockIds": [
+        "b-e9409aa5e5ad2932"
+      ],
+      "start": 490.2000000000001,
+      "end": 492.9600000000001,
+      "startOffset": 0,
+      "endOffset": 44,
+      "text": "Verteilt Verantwortung auf mehrere Menschen."
+    },
+    {
+      "sentenceId": "b-e9409aa5e5ad2932-s2",
+      "blockIds": [
+        "b-e9409aa5e5ad2932"
+      ],
+      "start": 493.1600000000001,
+      "end": 496.5200000000001,
+      "startOffset": 45,
+      "endOffset": 104,
+      "text": "Nicht immer dieselben wenigen Personen sollen alles machen."
+    },
+    {
+      "sentenceId": "b-2338d578413e4032-s1",
+      "blockIds": [
+        "b-2338d578413e4032"
+      ],
+      "start": 496.5200000000001,
+      "end": 497.80000000000007,
+      "startOffset": 0,
+      "endOffset": 17,
+      "text": "Fragt persönlich."
+    },
+    {
+      "sentenceId": "b-2338d578413e4032-s2",
+      "blockIds": [
+        "b-2338d578413e4032"
+      ],
+      "start": 498.0400000000001,
+      "end": 502.1200000000001,
+      "startOffset": 18,
+      "endOffset": 72,
+      "text": "Eine Frage an 20 Menschen bleibt leicht unbeantwortet."
+    },
+    {
+      "sentenceId": "b-2338d578413e4032-s3",
+      "blockIds": [
+        "b-2338d578413e4032"
+      ],
+      "start": 502.36000000000007,
+      "end": 506.6800000000001,
+      "startOffset": 73,
+      "endOffset": 141,
+      "text": "Sprecht stattdessen eine Person vor oder nach dem Treffen direkt an."
+    },
+    {
+      "sentenceId": "b-2338d578413e4032-s4",
+      "blockIds": [
+        "b-2338d578413e4032"
+      ],
+      "start": 506.7600000000001,
+      "end": 509.1600000000001,
+      "startOffset": 142,
+      "endOffset": 178,
+      "text": "So bekommt ihr oft eher eine Zusage."
+    },
+    {
+      "sentenceId": "b-765bebf946d0c85e-s1",
+      "blockIds": [
+        "b-765bebf946d0c85e"
+      ],
+      "start": 509.1600000000001,
+      "end": 510.7200000000001,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Arbeitet zu zweit."
+    },
+    {
+      "sentenceId": "b-765bebf946d0c85e-s2",
+      "blockIds": [
+        "b-765bebf946d0c85e"
+      ],
+      "start": 510.9200000000001,
+      "end": 514.0000000000001,
+      "startOffset": 19,
+      "endOffset": 66,
+      "text": "Eine erfahrene Person hilft einer neuen Person."
+    },
+    {
+      "sentenceId": "b-765bebf946d0c85e-s3",
+      "blockIds": [
+        "b-765bebf946d0c85e"
+      ],
+      "start": 514.2,
+      "end": 515.96,
+      "startOffset": 67,
+      "endOffset": 92,
+      "text": "Das nennt man ein Tandem."
+    },
+    {
+      "sentenceId": "b-765bebf946d0c85e-s4",
+      "blockIds": [
+        "b-765bebf946d0c85e"
+      ],
+      "start": 516.2,
+      "end": 518.2800000000001,
+      "startOffset": 93,
+      "endOffset": 128,
+      "text": "Es hilft auch bei kleinen Aufgaben."
+    },
+    {
+      "sentenceId": "b-810cef5269d847e6-s1",
+      "blockIds": [
+        "b-810cef5269d847e6"
+      ],
+      "start": 518.2800000000001,
+      "end": 519.7200000000001,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "Gebt Aufgaben weiter."
+    },
+    {
+      "sentenceId": "b-810cef5269d847e6-s2",
+      "blockIds": [
+        "b-810cef5269d847e6"
+      ],
+      "start": 520.1200000000001,
+      "end": 522.1200000000001,
+      "startOffset": 22,
+      "endOffset": 56,
+      "text": "Eine kleine Kerngruppe ist normal."
+    },
+    {
+      "sentenceId": "b-810cef5269d847e6-s3",
+      "blockIds": [
+        "b-810cef5269d847e6"
+      ],
+      "start": 522.5200000000001,
+      "end": 525.4000000000001,
+      "startOffset": 57,
+      "endOffset": 114,
+      "text": "Aber auch Menschen außerhalb dieser Gruppe können helfen."
+    },
+    {
+      "sentenceId": "b-810cef5269d847e6-s4",
+      "blockIds": [
+        "b-810cef5269d847e6"
+      ],
+      "start": 525.6400000000001,
+      "end": 528.1200000000001,
+      "startOffset": 115,
+      "endOffset": 165,
+      "text": "Fragt zum Beispiel in eurer Chatgruppe nach Hilfe."
+    },
+    {
+      "sentenceId": "b-810cef5269d847e6-s5",
+      "blockIds": [
+        "b-810cef5269d847e6"
+      ],
+      "start": 528.5200000000001,
+      "end": 534.3600000000001,
+      "startOffset": 166,
+      "endOffset": 254,
+      "text": "Mögliche Aufgaben sind Flugblätter verteilen, Unterschriften sammeln oder Plakate malen."
+    },
+    {
+      "sentenceId": "b-cd946327dfb23691-s1",
+      "blockIds": [
+        "b-cd946327dfb23691"
+      ],
+      "start": 534.3600000000001,
+      "end": 536.6000000000001,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "Erkenntnisse aus der Diskussion"
+    },
+    {
+      "sentenceId": "b-65f4593a7c38c38a-s1",
+      "blockIds": [
+        "b-65f4593a7c38c38a"
+      ],
+      "start": 536.6000000000001,
+      "end": 537.8800000000001,
+      "startOffset": 0,
+      "endOffset": 17,
+      "text": "Seid ansprechbar."
+    },
+    {
+      "sentenceId": "b-65f4593a7c38c38a-s2",
+      "blockIds": [
+        "b-65f4593a7c38c38a"
+      ],
+      "start": 538.2800000000001,
+      "end": 541.2400000000001,
+      "startOffset": 18,
+      "endOffset": 74,
+      "text": "Stellt euch als Menschen mit einem gemeinsamen Ziel vor."
+    },
+    {
+      "sentenceId": "b-65f4593a7c38c38a-s3",
+      "blockIds": [
+        "b-65f4593a7c38c38a"
+      ],
+      "start": 541.6400000000001,
+      "end": 544.8400000000001,
+      "startOffset": 75,
+      "endOffset": 132,
+      "text": "Ihr müsst nicht wie eine Gruppe von Fachleuten auftreten."
+    },
+    {
+      "sentenceId": "b-8047058262f9f44c-s1",
+      "blockIds": [
+        "b-8047058262f9f44c"
+      ],
+      "start": 544.8400000000001,
+      "end": 546.7600000000001,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "Sucht gemeinsame Vorteile."
+    },
+    {
+      "sentenceId": "b-8047058262f9f44c-s2",
+      "blockIds": [
+        "b-8047058262f9f44c"
+      ],
+      "start": 547.1600000000002,
+      "end": 551.1600000000002,
+      "startOffset": 27,
+      "endOffset": 93,
+      "text": "Ein eigener Radweg kann auch Vorteile für Busse und Autos bringen."
+    },
+    {
+      "sentenceId": "b-a60474242c7e9164-s1",
+      "blockIds": [
+        "b-a60474242c7e9164"
+      ],
+      "start": 551.1600000000002,
+      "end": 552.2000000000002,
+      "startOffset": 0,
+      "endOffset": 17,
+      "text": "Kennt die Fakten."
+    },
+    {
+      "sentenceId": "b-a60474242c7e9164-s2",
+      "blockIds": [
+        "b-a60474242c7e9164"
+      ],
+      "start": 552.6000000000003,
+      "end": 555.8000000000002,
+      "startOffset": 18,
+      "endOffset": 73,
+      "text": "Nach Straßensperren nimmt der Verkehr oft insgesamt ab."
+    },
+    {
+      "sentenceId": "b-a60474242c7e9164-s3",
+      "blockIds": [
+        "b-a60474242c7e9164"
+      ],
+      "start": 556.1200000000002,
+      "end": 559.1200000000002,
+      "startOffset": 74,
+      "endOffset": 127,
+      "text": "Er verlagert sich nicht immer nur auf andere Straßen."
+    },
+    {
+      "sentenceId": "b-a60474242c7e9164-s4",
+      "blockIds": [
+        "b-a60474242c7e9164"
+      ],
+      "start": 559.3200000000002,
+      "end": 561.6400000000002,
+      "startOffset": 128,
+      "endOffset": 158,
+      "text": "Das heißt Verkehrsverdunstung."
+    },
+    {
+      "sentenceId": "b-db4eca11dd4525c5-s1",
+      "blockIds": [
+        "b-db4eca11dd4525c5"
+      ],
+      "start": 561.6400000000002,
+      "end": 562.9200000000002,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "Denkt kreativ."
+    },
+    {
+      "sentenceId": "b-db4eca11dd4525c5-s2",
+      "blockIds": [
+        "b-db4eca11dd4525c5"
+      ],
+      "start": 563.3200000000002,
+      "end": 566.4400000000002,
+      "startOffset": 15,
+      "endOffset": 74,
+      "text": "Vielleicht könnt ihr eine Aktion als Kunstprojekt umsetzen."
+    },
+    {
+      "sentenceId": "b-db4eca11dd4525c5-s3",
+      "blockIds": [
+        "b-db4eca11dd4525c5"
+      ],
+      "start": 566.8400000000003,
+      "end": 569.3200000000002,
+      "startOffset": 75,
+      "endOffset": 116,
+      "text": "Das eröffnet manchmal neue Möglichkeiten."
+    },
+    {
+      "sentenceId": "b-25634e6b23a212e4-s1",
+      "blockIds": [
+        "b-25634e6b23a212e4"
+      ],
+      "start": 569.3200000000002,
+      "end": 571.6400000000002,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "Habt keine Angst vor Gesprächen."
+    },
+    {
+      "sentenceId": "b-6d4ecb12d9b050ed-s1",
+      "blockIds": [
+        "b-6d4ecb12d9b050ed"
+      ],
+      "start": 571.6400000000002,
+      "end": 574.2000000000002,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "Eure Geschichte und euer Plan"
+    },
+    {
+      "sentenceId": "b-07da4ee402551b66-s1",
+      "blockIds": [
+        "b-07da4ee402551b66"
+      ],
+      "start": 574.2000000000002,
+      "end": 577.7200000000001,
+      "startOffset": 0,
+      "endOffset": 52,
+      "text": "Eine klare Geschichte hilft, euren Plan zu erklären."
+    },
+    {
+      "sentenceId": "b-07da4ee402551b66-s2",
+      "blockIds": [
+        "b-07da4ee402551b66"
+      ],
+      "start": 577.9600000000002,
+      "end": 580.6400000000002,
+      "startOffset": 53,
+      "endOffset": 88,
+      "text": "Der Fachbegriff dafür ist Narrativ."
+    },
+    {
+      "sentenceId": "b-07da4ee402551b66-s3",
+      "blockIds": [
+        "b-07da4ee402551b66"
+      ],
+      "start": 580.9200000000002,
+      "end": 583.0800000000002,
+      "startOffset": 89,
+      "endOffset": 119,
+      "text": "Beantwortet damit vier Fragen:"
+    },
+    {
+      "sentenceId": "b-0e8fc81fbd9f26e9-s1",
+      "blockIds": [
+        "b-0e8fc81fbd9f26e9"
+      ],
+      "start": 583.0800000000002,
+      "end": 585.0000000000001,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "Wofür setzen wir uns ein?"
+    },
+    {
+      "sentenceId": "b-76a25b35fb653803-s1",
+      "blockIds": [
+        "b-76a25b35fb653803"
+      ],
+      "start": 585.0000000000001,
+      "end": 587.9600000000002,
+      "startOffset": 0,
+      "endOffset": 43,
+      "text": "Warum ist gerade jetzt ein guter Zeitpunkt?"
+    },
+    {
+      "sentenceId": "b-d77cb3fad9e729c8-s1",
+      "blockIds": [
+        "b-d77cb3fad9e729c8"
+      ],
+      "start": 587.9600000000002,
+      "end": 591.0800000000002,
+      "startOffset": 0,
+      "endOffset": 47,
+      "text": "Mit wem können wir gemeinsam Einfluss gewinnen?"
+    },
+    {
+      "sentenceId": "b-f9585fbc6fc4f61d-s1",
+      "blockIds": [
+        "b-f9585fbc6fc4f61d"
+      ],
+      "start": 591.0800000000002,
+      "end": 594.5200000000002,
+      "startOffset": 0,
+      "endOffset": 60,
+      "text": "Welche Veränderung wollen wir durch unseren Druck erreichen?"
+    },
+    {
+      "sentenceId": "b-ed632395f322a187-s1",
+      "blockIds": [
+        "b-ed632395f322a187"
+      ],
+      "start": 594.5200000000002,
+      "end": 598.4400000000002,
+      "startOffset": 0,
+      "endOffset": 63,
+      "text": "Wir machen Wien nennt die Kampagne Platz für Wien als Beispiel."
+    },
+    {
+      "sentenceId": "b-ed632395f322a187-s2",
+      "blockIds": [
+        "b-ed632395f322a187"
+      ],
+      "start": 598.8400000000003,
+      "end": 603.1600000000002,
+      "startOffset": 64,
+      "endOffset": 142,
+      "text": "Die Kampagne sammelte viele Unterschriften und erreichte viele Medienberichte."
+    },
+    {
+      "sentenceId": "b-ed632395f322a187-s3",
+      "blockIds": [
+        "b-ed632395f322a187"
+      ],
+      "start": 603.5600000000002,
+      "end": 607.7200000000003,
+      "startOffset": 143,
+      "endOffset": 194,
+      "text": "Dazu kam die Wienwahl 2020 als günstiger Zeitpunkt."
+    },
+    {
+      "sentenceId": "b-ed632395f322a187-s4",
+      "blockIds": [
+        "b-ed632395f322a187"
+      ],
+      "start": 607.7600000000002,
+      "end": 611.4400000000002,
+      "startOffset": 195,
+      "endOffset": 260,
+      "text": "Zusammen sollte das Druck für eine andere Verkehrspolitik machen."
+    },
+    {
+      "sentenceId": "b-ed632395f322a187-s5",
+      "blockIds": [
+        "b-ed632395f322a187"
+      ],
+      "start": 611.6400000000002,
+      "end": 614.0400000000002,
+      "startOffset": 261,
+      "endOffset": 299,
+      "text": "Eure Initiative kann kleiner anfangen."
+    },
+    {
+      "sentenceId": "b-ed632395f322a187-s6",
+      "blockIds": [
+        "b-ed632395f322a187"
+      ],
+      "start": 614.2000000000002,
+      "end": 617.8800000000002,
+      "startOffset": 300,
+      "endOffset": 358,
+      "text": "Ihr braucht aber ebenfalls ein klares Ziel und einen Plan."
+    },
+    {
+      "sentenceId": "b-4e496b818ca2bc68-s1",
+      "blockIds": [
+        "b-4e496b818ca2bc68"
+      ],
+      "start": 617.8800000000002,
+      "end": 622.8400000000003,
+      "startOffset": 0,
+      "endOffset": 72,
+      "text": "Theories of Change sind Vorstellungen darüber, wie Veränderung entsteht."
+    },
+    {
+      "sentenceId": "b-4e496b818ca2bc68-s2",
+      "blockIds": [
+        "b-4e496b818ca2bc68"
+      ],
+      "start": 622.9200000000002,
+      "end": 625.9600000000003,
+      "startOffset": 73,
+      "endOffset": 120,
+      "text": "Sie helfen euch, passende Aktionen auszuwählen."
+    },
+    {
+      "sentenceId": "b-4e496b818ca2bc68-s3",
+      "blockIds": [
+        "b-4e496b818ca2bc68"
+      ],
+      "start": 626.0000000000002,
+      "end": 628.5200000000002,
+      "startOffset": 121,
+      "endOffset": 166,
+      "text": "Ihr müsst nicht alles gleichzeitig versuchen."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s1",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 628.5200000000002,
+      "end": 631.0000000000002,
+      "startOffset": 0,
+      "endOffset": 42,
+      "text": "Drei Sichtweisen sind besonders hilfreich."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s2",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 631.4800000000002,
+      "end": 635.4400000000002,
+      "startOffset": 43,
+      "endOffset": 95,
+      "text": "Große Sprünge: Manchmal wird plötzlich viel möglich."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s3",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 635.6400000000002,
+      "end": 637.8800000000002,
+      "startOffset": 96,
+      "endOffset": 143,
+      "text": "Vielleicht betrachten Menschen ein Problem neu."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s4",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 638.2000000000002,
+      "end": 642.1600000000002,
+      "startOffset": 144,
+      "endOffset": 211,
+      "text": "Vielleicht kommen neue Gruppen dazu oder der Zeitpunkt ist günstig."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s5",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 642.4400000000002,
+      "end": 647.7600000000002,
+      "startOffset": 212,
+      "endOffset": 288,
+      "text": "Grassroots: Menschen bauen durch gemeinsames Handeln Einfluss von unten auf."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s6",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 648.0400000000002,
+      "end": 652.4400000000002,
+      "startOffset": 289,
+      "endOffset": 361,
+      "text": "Gruppenbildung: Gemeinsame Werte und Regeln halten eine Gruppe zusammen."
+    },
+    {
+      "sentenceId": "b-6dc15e0a6e9bb4da-s7",
+      "blockIds": [
+        "b-6dc15e0a6e9bb4da"
+      ],
+      "start": 652.7600000000002,
+      "end": 654.8400000000003,
+      "startOffset": 362,
+      "endOffset": 395,
+      "text": "So kann sie länger aktiv bleiben."
+    },
+    {
+      "sentenceId": "b-f8a40591bdff6c12-s1",
+      "blockIds": [
+        "b-f8a40591bdff6c12"
+      ],
+      "start": 654.8400000000003,
+      "end": 657.4000000000002,
+      "startOffset": 0,
+      "endOffset": 41,
+      "text": "Nicht jeder Ansatz passt zu jeder Gruppe."
+    },
+    {
+      "sentenceId": "b-f8a40591bdff6c12-s2",
+      "blockIds": [
+        "b-f8a40591bdff6c12"
+      ],
+      "start": 657.8000000000003,
+      "end": 660.6400000000002,
+      "startOffset": 42,
+      "endOffset": 84,
+      "text": "Wählt lieber zwei oder drei passende Wege."
+    },
+    {
+      "sentenceId": "b-f8a40591bdff6c12-s3",
+      "blockIds": [
+        "b-f8a40591bdff6c12"
+      ],
+      "start": 660.8400000000003,
+      "end": 664.6800000000003,
+      "startOffset": 85,
+      "endOffset": 147,
+      "text": "Verfolgt diese gründlich, statt zehn Dinge nur halb zu machen."
+    },
+    {
+      "sentenceId": "b-8556861f6627444e-s1",
+      "blockIds": [
+        "b-8556861f6627444e"
+      ],
+      "start": 664.6800000000003,
+      "end": 667.1600000000003,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "Die Tabelle zeigt einige Möglichkeiten."
+    },
+    {
+      "sentenceId": "b-8556861f6627444e-s2",
+      "blockIds": [
+        "b-8556861f6627444e"
+      ],
+      "start": 667.4000000000003,
+      "end": 671.5600000000003,
+      "startOffset": 40,
+      "endOffset": 105,
+      "text": "Agenda Setting bedeutet: Ihr macht ein Thema öffentlich sichtbar."
+    },
+    {
+      "sentenceId": "b-8556861f6627444e-s3",
+      "blockIds": [
+        "b-8556861f6627444e"
+      ],
+      "start": 671.9600000000003,
+      "end": 675.8000000000003,
+      "startOffset": 106,
+      "endOffset": 176,
+      "text": "Das allein bedeutet noch nicht, dass ihr große Veränderungen erreicht."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s1",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 675.8000000000003,
+      "end": 678.8000000000003,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Was ihr braucht: Mehr Aufmerksamkeit."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s2",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 679.0000000000003,
+      "end": 681.6800000000003,
+      "startOffset": 38,
+      "endOffset": 75,
+      "text": "Ein passender Ansatz: Agenda Setting."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s3",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 681.8800000000003,
+      "end": 688.1600000000003,
+      "startOffset": 76,
+      "endOffset": 169,
+      "text": "Ein Beispiel: Eine sichtbare Aktion, ein starkes Pressebild oder eine Unterschriftensammlung."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s4",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 688.4400000000003,
+      "end": 691.4400000000003,
+      "startOffset": 171,
+      "endOffset": 210,
+      "text": "Was ihr braucht: Mehr Einfluss vor Ort."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s5",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 691.6400000000003,
+      "end": 694.6000000000003,
+      "startOffset": 211,
+      "endOffset": 255,
+      "text": "Ein passender Ansatz: Grassroots-Organising."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s6",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 695.0000000000003,
+      "end": 700.8400000000003,
+      "startOffset": 256,
+      "endOffset": 345,
+      "text": "Ein Beispiel: Persönliche Gespräche, das Spektrum der Verbündeten und verteilte Aufgaben."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s7",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 701.0800000000003,
+      "end": 704.1600000000003,
+      "startOffset": 347,
+      "endOffset": 394,
+      "text": "Was ihr braucht: Eine Gruppe, die zusammenhält."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s8",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 704.3600000000002,
+      "end": 706.6800000000003,
+      "startOffset": 395,
+      "endOffset": 432,
+      "text": "Ein passender Ansatz: Gruppenbildung."
+    },
+    {
+      "sentenceId": "b-93cdf1ef73094a69-s9",
+      "blockIds": [
+        "b-93cdf1ef73094a69"
+      ],
+      "start": 707.0000000000003,
+      "end": 712.7600000000003,
+      "startOffset": 433,
+      "endOffset": 513,
+      "text": "Ein Beispiel: Gemeinsame Werte, regelmäßige Abläufe und eine gemeinsame Sprache."
+    },
+    {
+      "sentenceId": "b-f2aaa951207e7e64-s1",
+      "blockIds": [
+        "b-f2aaa951207e7e64"
+      ],
+      "start": 712.7600000000003,
+      "end": 714.6800000000003,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "Eure Kampagne planen"
+    },
+    {
+      "sentenceId": "b-a2c1e6aeecbe4337-s1",
+      "blockIds": [
+        "b-a2c1e6aeecbe4337"
+      ],
+      "start": 714.6800000000003,
+      "end": 719.1600000000003,
+      "startOffset": 0,
+      "endOffset": 66,
+      "text": "Eine Kampagne verbindet mehrere Schritte für ein gemeinsames Ziel."
+    },
+    {
+      "sentenceId": "b-a2c1e6aeecbe4337-s2",
+      "blockIds": [
+        "b-a2c1e6aeecbe4337"
+      ],
+      "start": 719.2400000000002,
+      "end": 721.5600000000003,
+      "startOffset": 67,
+      "endOffset": 103,
+      "text": "Für den Anfang reichen diese Fragen:"
+    },
+    {
+      "sentenceId": "b-06e8b8cd938f3c36-s1",
+      "blockIds": [
+        "b-06e8b8cd938f3c36"
+      ],
+      "start": 721.5600000000003,
+      "end": 722.4800000000002,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "Erstens."
+    },
+    {
+      "sentenceId": "b-06e8b8cd938f3c36-s2",
+      "blockIds": [
+        "b-06e8b8cd938f3c36"
+      ],
+      "start": 722.6800000000003,
+      "end": 725.8000000000003,
+      "startOffset": 9,
+      "endOffset": 48,
+      "text": "Ziel: Was soll sich bis wann verändern?"
+    },
+    {
+      "sentenceId": "b-3c452a8f3ae89c6b-s1",
+      "blockIds": [
+        "b-3c452a8f3ae89c6b"
+      ],
+      "start": 725.8000000000003,
+      "end": 726.6800000000003,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Zweitens."
+    },
+    {
+      "sentenceId": "b-3c452a8f3ae89c6b-s2",
+      "blockIds": [
+        "b-3c452a8f3ae89c6b"
+      ],
+      "start": 726.8400000000003,
+      "end": 729.5600000000003,
+      "startOffset": 10,
+      "endOffset": 49,
+      "text": "Entscheidung: Wer kann das beschließen?"
+    },
+    {
+      "sentenceId": "b-3c452a8f3ae89c6b-s3",
+      "blockIds": [
+        "b-3c452a8f3ae89c6b"
+      ],
+      "start": 729.6400000000003,
+      "end": 731.0000000000003,
+      "startOffset": 50,
+      "endOffset": 73,
+      "text": "Wer kann es verhindern?"
+    },
+    {
+      "sentenceId": "b-1ae3da1f53df468f-s1",
+      "blockIds": [
+        "b-1ae3da1f53df468f"
+      ],
+      "start": 731.0000000000003,
+      "end": 731.7200000000004,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Drittens."
+    },
+    {
+      "sentenceId": "b-1ae3da1f53df468f-s2",
+      "blockIds": [
+        "b-1ae3da1f53df468f"
+      ],
+      "start": 732.1200000000003,
+      "end": 735.2400000000004,
+      "startOffset": 10,
+      "endOffset": 57,
+      "text": "Menschen: Wen wollt ihr zum Mitmachen gewinnen?"
+    },
+    {
+      "sentenceId": "b-1ae3da1f53df468f-s3",
+      "blockIds": [
+        "b-1ae3da1f53df468f"
+      ],
+      "start": 735.3200000000004,
+      "end": 737.9600000000004,
+      "startOffset": 58,
+      "endOffset": 107,
+      "text": "Wen müsst ihr überzeugen oder unter Druck setzen?"
+    },
+    {
+      "sentenceId": "b-1ae3da1f53df468f-s4",
+      "blockIds": [
+        "b-1ae3da1f53df468f"
+      ],
+      "start": 738.4400000000004,
+      "end": 740.6000000000004,
+      "startOffset": 108,
+      "endOffset": 143,
+      "text": "Nutzt das Spektrum der Verbündeten."
+    },
+    {
+      "sentenceId": "b-3f8604353b86a47f-s1",
+      "blockIds": [
+        "b-3f8604353b86a47f"
+      ],
+      "start": 740.6000000000004,
+      "end": 741.5200000000003,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Viertens."
+    },
+    {
+      "sentenceId": "b-3f8604353b86a47f-s2",
+      "blockIds": [
+        "b-3f8604353b86a47f"
+      ],
+      "start": 741.7200000000004,
+      "end": 746.5200000000003,
+      "startOffset": 10,
+      "endOffset": 78,
+      "text": "Meilensteine: Welche Zwischenziele zeigen euch, dass ihr vorankommt?"
+    },
+    {
+      "sentenceId": "b-9ba9209ee6132d0d-s1",
+      "blockIds": [
+        "b-9ba9209ee6132d0d"
+      ],
+      "start": 746.5200000000003,
+      "end": 747.3200000000003,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Fünftens."
+    },
+    {
+      "sentenceId": "b-9ba9209ee6132d0d-s2",
+      "blockIds": [
+        "b-9ba9209ee6132d0d"
+      ],
+      "start": 747.7200000000004,
+      "end": 752.3200000000003,
+      "startOffset": 10,
+      "endOffset": 77,
+      "text": "Aufgaben: Wer sammelt Informationen und spricht andere Menschen an?"
+    },
+    {
+      "sentenceId": "b-9ba9209ee6132d0d-s3",
+      "blockIds": [
+        "b-9ba9209ee6132d0d"
+      ],
+      "start": 752.6000000000004,
+      "end": 757.5600000000003,
+      "startOffset": 78,
+      "endOffset": 154,
+      "text": "Wer plant Aktionen, hält Ergebnisse fest und spricht mit Medien und Politik?"
+    },
+    {
+      "sentenceId": "b-7e57ab96ffa19449-s1",
+      "blockIds": [
+        "b-7e57ab96ffa19449"
+      ],
+      "start": 757.5600000000003,
+      "end": 758.3600000000002,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Sechstens."
+    },
+    {
+      "sentenceId": "b-7e57ab96ffa19449-s2",
+      "blockIds": [
+        "b-7e57ab96ffa19449"
+      ],
+      "start": 758.8400000000003,
+      "end": 761.6400000000003,
+      "startOffset": 11,
+      "endOffset": 42,
+      "text": "Zeitplan: Wann trefft ihr euch?"
+    },
+    {
+      "sentenceId": "b-7e57ab96ffa19449-s3",
+      "blockIds": [
+        "b-7e57ab96ffa19449"
+      ],
+      "start": 761.7200000000003,
+      "end": 763.5600000000003,
+      "startOffset": 43,
+      "endOffset": 73,
+      "text": "Wann berichtet ihr öffentlich?"
+    },
+    {
+      "sentenceId": "b-7e57ab96ffa19449-s4",
+      "blockIds": [
+        "b-7e57ab96ffa19449"
+      ],
+      "start": 763.6400000000003,
+      "end": 765.8800000000003,
+      "startOffset": 74,
+      "endOffset": 111,
+      "text": "Wann prüft ihr, was funktioniert hat?"
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s1",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 765.8800000000003,
+      "end": 767.4000000000003,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "Frage zum Nachdenken."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s2",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 767.9600000000004,
+      "end": 770.6800000000003,
+      "startOffset": 22,
+      "endOffset": 63,
+      "text": "Was gehört zu einem guten Einzelgespräch?"
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s3",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 771.0000000000003,
+      "end": 773.8400000000004,
+      "startOffset": 64,
+      "endOffset": 105,
+      "text": "Herausfinden, was der Person wichtig ist."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s4",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 774.1200000000003,
+      "end": 776.2800000000003,
+      "startOffset": 106,
+      "endOffset": 139,
+      "text": "Euren Plan zum Erfolg vorstellen."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s5",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 776.7600000000003,
+      "end": 778.8400000000004,
+      "startOffset": 140,
+      "endOffset": 169,
+      "text": "Die meiste Zeit selbst reden."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s6",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 779.3200000000004,
+      "end": 781.9600000000004,
+      "startOffset": 170,
+      "endOffset": 215,
+      "text": "Einen konkreten nächsten Schritt vereinbaren."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s7",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 782.6000000000004,
+      "end": 784.0400000000003,
+      "startOffset": 216,
+      "endOffset": 243,
+      "text": "Nimm dir einen Moment Zeit."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s8",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 787.7600000000003,
+      "end": 791.6000000000004,
+      "startOffset": 244,
+      "endOffset": 294,
+      "text": "Antwort: Herausfinden, was der Person wichtig ist."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s9",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 791.8400000000004,
+      "end": 794.0000000000003,
+      "startOffset": 295,
+      "endOffset": 328,
+      "text": "Euren Plan zum Erfolg vorstellen."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s10",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 794.4800000000004,
+      "end": 797.3600000000004,
+      "startOffset": 329,
+      "endOffset": 374,
+      "text": "Einen konkreten nächsten Schritt vereinbaren."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s11",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 797.6800000000003,
+      "end": 798.3200000000004,
+      "startOffset": 375,
+      "endOffset": 383,
+      "text": "Richtig!"
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s12",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 798.7200000000004,
+      "end": 800.1200000000003,
+      "startOffset": 384,
+      "endOffset": 399,
+      "text": "Hört zuerst zu."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s13",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 800.3200000000004,
+      "end": 802.0800000000004,
+      "startOffset": 400,
+      "endOffset": 424,
+      "text": "Erklärt dann euren Plan."
+    },
+    {
+      "sentenceId": "b-d3f543b66f1fea25-s14",
+      "blockIds": [
+        "b-d3f543b66f1fea25"
+      ],
+      "start": 802.3200000000004,
+      "end": 805.5200000000003,
+      "startOffset": 425,
+      "endOffset": 477,
+      "text": "Vereinbart am Ende einen konkreten nächsten Schritt."
+    },
+    {
+      "sentenceId": "b-3eb965bc575d6b75-s1",
+      "blockIds": [
+        "b-3eb965bc575d6b75"
+      ],
+      "start": 805.5200000000003,
+      "end": 807.3600000000004,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "Wie entsteht Veränderung?"
+    },
+    {
+      "sentenceId": "b-8eceffc2822158dd-s1",
+      "blockIds": [
+        "b-8eceffc2822158dd"
+      ],
+      "start": 807.3600000000004,
+      "end": 809.7200000000004,
+      "startOffset": 0,
+      "endOffset": 41,
+      "text": "Ihr wollt etwas in eurer Stadt verändern."
+    },
+    {
+      "sentenceId": "b-8eceffc2822158dd-s2",
+      "blockIds": [
+        "b-8eceffc2822158dd"
+      ],
+      "start": 809.9200000000003,
+      "end": 811.9200000000003,
+      "startOffset": 42,
+      "endOffset": 74,
+      "text": "Aber wie erreicht ihr euer Ziel?"
+    },
+    {
+      "sentenceId": "b-8eceffc2822158dd-s3",
+      "blockIds": [
+        "b-8eceffc2822158dd"
+      ],
+      "start": 812.4000000000003,
+      "end": 818.2000000000004,
+      "startOffset": 75,
+      "endOffset": 161,
+      "text": "Sebastian Raho und Alec Hager von Wir machen Wien stellen verschiedene Ideen dazu vor."
+    },
+    {
+      "sentenceId": "b-8eceffc2822158dd-s4",
+      "blockIds": [
+        "b-8eceffc2822158dd"
+      ],
+      "start": 818.4000000000003,
+      "end": 821.7600000000003,
+      "startOffset": 162,
+      "endOffset": 220,
+      "text": "Sie zeigen, wie diese Ideen bei der Planung helfen können."
+    },
+    {
+      "sentenceId": "b-f1c1f4fc3092512b-s1",
+      "blockIds": [
+        "b-f1c1f4fc3092512b"
+      ],
+      "start": 821.7600000000003,
+      "end": 823.6800000000003,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "Das Video ist auf Deutsch."
+    },
+    {
+      "sentenceId": "b-f1c1f4fc3092512b-s2",
+      "blockIds": [
+        "b-f1c1f4fc3092512b"
+      ],
+      "start": 823.7600000000003,
+      "end": 825.9200000000003,
+      "startOffset": 27,
+      "endOffset": 61,
+      "text": "Es ist nicht in Einfacher Sprache."
+    }
+  ]
+}

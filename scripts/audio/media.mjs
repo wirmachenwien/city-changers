@@ -9,6 +9,7 @@ import { prunePublicAudio } from './prune.mjs';
 import { audiobookMetadata, audiobookMetadataHash, hasAudiobookMetadata } from './audiobook-metadata.mjs';
 import { outputProcessingHash, outputProcessingValid, audiobookSequenceMatches, chapterOutputMatches } from './output-identity.mjs';
 import { acquireAudioLock } from './lock.mjs';
+import { audioLanguageTag } from './language.mjs';
 
 const staging = '.cache/audio/release';
 const ffescape = value => value.replace(/([\\=;#\n])/g, '\\$1');
@@ -24,7 +25,7 @@ const digest = file => hash(readFileSync(path(file)));
 const duration = file => Number(probe(file).format.duration);
 export function audiobookFilename(title, lang) {
   const name = title.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  if (!name || !['en', 'de', 'sl'].includes(lang)) throw new Error('Invalid audiobook filename');
+  if (!name || !['en', 'de', 'sl', 'de-x-einfach'].includes(lang)) throw new Error('Invalid audiobook filename');
   return `${name}-${lang}.m4b`;
 }
 function artifact(file, url) { return { url, file: file.slice(staging.length + 1), bytes: statSync(path(file)).size, sha256: digest(file) }; }
@@ -44,14 +45,19 @@ export function validateAlignment(alignment, text, seconds) {
   let last = 0;
   const adjustments = [];
   for (let i = 0; i < starts.length; i++) {
-    if (!Number.isFinite(starts[i]) || !Number.isFinite(ends[i]) || starts[i] < 0 || starts[i] > seconds || starts[i] < last - 0.001 || ends[i] < starts[i]) throw new Error('Invalid source alignment');
+    const terminalPunctuation = starts[i] > seconds && /^[\p{P}\s]+$/u.test(characters.slice(i).join(''));
+    if (!Number.isFinite(starts[i]) || !Number.isFinite(ends[i]) || starts[i] < 0 || starts[i] < last - 0.001 || ends[i] < starts[i] ||
+        (starts[i] > seconds && (!terminalPunctuation || starts[i] - seconds > 0.08 + 1 / 44100))) throw new Error('Invalid source alignment');
     if (ends[i] > seconds) {
       // Retained v4 output assigns up to 80 ms beyond decoded audio to the
       // final spoken character as well as trailing punctuation/whitespace.
       // Bound only this terminal end, never starts, interior speech or larger
-      // overruns. Original alignment and source audio remain untouched.
+      // overruns. Trailing punctuation can also start inside this same bounded
+      // overshoot; never allow a spoken character to start outside the audio.
+      // Original alignment and source audio remain untouched.
       if (ends[i] - seconds > 0.08 + 1 / 44100 || !/^[\p{P}\s]*$/u.test(characters.slice(i + 1).join(''))) throw new Error('Invalid source alignment');
       adjustments.push({ characterIndex: i, originalEnd: ends[i], boundedEnd: seconds,
+        ...(starts[i] > seconds ? { originalStart: starts[i], boundedStart: seconds } : {}),
         reason: /^[\p{P}\s]+$/u.test(characters[i]) ? 'terminal-punctuation-overshoot' : 'terminal-character-overshoot' });
     }
     last = starts[i];
@@ -167,7 +173,7 @@ export function assemble(plan, { audiobooks = true } = {}) {
       return `[CHAPTER]\nTIMEBASE=1/1000\nSTART=${start}\nEND=${Math.round(offset * 1000)}\ntitle=${ffescape(c.title)}`;
     });
     const metaFile = `${prefix}/${lang}/book.ffmetadata`;
-    writeFileSync(path(metaFile), `;FFMETADATA1\ntitle=${ffescape(title)}\nalbum=${ffescape(title)}\nlanguage=${{ en: 'eng', de: 'deu', sl: 'slv' }[lang]}\nartist=${ffescape(metadata.author)}\nalbum_artist=${ffescape(narrator)}\ncomposer=${ffescape(narrator)}\ncopyright=${ffescape(metadata.rights)}\ncomment=${ffescape(metadata.rights)}\nmedia_type=2\n${markers.join('\n')}\n`);
+    writeFileSync(path(metaFile), `;FFMETADATA1\ntitle=${ffescape(title)}\nalbum=${ffescape(title)}\nlanguage=${audioLanguageTag(lang)}\nartist=${ffescape(metadata.author)}\nalbum_artist=${ffescape(narrator)}\ncomposer=${ffescape(narrator)}\ncopyright=${ffescape(metadata.rights)}\ncomment=${ffescape(metadata.rights)}\nmedia_type=2\n${markers.join('\n')}\n`);
     const filename = audiobookFilename(title, lang);
     const m4b = `${prefix}/${lang}/${filename}`;
     const mediaRecipe = { lang, title, processing, narrator, author: metadata.author, rights: metadata.rights, coverHash,
@@ -193,7 +199,7 @@ export function assemble(plan, { audiobooks = true } = {}) {
       // Update book metadata without re-encoding retained AAC or cover artwork.
       run('ffmpeg', ['-v', 'error', '-y', '-i', path(`${staging}/${old.file}`), '-i', path(metaFile),
         '-map', '0:a', '-map', '0:v', '-map_metadata', '1', '-map_chapters', '1', '-c', 'copy', '-disposition:v', 'attached_pic',
-        '-metadata:s:a:0', `language=${{ en: 'eng', de: 'deu', sl: 'slv' }[lang]}`, '-video_track_timescale', '1000', '-movie_timescale', '1000',
+        '-metadata:s:a:0', `language=${audioLanguageTag(lang)}`, '-video_track_timescale', '1000', '-movie_timescale', '1000',
         '-movflags', '+faststart', '-f', 'mp4', path(m4b)]);
       remuxedOutputs++;
       console.log(`[${langIndex + 1}/${languages.length}] ${lang}: remuxed M4B (${filename})`);
@@ -203,7 +209,7 @@ export function assemble(plan, { audiobooks = true } = {}) {
       openPcm(raw, chapters.map(c => `${prefix}/${lang}/${c.file}.pcm`));
       run('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', '44100', '-ac', '1', '-i', path(raw), '-i', path(metaFile), '-i', path(metadata.cover),
         '-map', '0:a', '-map', '2:v', '-map_metadata', '1', '-map_chapters', '1', '-c:a', 'aac', '-b:a', processing.audiobookAacBitrate,
-        '-c:v', 'mjpeg', '-disposition:v', 'attached_pic', '-metadata:s:a:0', `language=${{ en: 'eng', de: 'deu', sl: 'slv' }[lang]}`,
+        '-c:v', 'mjpeg', '-disposition:v', 'attached_pic', '-metadata:s:a:0', `language=${audioLanguageTag(lang)}`,
         '-video_track_timescale', '1000', '-movie_timescale', '1000', '-movflags', '+faststart', '-f', 'mp4', path(m4b)]);
       console.log(`[${langIndex + 1}/${languages.length}] ${lang}: encoded M4B (${filename})`);
     }
@@ -304,7 +310,7 @@ export function checkRelease(plan, { strict = false, candidate = false, audioboo
       const info = probe(local);
       const expected = manifest.chapters.filter(c => c.lang === lang);
       let offset = 0;
-      if (!info.format.format_name.includes('mp4') || !info.streams.some(s => s.codec_name === 'aac' && s.tags?.language === ({ en: 'eng', de: 'deu', sl: 'slv' }[lang])) ||
+      if (!info.format.format_name.includes('mp4') || !info.streams.some(s => s.codec_name === 'aac' && s.tags?.language === audioLanguageTag(lang)) ||
           !info.streams.some(s => s.disposition?.attached_pic === 1) || info.chapters.length !== expected.length ||
           info.format.tags?.title !== book.title || info.format.tags?.album !== book.title || info.format.tags?.media_type !== '2' ||
           info.format.tags?.copyright !== plan.config.metadata.rights || info.format.tags?.artist !== plan.config.metadata.author ||

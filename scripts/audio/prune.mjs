@@ -7,7 +7,7 @@ const legacyTranscript = /^[a-z0-9-]+\.transcript\.html$/;
 // Only remove known generated outputs, never arbitrary public files or symlinks.
 function managedDirectory(directory, revision) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
-    if (entry.isSymbolicLink() || !entry.isDirectory() || !['en', 'de', 'sl'].includes(entry.name)) return false;
+    if (entry.isSymbolicLink() || !entry.isDirectory() || !['en', 'de', 'sl', 'de-x-einfach'].includes(entry.name)) return false;
     for (const file of readdirSync(join(directory, entry.name), { withFileTypes: true })) {
       if (!file.isFile() || (!artifactPattern.test(`${revision}/${entry.name}/${file.name}`) && !legacyTranscript.test(file.name))) return false;
     }
@@ -27,7 +27,7 @@ export function prunePublicAudio(directory, publication) {
     // Remove obsolete generated HTML even from revisions retained by partial
     // preparation, without traversing symlinks or touching unrelated files.
     for (const lang of readdirSync(target, { withFileTypes: true })) {
-      if (!lang.isDirectory() || !['en', 'de', 'sl'].includes(lang.name)) continue;
+      if (!lang.isDirectory() || !['en', 'de', 'sl', 'de-x-einfach'].includes(lang.name)) continue;
       for (const file of readdirSync(join(target, lang.name), { withFileTypes: true })) {
         if (file.isFile() && legacyTranscript.test(file.name)) unlinkSync(join(target, lang.name, file.name));
       }

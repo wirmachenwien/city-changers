@@ -1,0 +1,1408 @@
+{
+  "schemaVersion": 2,
+  "granularity": "sentence",
+  "revision": "a42be500bb5d5408b495",
+  "chapterId": "de-x-einfach/glossary",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.32,
+      "blockIds": [
+        "b-5589b4cede2493e3"
+      ]
+    },
+    {
+      "start": 2.32,
+      "end": 14.96,
+      "blockIds": [
+        "b-bcfe01525ea5e0d8"
+      ]
+    },
+    {
+      "start": 14.96,
+      "end": 25.36,
+      "blockIds": [
+        "b-dc55f01380ef6ccc"
+      ]
+    },
+    {
+      "start": 25.36,
+      "end": 32.72,
+      "blockIds": [
+        "b-47f5630e474c4671"
+      ]
+    },
+    {
+      "start": 32.72,
+      "end": 41.6,
+      "blockIds": [
+        "b-a1231b48715b124c"
+      ]
+    },
+    {
+      "start": 41.6,
+      "end": 51.2,
+      "blockIds": [
+        "b-187674c2b4b6d166"
+      ]
+    },
+    {
+      "start": 51.2,
+      "end": 60.24,
+      "blockIds": [
+        "b-42f1315b72f948a3"
+      ]
+    },
+    {
+      "start": 60.24,
+      "end": 66.64,
+      "blockIds": [
+        "b-8dd70f68c5416193"
+      ]
+    },
+    {
+      "start": 66.64,
+      "end": 76.4,
+      "blockIds": [
+        "b-9d399bd5cfe8e7d0"
+      ]
+    },
+    {
+      "start": 76.4,
+      "end": 91.28,
+      "blockIds": [
+        "b-72cc678cc6652fd0"
+      ]
+    },
+    {
+      "start": 91.28,
+      "end": 103.92,
+      "blockIds": [
+        "b-ac2969875ce86172"
+      ]
+    },
+    {
+      "start": 103.92,
+      "end": 115.52,
+      "blockIds": [
+        "b-05e7e6808b0b9cf4"
+      ]
+    },
+    {
+      "start": 115.52,
+      "end": 126.64,
+      "blockIds": [
+        "b-b74f1c11491ebbbb"
+      ]
+    },
+    {
+      "start": 126.64,
+      "end": 136.72,
+      "blockIds": [
+        "b-db7250261d820d73"
+      ]
+    },
+    {
+      "start": 136.72,
+      "end": 150.96,
+      "blockIds": [
+        "b-916195319c4f88bc"
+      ]
+    },
+    {
+      "start": 150.96,
+      "end": 163.12,
+      "blockIds": [
+        "b-3ac44256d163faa9"
+      ]
+    },
+    {
+      "start": 163.12,
+      "end": 175.12,
+      "blockIds": [
+        "b-5ad5efb9df2061bc"
+      ]
+    },
+    {
+      "start": 175.12,
+      "end": 186.4,
+      "blockIds": [
+        "b-d824fec2ea82cd34"
+      ]
+    },
+    {
+      "start": 186.4,
+      "end": 197.36,
+      "blockIds": [
+        "b-17072299f570c8da"
+      ]
+    },
+    {
+      "start": 197.36,
+      "end": 207.84,
+      "blockIds": [
+        "b-591e5d5c08e8361b"
+      ]
+    },
+    {
+      "start": 207.84,
+      "end": 214.88,
+      "blockIds": [
+        "b-66745f7b20ee2100"
+      ]
+    },
+    {
+      "start": 214.88,
+      "end": 225.84,
+      "blockIds": [
+        "b-133bdc6c3be5fa36"
+      ]
+    },
+    {
+      "start": 225.84,
+      "end": 236.64000000000001,
+      "blockIds": [
+        "b-1d13e1a3d8a233d6"
+      ]
+    },
+    {
+      "start": 236.64000000000001,
+      "end": 248.56,
+      "blockIds": [
+        "b-60315392b135bddb"
+      ]
+    },
+    {
+      "start": 248.56,
+      "end": 262.48,
+      "blockIds": [
+        "b-a05e9e02266933a6"
+      ]
+    },
+    {
+      "start": 262.48,
+      "end": 269.20000000000005,
+      "blockIds": [
+        "b-5e59ee53e8f4c746"
+      ]
+    },
+    {
+      "start": 269.20000000000005,
+      "end": 277.52000000000004,
+      "blockIds": [
+        "b-621ccc2362dc832b"
+      ]
+    },
+    {
+      "start": 277.52000000000004,
+      "end": 286.40000000000003,
+      "blockIds": [
+        "b-d718b5b5f4d55be6"
+      ]
+    },
+    {
+      "start": 286.40000000000003,
+      "end": 295.44000000000005,
+      "blockIds": [
+        "b-eb7c785ce49f8b02"
+      ]
+    },
+    {
+      "start": 295.44000000000005,
+      "end": 306.4800000000001,
+      "blockIds": [
+        "b-eb82c4dc96ef9835"
+      ]
+    }
+  ],
+  "sentenceCues": [
+    {
+      "sentenceId": "b-5589b4cede2493e3-s1",
+      "blockIds": [
+        "b-5589b4cede2493e3"
+      ],
+      "start": 0,
+      "end": 2.32,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Kapitel 7: Glossar"
+    },
+    {
+      "sentenceId": "b-bcfe01525ea5e0d8-s1",
+      "blockIds": [
+        "b-bcfe01525ea5e0d8"
+      ],
+      "start": 2.32,
+      "end": 6,
+      "startOffset": 0,
+      "endOffset": 66,
+      "text": "Hier findest du Erklärungen zu wichtigen Wörtern aus dem Handbuch."
+    },
+    {
+      "sentenceId": "b-bcfe01525ea5e0d8-s2",
+      "blockIds": [
+        "b-bcfe01525ea5e0d8"
+      ],
+      "start": 6.4,
+      "end": 8.48,
+      "startOffset": 67,
+      "endOffset": 93,
+      "text": "Diese Liste heißt Glossar."
+    },
+    {
+      "sentenceId": "b-bcfe01525ea5e0d8-s3",
+      "blockIds": [
+        "b-bcfe01525ea5e0d8"
+      ],
+      "start": 8.72,
+      "end": 11.280000000000001,
+      "startOffset": 94,
+      "endOffset": 139,
+      "text": "Die Wörter stehen nach dem Alphabet geordnet."
+    },
+    {
+      "sentenceId": "b-bcfe01525ea5e0d8-s4",
+      "blockIds": [
+        "b-bcfe01525ea5e0d8"
+      ],
+      "start": 11.44,
+      "end": 14.96,
+      "startOffset": 140,
+      "endOffset": 191,
+      "text": "Du brauchst kein Vorwissen für die Kapitel 1 bis 6."
+    },
+    {
+      "sentenceId": "b-dc55f01380ef6ccc-s1",
+      "blockIds": [
+        "b-dc55f01380ef6ccc"
+      ],
+      "start": 14.96,
+      "end": 16.080000000000002,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "Agenda Setting."
+    },
+    {
+      "sentenceId": "b-dc55f01380ef6ccc-s2",
+      "blockIds": [
+        "b-dc55f01380ef6ccc"
+      ],
+      "start": 16.48,
+      "end": 18.84,
+      "startOffset": 16,
+      "endOffset": 55,
+      "text": "Ihr macht ein Thema öffentlich bekannt."
+    },
+    {
+      "sentenceId": "b-dc55f01380ef6ccc-s3",
+      "blockIds": [
+        "b-dc55f01380ef6ccc"
+      ],
+      "start": 19.04,
+      "end": 22.48,
+      "startOffset": 56,
+      "endOffset": 119,
+      "text": "Dafür könnt ihr eine Aktion planen oder Unterschriften sammeln."
+    },
+    {
+      "sentenceId": "b-dc55f01380ef6ccc-s4",
+      "blockIds": [
+        "b-dc55f01380ef6ccc"
+      ],
+      "start": 22.880000000000003,
+      "end": 25.36,
+      "startOffset": 120,
+      "endOffset": 162,
+      "text": "Auch ein starkes Bild in den Medien hilft."
+    },
+    {
+      "sentenceId": "b-47f5630e474c4671-s1",
+      "blockIds": [
+        "b-47f5630e474c4671"
+      ],
+      "start": 25.36,
+      "end": 26.84,
+      "startOffset": 0,
+      "endOffset": 17,
+      "text": "Durchzugsverkehr."
+    },
+    {
+      "sentenceId": "b-47f5630e474c4671-s2",
+      "blockIds": [
+        "b-47f5630e474c4671"
+      ],
+      "start": 27.12,
+      "end": 29.759999999999998,
+      "startOffset": 18,
+      "endOffset": 56,
+      "text": "Fahrzeuge fahren nur durch ein Gebiet."
+    },
+    {
+      "sentenceId": "b-47f5630e474c4671-s3",
+      "blockIds": [
+        "b-47f5630e474c4671"
+      ],
+      "start": 29.8,
+      "end": 32.72,
+      "startOffset": 57,
+      "endOffset": 110,
+      "text": "Sie haben dort kein Ziel und starten auch nicht dort."
+    },
+    {
+      "sentenceId": "b-a1231b48715b124c-s1",
+      "blockIds": [
+        "b-a1231b48715b124c"
+      ],
+      "start": 32.72,
+      "end": 33.68,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "Framing."
+    },
+    {
+      "sentenceId": "b-a1231b48715b124c-s2",
+      "blockIds": [
+        "b-a1231b48715b124c"
+      ],
+      "start": 33.92,
+      "end": 38.08,
+      "startOffset": 9,
+      "endOffset": 85,
+      "text": "Ihr beschreibt ein Problem und eine Lösung aus einem bestimmten Blickwinkel."
+    },
+    {
+      "sentenceId": "b-a1231b48715b124c-s3",
+      "blockIds": [
+        "b-a1231b48715b124c"
+      ],
+      "start": 38.56,
+      "end": 41.6,
+      "startOffset": 86,
+      "endOffset": 136,
+      "text": "So können andere Menschen das Thema neu verstehen."
+    },
+    {
+      "sentenceId": "b-187674c2b4b6d166-s1",
+      "blockIds": [
+        "b-187674c2b4b6d166"
+      ],
+      "start": 41.6,
+      "end": 42.64,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Kiezblock."
+    },
+    {
+      "sentenceId": "b-187674c2b4b6d166-s2",
+      "blockIds": [
+        "b-187674c2b4b6d166"
+      ],
+      "start": 42.88,
+      "end": 45.04,
+      "startOffset": 11,
+      "endOffset": 45,
+      "text": "So heißt ein Superblock in Berlin."
+    },
+    {
+      "sentenceId": "b-187674c2b4b6d166-s3",
+      "blockIds": [
+        "b-187674c2b4b6d166"
+      ],
+      "start": 45.28,
+      "end": 48.28,
+      "startOffset": 46,
+      "endOffset": 101,
+      "text": "Autos können dort nicht mehr als Abkürzung durchfahren."
+    },
+    {
+      "sentenceId": "b-187674c2b4b6d166-s4",
+      "blockIds": [
+        "b-187674c2b4b6d166"
+      ],
+      "start": 48.480000000000004,
+      "end": 51.2,
+      "startOffset": 102,
+      "endOffset": 154,
+      "text": "Gruppen aus der Nachbarschaft setzen sich dafür ein."
+    },
+    {
+      "sentenceId": "b-42f1315b72f948a3-s1",
+      "blockIds": [
+        "b-42f1315b72f948a3"
+      ],
+      "start": 51.2,
+      "end": 52.720000000000006,
+      "startOffset": 0,
+      "endOffset": 19,
+      "text": "Low-Traffic-Grätzl."
+    },
+    {
+      "sentenceId": "b-42f1315b72f948a3-s2",
+      "blockIds": [
+        "b-42f1315b72f948a3"
+      ],
+      "start": 53.120000000000005,
+      "end": 56.96,
+      "startOffset": 20,
+      "endOffset": 84,
+      "text": "Eine Nachbarschaft mit weniger Durchzugsverkehr und wenig Umbau."
+    },
+    {
+      "sentenceId": "b-42f1315b72f948a3-s3",
+      "blockIds": [
+        "b-42f1315b72f948a3"
+      ],
+      "start": 57.440000000000005,
+      "end": 60.24,
+      "startOffset": 85,
+      "endOffset": 130,
+      "text": "Grätzl ist ein Wiener Wort für Nachbarschaft."
+    },
+    {
+      "sentenceId": "b-8dd70f68c5416193-s1",
+      "blockIds": [
+        "b-8dd70f68c5416193"
+      ],
+      "start": 60.24,
+      "end": 61.440000000000005,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "Meilenstein."
+    },
+    {
+      "sentenceId": "b-8dd70f68c5416193-s2",
+      "blockIds": [
+        "b-8dd70f68c5416193"
+      ],
+      "start": 61.68,
+      "end": 64,
+      "startOffset": 13,
+      "endOffset": 54,
+      "text": "Ein wichtiges Zwischenziel auf eurem Weg."
+    },
+    {
+      "sentenceId": "b-8dd70f68c5416193-s3",
+      "blockIds": [
+        "b-8dd70f68c5416193"
+      ],
+      "start": 64.4,
+      "end": 66.64,
+      "startOffset": 55,
+      "endOffset": 90,
+      "text": "Es zeigt euch, dass ihr vorankommt."
+    },
+    {
+      "sentenceId": "b-9d399bd5cfe8e7d0-s1",
+      "blockIds": [
+        "b-9d399bd5cfe8e7d0"
+      ],
+      "start": 66.64,
+      "end": 67.88,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "Mobilisierung."
+    },
+    {
+      "sentenceId": "b-9d399bd5cfe8e7d0-s2",
+      "blockIds": [
+        "b-9d399bd5cfe8e7d0"
+      ],
+      "start": 68.08,
+      "end": 70.76,
+      "startOffset": 15,
+      "endOffset": 60,
+      "text": "Ihr gewinnt Menschen zum gemeinsamen Handeln."
+    },
+    {
+      "sentenceId": "b-9d399bd5cfe8e7d0-s3",
+      "blockIds": [
+        "b-9d399bd5cfe8e7d0"
+      ],
+      "start": 70.96000000000001,
+      "end": 73.68,
+      "startOffset": 61,
+      "endOffset": 106,
+      "text": "Sie verstehen, warum ihr Einsatz wichtig ist."
+    },
+    {
+      "sentenceId": "b-9d399bd5cfe8e7d0-s4",
+      "blockIds": [
+        "b-9d399bd5cfe8e7d0"
+      ],
+      "start": 74.08,
+      "end": 76.4,
+      "startOffset": 107,
+      "endOffset": 149,
+      "text": "Sie wissen auch, wie sie mitmachen können."
+    },
+    {
+      "sentenceId": "b-72cc678cc6652fd0-s1",
+      "blockIds": [
+        "b-72cc678cc6652fd0"
+      ],
+      "start": 76.4,
+      "end": 77.52000000000001,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "Modalfilter."
+    },
+    {
+      "sentenceId": "b-72cc678cc6652fd0-s2",
+      "blockIds": [
+        "b-72cc678cc6652fd0"
+      ],
+      "start": 78,
+      "end": 80.88000000000001,
+      "startOffset": 13,
+      "endOffset": 61,
+      "text": "Ein Hindernis stoppt Autos auf einer Durchfahrt."
+    },
+    {
+      "sentenceId": "b-72cc678cc6652fd0-s3",
+      "blockIds": [
+        "b-72cc678cc6652fd0"
+      ],
+      "start": 81.36,
+      "end": 84.32000000000001,
+      "startOffset": 62,
+      "endOffset": 114,
+      "text": "Menschen zu Fuß und auf dem Rad können meist weiter."
+    },
+    {
+      "sentenceId": "b-72cc678cc6652fd0-s4",
+      "blockIds": [
+        "b-72cc678cc6652fd0"
+      ],
+      "start": 84.72,
+      "end": 87.76,
+      "startOffset": 115,
+      "endOffset": 154,
+      "text": "Beispiele sind Poller oder Pflanzringe."
+    },
+    {
+      "sentenceId": "b-72cc678cc6652fd0-s5",
+      "blockIds": [
+        "b-72cc678cc6652fd0"
+      ],
+      "start": 88,
+      "end": 91.28,
+      "startOffset": 155,
+      "endOffset": 205,
+      "text": "Andere Wege halten die Ziele im Gebiet erreichbar."
+    },
+    {
+      "sentenceId": "b-ac2969875ce86172-s1",
+      "blockIds": [
+        "b-ac2969875ce86172"
+      ],
+      "start": 91.28,
+      "end": 92.28,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "Monitoring."
+    },
+    {
+      "sentenceId": "b-ac2969875ce86172-s2",
+      "blockIds": [
+        "b-ac2969875ce86172"
+      ],
+      "start": 92.48,
+      "end": 96.52,
+      "startOffset": 12,
+      "endOffset": 75,
+      "text": "Ihr beobachtet etwas regelmäßig und haltet die Ergebnisse fest."
+    },
+    {
+      "sentenceId": "b-ac2969875ce86172-s3",
+      "blockIds": [
+        "b-ac2969875ce86172"
+      ],
+      "start": 96.72,
+      "end": 101.12,
+      "startOffset": 76,
+      "endOffset": 140,
+      "text": "Zum Beispiel zählt ihr Verkehr oder verfolgt politische Zusagen."
+    },
+    {
+      "sentenceId": "b-ac2969875ce86172-s4",
+      "blockIds": [
+        "b-ac2969875ce86172"
+      ],
+      "start": 101.36,
+      "end": 103.92,
+      "startOffset": 141,
+      "endOffset": 187,
+      "text": "So erkennt ihr Fortschritte und Veränderungen."
+    },
+    {
+      "sentenceId": "b-05e7e6808b0b9cf4-s1",
+      "blockIds": [
+        "b-05e7e6808b0b9cf4"
+      ],
+      "start": 103.92,
+      "end": 104.8,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Narrativ."
+    },
+    {
+      "sentenceId": "b-05e7e6808b0b9cf4-s2",
+      "blockIds": [
+        "b-05e7e6808b0b9cf4"
+      ],
+      "start": 105.2,
+      "end": 107.28,
+      "startOffset": 10,
+      "endOffset": 46,
+      "text": "Die Geschichte hinter eurem Einsatz."
+    },
+    {
+      "sentenceId": "b-05e7e6808b0b9cf4-s3",
+      "blockIds": [
+        "b-05e7e6808b0b9cf4"
+      ],
+      "start": 107.68,
+      "end": 111.92,
+      "startOffset": 47,
+      "endOffset": 116,
+      "text": "Sie erklärt euer Ziel und warum gerade jetzt ein guter Zeitpunkt ist."
+    },
+    {
+      "sentenceId": "b-05e7e6808b0b9cf4-s4",
+      "blockIds": [
+        "b-05e7e6808b0b9cf4"
+      ],
+      "start": 112.32000000000001,
+      "end": 115.52,
+      "startOffset": 117,
+      "endOffset": 173,
+      "text": "Sie zeigt auch, wer euch hilft und was sich ändern soll."
+    },
+    {
+      "sentenceId": "b-b74f1c11491ebbbb-s1",
+      "blockIds": [
+        "b-b74f1c11491ebbbb"
+      ],
+      "start": 115.52,
+      "end": 116.56,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "Street Design."
+    },
+    {
+      "sentenceId": "b-b74f1c11491ebbbb-s2",
+      "blockIds": [
+        "b-b74f1c11491ebbbb"
+      ],
+      "start": 116.75999999999999,
+      "end": 119.75999999999999,
+      "startOffset": 15,
+      "endOffset": 53,
+      "text": "Menschen planen gemeinsam eine Straße."
+    },
+    {
+      "sentenceId": "b-b74f1c11491ebbbb-s3",
+      "blockIds": [
+        "b-b74f1c11491ebbbb"
+      ],
+      "start": 120,
+      "end": 123.36,
+      "startOffset": 54,
+      "endOffset": 105,
+      "text": "Ein Straßenplan oder ein großes Banner hilft dabei."
+    },
+    {
+      "sentenceId": "b-b74f1c11491ebbbb-s4",
+      "blockIds": [
+        "b-b74f1c11491ebbbb"
+      ],
+      "start": 123.84,
+      "end": 126.64,
+      "startOffset": 106,
+      "endOffset": 155,
+      "text": "So zeigen sie andere Möglichkeiten für den Platz."
+    },
+    {
+      "sentenceId": "b-db7250261d820d73-s1",
+      "blockIds": [
+        "b-db7250261d820d73"
+      ],
+      "start": 126.64,
+      "end": 127.64,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "Superblock."
+    },
+    {
+      "sentenceId": "b-db7250261d820d73-s2",
+      "blockIds": [
+        "b-db7250261d820d73"
+      ],
+      "start": 127.84,
+      "end": 131.84,
+      "startOffset": 12,
+      "endOffset": 83,
+      "text": "Ein Wohngebiet, durch das Autos nicht mehr als Abkürzung fahren können."
+    },
+    {
+      "sentenceId": "b-db7250261d820d73-s3",
+      "blockIds": [
+        "b-db7250261d820d73"
+      ],
+      "start": 132.24,
+      "end": 136.72,
+      "startOffset": 84,
+      "endOffset": 150,
+      "text": "So entsteht mehr Platz für sichere Wege, Pflanzen und Begegnungen."
+    },
+    {
+      "sentenceId": "b-916195319c4f88bc-s1",
+      "blockIds": [
+        "b-916195319c4f88bc"
+      ],
+      "start": 136.72,
+      "end": 138.16,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Tactical Urbanism."
+    },
+    {
+      "sentenceId": "b-916195319c4f88bc-s2",
+      "blockIds": [
+        "b-916195319c4f88bc"
+      ],
+      "start": 138.56,
+      "end": 142.92,
+      "startOffset": 19,
+      "endOffset": 91,
+      "text": "Ihr testet Veränderungen auf Straßen oder Plätzen mit einfachen Mitteln."
+    },
+    {
+      "sentenceId": "b-916195319c4f88bc-s3",
+      "blockIds": [
+        "b-916195319c4f88bc"
+      ],
+      "start": 143.12,
+      "end": 147.68,
+      "startOffset": 92,
+      "endOffset": 166,
+      "text": "Die Tests kosten meist wenig und bleiben zunächst nur eine begrenzte Zeit."
+    },
+    {
+      "sentenceId": "b-916195319c4f88bc-s4",
+      "blockIds": [
+        "b-916195319c4f88bc"
+      ],
+      "start": 147.76,
+      "end": 150.96,
+      "startOffset": 167,
+      "endOffset": 219,
+      "text": "Sie zeigen, wie eine andere Nutzung aussehen könnte."
+    },
+    {
+      "sentenceId": "b-3ac44256d163faa9-s1",
+      "blockIds": [
+        "b-3ac44256d163faa9"
+      ],
+      "start": 150.96,
+      "end": 152.56,
+      "startOffset": 0,
+      "endOffset": 17,
+      "text": "Theory of Change."
+    },
+    {
+      "sentenceId": "b-3ac44256d163faa9-s2",
+      "blockIds": [
+        "b-3ac44256d163faa9"
+      ],
+      "start": 152.8,
+      "end": 155.92000000000002,
+      "startOffset": 18,
+      "endOffset": 67,
+      "text": "Eine Vorstellung davon, wie Veränderung entsteht."
+    },
+    {
+      "sentenceId": "b-3ac44256d163faa9-s3",
+      "blockIds": [
+        "b-3ac44256d163faa9"
+      ],
+      "start": 156.32000000000002,
+      "end": 159.76000000000002,
+      "startOffset": 68,
+      "endOffset": 128,
+      "text": "Sie hilft euch, passende Schritte für euer Ziel auszuwählen."
+    },
+    {
+      "sentenceId": "b-3ac44256d163faa9-s4",
+      "blockIds": [
+        "b-3ac44256d163faa9"
+      ],
+      "start": 160.16,
+      "end": 163.12,
+      "startOffset": 129,
+      "endOffset": 167,
+      "text": "Die Mehrzahl heißt Theories of Change."
+    },
+    {
+      "sentenceId": "b-5ad5efb9df2061bc-s1",
+      "blockIds": [
+        "b-5ad5efb9df2061bc"
+      ],
+      "start": 163.12,
+      "end": 164.8,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "Window of Opportunity."
+    },
+    {
+      "sentenceId": "b-5ad5efb9df2061bc-s2",
+      "blockIds": [
+        "b-5ad5efb9df2061bc"
+      ],
+      "start": 165.28,
+      "end": 167.88,
+      "startOffset": 23,
+      "endOffset": 68,
+      "text": "Ein günstiger Zeitpunkt für eine Veränderung."
+    },
+    {
+      "sentenceId": "b-5ad5efb9df2061bc-s3",
+      "blockIds": [
+        "b-5ad5efb9df2061bc"
+      ],
+      "start": 168.08,
+      "end": 172,
+      "startOffset": 69,
+      "endOffset": 136,
+      "text": "Das kann eine Wahl oder eine wichtige politische Entscheidung sein."
+    },
+    {
+      "sentenceId": "b-5ad5efb9df2061bc-s4",
+      "blockIds": [
+        "b-5ad5efb9df2061bc"
+      ],
+      "start": 172.24,
+      "end": 175.12,
+      "startOffset": 137,
+      "endOffset": 188,
+      "text": "Auch viel Aufmerksamkeit in den Medien kann helfen."
+    },
+    {
+      "sentenceId": "b-d824fec2ea82cd34-s1",
+      "blockIds": [
+        "b-d824fec2ea82cd34"
+      ],
+      "start": 175.12,
+      "end": 177,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Leiwande Straßen Radar."
+    },
+    {
+      "sentenceId": "b-d824fec2ea82cd34-s2",
+      "blockIds": [
+        "b-d824fec2ea82cd34"
+      ],
+      "start": 177.20000000000002,
+      "end": 180.44,
+      "startOffset": 24,
+      "endOffset": 74,
+      "text": "Ein Fragebogen für einen gemeinsamen Straßencheck."
+    },
+    {
+      "sentenceId": "b-d824fec2ea82cd34-s3",
+      "blockIds": [
+        "b-d824fec2ea82cd34"
+      ],
+      "start": 180.64000000000001,
+      "end": 184.16,
+      "startOffset": 75,
+      "endOffset": 126,
+      "text": "Ihr prüft, wie angenehm und sicher eine Straße ist."
+    },
+    {
+      "sentenceId": "b-d824fec2ea82cd34-s4",
+      "blockIds": [
+        "b-d824fec2ea82cd34"
+      ],
+      "start": 184.267,
+      "end": 186.4,
+      "startOffset": 127,
+      "endOffset": 166,
+      "text": "Dabei seht ihr, was sich ändern sollte."
+    },
+    {
+      "sentenceId": "b-17072299f570c8da-s1",
+      "blockIds": [
+        "b-17072299f570c8da"
+      ],
+      "start": 186.4,
+      "end": 187.84,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Street Shit Bingo."
+    },
+    {
+      "sentenceId": "b-17072299f570c8da-s2",
+      "blockIds": [
+        "b-17072299f570c8da"
+      ],
+      "start": 188.24,
+      "end": 190.8,
+      "startOffset": 19,
+      "endOffset": 63,
+      "text": "Ein Werkzeug für einen gemeinsamen Rundgang."
+    },
+    {
+      "sentenceId": "b-17072299f570c8da-s3",
+      "blockIds": [
+        "b-17072299f570c8da"
+      ],
+      "start": 191.20000000000002,
+      "end": 195.64000000000001,
+      "startOffset": 64,
+      "endOffset": 139,
+      "text": "Ihr sucht Hindernisse, Gefahren und überraschende Nutzungen auf der Straße."
+    },
+    {
+      "sentenceId": "b-17072299f570c8da-s4",
+      "blockIds": [
+        "b-17072299f570c8da"
+      ],
+      "start": 195.84,
+      "end": 197.36,
+      "startOffset": 140,
+      "endOffset": 166,
+      "text": "So schaut ihr genauer hin."
+    },
+    {
+      "sentenceId": "b-591e5d5c08e8361b-s1",
+      "blockIds": [
+        "b-591e5d5c08e8361b"
+      ],
+      "start": 197.36,
+      "end": 199.04000000000002,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "Street Design Table."
+    },
+    {
+      "sentenceId": "b-591e5d5c08e8361b-s2",
+      "blockIds": [
+        "b-591e5d5c08e8361b"
+      ],
+      "start": 199.28,
+      "end": 201.56,
+      "startOffset": 21,
+      "endOffset": 59,
+      "text": "Ein Straßenplan liegt auf einem Tisch."
+    },
+    {
+      "sentenceId": "b-591e5d5c08e8361b-s3",
+      "blockIds": [
+        "b-591e5d5c08e8361b"
+      ],
+      "start": 201.76000000000002,
+      "end": 204.64000000000001,
+      "startOffset": 60,
+      "endOffset": 106,
+      "text": "Mit Papierteilen verändert ihr die Aufteilung."
+    },
+    {
+      "sentenceId": "b-591e5d5c08e8361b-s4",
+      "blockIds": [
+        "b-591e5d5c08e8361b"
+      ],
+      "start": 204.72000000000003,
+      "end": 207.84,
+      "startOffset": 107,
+      "endOffset": 158,
+      "text": "So könnt ihr neue Nutzungen gemeinsam ausprobieren."
+    },
+    {
+      "sentenceId": "b-66745f7b20ee2100-s1",
+      "blockIds": [
+        "b-66745f7b20ee2100"
+      ],
+      "start": 207.84,
+      "end": 208.96,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "Tree Love Set."
+    },
+    {
+      "sentenceId": "b-66745f7b20ee2100-s2",
+      "blockIds": [
+        "b-66745f7b20ee2100"
+      ],
+      "start": 209.44,
+      "end": 211.28,
+      "startOffset": 15,
+      "endOffset": 43,
+      "text": "Menschen tragen Baumkostüme."
+    },
+    {
+      "sentenceId": "b-66745f7b20ee2100-s3",
+      "blockIds": [
+        "b-66745f7b20ee2100"
+      ],
+      "start": 211.68,
+      "end": 214.88,
+      "startOffset": 44,
+      "endOffset": 91,
+      "text": "Damit zeigen sie, wo Bäume und Schatten fehlen."
+    },
+    {
+      "sentenceId": "b-133bdc6c3be5fa36-s1",
+      "blockIds": [
+        "b-133bdc6c3be5fa36"
+      ],
+      "start": 214.88,
+      "end": 216.28,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "Plan zum Erfolg."
+    },
+    {
+      "sentenceId": "b-133bdc6c3be5fa36-s2",
+      "blockIds": [
+        "b-133bdc6c3be5fa36"
+      ],
+      "start": 216.48,
+      "end": 219.72,
+      "startOffset": 17,
+      "endOffset": 68,
+      "text": "Eure Vorstellung davon, wie ihr euer Ziel erreicht."
+    },
+    {
+      "sentenceId": "b-133bdc6c3be5fa36-s3",
+      "blockIds": [
+        "b-133bdc6c3be5fa36"
+      ],
+      "start": 219.92,
+      "end": 222.79999999999998,
+      "startOffset": 69,
+      "endOffset": 115,
+      "text": "Zum Beispiel sammelt ihr 1.000 Unterschriften."
+    },
+    {
+      "sentenceId": "b-133bdc6c3be5fa36-s4",
+      "blockIds": [
+        "b-133bdc6c3be5fa36"
+      ],
+      "start": 223.2,
+      "end": 225.84,
+      "startOffset": 116,
+      "endOffset": 161,
+      "text": "Dann übergebt ihr sie an die Politik vor Ort."
+    },
+    {
+      "sentenceId": "b-1d13e1a3d8a233d6-s1",
+      "blockIds": [
+        "b-1d13e1a3d8a233d6"
+      ],
+      "start": 225.84,
+      "end": 227.44,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "Verkehrsverdunstung."
+    },
+    {
+      "sentenceId": "b-1d13e1a3d8a233d6-s2",
+      "blockIds": [
+        "b-1d13e1a3d8a233d6"
+      ],
+      "start": 227.68,
+      "end": 230.32,
+      "startOffset": 21,
+      "endOffset": 65,
+      "text": "Autos bekommen weniger Platz auf der Straße."
+    },
+    {
+      "sentenceId": "b-1d13e1a3d8a233d6-s3",
+      "blockIds": [
+        "b-1d13e1a3d8a233d6"
+      ],
+      "start": 230.72,
+      "end": 233.28,
+      "startOffset": 66,
+      "endOffset": 108,
+      "text": "Danach nimmt der Verkehr oft insgesamt ab."
+    },
+    {
+      "sentenceId": "b-1d13e1a3d8a233d6-s4",
+      "blockIds": [
+        "b-1d13e1a3d8a233d6"
+      ],
+      "start": 233.6,
+      "end": 236.64000000000001,
+      "startOffset": 109,
+      "endOffset": 161,
+      "text": "Er verlagert sich also nicht nur auf andere Straßen."
+    },
+    {
+      "sentenceId": "b-60315392b135bddb-s1",
+      "blockIds": [
+        "b-60315392b135bddb"
+      ],
+      "start": 236.64000000000001,
+      "end": 238.04000000000002,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "Hotspot-Mapping."
+    },
+    {
+      "sentenceId": "b-60315392b135bddb-s2",
+      "blockIds": [
+        "b-60315392b135bddb"
+      ],
+      "start": 238.32000000000002,
+      "end": 242.00000000000003,
+      "startOffset": 17,
+      "endOffset": 78,
+      "text": "Menschen markieren wichtige Orte auf einer gemeinsamen Karte."
+    },
+    {
+      "sentenceId": "b-60315392b135bddb-s3",
+      "blockIds": [
+        "b-60315392b135bddb"
+      ],
+      "start": 242.24,
+      "end": 246.08,
+      "startOffset": 79,
+      "endOffset": 144,
+      "text": "Zum Beispiel zeigen sie heiße Stellen oder gefährliche Übergänge."
+    },
+    {
+      "sentenceId": "b-60315392b135bddb-s4",
+      "blockIds": [
+        "b-60315392b135bddb"
+      ],
+      "start": 246.32000000000002,
+      "end": 248.56,
+      "startOffset": 145,
+      "endOffset": 181,
+      "text": "So werden ihre Erfahrungen sichtbar."
+    },
+    {
+      "sentenceId": "b-a05e9e02266933a6-s1",
+      "blockIds": [
+        "b-a05e9e02266933a6"
+      ],
+      "start": 248.56,
+      "end": 250.56,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "Public Life Data Protocol."
+    },
+    {
+      "sentenceId": "b-a05e9e02266933a6-s2",
+      "blockIds": [
+        "b-a05e9e02266933a6"
+      ],
+      "start": 250.96,
+      "end": 255.76,
+      "startOffset": 27,
+      "endOffset": 103,
+      "text": "Gemeinsame Regeln des Gehl Institute zum Beobachten von Straßen und Plätzen."
+    },
+    {
+      "sentenceId": "b-a05e9e02266933a6-s3",
+      "blockIds": [
+        "b-a05e9e02266933a6"
+      ],
+      "start": 256.16,
+      "end": 259.28000000000003,
+      "startOffset": 104,
+      "endOffset": 162,
+      "text": "Ihr erfasst, wo Menschen sich bewegen oder länger bleiben."
+    },
+    {
+      "sentenceId": "b-a05e9e02266933a6-s4",
+      "blockIds": [
+        "b-a05e9e02266933a6"
+      ],
+      "start": 259.68,
+      "end": 262.48,
+      "startOffset": 163,
+      "endOffset": 213,
+      "text": "Die Regeln helfen beim Vergleichen der Ergebnisse."
+    },
+    {
+      "sentenceId": "b-5e59ee53e8f4c746-s1",
+      "blockIds": [
+        "b-5e59ee53e8f4c746"
+      ],
+      "start": 262.48,
+      "end": 263.44,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "Supergrätzl."
+    },
+    {
+      "sentenceId": "b-5e59ee53e8f4c746-s2",
+      "blockIds": [
+        "b-5e59ee53e8f4c746"
+      ],
+      "start": 263.92,
+      "end": 265.84000000000003,
+      "startOffset": 13,
+      "endOffset": 45,
+      "text": "So heißt ein Superblock in Wien."
+    },
+    {
+      "sentenceId": "b-5e59ee53e8f4c746-s3",
+      "blockIds": [
+        "b-5e59ee53e8f4c746"
+      ],
+      "start": 266.24,
+      "end": 269.20000000000005,
+      "startOffset": 46,
+      "endOffset": 91,
+      "text": "Grätzl ist ein Wiener Wort für Nachbarschaft."
+    },
+    {
+      "sentenceId": "b-621ccc2362dc832b-s1",
+      "blockIds": [
+        "b-621ccc2362dc832b"
+      ],
+      "start": 269.20000000000005,
+      "end": 270.32000000000005,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "Spielstraße."
+    },
+    {
+      "sentenceId": "b-621ccc2362dc832b-s2",
+      "blockIds": [
+        "b-621ccc2362dc832b"
+      ],
+      "start": 270.80000000000007,
+      "end": 274.80000000000007,
+      "startOffset": 13,
+      "endOffset": 78,
+      "text": "Eine Straße ist für eine begrenzte Zeit für den Verkehr gesperrt."
+    },
+    {
+      "sentenceId": "b-621ccc2362dc832b-s3",
+      "blockIds": [
+        "b-621ccc2362dc832b"
+      ],
+      "start": 275.04,
+      "end": 277.52000000000004,
+      "startOffset": 79,
+      "endOffset": 121,
+      "text": "In dieser Zeit können Kinder dort spielen."
+    },
+    {
+      "sentenceId": "b-d718b5b5f4d55be6-s1",
+      "blockIds": [
+        "b-d718b5b5f4d55be6"
+      ],
+      "start": 277.52000000000004,
+      "end": 279.12000000000006,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "Aufenthaltsqualität."
+    },
+    {
+      "sentenceId": "b-d718b5b5f4d55be6-s2",
+      "blockIds": [
+        "b-d718b5b5f4d55be6"
+      ],
+      "start": 279.36,
+      "end": 282.32000000000005,
+      "startOffset": 21,
+      "endOffset": 75,
+      "text": "Sie beschreibt, wie angenehm ein Ort für Menschen ist."
+    },
+    {
+      "sentenceId": "b-d718b5b5f4d55be6-s3",
+      "blockIds": [
+        "b-d718b5b5f4d55be6"
+      ],
+      "start": 282.72,
+      "end": 286.40000000000003,
+      "startOffset": 76,
+      "endOffset": 138,
+      "text": "Können sie dort gut sitzen, sich treffen oder Zeit verbringen?"
+    },
+    {
+      "sentenceId": "b-eb7c785ce49f8b02-s1",
+      "blockIds": [
+        "b-eb7c785ce49f8b02"
+      ],
+      "start": 286.40000000000003,
+      "end": 287.68,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "Aufenthaltsorte."
+    },
+    {
+      "sentenceId": "b-eb7c785ce49f8b02-s2",
+      "blockIds": [
+        "b-eb7c785ce49f8b02"
+      ],
+      "start": 288.16,
+      "end": 291.36,
+      "startOffset": 17,
+      "endOffset": 75,
+      "text": "Öffentliche Orte, an denen Menschen länger bleiben können."
+    },
+    {
+      "sentenceId": "b-eb7c785ce49f8b02-s3",
+      "blockIds": [
+        "b-eb7c785ce49f8b02"
+      ],
+      "start": 291.76000000000005,
+      "end": 295.44000000000005,
+      "startOffset": 76,
+      "endOffset": 136,
+      "text": "Sie können dort sitzen, sich treffen oder etwas unternehmen."
+    },
+    {
+      "sentenceId": "b-eb82c4dc96ef9835-s1",
+      "blockIds": [
+        "b-eb82c4dc96ef9835"
+      ],
+      "start": 295.44000000000005,
+      "end": 296.4800000000001,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "LTN."
+    },
+    {
+      "sentenceId": "b-eb82c4dc96ef9835-s2",
+      "blockIds": [
+        "b-eb82c4dc96ef9835"
+      ],
+      "start": 296.56000000000006,
+      "end": 300.12000000000006,
+      "startOffset": 5,
+      "endOffset": 55,
+      "text": "Die Abkürzung steht für Low Traffic Neighbourhood."
+    },
+    {
+      "sentenceId": "b-eb82c4dc96ef9835-s3",
+      "blockIds": [
+        "b-eb82c4dc96ef9835"
+      ],
+      "start": 300.32000000000005,
+      "end": 303.36000000000007,
+      "startOffset": 56,
+      "endOffset": 101,
+      "text": "Das bedeutet Nachbarschaft mit wenig Verkehr."
+    },
+    {
+      "sentenceId": "b-eb82c4dc96ef9835-s4",
+      "blockIds": [
+        "b-eb82c4dc96ef9835"
+      ],
+      "start": 303.6000000000001,
+      "end": 306.4800000000001,
+      "startOffset": 102,
+      "endOffset": 152,
+      "text": "Autos sollen dort nicht als Abkürzung durchfahren."
+    }
+  ]
+}

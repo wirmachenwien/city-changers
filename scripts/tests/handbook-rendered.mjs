@@ -5,6 +5,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { parseHTML } from 'linkedom';
 import { chapterUrlSlug } from '../../src/lib/chapter-slug.ts';
 import { defaultLang, languages, site, base } from '../../handbook.config.ts';
+import { audioPublication } from '../../src/lib/audio-publication.mjs';
 
 const read = path => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
 const SOURCE_LANG = 'en';
@@ -241,13 +242,26 @@ for (const [lang, href] of [
   }
 });
 
-test('de-x-einfach: text adaptation never exposes the original German audio', () => {
+test('de-x-einfach: playback and audiobook use only the separately narrated edition', () => {
+  const publication = audioPublication();
   for (const chapter of sourceChapters) {
-    assert.equal(page('de-x-einfach', chapter).querySelector('.chapter-audio'), null);
+    const track = publication.chapters.find(c => c.id === `de-x-einfach/${chapter}`);
+    const audio = page('de-x-einfach', chapter).querySelector('audio');
+    if (track) {
+      assert.ok(audio, chapter);
+      assert.equal(audio.getAttribute('src'), track.track.url);
+      assert.match(track.track.file, /\/de-x-einfach\//);
+    } else assert.equal(audio, null);
   }
   const { document } = parseHTML(read('dist/de-x-einfach/index.html'));
   assert.match(document.querySelector('main').textContent, /keine geprüfte Fassung in Leichter Sprache/);
-  assert.equal(document.querySelector('a[href$=".m4b"]'), null);
+  const book = publication.audiobooks.find(b => b.lang === 'de-x-einfach');
+  const download = document.querySelector('a[href$=".m4b"]');
+  if (book) {
+    assert.ok(download);
+    assert.equal(download.getAttribute('href'), book.url);
+    assert.match(book.file, /\/de-x-einfach\//);
+  } else assert.equal(download, null);
 });
 
 test('downloads publish only final PDF/EPUB files', () => {

@@ -1,11 +1,12 @@
 import { hash } from './content.mjs';
+import { narrationLanguage } from './language.mjs';
 
 function inputs(config, submitted, lang, processing) {
   return { submitted, model: config.modelId, endpoint: config.endpoint, outputFormat: config.outputFormat,
     settings: config.settings, seed: config.seed, normalization: config.normalization,
     ...(processing ? { processing } : {}),
     pronunciationVersion: config.pronunciation.version, dictionaries: config.pronunciation.dictionaries,
-    lang, voice: config.voices[lang], voiceHash: config.voiceHashes[lang], continuity: [] };
+    lang: narrationLanguage(lang), voice: config.voices[lang], voiceHash: config.voiceHashes[lang], continuity: [] };
 }
 
 export const narrationKey = (config, submitted, lang) => hash(inputs(config, submitted, lang));

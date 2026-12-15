@@ -1,0 +1,2779 @@
+{
+  "schemaVersion": 2,
+  "granularity": "sentence",
+  "revision": "a42be500bb5d5408b495",
+  "chapterId": "de-x-einfach/05",
+  "cues": [
+    {
+      "start": 0,
+      "end": 4.4,
+      "blockIds": [
+        "b-cd7332682587b4e8"
+      ]
+    },
+    {
+      "start": 4.4,
+      "end": 20.96,
+      "blockIds": [
+        "b-f2303d0f4086e50f"
+      ]
+    },
+    {
+      "start": 20.96,
+      "end": 33.760000000000005,
+      "blockIds": [
+        "b-21a3d10395ae8227"
+      ]
+    },
+    {
+      "start": 33.760000000000005,
+      "end": 36.160000000000004,
+      "blockIds": [
+        "b-37cbfa03c08daca1"
+      ]
+    },
+    {
+      "start": 36.160000000000004,
+      "end": 38.400000000000006,
+      "blockIds": [
+        "b-1721f9776a484faa"
+      ]
+    },
+    {
+      "start": 38.400000000000006,
+      "end": 41.120000000000005,
+      "blockIds": [
+        "b-0402d8155ed07f14"
+      ]
+    },
+    {
+      "start": 41.120000000000005,
+      "end": 50.24,
+      "blockIds": [
+        "b-aa13e0fdbef27ae4"
+      ]
+    },
+    {
+      "start": 50.24,
+      "end": 52,
+      "blockIds": [
+        "b-a74f167ee0611ef3"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 68.88,
+      "blockIds": [
+        "b-00a6710d33ad143c"
+      ]
+    },
+    {
+      "start": 68.88,
+      "end": 71.67999999999999,
+      "blockIds": [
+        "b-582432975adf9233"
+      ]
+    },
+    {
+      "start": 71.67999999999999,
+      "end": 94.8,
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ]
+    },
+    {
+      "start": 94.8,
+      "end": 97.84,
+      "blockIds": [
+        "b-7c20e0f9f9c4301c"
+      ]
+    },
+    {
+      "start": 97.84,
+      "end": 117.12,
+      "blockIds": [
+        "b-5099acbc2bfb8110"
+      ]
+    },
+    {
+      "start": 117.12,
+      "end": 121.44,
+      "blockIds": [
+        "b-cbfcae5312e5cfbf"
+      ]
+    },
+    {
+      "start": 121.44,
+      "end": 138.32,
+      "blockIds": [
+        "b-3e4ed7c531700381"
+      ]
+    },
+    {
+      "start": 138.32,
+      "end": 140.88,
+      "blockIds": [
+        "b-f796d03aad89e314"
+      ]
+    },
+    {
+      "start": 140.88,
+      "end": 148,
+      "blockIds": [
+        "b-fa8e523d918d1802"
+      ]
+    },
+    {
+      "start": 148,
+      "end": 149.92,
+      "blockIds": [
+        "b-0e6d6998ec08db63"
+      ]
+    },
+    {
+      "start": 149.92,
+      "end": 167.67999999999998,
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ]
+    },
+    {
+      "start": 167.67999999999998,
+      "end": 168.79999999999998,
+      "blockIds": [
+        "b-a8587d7d94d0dae8"
+      ]
+    },
+    {
+      "start": 168.79999999999998,
+      "end": 192.64,
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ]
+    },
+    {
+      "start": 192.64,
+      "end": 194,
+      "blockIds": [
+        "b-6e9ebf79fe8d503a"
+      ]
+    },
+    {
+      "start": 194,
+      "end": 213.76,
+      "blockIds": [
+        "b-b7ad26abe0a9d94e"
+      ]
+    },
+    {
+      "start": 213.76,
+      "end": 233.35999999999999,
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ]
+    },
+    {
+      "start": 233.35999999999999,
+      "end": 235.99999999999997,
+      "blockIds": [
+        "b-3a0f0a9534f0e9f6"
+      ]
+    },
+    {
+      "start": 235.99999999999997,
+      "end": 245.51999999999998,
+      "blockIds": [
+        "b-1fa498df4a565ee3"
+      ]
+    },
+    {
+      "start": 245.51999999999998,
+      "end": 251.76,
+      "blockIds": [
+        "b-7639626e99c465f0"
+      ]
+    },
+    {
+      "start": 251.76,
+      "end": 258.24,
+      "blockIds": [
+        "b-ee5068e5ad4e91ba"
+      ]
+    },
+    {
+      "start": 258.24,
+      "end": 265.84000000000003,
+      "blockIds": [
+        "b-94edb45c29ddb65a"
+      ]
+    },
+    {
+      "start": 265.84000000000003,
+      "end": 270.24,
+      "blockIds": [
+        "b-b84d2bc757834d59"
+      ]
+    },
+    {
+      "start": 270.24,
+      "end": 277.52,
+      "blockIds": [
+        "b-3fe87f9d707ad13f"
+      ]
+    },
+    {
+      "start": 277.52,
+      "end": 286.15999999999997,
+      "blockIds": [
+        "b-d41daf84bc80acc6"
+      ]
+    },
+    {
+      "start": 286.15999999999997,
+      "end": 293.76,
+      "blockIds": [
+        "b-1995bef651743b3e"
+      ]
+    },
+    {
+      "start": 293.76,
+      "end": 415.6,
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ]
+    },
+    {
+      "start": 415.6,
+      "end": 418.32000000000005,
+      "blockIds": [
+        "b-95b17e4de8454e4c"
+      ]
+    },
+    {
+      "start": 418.32000000000005,
+      "end": 433.52000000000004,
+      "blockIds": [
+        "b-5d810c1483c0dace"
+      ]
+    },
+    {
+      "start": 433.52000000000004,
+      "end": 450.24,
+      "blockIds": [
+        "b-be736d026be7c71f"
+      ]
+    },
+    {
+      "start": 450.24,
+      "end": 452.64,
+      "blockIds": [
+        "b-73e2333f4d3b520a"
+      ]
+    },
+    {
+      "start": 452.64,
+      "end": 459.44,
+      "blockIds": [
+        "b-be7f976e73a29438"
+      ]
+    },
+    {
+      "start": 459.44,
+      "end": 470,
+      "blockIds": [
+        "b-a8f8a110c63368bf"
+      ]
+    },
+    {
+      "start": 470,
+      "end": 480.48,
+      "blockIds": [
+        "b-efb9ee63440d2092"
+      ]
+    },
+    {
+      "start": 480.48,
+      "end": 489.76,
+      "blockIds": [
+        "b-cbd7f7a84061b074"
+      ]
+    },
+    {
+      "start": 489.76,
+      "end": 491.92,
+      "blockIds": [
+        "b-b5aa89e8f7dcf2ec"
+      ]
+    },
+    {
+      "start": 491.92,
+      "end": 500.72,
+      "blockIds": [
+        "b-fa42571d5303c919"
+      ]
+    },
+    {
+      "start": 500.72,
+      "end": 511.76000000000005,
+      "blockIds": [
+        "b-712c92dc99d407bf"
+      ]
+    },
+    {
+      "start": 511.76000000000005,
+      "end": 524.48,
+      "blockIds": [
+        "b-16e8acb6a2f70b4f"
+      ]
+    },
+    {
+      "start": 524.48,
+      "end": 535.52,
+      "blockIds": [
+        "b-57abac04db02e6ce"
+      ]
+    },
+    {
+      "start": 535.52,
+      "end": 543.1999999999999,
+      "blockIds": [
+        "b-1613d334d87baf7f"
+      ]
+    },
+    {
+      "start": 543.1999999999999,
+      "end": 554.64,
+      "blockIds": [
+        "b-514e2b75060b760b"
+      ]
+    },
+    {
+      "start": 554.64,
+      "end": 563.84,
+      "blockIds": [
+        "b-c810a2c294dc052d"
+      ]
+    },
+    {
+      "start": 563.84,
+      "end": 565.36,
+      "blockIds": [
+        "b-2303d98ffe41b8bd"
+      ]
+    },
+    {
+      "start": 565.36,
+      "end": 577.76,
+      "blockIds": [
+        "b-0f71469ec22038df"
+      ]
+    },
+    {
+      "start": 577.76,
+      "end": 581.12,
+      "blockIds": [
+        "b-a7c363d373c2d51e"
+      ]
+    },
+    {
+      "start": 581.12,
+      "end": 601.44,
+      "blockIds": [
+        "b-f29042f912afa83e"
+      ]
+    },
+    {
+      "start": 601.44,
+      "end": 625,
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ]
+    },
+    {
+      "start": 625,
+      "end": 627.16,
+      "blockIds": [
+        "b-d5304ddc06b278ae"
+      ]
+    },
+    {
+      "start": 627.16,
+      "end": 631.48,
+      "blockIds": [
+        "b-a1fb623de0e377aa"
+      ]
+    },
+    {
+      "start": 631.48,
+      "end": 634.84,
+      "blockIds": [
+        "b-9bd77311b38b92ed"
+      ]
+    },
+    {
+      "start": 635,
+      "end": 638.84,
+      "blockIds": [
+        "b-9586453c3040ccb9"
+      ]
+    },
+    {
+      "start": 638.84,
+      "end": 642.2800000000001,
+      "blockIds": [
+        "b-84b6a79a175a0898"
+      ]
+    },
+    {
+      "start": 642.2800000000001,
+      "end": 646.2,
+      "blockIds": [
+        "b-244b8bbf12180df1"
+      ]
+    },
+    {
+      "start": 646.2,
+      "end": 649.96,
+      "blockIds": [
+        "b-dee431b2d468d52b"
+      ]
+    },
+    {
+      "start": 649.96,
+      "end": 654.76,
+      "blockIds": [
+        "b-5504eda5e6e05f67"
+      ]
+    },
+    {
+      "start": 654.76,
+      "end": 659.56,
+      "blockIds": [
+        "b-dbd11ebbc3c2540d"
+      ]
+    }
+  ],
+  "sentenceCues": [
+    {
+      "sentenceId": "b-cd7332682587b4e8-s1",
+      "blockIds": [
+        "b-cd7332682587b4e8"
+      ],
+      "start": 0,
+      "end": 4.4,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Kapitel 5: Monitoring: Wirkung sichtbar machen"
+    },
+    {
+      "sentenceId": "b-f2303d0f4086e50f-s1",
+      "blockIds": [
+        "b-f2303d0f4086e50f"
+      ],
+      "start": 4.4,
+      "end": 10.24,
+      "startOffset": 0,
+      "endOffset": 84,
+      "text": "Monitoring bedeutet: Ihr beobachtet etwas regelmäßig und haltet die Ergebnisse fest."
+    },
+    {
+      "sentenceId": "b-f2303d0f4086e50f-s2",
+      "blockIds": [
+        "b-f2303d0f4086e50f"
+      ],
+      "start": 10.72,
+      "end": 13.120000000000001,
+      "startOffset": 85,
+      "endOffset": 131,
+      "text": "So erkennt ihr Fortschritte und Veränderungen."
+    },
+    {
+      "sentenceId": "b-f2303d0f4086e50f-s3",
+      "blockIds": [
+        "b-f2303d0f4086e50f"
+      ],
+      "start": 13.6,
+      "end": 17.28,
+      "startOffset": 132,
+      "endOffset": 194,
+      "text": "Eure Initiative kann daraus lernen und anderen davon erzählen."
+    },
+    {
+      "sentenceId": "b-f2303d0f4086e50f-s4",
+      "blockIds": [
+        "b-f2303d0f4086e50f"
+      ],
+      "start": 17.759999999999998,
+      "end": 20.96,
+      "startOffset": 195,
+      "endOffset": 252,
+      "text": "Die Ergebnisse helfen auch in Gesprächen mit der Politik."
+    },
+    {
+      "sentenceId": "b-21a3d10395ae8227-s1",
+      "blockIds": [
+        "b-21a3d10395ae8227"
+      ],
+      "start": 20.96,
+      "end": 23.240000000000002,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Dafür müsst ihr keine Fachleute sein."
+    },
+    {
+      "sentenceId": "b-21a3d10395ae8227-s2",
+      "blockIds": [
+        "b-21a3d10395ae8227"
+      ],
+      "start": 23.44,
+      "end": 26.240000000000002,
+      "startOffset": 38,
+      "endOffset": 82,
+      "text": "Auch eigene Untersuchungen haben einen Wert."
+    },
+    {
+      "sentenceId": "b-21a3d10395ae8227-s3",
+      "blockIds": [
+        "b-21a3d10395ae8227"
+      ],
+      "start": 26.32,
+      "end": 29.64,
+      "startOffset": 83,
+      "endOffset": 139,
+      "text": "Sie zeigen der Politik und Verwaltung wichtige Probleme."
+    },
+    {
+      "sentenceId": "b-21a3d10395ae8227-s4",
+      "blockIds": [
+        "b-21a3d10395ae8227"
+      ],
+      "start": 29.92,
+      "end": 33.760000000000005,
+      "startOffset": 140,
+      "endOffset": 205,
+      "text": "So sehen diese Menschen eine Straße vielleicht mit anderen Augen."
+    },
+    {
+      "sentenceId": "b-37cbfa03c08daca1-s1",
+      "blockIds": [
+        "b-37cbfa03c08daca1"
+      ],
+      "start": 33.760000000000005,
+      "end": 36.160000000000004,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "Verbindet Daten mit Geschichten."
+    },
+    {
+      "sentenceId": "b-1721f9776a484faa-s1",
+      "blockIds": [
+        "b-1721f9776a484faa"
+      ],
+      "start": 36.160000000000004,
+      "end": 38.400000000000006,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "sagt Zala von Prostorož."
+    },
+    {
+      "sentenceId": "b-0402d8155ed07f14-s1",
+      "blockIds": [
+        "b-0402d8155ed07f14"
+      ],
+      "start": 38.400000000000006,
+      "end": 41.120000000000005,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "Vier Wege, Informationen zu sammeln"
+    },
+    {
+      "sentenceId": "b-aa13e0fdbef27ae4-s1",
+      "blockIds": [
+        "b-aa13e0fdbef27ae4"
+      ],
+      "start": 41.120000000000005,
+      "end": 44.24,
+      "startOffset": 0,
+      "endOffset": 52,
+      "text": "Prostorož aus Ljubljana nutzt verschiedene Methoden."
+    },
+    {
+      "sentenceId": "b-aa13e0fdbef27ae4-s2",
+      "blockIds": [
+        "b-aa13e0fdbef27ae4"
+      ],
+      "start": 44.64000000000001,
+      "end": 46.68000000000001,
+      "startOffset": 53,
+      "endOffset": 87,
+      "text": "Die Methode muss zur Frage passen."
+    },
+    {
+      "sentenceId": "b-aa13e0fdbef27ae4-s3",
+      "blockIds": [
+        "b-aa13e0fdbef27ae4"
+      ],
+      "start": 46.88,
+      "end": 50.24,
+      "startOffset": 88,
+      "endOffset": 150,
+      "text": "Sie muss auch zu den Menschen passen, die ihr erreichen wollt."
+    },
+    {
+      "sentenceId": "b-a74f167ee0611ef3-s1",
+      "blockIds": [
+        "b-a74f167ee0611ef3"
+      ],
+      "start": 50.24,
+      "end": 50.64,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "1."
+    },
+    {
+      "sentenceId": "b-a74f167ee0611ef3-s2",
+      "blockIds": [
+        "b-a74f167ee0611ef3"
+      ],
+      "start": 50.72,
+      "end": 52,
+      "startOffset": 3,
+      "endOffset": 20,
+      "text": "Menschen befragen"
+    },
+    {
+      "sentenceId": "b-00a6710d33ad143c-s1",
+      "blockIds": [
+        "b-00a6710d33ad143c"
+      ],
+      "start": 52,
+      "end": 54.92,
+      "startOffset": 0,
+      "endOffset": 48,
+      "text": "Fragt Menschen direkt, wie sie einen Ort nutzen."
+    },
+    {
+      "sentenceId": "b-00a6710d33ad143c-s2",
+      "blockIds": [
+        "b-00a6710d33ad143c"
+      ],
+      "start": 55.2,
+      "end": 60.68,
+      "startOffset": 49,
+      "endOffset": 135,
+      "text": "Prostorož befragte Menschen am Universitätsklinikum Ljubljana: Wie sind sie angereist?"
+    },
+    {
+      "sentenceId": "b-00a6710d33ad143c-s3",
+      "blockIds": [
+        "b-00a6710d33ad143c"
+      ],
+      "start": 60.88,
+      "end": 64.72,
+      "startOffset": 136,
+      "endOffset": 171,
+      "text": "Das Ergebnis: 64 % kamen ohne Auto."
+    },
+    {
+      "sentenceId": "b-00a6710d33ad143c-s4",
+      "blockIds": [
+        "b-00a6710d33ad143c"
+      ],
+      "start": 64.96000000000001,
+      "end": 68.88,
+      "startOffset": 172,
+      "endOffset": 240,
+      "text": "Diese Zahl half beim Gespräch über die Erreichbarkeit des Klinikums."
+    },
+    {
+      "sentenceId": "b-582432975adf9233-s1",
+      "blockIds": [
+        "b-582432975adf9233"
+      ],
+      "start": 68.88,
+      "end": 69.36,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "2."
+    },
+    {
+      "sentenceId": "b-582432975adf9233-s2",
+      "blockIds": [
+        "b-582432975adf9233"
+      ],
+      "start": 69.44,
+      "end": 71.67999999999999,
+      "startOffset": 3,
+      "endOffset": 33,
+      "text": "Orte auf einer Karte markieren"
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s1",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 71.67999999999999,
+      "end": 74.83999999999999,
+      "startOffset": 0,
+      "endOffset": 55,
+      "text": "Lasst Menschen wichtige Orte auf einer Karte markieren."
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s2",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 75.03999999999999,
+      "end": 77.67999999999999,
+      "startOffset": 56,
+      "endOffset": 93,
+      "text": "Wo ist es heiß, gefährlich oder laut?"
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s3",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 78.08,
+      "end": 79.67999999999999,
+      "startOffset": 94,
+      "endOffset": 123,
+      "text": "Wo verbringen sie gerne Zeit?"
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s4",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 79.91999999999999,
+      "end": 81.72,
+      "startOffset": 124,
+      "endOffset": 150,
+      "text": "Das heißt Hotspot-Mapping."
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s5",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 81.91999999999999,
+      "end": 85.88,
+      "startOffset": 151,
+      "endOffset": 211,
+      "text": "Kostenlose Programme wie Canvis oder Mapperoni helfen dabei."
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s6",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 86.16,
+      "end": 88.07999999999998,
+      "startOffset": 212,
+      "endOffset": 244,
+      "text": "Wählt einen passenden Zeitpunkt."
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s7",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 88.24,
+      "end": 91.8,
+      "startOffset": 245,
+      "endOffset": 282,
+      "text": "Fragt nach Hitze an Tagen über 30 °C."
+    },
+    {
+      "sentenceId": "b-57ea6e4c72f5f7db-s8",
+      "blockIds": [
+        "b-57ea6e4c72f5f7db"
+      ],
+      "start": 92,
+      "end": 94.8,
+      "startOffset": 283,
+      "endOffset": 336,
+      "text": "Dann spüren die Menschen das Problem besonders stark."
+    },
+    {
+      "sentenceId": "b-7c20e0f9f9c4301c-s1",
+      "blockIds": [
+        "b-7c20e0f9f9c4301c"
+      ],
+      "start": 94.8,
+      "end": 95.2,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "3."
+    },
+    {
+      "sentenceId": "b-7c20e0f9f9c4301c-s2",
+      "blockIds": [
+        "b-7c20e0f9f9c4301c"
+      ],
+      "start": 95.28,
+      "end": 97.84,
+      "startOffset": 3,
+      "endOffset": 39,
+      "text": "Ideen auf einem großen Blatt sammeln"
+    },
+    {
+      "sentenceId": "b-5099acbc2bfb8110-s1",
+      "blockIds": [
+        "b-5099acbc2bfb8110"
+      ],
+      "start": 97.84,
+      "end": 101.84,
+      "startOffset": 0,
+      "endOffset": 66,
+      "text": "Alle schreiben oder zeichnen ihre Ideen auf ein gemeinsames Blatt."
+    },
+    {
+      "sentenceId": "b-5099acbc2bfb8110-s2",
+      "blockIds": [
+        "b-5099acbc2bfb8110"
+      ],
+      "start": 102.32000000000001,
+      "end": 105.12,
+      "startOffset": 67,
+      "endOffset": 115,
+      "text": "Verbindet zusammengehörende Gedanken mit Linien."
+    },
+    {
+      "sentenceId": "b-5099acbc2bfb8110-s3",
+      "blockIds": [
+        "b-5099acbc2bfb8110"
+      ],
+      "start": 105.52000000000001,
+      "end": 109.52000000000001,
+      "startOffset": 116,
+      "endOffset": 170,
+      "text": "So entsteht eine Mindmap, also eine Art Gedankenkarte."
+    },
+    {
+      "sentenceId": "b-5099acbc2bfb8110-s4",
+      "blockIds": [
+        "b-5099acbc2bfb8110"
+      ],
+      "start": 109.92,
+      "end": 112.92,
+      "startOffset": 171,
+      "endOffset": 221,
+      "text": "Das macht Spaß und zeigt verschiedene Sichtweisen."
+    },
+    {
+      "sentenceId": "b-5099acbc2bfb8110-s5",
+      "blockIds": [
+        "b-5099acbc2bfb8110"
+      ],
+      "start": 113.2,
+      "end": 117.12,
+      "startOffset": 222,
+      "endOffset": 287,
+      "text": "Solche Ergebnisse lassen sich aber schwerer als Zahlen auswerten."
+    },
+    {
+      "sentenceId": "b-cbfcae5312e5cfbf-s1",
+      "blockIds": [
+        "b-cbfcae5312e5cfbf"
+      ],
+      "start": 117.12,
+      "end": 118.04,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "4."
+    },
+    {
+      "sentenceId": "b-cbfcae5312e5cfbf-s2",
+      "blockIds": [
+        "b-cbfcae5312e5cfbf"
+      ],
+      "start": 118.24000000000001,
+      "end": 121.44,
+      "startOffset": 3,
+      "endOffset": 51,
+      "text": "Einen Test vor Ort mit einer Befragung verbinden"
+    },
+    {
+      "sentenceId": "b-3e4ed7c531700381-s1",
+      "blockIds": [
+        "b-3e4ed7c531700381"
+      ],
+      "start": 121.44,
+      "end": 124.64,
+      "startOffset": 0,
+      "endOffset": 57,
+      "text": "Stellt etwas auf die Straße und fragt nach Rückmeldungen."
+    },
+    {
+      "sentenceId": "b-3e4ed7c531700381-s2",
+      "blockIds": [
+        "b-3e4ed7c531700381"
+      ],
+      "start": 125.03999999999999,
+      "end": 127.84,
+      "startOffset": 58,
+      "endOffset": 101,
+      "text": "In Ljubljana gab es zum Beispiel Testbänke."
+    },
+    {
+      "sentenceId": "b-3e4ed7c531700381-s3",
+      "blockIds": [
+        "b-3e4ed7c531700381"
+      ],
+      "start": 128.07999999999998,
+      "end": 131.52,
+      "startOffset": 102,
+      "endOffset": 166,
+      "text": "Menschen konnten sie ausprobieren und ihre Meinung dazu abgeben."
+    },
+    {
+      "sentenceId": "b-3e4ed7c531700381-s4",
+      "blockIds": [
+        "b-3e4ed7c531700381"
+      ],
+      "start": 131.76,
+      "end": 134.56,
+      "startOffset": 167,
+      "endOffset": 213,
+      "text": "So wurde die Aktion selbst zu einer Befragung."
+    },
+    {
+      "sentenceId": "b-3e4ed7c531700381-s5",
+      "blockIds": [
+        "b-3e4ed7c531700381"
+      ],
+      "start": 134.8,
+      "end": 138.32,
+      "startOffset": 214,
+      "endOffset": 271,
+      "text": "Rückmeldungen könnt ihr vor Ort oder im Internet sammeln."
+    },
+    {
+      "sentenceId": "b-f796d03aad89e314-s1",
+      "blockIds": [
+        "b-f796d03aad89e314"
+      ],
+      "start": 138.32,
+      "end": 140.88,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "Das Leben auf der Straße beobachten"
+    },
+    {
+      "sentenceId": "b-fa8e523d918d1802-s1",
+      "blockIds": [
+        "b-fa8e523d918d1802"
+      ],
+      "start": 140.88,
+      "end": 145.2,
+      "startOffset": 0,
+      "endOffset": 70,
+      "text": "Mit Zählen und Beobachten findet ihr heraus, was tatsächlich passiert."
+    },
+    {
+      "sentenceId": "b-fa8e523d918d1802-s2",
+      "blockIds": [
+        "b-fa8e523d918d1802"
+      ],
+      "start": 145.6,
+      "end": 148,
+      "startOffset": 71,
+      "endOffset": 111,
+      "text": "Das ergänzt die Aussagen aus Gesprächen."
+    },
+    {
+      "sentenceId": "b-0e6d6998ec08db63-s1",
+      "blockIds": [
+        "b-0e6d6998ec08db63"
+      ],
+      "start": 148,
+      "end": 149.92,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "Menschen zu Fuß zählen"
+    },
+    {
+      "sentenceId": "b-bae486d22d8a124f-s1",
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ],
+      "start": 149.92,
+      "end": 154,
+      "startOffset": 0,
+      "endOffset": 68,
+      "text": "In Ljubljana zählten Freiwillige Menschen auf einer belebten Straße."
+    },
+    {
+      "sentenceId": "b-bae486d22d8a124f-s2",
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ],
+      "start": 154.39999999999998,
+      "end": 157.44,
+      "startOffset": 69,
+      "endOffset": 119,
+      "text": "Sie zählten in Abschnitten von jeweils 15 Minuten."
+    },
+    {
+      "sentenceId": "b-bae486d22d8a124f-s3",
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ],
+      "start": 157.83999999999997,
+      "end": 160.27999999999997,
+      "startOffset": 120,
+      "endOffset": 165,
+      "text": "Dabei schrieben sie auch die Gehrichtung auf."
+    },
+    {
+      "sentenceId": "b-bae486d22d8a124f-s4",
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ],
+      "start": 160.48,
+      "end": 163.88,
+      "startOffset": 166,
+      "endOffset": 225,
+      "text": "Auf einer Karte markierten sie, wo Menschen länger blieben."
+    },
+    {
+      "sentenceId": "b-bae486d22d8a124f-s5",
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ],
+      "start": 164.07999999999998,
+      "end": 165.39999999999998,
+      "startOffset": 226,
+      "endOffset": 250,
+      "text": "Dort gab es keine Bänke."
+    },
+    {
+      "sentenceId": "b-bae486d22d8a124f-s6",
+      "blockIds": [
+        "b-bae486d22d8a124f"
+      ],
+      "start": 165.51999999999998,
+      "end": 167.67999999999998,
+      "startOffset": 251,
+      "endOffset": 291,
+      "text": "Deshalb konnten die Menschen nur stehen."
+    },
+    {
+      "sentenceId": "b-a8587d7d94d0dae8-s1",
+      "blockIds": [
+        "b-a8587d7d94d0dae8"
+      ],
+      "start": 167.67999999999998,
+      "end": 168.79999999999998,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Park Beat"
+    },
+    {
+      "sentenceId": "b-b671dfe1b20d94b5-s1",
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ],
+      "start": 168.79999999999998,
+      "end": 173.04,
+      "startOffset": 0,
+      "endOffset": 68,
+      "text": "Welche Parkplätze rund um das Stadtzentrum nutzen Menschen wirklich?"
+    },
+    {
+      "sentenceId": "b-b671dfe1b20d94b5-s2",
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ],
+      "start": 173.27999999999997,
+      "end": 175.99999999999997,
+      "startOffset": 69,
+      "endOffset": 114,
+      "text": "Beobachtungen zeigten deutliche Unterschiede."
+    },
+    {
+      "sentenceId": "b-b671dfe1b20d94b5-s3",
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ],
+      "start": 176.23999999999998,
+      "end": 181.04,
+      "startOffset": 115,
+      "endOffset": 196,
+      "text": "Zu besonders vollen Zeiten standen auf manchen Flächen mehr Autos als vorgesehen."
+    },
+    {
+      "sentenceId": "b-b671dfe1b20d94b5-s4",
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ],
+      "start": 181.44,
+      "end": 183.76,
+      "startOffset": 197,
+      "endOffset": 237,
+      "text": "Auf anderen Flächen blieben Plätze frei."
+    },
+    {
+      "sentenceId": "b-b671dfe1b20d94b5-s5",
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ],
+      "start": 183.99999999999997,
+      "end": 186.99999999999997,
+      "startOffset": 238,
+      "endOffset": 293,
+      "text": "Vergleicht das mit der Lage der benachbarten Geschäfte."
+    },
+    {
+      "sentenceId": "b-b671dfe1b20d94b5-s6",
+      "blockIds": [
+        "b-b671dfe1b20d94b5"
+      ],
+      "start": 187.2,
+      "end": 192.64,
+      "startOffset": 294,
+      "endOffset": 379,
+      "text": "So könnt ihr die Behauptung prüfen: Jeder Parkplatz ist für den Handel unverzichtbar."
+    },
+    {
+      "sentenceId": "b-6e9ebf79fe8d503a-s1",
+      "blockIds": [
+        "b-6e9ebf79fe8d503a"
+      ],
+      "start": 192.64,
+      "end": 194,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "Public Life App"
+    },
+    {
+      "sentenceId": "b-b7ad26abe0a9d94e-s1",
+      "blockIds": [
+        "b-b7ad26abe0a9d94e"
+      ],
+      "start": 194,
+      "end": 198.16,
+      "startOffset": 0,
+      "endOffset": 57,
+      "text": "Die Urban95 Public Life App (auf Englisch) ist kostenlos."
+    },
+    {
+      "sentenceId": "b-b7ad26abe0a9d94e-s2",
+      "blockIds": [
+        "b-b7ad26abe0a9d94e"
+      ],
+      "start": 198.4,
+      "end": 201.44,
+      "startOffset": 58,
+      "endOffset": 112,
+      "text": "Gehl und die Van Leer Foundation haben sie entwickelt."
+    },
+    {
+      "sentenceId": "b-b7ad26abe0a9d94e-s3",
+      "blockIds": [
+        "b-b7ad26abe0a9d94e"
+      ],
+      "start": 201.68,
+      "end": 204.6,
+      "startOffset": 113,
+      "endOffset": 157,
+      "text": "Die App nutzt das Public Life Data Protocol."
+    },
+    {
+      "sentenceId": "b-b7ad26abe0a9d94e-s4",
+      "blockIds": [
+        "b-b7ad26abe0a9d94e"
+      ],
+      "start": 204.8,
+      "end": 208.88,
+      "startOffset": 158,
+      "endOffset": 224,
+      "text": "Das sind gemeinsame Regeln zum Beobachten von Straßen und Plätzen."
+    },
+    {
+      "sentenceId": "b-b7ad26abe0a9d94e-s5",
+      "blockIds": [
+        "b-b7ad26abe0a9d94e"
+      ],
+      "start": 209.12,
+      "end": 213.76,
+      "startOffset": 225,
+      "endOffset": 294,
+      "text": "Mehr dazu steht im Urban95 Public Life Data Framework (auf Englisch)."
+    },
+    {
+      "sentenceId": "b-cc4280de988e65b4-s1",
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ],
+      "start": 213.76,
+      "end": 218.64,
+      "startOffset": 0,
+      "endOffset": 77,
+      "text": "Bei dieser Methode zählen Freiwillige jede Stunde zehn Minuten lang Menschen."
+    },
+    {
+      "sentenceId": "b-cc4280de988e65b4-s2",
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ],
+      "start": 218.88,
+      "end": 221.51999999999998,
+      "startOffset": 78,
+      "endOffset": 124,
+      "text": "Sie notieren auch, wo Menschen sich aufhalten."
+    },
+    {
+      "sentenceId": "b-cc4280de988e65b4-s3",
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ],
+      "start": 222,
+      "end": 225.2,
+      "startOffset": 125,
+      "endOffset": 173,
+      "text": "Plant fünf bis sechs Freiwillige pro Straße ein."
+    },
+    {
+      "sentenceId": "b-cc4280de988e65b4-s4",
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ],
+      "start": 225.44,
+      "end": 228.88,
+      "startOffset": 174,
+      "endOffset": 231,
+      "text": "Die Beobachtung reicht von 5 Uhr morgens bis Mitternacht."
+    },
+    {
+      "sentenceId": "b-cc4280de988e65b4-s5",
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ],
+      "start": 229.04,
+      "end": 230.72,
+      "startOffset": 232,
+      "endOffset": 267,
+      "text": "Ihr braucht dafür nicht viele Tage."
+    },
+    {
+      "sentenceId": "b-cc4280de988e65b4-s6",
+      "blockIds": [
+        "b-cc4280de988e65b4"
+      ],
+      "start": 231.2,
+      "end": 233.35999999999999,
+      "startOffset": 268,
+      "endOffset": 308,
+      "text": "Für die Auswertung braucht ihr Tabellen."
+    },
+    {
+      "sentenceId": "b-3a0f0a9534f0e9f6-s1",
+      "blockIds": [
+        "b-3a0f0a9534f0e9f6"
+      ],
+      "start": 233.35999999999999,
+      "end": 235.99999999999997,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "Was ihr beobachten und zählen könnt"
+    },
+    {
+      "sentenceId": "b-1fa498df4a565ee3-s1",
+      "blockIds": [
+        "b-1fa498df4a565ee3"
+      ],
+      "start": 235.99999999999997,
+      "end": 241.55999999999997,
+      "startOffset": 0,
+      "endOffset": 81,
+      "text": "Für Superblocks, Tactical Urbanism und Street Design gibt es einfache Messgrößen."
+    },
+    {
+      "sentenceId": "b-1fa498df4a565ee3-s2",
+      "blockIds": [
+        "b-1fa498df4a565ee3"
+      ],
+      "start": 241.75999999999996,
+      "end": 244.43999999999997,
+      "startOffset": 82,
+      "endOffset": 120,
+      "text": "Der Fachbegriff dafür ist Indikatoren."
+    },
+    {
+      "sentenceId": "b-1fa498df4a565ee3-s3",
+      "blockIds": [
+        "b-1fa498df4a565ee3"
+      ],
+      "start": 244.64,
+      "end": 245.51999999999998,
+      "startOffset": 121,
+      "endOffset": 134,
+      "text": "Zum Beispiel:"
+    },
+    {
+      "sentenceId": "b-7639626e99c465f0-s1",
+      "blockIds": [
+        "b-7639626e99c465f0"
+      ],
+      "start": 245.51999999999998,
+      "end": 249.48,
+      "startOffset": 0,
+      "endOffset": 51,
+      "text": "Verkehr: Wie viele Autos und Fahrräder fahren hier?"
+    },
+    {
+      "sentenceId": "b-7639626e99c465f0-s2",
+      "blockIds": [
+        "b-7639626e99c465f0"
+      ],
+      "start": 249.76,
+      "end": 251.76,
+      "startOffset": 52,
+      "endOffset": 84,
+      "text": "Wie viele Menschen gehen zu Fuß?"
+    },
+    {
+      "sentenceId": "b-ee5068e5ad4e91ba-s1",
+      "blockIds": [
+        "b-ee5068e5ad4e91ba"
+      ],
+      "start": 251.76,
+      "end": 255.35999999999999,
+      "startOffset": 0,
+      "endOffset": 50,
+      "text": "Tempo und Gefahren: Wo fahren Menschen zu schnell?"
+    },
+    {
+      "sentenceId": "b-ee5068e5ad4e91ba-s2",
+      "blockIds": [
+        "b-ee5068e5ad4e91ba"
+      ],
+      "start": 255.84,
+      "end": 258.24,
+      "startOffset": 51,
+      "endOffset": 88,
+      "text": "Wo entstehen gefährliche Situationen?"
+    },
+    {
+      "sentenceId": "b-94edb45c29ddb65a-s1",
+      "blockIds": [
+        "b-94edb45c29ddb65a"
+      ],
+      "start": 258.24,
+      "end": 262.32,
+      "startOffset": 0,
+      "endOffset": 51,
+      "text": "Aufenthalt: Wo bleiben Menschen stehen oder sitzen?"
+    },
+    {
+      "sentenceId": "b-94edb45c29ddb65a-s2",
+      "blockIds": [
+        "b-94edb45c29ddb65a"
+      ],
+      "start": 262.40000000000003,
+      "end": 263.92,
+      "startOffset": 52,
+      "endOffset": 70,
+      "text": "Wo spielen Kinder?"
+    },
+    {
+      "sentenceId": "b-94edb45c29ddb65a-s3",
+      "blockIds": [
+        "b-94edb45c29ddb65a"
+      ],
+      "start": 264,
+      "end": 265.84000000000003,
+      "startOffset": 71,
+      "endOffset": 103,
+      "text": "Wo kommen Menschen ins Gespräch?"
+    },
+    {
+      "sentenceId": "b-b84d2bc757834d59-s1",
+      "blockIds": [
+        "b-b84d2bc757834d59"
+      ],
+      "start": 265.84000000000003,
+      "end": 268.88000000000005,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Parkplätze: Welche Plätze sind belegt?"
+    },
+    {
+      "sentenceId": "b-b84d2bc757834d59-s2",
+      "blockIds": [
+        "b-b84d2bc757834d59"
+      ],
+      "start": 269.04,
+      "end": 270.24,
+      "startOffset": 39,
+      "endOffset": 57,
+      "text": "Zu welchen Zeiten?"
+    },
+    {
+      "sentenceId": "b-3fe87f9d707ad13f-s1",
+      "blockIds": [
+        "b-3fe87f9d707ad13f"
+      ],
+      "start": 270.24,
+      "end": 274.72,
+      "startOffset": 0,
+      "endOffset": 63,
+      "text": "Klima und Wohlbefinden: Gibt es Schatten, Grün und Trinkwasser?"
+    },
+    {
+      "sentenceId": "b-3fe87f9d707ad13f-s2",
+      "blockIds": [
+        "b-3fe87f9d707ad13f"
+      ],
+      "start": 275.12,
+      "end": 276.40000000000003,
+      "startOffset": 64,
+      "endOffset": 79,
+      "text": "Wo ist es heiß?"
+    },
+    {
+      "sentenceId": "b-3fe87f9d707ad13f-s3",
+      "blockIds": [
+        "b-3fe87f9d707ad13f"
+      ],
+      "start": 276.44,
+      "end": 277.52,
+      "startOffset": 80,
+      "endOffset": 95,
+      "text": "Wird es leiser?"
+    },
+    {
+      "sentenceId": "b-d41daf84bc80acc6-s1",
+      "blockIds": [
+        "b-d41daf84bc80acc6"
+      ],
+      "start": 277.52,
+      "end": 282.32,
+      "startOffset": 0,
+      "endOffset": 72,
+      "text": "Unterstützung: Wie viele Menschen unterschreiben oder kommen zu Treffen?"
+    },
+    {
+      "sentenceId": "b-d41daf84bc80acc6-s2",
+      "blockIds": [
+        "b-d41daf84bc80acc6"
+      ],
+      "start": 282.56,
+      "end": 286.15999999999997,
+      "startOffset": 73,
+      "endOffset": 125,
+      "text": "Wie viele teilen eure Beiträge oder bieten Hilfe an?"
+    },
+    {
+      "sentenceId": "b-1995bef651743b3e-s1",
+      "blockIds": [
+        "b-1995bef651743b3e"
+      ],
+      "start": 286.15999999999997,
+      "end": 290.96,
+      "startOffset": 0,
+      "endOffset": 65,
+      "text": "Politische Fortschritte: Gibt es Anträge, Gespräche oder Zusagen?"
+    },
+    {
+      "sentenceId": "b-1995bef651743b3e-s2",
+      "blockIds": [
+        "b-1995bef651743b3e"
+      ],
+      "start": 291.43999999999994,
+      "end": 293.76,
+      "startOffset": 66,
+      "endOffset": 109,
+      "text": "Prüft die Verwaltung schon einen Vorschlag?"
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s1",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 293.76,
+      "end": 296.52,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Was ihr untersucht: Durchzugsverkehr."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s2",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 296.71999999999997,
+      "end": 300.71999999999997,
+      "startOffset": 38,
+      "endOffset": 91,
+      "text": "Eine einfache Methode: Zu zwei festen Zeiten zählen.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s3",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 300.8,
+      "end": 305.52,
+      "startOffset": 92,
+      "endOffset": 153,
+      "text": "So könnt ihr Ergebnisse zeigen: Zahlen, Fotos und eine Karte."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s4",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 305.59999999999997,
+      "end": 309.03999999999996,
+      "startOffset": 155,
+      "endOffset": 200,
+      "text": "Was ihr untersucht: Wege von Menschen zu Fuß."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s5",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 309.15999999999997,
+      "end": 314.56,
+      "startOffset": 201,
+      "endOffset": 280,
+      "text": "Eine einfache Methode: Jeweils 15 Minuten zählen und die Gehrichtung notieren.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s6",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 314.64,
+      "end": 318.48,
+      "startOffset": 281,
+      "endOffset": 338,
+      "text": "So könnt ihr Ergebnisse zeigen: Eine Karte mit den Wegen."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s7",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 318.56,
+      "end": 321.76,
+      "startOffset": 340,
+      "endOffset": 379,
+      "text": "Was ihr untersucht: Tempo und Gefahren."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s8",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 321.88,
+      "end": 326.8,
+      "startOffset": 380,
+      "endOffset": 452,
+      "text": "Eine einfache Methode: An festen Punkten beobachten und Fotos auswerten."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s9",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 326.88,
+      "end": 331.6,
+      "startOffset": 453,
+      "endOffset": 529,
+      "text": "Nutzt nach Möglichkeit Daten von Tempoanzeigen und Unfalldaten der Polizei.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s10",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 331.76,
+      "end": 336.96,
+      "startOffset": 530,
+      "endOffset": 614,
+      "text": "So könnt ihr Ergebnisse zeigen: Eine Karte mit gefährlichen Stellen und Unfallorten."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s11",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 337.09299999999996,
+      "end": 339.28,
+      "startOffset": 615,
+      "endOffset": 638,
+      "text": "Dazu Zahlen und Fotos.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s12",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 339.36,
+      "end": 342.15999999999997,
+      "startOffset": 640,
+      "endOffset": 680,
+      "text": "Was ihr untersucht: Aufenthaltsqualität."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s13",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 342.4,
+      "end": 346.32,
+      "startOffset": 681,
+      "endOffset": 736,
+      "text": "Eine einfache Methode: Beobachten, wo Menschen bleiben."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s14",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 346.4,
+      "end": 348.88,
+      "startOffset": 737,
+      "endOffset": 775,
+      "text": "Diese Orte auf einer Karte markieren.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s15",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 349,
+      "end": 354.24,
+      "startOffset": 776,
+      "endOffset": 847,
+      "text": "So könnt ihr Ergebnisse zeigen: Kurze Notizen, Aussagen und eine Karte."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s16",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 354.32,
+      "end": 356.71999999999997,
+      "startOffset": 849,
+      "endOffset": 880,
+      "text": "Was ihr untersucht: Parkplätze."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s17",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 356.96,
+      "end": 361.68,
+      "startOffset": 881,
+      "endOffset": 951,
+      "text": "Eine einfache Methode: Zu verschiedenen Zeiten belegte Plätze zählen.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s18",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 361.76,
+      "end": 365.68,
+      "startOffset": 952,
+      "endOffset": 1013,
+      "text": "So könnt ihr Ergebnisse zeigen: Ein Schaubild mit den Zahlen."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s19",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 365.76,
+      "end": 369.03999999999996,
+      "startOffset": 1015,
+      "endOffset": 1058,
+      "text": "Was ihr untersucht: Hitze und Wohlbefinden."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s20",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 369.15999999999997,
+      "end": 373.84,
+      "startOffset": 1059,
+      "endOffset": 1132,
+      "text": "Eine einfache Methode: Heiße Orte und Schatten auf einer Karte markieren."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s21",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 373.88,
+      "end": 376.4,
+      "startOffset": 1133,
+      "endOffset": 1169,
+      "text": "Fotos immer am gleichen Ort machen.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s22",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 376.48,
+      "end": 382.32,
+      "startOffset": 1170,
+      "endOffset": 1257,
+      "text": "So könnt ihr Ergebnisse zeigen: Eine Hitzekarte und Fotos vor und nach der Veränderung."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s23",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 382.4,
+      "end": 385.03999999999996,
+      "startOffset": 1259,
+      "endOffset": 1293,
+      "text": "Was ihr untersucht: Unterstützung."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s24",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 385.12,
+      "end": 390.08,
+      "startOffset": 1294,
+      "endOffset": 1370,
+      "text": "Eine einfache Methode: Gespräche führen, Unterschriften und Treffen zählen.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s25",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 390.15999999999997,
+      "end": 394.71999999999997,
+      "startOffset": 1371,
+      "endOffset": 1441,
+      "text": "So könnt ihr Ergebnisse zeigen: Eine Liste mit Kontakten und Aufgaben."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s26",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 394.8,
+      "end": 398,
+      "startOffset": 1443,
+      "endOffset": 1487,
+      "text": "Was ihr untersucht: Politische Fortschritte."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s27",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 398.12,
+      "end": 404,
+      "startOffset": 1488,
+      "endOffset": 1571,
+      "text": "Eine einfache Methode: Tagesordnungen, Protokolle, Anträge und Antworten verfolgen."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s28",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 404.08,
+      "end": 407.6,
+      "startOffset": 1572,
+      "endOffset": 1628,
+      "text": "Termine, Zuständigkeiten und nächste Schritte notieren.."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s29",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 407.71999999999997,
+      "end": 413.08,
+      "startOffset": 1629,
+      "endOffset": 1714,
+      "text": "So könnt ihr Ergebnisse zeigen: Eine Tabelle oder ein Zeitstrahl mit Datum und Stand."
+    },
+    {
+      "sentenceId": "b-a3dc4bc243be79c8-s30",
+      "blockIds": [
+        "b-a3dc4bc243be79c8"
+      ],
+      "start": 413.12,
+      "end": 415.6,
+      "startOffset": 1715,
+      "endOffset": 1751,
+      "text": "Dazu Links zu wichtigen Unterlagen.."
+    },
+    {
+      "sentenceId": "b-95b17e4de8454e4c-s1",
+      "blockIds": [
+        "b-95b17e4de8454e4c"
+      ],
+      "start": 415.6,
+      "end": 418.32000000000005,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Von Informationen zu Veränderungen"
+    },
+    {
+      "sentenceId": "b-5d810c1483c0dace-s1",
+      "blockIds": [
+        "b-5d810c1483c0dace"
+      ],
+      "start": 418.32000000000005,
+      "end": 420.56000000000006,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "Zahlen allein überzeugen selten."
+    },
+    {
+      "sentenceId": "b-5d810c1483c0dace-s2",
+      "blockIds": [
+        "b-5d810c1483c0dace"
+      ],
+      "start": 420.96000000000004,
+      "end": 429.20000000000005,
+      "startOffset": 33,
+      "endOffset": 154,
+      "text": "Prostorož verbindet deshalb drei Schritte: Menschen zum Handeln bringen, gemeinsame Ideen entwickeln und dafür eintreten."
+    },
+    {
+      "sentenceId": "b-5d810c1483c0dace-s3",
+      "blockIds": [
+        "b-5d810c1483c0dace"
+      ],
+      "start": 429.44000000000005,
+      "end": 433.52000000000004,
+      "startOffset": 155,
+      "endOffset": 224,
+      "text": "Zeigt eure Ergebnisse so, dass Menschen sie sehen und erleben können."
+    },
+    {
+      "sentenceId": "b-be736d026be7c71f-s1",
+      "blockIds": [
+        "b-be736d026be7c71f"
+      ],
+      "start": 433.52000000000004,
+      "end": 437.32000000000005,
+      "startOffset": 0,
+      "endOffset": 59,
+      "text": "Eine Aktion kann anschaulicher sein als eine Zahlentabelle."
+    },
+    {
+      "sentenceId": "b-be736d026be7c71f-s2",
+      "blockIds": [
+        "b-be736d026be7c71f"
+      ],
+      "start": 437.6,
+      "end": 441.64000000000004,
+      "startOffset": 60,
+      "endOffset": 124,
+      "text": "Bei einer Aktion wurden fünf Parkplätze zu einem Aufenthaltsort."
+    },
+    {
+      "sentenceId": "b-be736d026be7c71f-s3",
+      "blockIds": [
+        "b-be736d026be7c71f"
+      ],
+      "start": 441.84000000000003,
+      "end": 446.88000000000005,
+      "startOffset": 125,
+      "endOffset": 199,
+      "text": "Dafür nutzte die Gruppe Kajakständer, ein rotes Stoffdach und Klappstühle."
+    },
+    {
+      "sentenceId": "b-be736d026be7c71f-s4",
+      "blockIds": [
+        "b-be736d026be7c71f"
+      ],
+      "start": 447.12000000000006,
+      "end": 450.24,
+      "startOffset": 200,
+      "endOffset": 253,
+      "text": "So erlebten Menschen eine andere Nutzung des Platzes."
+    },
+    {
+      "sentenceId": "b-73e2333f4d3b520a-s1",
+      "blockIds": [
+        "b-73e2333f4d3b520a"
+      ],
+      "start": 450.24,
+      "end": 452.64,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "Vier Erfahrungen aus Ljubljana"
+    },
+    {
+      "sentenceId": "b-be7f976e73a29438-s1",
+      "blockIds": [
+        "b-be7f976e73a29438"
+      ],
+      "start": 452.64,
+      "end": 453.47999999999996,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "Erstens."
+    },
+    {
+      "sentenceId": "b-be7f976e73a29438-s2",
+      "blockIds": [
+        "b-be7f976e73a29438"
+      ],
+      "start": 453.68,
+      "end": 455.68,
+      "startOffset": 9,
+      "endOffset": 42,
+      "text": "Verbindet Zahlen mit Geschichten."
+    },
+    {
+      "sentenceId": "b-be7f976e73a29438-s3",
+      "blockIds": [
+        "b-be7f976e73a29438"
+      ],
+      "start": 456.08,
+      "end": 459.44,
+      "startOffset": 43,
+      "endOffset": 102,
+      "text": "Zeigt, was die Zahlen für den Alltag der Menschen bedeuten."
+    },
+    {
+      "sentenceId": "b-a8f8a110c63368bf-s1",
+      "blockIds": [
+        "b-a8f8a110c63368bf"
+      ],
+      "start": 459.44,
+      "end": 460.16,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Zweitens."
+    },
+    {
+      "sentenceId": "b-a8f8a110c63368bf-s2",
+      "blockIds": [
+        "b-a8f8a110c63368bf"
+      ],
+      "start": 460.64,
+      "end": 464.08,
+      "startOffset": 10,
+      "endOffset": 62,
+      "text": "Verbindet kleine Tests mit einem langfristigen Ziel."
+    },
+    {
+      "sentenceId": "b-a8f8a110c63368bf-s3",
+      "blockIds": [
+        "b-a8f8a110c63368bf"
+      ],
+      "start": 464.32,
+      "end": 466.56,
+      "startOffset": 63,
+      "endOffset": 97,
+      "text": "Die Aktion zeigt eine Möglichkeit."
+    },
+    {
+      "sentenceId": "b-a8f8a110c63368bf-s4",
+      "blockIds": [
+        "b-a8f8a110c63368bf"
+      ],
+      "start": 466.71999999999997,
+      "end": 470,
+      "startOffset": 98,
+      "endOffset": 150,
+      "text": "Eure Vision erklärt, wie es danach weitergehen soll."
+    },
+    {
+      "sentenceId": "b-efb9ee63440d2092-s1",
+      "blockIds": [
+        "b-efb9ee63440d2092"
+      ],
+      "start": 470,
+      "end": 470.64,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Drittens."
+    },
+    {
+      "sentenceId": "b-efb9ee63440d2092-s2",
+      "blockIds": [
+        "b-efb9ee63440d2092"
+      ],
+      "start": 470.88,
+      "end": 473.04,
+      "startOffset": 10,
+      "endOffset": 40,
+      "text": "Lernt auch von anderen Seiten."
+    },
+    {
+      "sentenceId": "b-efb9ee63440d2092-s3",
+      "blockIds": [
+        "b-efb9ee63440d2092"
+      ],
+      "start": 473.28,
+      "end": 476.96,
+      "startOffset": 41,
+      "endOffset": 104,
+      "text": "Werbung arbeitet mit starken Bildern und einfachen Botschaften."
+    },
+    {
+      "sentenceId": "b-efb9ee63440d2092-s4",
+      "blockIds": [
+        "b-efb9ee63440d2092"
+      ],
+      "start": 477.36,
+      "end": 480.48,
+      "startOffset": 105,
+      "endOffset": 157,
+      "text": "Nutzt solche Mittel und wählt einen guten Zeitpunkt."
+    },
+    {
+      "sentenceId": "b-cbd7f7a84061b074-s1",
+      "blockIds": [
+        "b-cbd7f7a84061b074"
+      ],
+      "start": 480.48,
+      "end": 481.12,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Viertens."
+    },
+    {
+      "sentenceId": "b-cbd7f7a84061b074-s2",
+      "blockIds": [
+        "b-cbd7f7a84061b074"
+      ],
+      "start": 481.32,
+      "end": 483.08000000000004,
+      "startOffset": 10,
+      "endOffset": 28,
+      "text": "Macht viele Fotos."
+    },
+    {
+      "sentenceId": "b-cbd7f7a84061b074-s3",
+      "blockIds": [
+        "b-cbd7f7a84061b074"
+      ],
+      "start": 483.28000000000003,
+      "end": 487.04,
+      "startOffset": 29,
+      "endOffset": 88,
+      "text": "Sie helfen bei Berichten, sozialen Medien und Pressearbeit."
+    },
+    {
+      "sentenceId": "b-cbd7f7a84061b074-s4",
+      "blockIds": [
+        "b-cbd7f7a84061b074"
+      ],
+      "start": 487.28000000000003,
+      "end": 489.76,
+      "startOffset": 89,
+      "endOffset": 137,
+      "text": "Auch für politische Gespräche sind sie nützlich."
+    },
+    {
+      "sentenceId": "b-b5aa89e8f7dcf2ec-s1",
+      "blockIds": [
+        "b-b5aa89e8f7dcf2ec"
+      ],
+      "start": 489.76,
+      "end": 491.92,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "Ein einfacher Monitoring-Plan"
+    },
+    {
+      "sentenceId": "b-fa42571d5303c919-s1",
+      "blockIds": [
+        "b-fa42571d5303c919"
+      ],
+      "start": 491.92,
+      "end": 492.76,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "Erstens."
+    },
+    {
+      "sentenceId": "b-fa42571d5303c919-s2",
+      "blockIds": [
+        "b-fa42571d5303c919"
+      ],
+      "start": 492.96000000000004,
+      "end": 494.68,
+      "startOffset": 9,
+      "endOffset": 32,
+      "text": "Haltet den Anfang fest."
+    },
+    {
+      "sentenceId": "b-fa42571d5303c919-s3",
+      "blockIds": [
+        "b-fa42571d5303c919"
+      ],
+      "start": 494.88,
+      "end": 496.84000000000003,
+      "startOffset": 33,
+      "endOffset": 60,
+      "text": "Macht Fotos und eine Karte."
+    },
+    {
+      "sentenceId": "b-fa42571d5303c919-s4",
+      "blockIds": [
+        "b-fa42571d5303c919"
+      ],
+      "start": 497.04,
+      "end": 498.96000000000004,
+      "startOffset": 61,
+      "endOffset": 89,
+      "text": "Beschreibt das Problem kurz."
+    },
+    {
+      "sentenceId": "b-fa42571d5303c919-s5",
+      "blockIds": [
+        "b-fa42571d5303c919"
+      ],
+      "start": 499.2,
+      "end": 500.72,
+      "startOffset": 90,
+      "endOffset": 111,
+      "text": "Zählt zum ersten Mal."
+    },
+    {
+      "sentenceId": "b-712c92dc99d407bf-s1",
+      "blockIds": [
+        "b-712c92dc99d407bf"
+      ],
+      "start": 500.72,
+      "end": 501.36,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Zweitens."
+    },
+    {
+      "sentenceId": "b-712c92dc99d407bf-s2",
+      "blockIds": [
+        "b-712c92dc99d407bf"
+      ],
+      "start": 501.6,
+      "end": 503.40000000000003,
+      "startOffset": 10,
+      "endOffset": 29,
+      "text": "Legt ein Ziel fest."
+    },
+    {
+      "sentenceId": "b-712c92dc99d407bf-s3",
+      "blockIds": [
+        "b-712c92dc99d407bf"
+      ],
+      "start": 503.6,
+      "end": 504.88000000000005,
+      "startOffset": 30,
+      "endOffset": 54,
+      "text": "Was soll sich verändern?"
+    },
+    {
+      "sentenceId": "b-712c92dc99d407bf-s4",
+      "blockIds": [
+        "b-712c92dc99d407bf"
+      ],
+      "start": 505.28000000000003,
+      "end": 509.28000000000003,
+      "startOffset": 55,
+      "endOffset": 129,
+      "text": "Vielleicht wollt ihr weniger Durchzugsverkehr oder mehr sichere Übergänge."
+    },
+    {
+      "sentenceId": "b-712c92dc99d407bf-s5",
+      "blockIds": [
+        "b-712c92dc99d407bf"
+      ],
+      "start": 509.68,
+      "end": 511.76000000000005,
+      "startOffset": 130,
+      "endOffset": 172,
+      "text": "Vielleicht braucht ihr mehr Unterstützung."
+    },
+    {
+      "sentenceId": "b-16e8acb6a2f70b4f-s1",
+      "blockIds": [
+        "b-16e8acb6a2f70b4f"
+      ],
+      "start": 511.76000000000005,
+      "end": 512.4000000000001,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Drittens."
+    },
+    {
+      "sentenceId": "b-16e8acb6a2f70b4f-s2",
+      "blockIds": [
+        "b-16e8acb6a2f70b4f"
+      ],
+      "start": 512.8000000000001,
+      "end": 514.08,
+      "startOffset": 10,
+      "endOffset": 29,
+      "text": "Wählt eine Methode."
+    },
+    {
+      "sentenceId": "b-16e8acb6a2f70b4f-s3",
+      "blockIds": [
+        "b-16e8acb6a2f70b4f"
+      ],
+      "start": 514.48,
+      "end": 517.44,
+      "startOffset": 30,
+      "endOffset": 71,
+      "text": "Ihr könnt fragen, zählen oder beobachten."
+    },
+    {
+      "sentenceId": "b-16e8acb6a2f70b4f-s4",
+      "blockIds": [
+        "b-16e8acb6a2f70b4f"
+      ],
+      "start": 517.76,
+      "end": 519.84,
+      "startOffset": 72,
+      "endOffset": 113,
+      "text": "Ihr könnt Orte auf einer Karte markieren."
+    },
+    {
+      "sentenceId": "b-16e8acb6a2f70b4f-s5",
+      "blockIds": [
+        "b-16e8acb6a2f70b4f"
+      ],
+      "start": 520.24,
+      "end": 524.48,
+      "startOffset": 114,
+      "endOffset": 180,
+      "text": "Auch der Straßenradar oder Fotos vor und nach einer Aktion helfen."
+    },
+    {
+      "sentenceId": "b-57abac04db02e6ce-s1",
+      "blockIds": [
+        "b-57abac04db02e6ce"
+      ],
+      "start": 524.48,
+      "end": 525.2,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Viertens."
+    },
+    {
+      "sentenceId": "b-57abac04db02e6ce-s2",
+      "blockIds": [
+        "b-57abac04db02e6ce"
+      ],
+      "start": 525.6800000000001,
+      "end": 527.52,
+      "startOffset": 10,
+      "endOffset": 40,
+      "text": "Wählt den richtigen Zeitpunkt."
+    },
+    {
+      "sentenceId": "b-57abac04db02e6ce-s3",
+      "blockIds": [
+        "b-57abac04db02e6ce"
+      ],
+      "start": 527.9200000000001,
+      "end": 530.32,
+      "startOffset": 41,
+      "endOffset": 74,
+      "text": "Beobachtet Hitze an heißen Tagen."
+    },
+    {
+      "sentenceId": "b-57abac04db02e6ce-s4",
+      "blockIds": [
+        "b-57abac04db02e6ce"
+      ],
+      "start": 530.5600000000001,
+      "end": 532.6800000000001,
+      "startOffset": 75,
+      "endOffset": 106,
+      "text": "Zählt Verkehr zu vollen Zeiten."
+    },
+    {
+      "sentenceId": "b-57abac04db02e6ce-s5",
+      "blockIds": [
+        "b-57abac04db02e6ce"
+      ],
+      "start": 532.88,
+      "end": 535.52,
+      "startOffset": 107,
+      "endOffset": 151,
+      "text": "Beobachtet spielende Kinder nach der Schule."
+    },
+    {
+      "sentenceId": "b-1613d334d87baf7f-s1",
+      "blockIds": [
+        "b-1613d334d87baf7f"
+      ],
+      "start": 535.52,
+      "end": 536.4399999999999,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Fünftens."
+    },
+    {
+      "sentenceId": "b-1613d334d87baf7f-s2",
+      "blockIds": [
+        "b-1613d334d87baf7f"
+      ],
+      "start": 536.64,
+      "end": 538,
+      "startOffset": 10,
+      "endOffset": 32,
+      "text": "Verteilt die Aufgaben."
+    },
+    {
+      "sentenceId": "b-1613d334d87baf7f-s3",
+      "blockIds": [
+        "b-1613d334d87baf7f"
+      ],
+      "start": 538.4,
+      "end": 539.76,
+      "startOffset": 33,
+      "endOffset": 55,
+      "text": "Wer sammelt die Daten?"
+    },
+    {
+      "sentenceId": "b-1613d334d87baf7f-s4",
+      "blockIds": [
+        "b-1613d334d87baf7f"
+      ],
+      "start": 539.84,
+      "end": 540.96,
+      "startOffset": 56,
+      "endOffset": 72,
+      "text": "Wer macht Fotos?"
+    },
+    {
+      "sentenceId": "b-1613d334d87baf7f-s5",
+      "blockIds": [
+        "b-1613d334d87baf7f"
+      ],
+      "start": 541.04,
+      "end": 543.1999999999999,
+      "startOffset": 73,
+      "endOffset": 107,
+      "text": "Wer notiert Aussagen und Kontakte?"
+    },
+    {
+      "sentenceId": "b-514e2b75060b760b-s1",
+      "blockIds": [
+        "b-514e2b75060b760b"
+      ],
+      "start": 543.1999999999999,
+      "end": 543.92,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Sechstens."
+    },
+    {
+      "sentenceId": "b-514e2b75060b760b-s2",
+      "blockIds": [
+        "b-514e2b75060b760b"
+      ],
+      "start": 544.4,
+      "end": 546.1999999999999,
+      "startOffset": 11,
+      "endOffset": 41,
+      "text": "Fasst die Ergebnisse zusammen."
+    },
+    {
+      "sentenceId": "b-514e2b75060b760b-s3",
+      "blockIds": [
+        "b-514e2b75060b760b"
+      ],
+      "start": 546.4,
+      "end": 547.9999999999999,
+      "startOffset": 42,
+      "endOffset": 64,
+      "text": "Oft reicht eine Seite."
+    },
+    {
+      "sentenceId": "b-514e2b75060b760b-s4",
+      "blockIds": [
+        "b-514e2b75060b760b"
+      ],
+      "start": 548.2399999999999,
+      "end": 552.04,
+      "startOffset": 65,
+      "endOffset": 124,
+      "text": "Zeigt das Problem, eure Methode und die wichtigsten Zahlen."
+    },
+    {
+      "sentenceId": "b-514e2b75060b760b-s5",
+      "blockIds": [
+        "b-514e2b75060b760b"
+      ],
+      "start": 552.2399999999999,
+      "end": 554.64,
+      "startOffset": 125,
+      "endOffset": 158,
+      "text": "Ergänzt Fotos und eure Forderung."
+    },
+    {
+      "sentenceId": "b-c810a2c294dc052d-s1",
+      "blockIds": [
+        "b-c810a2c294dc052d"
+      ],
+      "start": 554.64,
+      "end": 555.6,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Siebtens."
+    },
+    {
+      "sentenceId": "b-c810a2c294dc052d-s2",
+      "blockIds": [
+        "b-c810a2c294dc052d"
+      ],
+      "start": 555.84,
+      "end": 557,
+      "startOffset": 10,
+      "endOffset": 23,
+      "text": "Lernt daraus."
+    },
+    {
+      "sentenceId": "b-c810a2c294dc052d-s3",
+      "blockIds": [
+        "b-c810a2c294dc052d"
+      ],
+      "start": 557.28,
+      "end": 560.64,
+      "startOffset": 24,
+      "endOffset": 80,
+      "text": "Müsst ihr eure Forderung oder die nächste Aktion ändern?"
+    },
+    {
+      "sentenceId": "b-c810a2c294dc052d-s4",
+      "blockIds": [
+        "b-c810a2c294dc052d"
+      ],
+      "start": 560.88,
+      "end": 563.84,
+      "startOffset": 81,
+      "endOffset": 139,
+      "text": "Braucht ihr andere Menschen und Gruppen zur Unterstützung?"
+    },
+    {
+      "sentenceId": "b-2303d98ffe41b8bd-s1",
+      "blockIds": [
+        "b-2303d98ffe41b8bd"
+      ],
+      "start": 563.84,
+      "end": 565.36,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "Klein anfangen"
+    },
+    {
+      "sentenceId": "b-0f71469ec22038df-s1",
+      "blockIds": [
+        "b-0f71469ec22038df"
+      ],
+      "start": 565.36,
+      "end": 569.2,
+      "startOffset": 0,
+      "endOffset": 69,
+      "text": "Eure Untersuchung muss am Anfang nicht wissenschaftlich perfekt sein."
+    },
+    {
+      "sentenceId": "b-0f71469ec22038df-s2",
+      "blockIds": [
+        "b-0f71469ec22038df"
+      ],
+      "start": 569.44,
+      "end": 572.28,
+      "startOffset": 70,
+      "endOffset": 122,
+      "text": "Wichtig ist eine Methode, die ihr wiederholen könnt."
+    },
+    {
+      "sentenceId": "b-0f71469ec22038df-s3",
+      "blockIds": [
+        "b-0f71469ec22038df"
+      ],
+      "start": 572.48,
+      "end": 575.52,
+      "startOffset": 123,
+      "endOffset": 175,
+      "text": "Beobachtet am gleichen Ort und zur gleichen Uhrzeit."
+    },
+    {
+      "sentenceId": "b-0f71469ec22038df-s4",
+      "blockIds": [
+        "b-0f71469ec22038df"
+      ],
+      "start": 575.84,
+      "end": 577.76,
+      "startOffset": 176,
+      "endOffset": 207,
+      "text": "Stellt dabei die gleiche Frage."
+    },
+    {
+      "sentenceId": "b-a7c363d373c2d51e-s1",
+      "blockIds": [
+        "b-a7c363d373c2d51e"
+      ],
+      "start": 577.76,
+      "end": 581.12,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Mit Monitoring Menschen zum Mitmachen gewinnen"
+    },
+    {
+      "sentenceId": "b-f29042f912afa83e-s1",
+      "blockIds": [
+        "b-f29042f912afa83e"
+      ],
+      "start": 581.12,
+      "end": 584.32,
+      "startOffset": 0,
+      "endOffset": 52,
+      "text": "Monitoring kann selbst eine öffentliche Aktion sein."
+    },
+    {
+      "sentenceId": "b-f29042f912afa83e-s2",
+      "blockIds": [
+        "b-f29042f912afa83e"
+      ],
+      "start": 584.5600000000001,
+      "end": 587.92,
+      "startOffset": 53,
+      "endOffset": 114,
+      "text": "Bei einer Verkehrszählung kommt ihr mit anderen ins Gespräch."
+    },
+    {
+      "sentenceId": "b-f29042f912afa83e-s3",
+      "blockIds": [
+        "b-f29042f912afa83e"
+      ],
+      "start": 588.16,
+      "end": 592.32,
+      "startOffset": 115,
+      "endOffset": 183,
+      "text": "Eine Testbank mit Fragebogen lädt zum Ausprobieren und Mitreden ein."
+    },
+    {
+      "sentenceId": "b-f29042f912afa83e-s4",
+      "blockIds": [
+        "b-f29042f912afa83e"
+      ],
+      "start": 592.72,
+      "end": 597.4,
+      "startOffset": 184,
+      "endOffset": 262,
+      "text": "Eine Karte mit heißen oder gefährlichen Orten kann neue Unterstützung bringen."
+    },
+    {
+      "sentenceId": "b-f29042f912afa83e-s5",
+      "blockIds": [
+        "b-f29042f912afa83e"
+      ],
+      "start": 597.6,
+      "end": 601.44,
+      "startOffset": 263,
+      "endOffset": 333,
+      "text": "Vielleicht möchte jemand nach der ersten Zählung regelmäßig mithelfen."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s1",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 601.44,
+      "end": 603.1600000000001,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "Frage zum Nachdenken."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s2",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 603.44,
+      "end": 606.6400000000001,
+      "startOffset": 22,
+      "endOffset": 87,
+      "text": "Ihr wollt Menschen nach heißen Orten in der Nachbarschaft fragen."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s3",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 607.12,
+      "end": 608.8000000000001,
+      "startOffset": 88,
+      "endOffset": 117,
+      "text": "Wann ist ein guter Zeitpunkt?"
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s4",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 609.0400000000001,
+      "end": 611.5200000000001,
+      "startOffset": 118,
+      "endOffset": 160,
+      "text": "Im Frühling, wenn die Menschen Zeit haben."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s5",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 611.7600000000001,
+      "end": 614.4000000000001,
+      "startOffset": 161,
+      "endOffset": 181,
+      "text": "An Tagen über 30 °C."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s6",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 614.6400000000001,
+      "end": 616.1600000000001,
+      "startOffset": 182,
+      "endOffset": 205,
+      "text": "Der Zeitpunkt ist egal."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s7",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 616.32,
+      "end": 617.9200000000001,
+      "startOffset": 206,
+      "endOffset": 233,
+      "text": "Nimm dir einen Moment Zeit."
+    },
+    {
+      "sentenceId": "b-d2a54b789fda9340-s8",
+      "blockIds": [
+        "b-d2a54b789fda9340"
+      ],
+      "start": 621.24,
+      "end": 625,
+      "startOffset": 234,
+      "endOffset": 263,
+      "text": "Antwort: An Tagen über 30 °C."
+    },
+    {
+      "sentenceId": "b-d5304ddc06b278ae-s1",
+      "blockIds": [
+        "b-d5304ddc06b278ae"
+      ],
+      "start": 625,
+      "end": 627.16,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "Werkzeuge aus den Workshops"
+    },
+    {
+      "sentenceId": "b-a1fb623de0e377aa-s1",
+      "blockIds": [
+        "b-a1fb623de0e377aa"
+      ],
+      "start": 627.16,
+      "end": 631.48,
+      "startOffset": 0,
+      "endOffset": 63,
+      "text": "Befragungen und Hotspot-Mapping nach dem Beispiel von Prostorož"
+    },
+    {
+      "sentenceId": "b-9bd77311b38b92ed-s1",
+      "blockIds": [
+        "b-9bd77311b38b92ed"
+      ],
+      "start": 631.48,
+      "end": 634.84,
+      "startOffset": 0,
+      "endOffset": 45,
+      "text": "Menschen zu Fuß und belegte Parkplätze zählen"
+    },
+    {
+      "sentenceId": "b-9586453c3040ccb9-s1",
+      "blockIds": [
+        "b-9586453c3040ccb9"
+      ],
+      "start": 635,
+      "end": 638.84,
+      "startOffset": 0,
+      "endOffset": 52,
+      "text": "Die Public Life App zum Beobachten des Straßenlebens"
+    },
+    {
+      "sentenceId": "b-84b6a79a175a0898-s1",
+      "blockIds": [
+        "b-84b6a79a175a0898"
+      ],
+      "start": 638.84,
+      "end": 642.2800000000001,
+      "startOffset": 0,
+      "endOffset": 52,
+      "text": "Verkehr zählen nach dem Beispiel von Changing Cities"
+    },
+    {
+      "sentenceId": "b-244b8bbf12180df1-s1",
+      "blockIds": [
+        "b-244b8bbf12180df1"
+      ],
+      "start": 642.2800000000001,
+      "end": 646.2,
+      "startOffset": 0,
+      "endOffset": 56,
+      "text": "Gesprächspläne für Geschäfte und andere Menschen vor Ort"
+    },
+    {
+      "sentenceId": "b-dee431b2d468d52b-s1",
+      "blockIds": [
+        "b-dee431b2d468d52b"
+      ],
+      "start": 646.2,
+      "end": 649.96,
+      "startOffset": 0,
+      "endOffset": 55,
+      "text": "Leiwande Straßen Radar für einen schnellen Straßencheck"
+    },
+    {
+      "sentenceId": "b-5504eda5e6e05f67-s1",
+      "blockIds": [
+        "b-5504eda5e6e05f67"
+      ],
+      "start": 649.96,
+      "end": 654.76,
+      "startOffset": 0,
+      "endOffset": 61,
+      "text": "Superblock-Grundkarte und LTN-Tool zum Planen auf einer Karte"
+    },
+    {
+      "sentenceId": "b-dbd11ebbc3c2540d-s1",
+      "blockIds": [
+        "b-dbd11ebbc3c2540d"
+      ],
+      "start": 654.76,
+      "end": 659.56,
+      "startOffset": 0,
+      "endOffset": 61,
+      "text": "Fotos und Notizen vor und nach einer Tactical-Urbanism-Aktion"
+    }
+  ]
+}
