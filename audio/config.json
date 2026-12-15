@@ -7,13 +7,14 @@
   "settings": { "stability": 0.5, "similarity": 0.75 },
   "normalization": "auto",
   "seed": 42,
-  "voices": { "en": "ELEVENLABS_VOICE_ID", "de": "ELEVENLABS_VOICE_ID", "sl": "ELEVENLABS_VOICE_ID" },
+  "voices": { "en": "ELEVENLABS_VOICE_ID", "de": "ELEVENLABS_VOICE_ID", "sl": "ELEVENLABS_VOICE_ID", "de-x-einfach": "ELEVENLABS_VOICE_ID" },
   "voiceHashes": {
     "en": "a93066b129b3df51dbc1ce9458747a39a01f3d0db737413074d856bb8f70bff6",
     "de": "a93066b129b3df51dbc1ce9458747a39a01f3d0db737413074d856bb8f70bff6",
-    "sl": "a93066b129b3df51dbc1ce9458747a39a01f3d0db737413074d856bb8f70bff6"
+    "sl": "a93066b129b3df51dbc1ce9458747a39a01f3d0db737413074d856bb8f70bff6",
+    "de-x-einfach": "a93066b129b3df51dbc1ce9458747a39a01f3d0db737413074d856bb8f70bff6"
   },
-  "pronunciation": { "version": 1, "replacements": { "en": {}, "de": {}, "sl": {} }, "dictionaries": [] },
+  "pronunciation": { "version": 1, "replacements": { "en": {}, "de": {}, "sl": {}, "de-x-einfach": {} }, "dictionaries": [] },
   "continuity": "independent-units",
   "processing": { "version": 1, "sampleRate": 44100, "channels": 1, "gainDb": 0, "chapterMp3Bitrate": "128k", "audiobookAacBitrate": "96k" },
   "assembly": { "version": 1, "reflectionPauseSeconds": 3 },

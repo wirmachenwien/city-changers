@@ -1,0 +1,2137 @@
+{
+  "schemaVersion": 2,
+  "granularity": "sentence",
+  "revision": "a42be500bb5d5408b495",
+  "chapterId": "de-x-einfach/06",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.44,
+      "blockIds": [
+        "b-ba44d4e84770d6f6"
+      ]
+    },
+    {
+      "start": 3.44,
+      "end": 15.12,
+      "blockIds": [
+        "b-92ab066660c9c632"
+      ]
+    },
+    {
+      "start": 15.12,
+      "end": 17.439999999999998,
+      "blockIds": [
+        "b-56c8480cdea5dcf2"
+      ]
+    },
+    {
+      "start": 17.439999999999998,
+      "end": 27.439999999999998,
+      "blockIds": [
+        "b-31ff495db32419ca"
+      ]
+    },
+    {
+      "start": 27.439999999999998,
+      "end": 38.32,
+      "blockIds": [
+        "b-748abe1a89fcc743"
+      ]
+    },
+    {
+      "start": 38.32,
+      "end": 41.68,
+      "blockIds": [
+        "b-a3dee492db6f54f9"
+      ]
+    },
+    {
+      "start": 41.68,
+      "end": 52.96,
+      "blockIds": [
+        "b-df5a8ba8356aa119"
+      ]
+    },
+    {
+      "start": 52.96,
+      "end": 65.92,
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ]
+    },
+    {
+      "start": 65.92,
+      "end": 79.92,
+      "blockIds": [
+        "b-3e2e0274a459cb01"
+      ]
+    },
+    {
+      "start": 79.92,
+      "end": 91.28,
+      "blockIds": [
+        "b-3e3e76727a4fc0c8"
+      ]
+    },
+    {
+      "start": 91.28,
+      "end": 101.28,
+      "blockIds": [
+        "b-9d8bb15cdc10d7d5"
+      ]
+    },
+    {
+      "start": 101.28,
+      "end": 108.72,
+      "blockIds": [
+        "b-fb7e64bc5215fc64"
+      ]
+    },
+    {
+      "start": 108.72,
+      "end": 113.36,
+      "blockIds": [
+        "b-3b7cd1852c5ad484"
+      ]
+    },
+    {
+      "start": 113.36,
+      "end": 129.68,
+      "blockIds": [
+        "b-cf64fbae40f6074c"
+      ]
+    },
+    {
+      "start": 129.68,
+      "end": 138.32,
+      "blockIds": [
+        "b-e4a0c31f07caf8bc"
+      ]
+    },
+    {
+      "start": 138.32,
+      "end": 151.44,
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ]
+    },
+    {
+      "start": 151.44,
+      "end": 163.2,
+      "blockIds": [
+        "b-3c5c58369833c318"
+      ]
+    },
+    {
+      "start": 163.2,
+      "end": 177.51999999999998,
+      "blockIds": [
+        "b-f5b232770f4d2e92"
+      ]
+    },
+    {
+      "start": 177.51999999999998,
+      "end": 185.2,
+      "blockIds": [
+        "b-9085020d58f024c8"
+      ]
+    },
+    {
+      "start": 185.2,
+      "end": 193.76,
+      "blockIds": [
+        "b-bf1fee54cc6a93d3"
+      ]
+    },
+    {
+      "start": 193.76,
+      "end": 197.76,
+      "blockIds": [
+        "b-9bd8a62c27f348a8"
+      ]
+    },
+    {
+      "start": 197.76,
+      "end": 209.92,
+      "blockIds": [
+        "b-63aa3a00c2d3bd3b"
+      ]
+    },
+    {
+      "start": 209.92,
+      "end": 223.6,
+      "blockIds": [
+        "b-e4fe04ea4fed35c3"
+      ]
+    },
+    {
+      "start": 223.6,
+      "end": 236.79999999999998,
+      "blockIds": [
+        "b-66b5bbff274055a6"
+      ]
+    },
+    {
+      "start": 236.79999999999998,
+      "end": 252.23999999999998,
+      "blockIds": [
+        "b-f0c141279ad3c006"
+      ]
+    },
+    {
+      "start": 252.23999999999998,
+      "end": 264.08,
+      "blockIds": [
+        "b-e5da107aa5193a62"
+      ]
+    },
+    {
+      "start": 264.08,
+      "end": 276.24,
+      "blockIds": [
+        "b-31956b6f9f98d903"
+      ]
+    },
+    {
+      "start": 276.24,
+      "end": 282.88,
+      "blockIds": [
+        "b-e9cb74250ccf2416"
+      ]
+    },
+    {
+      "start": 282.88,
+      "end": 287.36,
+      "blockIds": [
+        "b-8518c227cf44ea64"
+      ]
+    },
+    {
+      "start": 287.36,
+      "end": 301.12,
+      "blockIds": [
+        "b-33a23ee1fd0ae2a4"
+      ]
+    },
+    {
+      "start": 301.12,
+      "end": 313.36,
+      "blockIds": [
+        "b-6dc6b528b6a19f26"
+      ]
+    },
+    {
+      "start": 313.36,
+      "end": 323.52000000000004,
+      "blockIds": [
+        "b-68080d124833e5f5"
+      ]
+    },
+    {
+      "start": 323.52000000000004,
+      "end": 341.04,
+      "blockIds": [
+        "b-40a1ae3200192b3b"
+      ]
+    },
+    {
+      "start": 341.04,
+      "end": 355.52000000000004,
+      "blockIds": [
+        "b-095641e5d81193e5"
+      ]
+    },
+    {
+      "start": 355.52000000000004,
+      "end": 364.8,
+      "blockIds": [
+        "b-1a05d6bef3ac7361"
+      ]
+    },
+    {
+      "start": 364.8,
+      "end": 373.68,
+      "blockIds": [
+        "b-61d2196fc6e30f42"
+      ]
+    },
+    {
+      "start": 373.68,
+      "end": 374.88,
+      "blockIds": [
+        "b-59533bb42769cc66"
+      ]
+    },
+    {
+      "start": 374.88,
+      "end": 391.04,
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ]
+    },
+    {
+      "start": 391.04,
+      "end": 392.88,
+      "blockIds": [
+        "b-25b91ec38fa41172"
+      ]
+    },
+    {
+      "start": 392.88,
+      "end": 409.12,
+      "blockIds": [
+        "b-14444163d3bf0dac"
+      ]
+    },
+    {
+      "start": 409.12,
+      "end": 411.44,
+      "blockIds": [
+        "b-06168f89742cda6c"
+      ]
+    },
+    {
+      "start": 411.44,
+      "end": 420.96,
+      "blockIds": [
+        "b-2df2248b5f81fca9"
+      ]
+    },
+    {
+      "start": 420.96,
+      "end": 458.84,
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ]
+    },
+    {
+      "start": 458.84,
+      "end": 460.11999999999995,
+      "blockIds": [
+        "b-06908927bf60b889"
+      ]
+    },
+    {
+      "start": 460.11999999999995,
+      "end": 463.55999999999995,
+      "blockIds": [
+        "b-710952646551c5dc"
+      ]
+    },
+    {
+      "start": 463.55999999999995,
+      "end": 466.19999999999993,
+      "blockIds": [
+        "b-0ee04ef1b77737f1"
+      ]
+    },
+    {
+      "start": 466.19999999999993,
+      "end": 468.8399999999999,
+      "blockIds": [
+        "b-5c6154e8de9f531c"
+      ]
+    },
+    {
+      "start": 468.8399999999999,
+      "end": 472.3599999999999,
+      "blockIds": [
+        "b-9c399ff70f12489e"
+      ]
+    },
+    {
+      "start": 472.3599999999999,
+      "end": 475.4799999999999,
+      "blockIds": [
+        "b-907fbe5bafc0e883"
+      ]
+    },
+    {
+      "start": 475.4799999999999,
+      "end": 476.9999999999999,
+      "blockIds": [
+        "b-7152c20bc2be2355"
+      ]
+    },
+    {
+      "start": 476.9999999999999,
+      "end": 478.1199999999999,
+      "blockIds": [
+        "b-da41c15927e592f7"
+      ]
+    },
+    {
+      "start": 478.1199999999999,
+      "end": 479.6399999999999,
+      "blockIds": [
+        "b-c2923b38b9db288e"
+      ]
+    },
+    {
+      "start": 479.6399999999999,
+      "end": 482.83999999999986,
+      "blockIds": [
+        "b-b32746c05bb29135"
+      ]
+    },
+    {
+      "start": 482.83999999999986,
+      "end": 487.47999999999985,
+      "blockIds": [
+        "b-a16ac2f8c7d9644f"
+      ]
+    }
+  ],
+  "sentenceCues": [
+    {
+      "sentenceId": "b-ba44d4e84770d6f6-s1",
+      "blockIds": [
+        "b-ba44d4e84770d6f6"
+      ],
+      "start": 0,
+      "end": 3.44,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Kapitel 6: Arbeitsplan und Quellen"
+    },
+    {
+      "sentenceId": "b-92ab066660c9c632-s1",
+      "blockIds": [
+        "b-92ab066660c9c632"
+      ],
+      "start": 3.44,
+      "end": 7.4399999999999995,
+      "startOffset": 0,
+      "endOffset": 68,
+      "text": "Hier findet ihr einen Arbeitsplan für eure Nachbarschaftsinitiative."
+    },
+    {
+      "sentenceId": "b-92ab066660c9c632-s2",
+      "blockIds": [
+        "b-92ab066660c9c632"
+      ],
+      "start": 7.68,
+      "end": 11.32,
+      "startOffset": 69,
+      "endOffset": 121,
+      "text": "Er verbindet die Werkzeuge aus den Kapiteln 2 bis 5."
+    },
+    {
+      "sentenceId": "b-92ab066660c9c632-s3",
+      "blockIds": [
+        "b-92ab066660c9c632"
+      ],
+      "start": 11.52,
+      "end": 15.12,
+      "startOffset": 122,
+      "endOffset": 185,
+      "text": "Ihr könnt ihn für eine neue oder eine bestehende Gruppe nutzen."
+    },
+    {
+      "sentenceId": "b-56c8480cdea5dcf2-s1",
+      "blockIds": [
+        "b-56c8480cdea5dcf2"
+      ],
+      "start": 15.12,
+      "end": 17.439999999999998,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "Ein Startplan für vier Wochen"
+    },
+    {
+      "sentenceId": "b-31ff495db32419ca-s1",
+      "blockIds": [
+        "b-31ff495db32419ca"
+      ],
+      "start": 17.439999999999998,
+      "end": 20.839999999999996,
+      "startOffset": 0,
+      "endOffset": 56,
+      "text": "Zum Anfangen braucht ihr keinen fertigen Plan für alles."
+    },
+    {
+      "sentenceId": "b-31ff495db32419ca-s2",
+      "blockIds": [
+        "b-31ff495db32419ca"
+      ],
+      "start": 21.04,
+      "end": 24.799999999999997,
+      "startOffset": 57,
+      "endOffset": 125,
+      "text": "Lernt zuerst eure Nachbarschaft kennen und bringt Menschen zusammen."
+    },
+    {
+      "sentenceId": "b-31ff495db32419ca-s3",
+      "blockIds": [
+        "b-31ff495db32419ca"
+      ],
+      "start": 24.88,
+      "end": 27.439999999999998,
+      "startOffset": 126,
+      "endOffset": 170,
+      "text": "Macht dann einen ersten gemeinsamen Schritt."
+    },
+    {
+      "sentenceId": "b-748abe1a89fcc743-s1",
+      "blockIds": [
+        "b-748abe1a89fcc743"
+      ],
+      "start": 27.439999999999998,
+      "end": 29.639999999999997,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "Die vier Wochen sind ein Vorschlag."
+    },
+    {
+      "sentenceId": "b-748abe1a89fcc743-s2",
+      "blockIds": [
+        "b-748abe1a89fcc743"
+      ],
+      "start": 29.839999999999996,
+      "end": 32.64,
+      "startOffset": 36,
+      "endOffset": 84,
+      "text": "Passt das Tempo an eure Gruppe und euren Ort an."
+    },
+    {
+      "sentenceId": "b-748abe1a89fcc743-s3",
+      "blockIds": [
+        "b-748abe1a89fcc743"
+      ],
+      "start": 33.04,
+      "end": 35.32,
+      "startOffset": 85,
+      "endOffset": 119,
+      "text": "Vertrauen aufzubauen braucht Zeit."
+    },
+    {
+      "sentenceId": "b-748abe1a89fcc743-s4",
+      "blockIds": [
+        "b-748abe1a89fcc743"
+      ],
+      "start": 35.519999999999996,
+      "end": 38.32,
+      "startOffset": 120,
+      "endOffset": 171,
+      "text": "Auch dauerhafte Veränderungen können länger dauern."
+    },
+    {
+      "sentenceId": "b-a3dee492db6f54f9-s1",
+      "blockIds": [
+        "b-a3dee492db6f54f9"
+      ],
+      "start": 38.32,
+      "end": 41.68,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "Woche 1: Eure Nachbarschaft kennenlernen"
+    },
+    {
+      "sentenceId": "b-df5a8ba8356aa119-s1",
+      "blockIds": [
+        "b-df5a8ba8356aa119"
+      ],
+      "start": 41.68,
+      "end": 43,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Wählt euer Gebiet."
+    },
+    {
+      "sentenceId": "b-df5a8ba8356aa119-s2",
+      "blockIds": [
+        "b-df5a8ba8356aa119"
+      ],
+      "start": 43.2,
+      "end": 47.12,
+      "startOffset": 19,
+      "endOffset": 85,
+      "text": "Markiert eine Straße, Kreuzung oder Nachbarschaft auf einer Karte."
+    },
+    {
+      "sentenceId": "b-df5a8ba8356aa119-s3",
+      "blockIds": [
+        "b-df5a8ba8356aa119"
+      ],
+      "start": 47.519999999999996,
+      "end": 48.88,
+      "startOffset": 86,
+      "endOffset": 113,
+      "text": "Ihr plant einen Superblock?"
+    },
+    {
+      "sentenceId": "b-df5a8ba8356aa119-s4",
+      "blockIds": [
+        "b-df5a8ba8356aa119"
+      ],
+      "start": 49.28,
+      "end": 52.96,
+      "startOffset": 114,
+      "endOffset": 183,
+      "text": "Schaut dann auch auf die Umgebung und die Wege des Durchzugsverkehrs."
+    },
+    {
+      "sentenceId": "b-03cf7912877f64b7-s1",
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ],
+      "start": 52.96,
+      "end": 54.96,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Hört zu und beobachtet."
+    },
+    {
+      "sentenceId": "b-03cf7912877f64b7-s2",
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ],
+      "start": 55.36,
+      "end": 56.68,
+      "startOffset": 24,
+      "endOffset": 46,
+      "text": "Geht durch das Gebiet."
+    },
+    {
+      "sentenceId": "b-03cf7912877f64b7-s3",
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ],
+      "start": 56.88,
+      "end": 60.64,
+      "startOffset": 47,
+      "endOffset": 116,
+      "text": "Sprecht mit Menschen, die dort wohnen, arbeiten oder Zeit verbringen."
+    },
+    {
+      "sentenceId": "b-03cf7912877f64b7-s4",
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ],
+      "start": 61.120000000000005,
+      "end": 63.6,
+      "startOffset": 117,
+      "endOffset": 150,
+      "text": "Was ist unsicher oder unangenehm?"
+    },
+    {
+      "sentenceId": "b-03cf7912877f64b7-s5",
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ],
+      "start": 63.72,
+      "end": 64.72,
+      "startOffset": 151,
+      "endOffset": 161,
+      "text": "Was fehlt?"
+    },
+    {
+      "sentenceId": "b-03cf7912877f64b7-s6",
+      "blockIds": [
+        "b-03cf7912877f64b7"
+      ],
+      "start": 64.8,
+      "end": 65.92,
+      "startOffset": 162,
+      "endOffset": 180,
+      "text": "Was gefällt ihnen?"
+    },
+    {
+      "sentenceId": "b-3e2e0274a459cb01-s1",
+      "blockIds": [
+        "b-3e2e0274a459cb01"
+      ],
+      "start": 65.92,
+      "end": 68.24,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "Haltet die Situation am Anfang fest."
+    },
+    {
+      "sentenceId": "b-3e2e0274a459cb01-s2",
+      "blockIds": [
+        "b-3e2e0274a459cb01"
+      ],
+      "start": 68.56,
+      "end": 71.72,
+      "startOffset": 37,
+      "endOffset": 87,
+      "text": "Macht Fotos und markiert Probleme auf einer Karte."
+    },
+    {
+      "sentenceId": "b-3e2e0274a459cb01-s3",
+      "blockIds": [
+        "b-3e2e0274a459cb01"
+      ],
+      "start": 72,
+      "end": 75.52,
+      "startOffset": 88,
+      "endOffset": 141,
+      "text": "Wählt ein oder zwei Dinge zum Zählen oder Beobachten."
+    },
+    {
+      "sentenceId": "b-3e2e0274a459cb01-s4",
+      "blockIds": [
+        "b-3e2e0274a459cb01"
+      ],
+      "start": 75.68,
+      "end": 79.92,
+      "startOffset": 142,
+      "endOffset": 199,
+      "text": "Zum Beispiel Autos, Menschen zu Fuß oder Aufenthaltsorte."
+    },
+    {
+      "sentenceId": "b-3e3e76727a4fc0c8-s1",
+      "blockIds": [
+        "b-3e3e76727a4fc0c8"
+      ],
+      "start": 79.92,
+      "end": 81.36,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "Bildet ein kleines Team."
+    },
+    {
+      "sentenceId": "b-3e3e76727a4fc0c8-s2",
+      "blockIds": [
+        "b-3e3e76727a4fc0c8"
+      ],
+      "start": 81.76,
+      "end": 84.6,
+      "startOffset": 25,
+      "endOffset": 82,
+      "text": "Findet Menschen aus der Nachbarschaft, die helfen wollen."
+    },
+    {
+      "sentenceId": "b-3e3e76727a4fc0c8-s3",
+      "blockIds": [
+        "b-3e3e76727a4fc0c8"
+      ],
+      "start": 84.8,
+      "end": 86.32000000000001,
+      "startOffset": 83,
+      "endOffset": 107,
+      "text": "Verteilt erste Aufgaben."
+    },
+    {
+      "sentenceId": "b-3e3e76727a4fc0c8-s4",
+      "blockIds": [
+        "b-3e3e76727a4fc0c8"
+      ],
+      "start": 86.64,
+      "end": 89.36,
+      "startOffset": 108,
+      "endOffset": 153,
+      "text": "Klärt, wie ihr miteinander in Kontakt bleibt."
+    },
+    {
+      "sentenceId": "b-3e3e76727a4fc0c8-s5",
+      "blockIds": [
+        "b-3e3e76727a4fc0c8"
+      ],
+      "start": 89.44,
+      "end": 91.28,
+      "startOffset": 154,
+      "endOffset": 186,
+      "text": "Vereinbart ein nächstes Treffen."
+    },
+    {
+      "sentenceId": "b-9d8bb15cdc10d7d5-s1",
+      "blockIds": [
+        "b-9d8bb15cdc10d7d5"
+      ],
+      "start": 91.28,
+      "end": 97.04,
+      "startOffset": 0,
+      "endOffset": 84,
+      "text": "Ausprobieren: Nutzt Street Shit Bingo oder den Leiwande Straßen Radar beim Rundgang."
+    },
+    {
+      "sentenceId": "b-9d8bb15cdc10d7d5-s2",
+      "blockIds": [
+        "b-9d8bb15cdc10d7d5"
+      ],
+      "start": 97.28,
+      "end": 101.28,
+      "startOffset": 85,
+      "endOffset": 153,
+      "text": "Mehr Ideen stehen bei der Kraft der Superblocks und beim Monitoring."
+    },
+    {
+      "sentenceId": "b-fb7e64bc5215fc64-s1",
+      "blockIds": [
+        "b-fb7e64bc5215fc64"
+      ],
+      "start": 101.28,
+      "end": 104.72,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Am Ende der Woche: Euer Gebiet ist festgelegt."
+    },
+    {
+      "sentenceId": "b-fb7e64bc5215fc64-s2",
+      "blockIds": [
+        "b-fb7e64bc5215fc64"
+      ],
+      "start": 104.76,
+      "end": 106.48,
+      "startOffset": 47,
+      "endOffset": 72,
+      "text": "Ihr kennt erste Probleme."
+    },
+    {
+      "sentenceId": "b-fb7e64bc5215fc64-s3",
+      "blockIds": [
+        "b-fb7e64bc5215fc64"
+      ],
+      "start": 106.6,
+      "end": 108.72,
+      "startOffset": 73,
+      "endOffset": 112,
+      "text": "Eine kleine Gruppe möchte weitermachen."
+    },
+    {
+      "sentenceId": "b-3b7cd1852c5ad484-s1",
+      "blockIds": [
+        "b-3b7cd1852c5ad484"
+      ],
+      "start": 108.72,
+      "end": 113.36,
+      "startOffset": 0,
+      "endOffset": 55,
+      "text": "Woche 2: Eine gemeinsame Idee und einen Plan entwickeln"
+    },
+    {
+      "sentenceId": "b-cf64fbae40f6074c-s1",
+      "blockIds": [
+        "b-cf64fbae40f6074c"
+      ],
+      "start": 113.36,
+      "end": 115.12,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "Sucht andere Möglichkeiten."
+    },
+    {
+      "sentenceId": "b-cf64fbae40f6074c-s2",
+      "blockIds": [
+        "b-cf64fbae40f6074c"
+      ],
+      "start": 115.52,
+      "end": 118.88,
+      "startOffset": 28,
+      "endOffset": 84,
+      "text": "Zeichnet eine Skizze oder nutzt den Street Design Table."
+    },
+    {
+      "sentenceId": "b-cf64fbae40f6074c-s3",
+      "blockIds": [
+        "b-cf64fbae40f6074c"
+      ],
+      "start": 119.28,
+      "end": 122.76,
+      "startOffset": 85,
+      "endOffset": 151,
+      "text": "Damit könnt ihr neue Nutzungen auf einem Straßenplan ausprobieren."
+    },
+    {
+      "sentenceId": "b-cf64fbae40f6074c-s4",
+      "blockIds": [
+        "b-cf64fbae40f6074c"
+      ],
+      "start": 122.96,
+      "end": 127.24,
+      "startOffset": 152,
+      "endOffset": 219,
+      "text": "Denkt an kleine Veränderungen und an euer langfristiges Wunschbild."
+    },
+    {
+      "sentenceId": "b-cf64fbae40f6074c-s5",
+      "blockIds": [
+        "b-cf64fbae40f6074c"
+      ],
+      "start": 127.44,
+      "end": 129.68,
+      "startOffset": 220,
+      "endOffset": 251,
+      "text": "Dieses Wunschbild heißt Vision."
+    },
+    {
+      "sentenceId": "b-e4a0c31f07caf8bc-s1",
+      "blockIds": [
+        "b-e4a0c31f07caf8bc"
+      ],
+      "start": 129.68,
+      "end": 131.56,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "Setzt ein klares Ziel."
+    },
+    {
+      "sentenceId": "b-e4a0c31f07caf8bc-s2",
+      "blockIds": [
+        "b-e4a0c31f07caf8bc"
+      ],
+      "start": 131.76000000000002,
+      "end": 133.6,
+      "startOffset": 23,
+      "endOffset": 50,
+      "text": "Was soll sich wo verändern?"
+    },
+    {
+      "sentenceId": "b-e4a0c31f07caf8bc-s3",
+      "blockIds": [
+        "b-e4a0c31f07caf8bc"
+      ],
+      "start": 133.65300000000002,
+      "end": 134.44,
+      "startOffset": 51,
+      "endOffset": 60,
+      "text": "Bis wann?"
+    },
+    {
+      "sentenceId": "b-e4a0c31f07caf8bc-s4",
+      "blockIds": [
+        "b-e4a0c31f07caf8bc"
+      ],
+      "start": 134.72,
+      "end": 138.32,
+      "startOffset": 61,
+      "endOffset": 114,
+      "text": "Macht aus eurer Vision eine erste konkrete Forderung."
+    },
+    {
+      "sentenceId": "b-63998abdd7672f29-s1",
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ],
+      "start": 138.32,
+      "end": 140.04,
+      "startOffset": 0,
+      "endOffset": 28,
+      "text": "Schaut auf eure Verbündeten."
+    },
+    {
+      "sentenceId": "b-63998abdd7672f29-s2",
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ],
+      "start": 140.23999999999998,
+      "end": 142,
+      "startOffset": 29,
+      "endOffset": 56,
+      "text": "Wer unterstützt euch schon?"
+    },
+    {
+      "sentenceId": "b-63998abdd7672f29-s3",
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ],
+      "start": 142.07999999999998,
+      "end": 143.6,
+      "startOffset": 57,
+      "endOffset": 80,
+      "text": "Wer könnte noch helfen?"
+    },
+    {
+      "sentenceId": "b-63998abdd7672f29-s4",
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ],
+      "start": 143.68,
+      "end": 145.44,
+      "startOffset": 81,
+      "endOffset": 116,
+      "text": "Wen habt ihr bisher nicht erreicht?"
+    },
+    {
+      "sentenceId": "b-63998abdd7672f29-s5",
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ],
+      "start": 146,
+      "end": 148,
+      "startOffset": 117,
+      "endOffset": 152,
+      "text": "Nutzt das Spektrum der Verbündeten."
+    },
+    {
+      "sentenceId": "b-63998abdd7672f29-s6",
+      "blockIds": [
+        "b-63998abdd7672f29"
+      ],
+      "start": 148.32,
+      "end": 151.44,
+      "startOffset": 153,
+      "endOffset": 212,
+      "text": "Wählt eine Gruppe aus, die ihr näher zu euch bringen wollt."
+    },
+    {
+      "sentenceId": "b-3c5c58369833c318-s1",
+      "blockIds": [
+        "b-3c5c58369833c318"
+      ],
+      "start": 151.44,
+      "end": 153.35999999999999,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "Findet die zuständige Stelle."
+    },
+    {
+      "sentenceId": "b-3c5c58369833c318-s2",
+      "blockIds": [
+        "b-3c5c58369833c318"
+      ],
+      "start": 153.6,
+      "end": 156.8,
+      "startOffset": 30,
+      "endOffset": 80,
+      "text": "Wer kann eure Forderung beschließen oder umsetzen?"
+    },
+    {
+      "sentenceId": "b-3c5c58369833c318-s3",
+      "blockIds": [
+        "b-3c5c58369833c318"
+      ],
+      "start": 156.88,
+      "end": 158.72,
+      "startOffset": 81,
+      "endOffset": 120,
+      "text": "Wer kann die Entscheidung beeinflussen?"
+    },
+    {
+      "sentenceId": "b-3c5c58369833c318-s4",
+      "blockIds": [
+        "b-3c5c58369833c318"
+      ],
+      "start": 159.2,
+      "end": 163.2,
+      "startOffset": 121,
+      "endOffset": 186,
+      "text": "Notiert passende Treffen und andere Gelegenheiten zum Ansprechen."
+    },
+    {
+      "sentenceId": "b-f5b232770f4d2e92-s1",
+      "blockIds": [
+        "b-f5b232770f4d2e92"
+      ],
+      "start": 163.2,
+      "end": 165.35999999999999,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "Entwickelt einen Plan zum Erfolg."
+    },
+    {
+      "sentenceId": "b-f5b232770f4d2e92-s2",
+      "blockIds": [
+        "b-f5b232770f4d2e92"
+      ],
+      "start": 165.76,
+      "end": 168.16,
+      "startOffset": 34,
+      "endOffset": 73,
+      "text": "Wählt zwei oder drei passende Schritte."
+    },
+    {
+      "sentenceId": "b-f5b232770f4d2e92-s3",
+      "blockIds": [
+        "b-f5b232770f4d2e92"
+      ],
+      "start": 168.56,
+      "end": 171.6,
+      "startOffset": 74,
+      "endOffset": 126,
+      "text": "Persönliche Gespräche bringen Unterstützung vor Ort."
+    },
+    {
+      "sentenceId": "b-f5b232770f4d2e92-s4",
+      "blockIds": [
+        "b-f5b232770f4d2e92"
+      ],
+      "start": 172,
+      "end": 174.72,
+      "startOffset": 127,
+      "endOffset": 171,
+      "text": "Eine sichtbare Aktion bringt Aufmerksamkeit."
+    },
+    {
+      "sentenceId": "b-f5b232770f4d2e92-s5",
+      "blockIds": [
+        "b-f5b232770f4d2e92"
+      ],
+      "start": 175.11999999999998,
+      "end": 177.51999999999998,
+      "startOffset": 172,
+      "endOffset": 221,
+      "text": "Vielleicht hilft auch ein Treffen mit dem Bezirk."
+    },
+    {
+      "sentenceId": "b-9085020d58f024c8-s1",
+      "blockIds": [
+        "b-9085020d58f024c8"
+      ],
+      "start": 177.51999999999998,
+      "end": 180.99999999999997,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Ausprobieren: Nutzt den Street-Design-Prozess."
+    },
+    {
+      "sentenceId": "b-9085020d58f024c8-s2",
+      "blockIds": [
+        "b-9085020d58f024c8"
+      ],
+      "start": 181.2,
+      "end": 185.2,
+      "startOffset": 47,
+      "endOffset": 117,
+      "text": "Schaut auch auf das Spektrum der Verbündeten und die Kampagnenplanung."
+    },
+    {
+      "sentenceId": "b-bf1fee54cc6a93d3-s1",
+      "blockIds": [
+        "b-bf1fee54cc6a93d3"
+      ],
+      "start": 185.2,
+      "end": 190.67999999999998,
+      "startOffset": 0,
+      "endOffset": 76,
+      "text": "Am Ende der Woche: Ihr habt eine gemeinsame Vision und eine erste Forderung."
+    },
+    {
+      "sentenceId": "b-bf1fee54cc6a93d3-s2",
+      "blockIds": [
+        "b-bf1fee54cc6a93d3"
+      ],
+      "start": 190.88,
+      "end": 193.76,
+      "startOffset": 77,
+      "endOffset": 133,
+      "text": "Ihr wisst, wie ihr weitere Unterstützung gewinnen wollt."
+    },
+    {
+      "sentenceId": "b-9bd8a62c27f348a8-s1",
+      "blockIds": [
+        "b-9bd8a62c27f348a8"
+      ],
+      "start": 193.76,
+      "end": 197.76,
+      "startOffset": 0,
+      "endOffset": 47,
+      "text": "Woche 3: Menschen einladen und eure Idee zeigen"
+    },
+    {
+      "sentenceId": "b-63aa3a00c2d3bd3b-s1",
+      "blockIds": [
+        "b-63aa3a00c2d3bd3b"
+      ],
+      "start": 197.76,
+      "end": 199.51999999999998,
+      "startOffset": 0,
+      "endOffset": 28,
+      "text": "Führt persönliche Gespräche."
+    },
+    {
+      "sentenceId": "b-63aa3a00c2d3bd3b-s2",
+      "blockIds": [
+        "b-63aa3a00c2d3bd3b"
+      ],
+      "start": 199.92,
+      "end": 203,
+      "startOffset": 29,
+      "endOffset": 79,
+      "text": "Fragt Menschen nach ihren Erfahrungen und hört zu."
+    },
+    {
+      "sentenceId": "b-63aa3a00c2d3bd3b-s3",
+      "blockIds": [
+        "b-63aa3a00c2d3bd3b"
+      ],
+      "start": 203.28,
+      "end": 205.72,
+      "startOffset": 80,
+      "endOffset": 121,
+      "text": "Ladet sie zu einem konkreten Schritt ein."
+    },
+    {
+      "sentenceId": "b-63aa3a00c2d3bd3b-s4",
+      "blockIds": [
+        "b-63aa3a00c2d3bd3b"
+      ],
+      "start": 205.92,
+      "end": 209.92,
+      "startOffset": 122,
+      "endOffset": 190,
+      "text": "Sie können zu einem Treffen kommen, eine Idee teilen oder mithelfen."
+    },
+    {
+      "sentenceId": "b-e4fe04ea4fed35c3-s1",
+      "blockIds": [
+        "b-e4fe04ea4fed35c3"
+      ],
+      "start": 209.92,
+      "end": 212.39999999999998,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Plant eine kleine öffentliche Aktion."
+    },
+    {
+      "sentenceId": "b-e4fe04ea4fed35c3-s2",
+      "blockIds": [
+        "b-e4fe04ea4fed35c3"
+      ],
+      "start": 212.72,
+      "end": 216.95999999999998,
+      "startOffset": 38,
+      "endOffset": 105,
+      "text": "Das kann ein Rundgang, ein Planungsworkshop oder eine Zählung sein."
+    },
+    {
+      "sentenceId": "b-e4fe04ea4fed35c3-s3",
+      "blockIds": [
+        "b-e4fe04ea4fed35c3"
+      ],
+      "start": 217.2,
+      "end": 219.92,
+      "startOffset": 106,
+      "endOffset": 154,
+      "text": "Auch eine spielerische Intervention ist möglich."
+    },
+    {
+      "sentenceId": "b-e4fe04ea4fed35c3-s4",
+      "blockIds": [
+        "b-e4fe04ea4fed35c3"
+      ],
+      "start": 220.16,
+      "end": 223.6,
+      "startOffset": 155,
+      "endOffset": 213,
+      "text": "So wird euer Thema sichtbar und Menschen können mitmachen."
+    },
+    {
+      "sentenceId": "b-66b5bbff274055a6-s1",
+      "blockIds": [
+        "b-66b5bbff274055a6"
+      ],
+      "start": 223.6,
+      "end": 226.2,
+      "startOffset": 0,
+      "endOffset": 41,
+      "text": "Verbindet die Aktion mit eurer Forderung."
+    },
+    {
+      "sentenceId": "b-66b5bbff274055a6-s2",
+      "blockIds": [
+        "b-66b5bbff274055a6"
+      ],
+      "start": 226.4,
+      "end": 229.35999999999999,
+      "startOffset": 42,
+      "endOffset": 85,
+      "text": "Zeigt das Problem und eine mögliche Lösung."
+    },
+    {
+      "sentenceId": "b-66b5bbff274055a6-s3",
+      "blockIds": [
+        "b-66b5bbff274055a6"
+      ],
+      "start": 229.6,
+      "end": 232.95999999999998,
+      "startOffset": 86,
+      "endOffset": 146,
+      "text": "Ein Street Banner kann eine andere Straßenaufteilung zeigen."
+    },
+    {
+      "sentenceId": "b-66b5bbff274055a6-s4",
+      "blockIds": [
+        "b-66b5bbff274055a6"
+      ],
+      "start": 233.35999999999999,
+      "end": 236.79999999999998,
+      "startOffset": 147,
+      "endOffset": 200,
+      "text": "Mit Stühlen zum Ausprobieren wird eure Idee erlebbar."
+    },
+    {
+      "sentenceId": "b-f0c141279ad3c006-s1",
+      "blockIds": [
+        "b-f0c141279ad3c006"
+      ],
+      "start": 236.79999999999998,
+      "end": 238.32,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Klärt, was ihr braucht."
+    },
+    {
+      "sentenceId": "b-f0c141279ad3c006-s2",
+      "blockIds": [
+        "b-f0c141279ad3c006"
+      ],
+      "start": 238.55999999999997,
+      "end": 241.67999999999998,
+      "startOffset": 24,
+      "endOffset": 67,
+      "text": "Prüft Genehmigungen, Material und Aufgaben."
+    },
+    {
+      "sentenceId": "b-f0c141279ad3c006-s3",
+      "blockIds": [
+        "b-f0c141279ad3c006"
+      ],
+      "start": 241.92,
+      "end": 245.6,
+      "startOffset": 68,
+      "endOffset": 138,
+      "text": "Achtet darauf, dass auch Menschen mit Behinderungen teilnehmen können."
+    },
+    {
+      "sentenceId": "b-f0c141279ad3c006-s4",
+      "blockIds": [
+        "b-f0c141279ad3c006"
+      ],
+      "start": 245.83999999999997,
+      "end": 248.39999999999998,
+      "startOffset": 139,
+      "endOffset": 175,
+      "text": "Bittet Verbündete um konkrete Hilfe."
+    },
+    {
+      "sentenceId": "b-f0c141279ad3c006-s5",
+      "blockIds": [
+        "b-f0c141279ad3c006"
+      ],
+      "start": 248.64,
+      "end": 252.23999999999998,
+      "startOffset": 176,
+      "endOffset": 232,
+      "text": "Neue und erfahrene Freiwillige können zu zweit arbeiten."
+    },
+    {
+      "sentenceId": "b-e5da107aa5193a62-s1",
+      "blockIds": [
+        "b-e5da107aa5193a62"
+      ],
+      "start": 252.23999999999998,
+      "end": 253.6,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "Sammelt Rückmeldungen."
+    },
+    {
+      "sentenceId": "b-e5da107aa5193a62-s2",
+      "blockIds": [
+        "b-e5da107aa5193a62"
+      ],
+      "start": 253.99999999999997,
+      "end": 256.91999999999996,
+      "startOffset": 23,
+      "endOffset": 73,
+      "text": "Fragt Teilnehmende und Menschen, die vorbeikommen."
+    },
+    {
+      "sentenceId": "b-e5da107aa5193a62-s3",
+      "blockIds": [
+        "b-e5da107aa5193a62"
+      ],
+      "start": 257.12,
+      "end": 258.56,
+      "startOffset": 74,
+      "endOffset": 103,
+      "text": "Was denken sie über die Idee?"
+    },
+    {
+      "sentenceId": "b-e5da107aa5193a62-s4",
+      "blockIds": [
+        "b-e5da107aa5193a62"
+      ],
+      "start": 258.96,
+      "end": 260.76,
+      "startOffset": 104,
+      "endOffset": 132,
+      "text": "Erklärt, was noch offen ist."
+    },
+    {
+      "sentenceId": "b-e5da107aa5193a62-s5",
+      "blockIds": [
+        "b-e5da107aa5193a62"
+      ],
+      "start": 260.96,
+      "end": 264.08,
+      "startOffset": 133,
+      "endOffset": 182,
+      "text": "Sagt auch, wie ihr ihre Vorschläge nutzen werdet."
+    },
+    {
+      "sentenceId": "b-31956b6f9f98d903-s1",
+      "blockIds": [
+        "b-31956b6f9f98d903"
+      ],
+      "start": 264.08,
+      "end": 269.71999999999997,
+      "startOffset": 0,
+      "endOffset": 72,
+      "text": "Ausprobieren: Verbindet Tactical Urbanism mit dem Kopf-Herz-Hand-Ansatz."
+    },
+    {
+      "sentenceId": "b-31956b6f9f98d903-s2",
+      "blockIds": [
+        "b-31956b6f9f98d903"
+      ],
+      "start": 269.91999999999996,
+      "end": 272.32,
+      "startOffset": 73,
+      "endOffset": 105,
+      "text": "Sprecht an, was Menschen bewegt."
+    },
+    {
+      "sentenceId": "b-31956b6f9f98d903-s3",
+      "blockIds": [
+        "b-31956b6f9f98d903"
+      ],
+      "start": 272.56,
+      "end": 276.24,
+      "startOffset": 106,
+      "endOffset": 161,
+      "text": "Erklärt euren Plan und bietet eine konkrete Aufgabe an."
+    },
+    {
+      "sentenceId": "b-e9cb74250ccf2416-s1",
+      "blockIds": [
+        "b-e9cb74250ccf2416"
+      ],
+      "start": 276.24,
+      "end": 280.08,
+      "startOffset": 0,
+      "endOffset": 56,
+      "text": "Am Ende der Woche: Mehr Menschen kennen eure Initiative."
+    },
+    {
+      "sentenceId": "b-e9cb74250ccf2416-s2",
+      "blockIds": [
+        "b-e9cb74250ccf2416"
+      ],
+      "start": 280.24,
+      "end": 282.88,
+      "startOffset": 57,
+      "endOffset": 101,
+      "text": "Sie konnten mitreden oder euch unterstützen."
+    },
+    {
+      "sentenceId": "b-8518c227cf44ea64-s1",
+      "blockIds": [
+        "b-8518c227cf44ea64"
+      ],
+      "start": 282.88,
+      "end": 287.36,
+      "startOffset": 0,
+      "endOffset": 58,
+      "text": "Woche 4: Ergebnisse teilen und den nächsten Schritt planen"
+    },
+    {
+      "sentenceId": "b-33a23ee1fd0ae2a4-s1",
+      "blockIds": [
+        "b-33a23ee1fd0ae2a4"
+      ],
+      "start": 287.36,
+      "end": 289.28000000000003,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Wertet eure Belege aus."
+    },
+    {
+      "sentenceId": "b-33a23ee1fd0ae2a4-s2",
+      "blockIds": [
+        "b-33a23ee1fd0ae2a4"
+      ],
+      "start": 289.44,
+      "end": 293.48,
+      "startOffset": 24,
+      "endOffset": 82,
+      "text": "Sammelt Beobachtungen, Zählungen, Fotos und Rückmeldungen."
+    },
+    {
+      "sentenceId": "b-33a23ee1fd0ae2a4-s3",
+      "blockIds": [
+        "b-33a23ee1fd0ae2a4"
+      ],
+      "start": 293.68,
+      "end": 295.56,
+      "startOffset": 83,
+      "endOffset": 118,
+      "text": "Ihr habt eine Veränderung getestet?"
+    },
+    {
+      "sentenceId": "b-33a23ee1fd0ae2a4-s4",
+      "blockIds": [
+        "b-33a23ee1fd0ae2a4"
+      ],
+      "start": 295.76,
+      "end": 298.52000000000004,
+      "startOffset": 119,
+      "endOffset": 169,
+      "text": "Vergleicht die Ergebnisse mit der Situation davor."
+    },
+    {
+      "sentenceId": "b-33a23ee1fd0ae2a4-s5",
+      "blockIds": [
+        "b-33a23ee1fd0ae2a4"
+      ],
+      "start": 298.72,
+      "end": 301.12,
+      "startOffset": 170,
+      "endOffset": 209,
+      "text": "Nutzt dafür möglichst dieselbe Methode."
+    },
+    {
+      "sentenceId": "b-6dc6b528b6a19f26-s1",
+      "blockIds": [
+        "b-6dc6b528b6a19f26"
+      ],
+      "start": 301.12,
+      "end": 302.64,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "Erzählt eure Geschichte."
+    },
+    {
+      "sentenceId": "b-6dc6b528b6a19f26-s2",
+      "blockIds": [
+        "b-6dc6b528b6a19f26"
+      ],
+      "start": 302.96,
+      "end": 306.88,
+      "startOffset": 25,
+      "endOffset": 94,
+      "text": "Beschreibt das Problem, eure Lösung und die Erfahrungen der Menschen."
+    },
+    {
+      "sentenceId": "b-6dc6b528b6a19f26-s3",
+      "blockIds": [
+        "b-6dc6b528b6a19f26"
+      ],
+      "start": 307.28000000000003,
+      "end": 308.88,
+      "startOffset": 95,
+      "endOffset": 123,
+      "text": "Oft reicht eine kurze Seite."
+    },
+    {
+      "sentenceId": "b-6dc6b528b6a19f26-s4",
+      "blockIds": [
+        "b-6dc6b528b6a19f26"
+      ],
+      "start": 309.28000000000003,
+      "end": 313.36,
+      "startOffset": 124,
+      "endOffset": 178,
+      "text": "Ergänzt eine Karte, einige Zahlen, Fotos und Aussagen."
+    },
+    {
+      "sentenceId": "b-68080d124833e5f5-s1",
+      "blockIds": [
+        "b-68080d124833e5f5"
+      ],
+      "start": 313.36,
+      "end": 314.76,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Bleibt in Kontakt."
+    },
+    {
+      "sentenceId": "b-68080d124833e5f5-s2",
+      "blockIds": [
+        "b-68080d124833e5f5"
+      ],
+      "start": 314.96000000000004,
+      "end": 318.04,
+      "startOffset": 19,
+      "endOffset": 75,
+      "text": "Berichtet, was ihr gehört habt und was ihr ändern wollt."
+    },
+    {
+      "sentenceId": "b-68080d124833e5f5-s3",
+      "blockIds": [
+        "b-68080d124833e5f5"
+      ],
+      "start": 318.24,
+      "end": 319.68,
+      "startOffset": 76,
+      "endOffset": 106,
+      "text": "Erklärt die nächsten Schritte."
+    },
+    {
+      "sentenceId": "b-68080d124833e5f5-s4",
+      "blockIds": [
+        "b-68080d124833e5f5"
+      ],
+      "start": 320.08000000000004,
+      "end": 323.52000000000004,
+      "startOffset": 107,
+      "endOffset": 167,
+      "text": "Bietet Menschen Aufgaben an, die zu ihren Interessen passen."
+    },
+    {
+      "sentenceId": "b-40a1ae3200192b3b-s1",
+      "blockIds": [
+        "b-40a1ae3200192b3b"
+      ],
+      "start": 323.52000000000004,
+      "end": 326.28000000000003,
+      "startOffset": 0,
+      "endOffset": 45,
+      "text": "Bringt eure Forderung zur zuständigen Stelle."
+    },
+    {
+      "sentenceId": "b-40a1ae3200192b3b-s2",
+      "blockIds": [
+        "b-40a1ae3200192b3b"
+      ],
+      "start": 326.48,
+      "end": 330.96000000000004,
+      "startOffset": 46,
+      "endOffset": 127,
+      "text": "Vielleicht passt ein Treffen, ein offener Brief oder eine Unterschriftensammlung."
+    },
+    {
+      "sentenceId": "b-40a1ae3200192b3b-s3",
+      "blockIds": [
+        "b-40a1ae3200192b3b"
+      ],
+      "start": 331.20000000000005,
+      "end": 334.64000000000004,
+      "startOffset": 128,
+      "endOffset": 189,
+      "text": "Auch ein Antrag im Bezirk oder ein Medienbericht ist möglich."
+    },
+    {
+      "sentenceId": "b-40a1ae3200192b3b-s4",
+      "blockIds": [
+        "b-40a1ae3200192b3b"
+      ],
+      "start": 334.88000000000005,
+      "end": 337.04,
+      "startOffset": 190,
+      "endOffset": 218,
+      "text": "Sagt klar, wer handeln soll."
+    },
+    {
+      "sentenceId": "b-40a1ae3200192b3b-s5",
+      "blockIds": [
+        "b-40a1ae3200192b3b"
+      ],
+      "start": 337.28000000000003,
+      "end": 341.04,
+      "startOffset": 219,
+      "endOffset": 281,
+      "text": "Erklärt genau, was ihr von dieser Person oder Stelle erwartet."
+    },
+    {
+      "sentenceId": "b-095641e5d81193e5-s1",
+      "blockIds": [
+        "b-095641e5d81193e5"
+      ],
+      "start": 341.04,
+      "end": 342.88,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "Setzt den nächsten Meilenstein."
+    },
+    {
+      "sentenceId": "b-095641e5d81193e5-s2",
+      "blockIds": [
+        "b-095641e5d81193e5"
+      ],
+      "start": 343.20000000000005,
+      "end": 345.40000000000003,
+      "startOffset": 32,
+      "endOffset": 68,
+      "text": "Das ist ein sichtbares Zwischenziel."
+    },
+    {
+      "sentenceId": "b-095641e5d81193e5-s3",
+      "blockIds": [
+        "b-095641e5d81193e5"
+      ],
+      "start": 345.6,
+      "end": 348.88,
+      "startOffset": 69,
+      "endOffset": 125,
+      "text": "Vereinbart dafür einen Termin und verteilt die Aufgaben."
+    },
+    {
+      "sentenceId": "b-095641e5d81193e5-s4",
+      "blockIds": [
+        "b-095641e5d81193e5"
+      ],
+      "start": 349.04,
+      "end": 351.84000000000003,
+      "startOffset": 126,
+      "endOffset": 169,
+      "text": "Legt fest, wie ihr Fortschritte festhaltet."
+    },
+    {
+      "sentenceId": "b-095641e5d81193e5-s5",
+      "blockIds": [
+        "b-095641e5d81193e5"
+      ],
+      "start": 351.947,
+      "end": 355.52000000000004,
+      "startOffset": 170,
+      "endOffset": 226,
+      "text": "Dazu gehören auch Antworten und Zusagen aus der Politik."
+    },
+    {
+      "sentenceId": "b-1a05d6bef3ac7361-s1",
+      "blockIds": [
+        "b-1a05d6bef3ac7361"
+      ],
+      "start": 355.52000000000004,
+      "end": 359.36,
+      "startOffset": 0,
+      "endOffset": 50,
+      "text": "Ausprobieren: Nutzt den einfachen Monitoring-Plan."
+    },
+    {
+      "sentenceId": "b-1a05d6bef3ac7361-s2",
+      "blockIds": [
+        "b-1a05d6bef3ac7361"
+      ],
+      "start": 359.48,
+      "end": 362.24000000000007,
+      "startOffset": 51,
+      "endOffset": 99,
+      "text": "Damit verbindet ihr Belege mit eurer Geschichte."
+    },
+    {
+      "sentenceId": "b-1a05d6bef3ac7361-s3",
+      "blockIds": [
+        "b-1a05d6bef3ac7361"
+      ],
+      "start": 362.28000000000003,
+      "end": 364.8,
+      "startOffset": 100,
+      "endOffset": 146,
+      "text": "Ihr erkennt auch, was ihr noch ändern solltet."
+    },
+    {
+      "sentenceId": "b-61d2196fc6e30f42-s1",
+      "blockIds": [
+        "b-61d2196fc6e30f42"
+      ],
+      "start": 364.8,
+      "end": 369.84000000000003,
+      "startOffset": 0,
+      "endOffset": 71,
+      "text": "Am Ende der Woche: Eure Forderung ist klarer und ihr habt Belege dafür."
+    },
+    {
+      "sentenceId": "b-61d2196fc6e30f42-s2",
+      "blockIds": [
+        "b-61d2196fc6e30f42"
+      ],
+      "start": 369.867,
+      "end": 373.68,
+      "startOffset": 72,
+      "endOffset": 146,
+      "text": "Ihr habt einen nächsten Schritt vereinbart, an dem ihr gemeinsam arbeitet."
+    },
+    {
+      "sentenceId": "b-59533bb42769cc66-s1",
+      "blockIds": [
+        "b-59533bb42769cc66"
+      ],
+      "start": 373.68,
+      "end": 374.88,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "Dranbleiben"
+    },
+    {
+      "sentenceId": "b-8e12b111cf547197-s1",
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ],
+      "start": 374.88,
+      "end": 377.71999999999997,
+      "startOffset": 0,
+      "endOffset": 41,
+      "text": "Veränderung läuft selten genau nach Plan."
+    },
+    {
+      "sentenceId": "b-8e12b111cf547197-s2",
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ],
+      "start": 377.92,
+      "end": 380.52,
+      "startOffset": 42,
+      "endOffset": 79,
+      "text": "Hört weiter zu und testet eure Ideen."
+    },
+    {
+      "sentenceId": "b-8e12b111cf547197-s3",
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ],
+      "start": 380.71999999999997,
+      "end": 383,
+      "startOffset": 80,
+      "endOffset": 119,
+      "text": "Pflegt den Kontakt zu anderen Menschen."
+    },
+    {
+      "sentenceId": "b-8e12b111cf547197-s4",
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ],
+      "start": 383.2,
+      "end": 387.28,
+      "startOffset": 120,
+      "endOffset": 182,
+      "text": "Prüft euren Plan nach jeder neuen Erfahrung: Was funktioniert?"
+    },
+    {
+      "sentenceId": "b-8e12b111cf547197-s5",
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ],
+      "start": 387.36,
+      "end": 388.96,
+      "startOffset": 183,
+      "endOffset": 208,
+      "text": "Wer sollte noch mitreden?"
+    },
+    {
+      "sentenceId": "b-8e12b111cf547197-s6",
+      "blockIds": [
+        "b-8e12b111cf547197"
+      ],
+      "start": 389.04,
+      "end": 391.04,
+      "startOffset": 209,
+      "endOffset": 247,
+      "text": "Was ist der nächste sinnvolle Schritt?"
+    },
+    {
+      "sentenceId": "b-25b91ec38fa41172-s1",
+      "blockIds": [
+        "b-25b91ec38fa41172"
+      ],
+      "start": 391.04,
+      "end": 392.88,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Ein wichtiger Grundsatz"
+    },
+    {
+      "sentenceId": "b-14444163d3bf0dac-s1",
+      "blockIds": [
+        "b-14444163d3bf0dac"
+      ],
+      "start": 392.88,
+      "end": 399.76,
+      "startOffset": 0,
+      "endOffset": 98,
+      "text": "Eine gute Initiative verbindet vier Dinge: eine klare Forderung und eine sichtbare Gruppe vor Ort."
+    },
+    {
+      "sentenceId": "b-14444163d3bf0dac-s2",
+      "blockIds": [
+        "b-14444163d3bf0dac"
+      ],
+      "start": 400.24,
+      "end": 404.48,
+      "startOffset": 99,
+      "endOffset": 160,
+      "text": "Dazu kommen eine passende Lösung für den Ort und gute Belege."
+    },
+    {
+      "sentenceId": "b-14444163d3bf0dac-s3",
+      "blockIds": [
+        "b-14444163d3bf0dac"
+      ],
+      "start": 404.96,
+      "end": 409.12,
+      "startOffset": 161,
+      "endOffset": 224,
+      "text": "Die Belege zeigen, warum die Veränderung nötig und möglich ist."
+    },
+    {
+      "sentenceId": "b-06168f89742cda6c-s1",
+      "blockIds": [
+        "b-06168f89742cda6c"
+      ],
+      "start": 409.12,
+      "end": 411.44,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Letzter Check vor dem nächsten Schritt"
+    },
+    {
+      "sentenceId": "b-2df2248b5f81fca9-s1",
+      "blockIds": [
+        "b-2df2248b5f81fca9"
+      ],
+      "start": 411.44,
+      "end": 413.12,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "Prüft eure nächste Nachricht."
+    },
+    {
+      "sentenceId": "b-2df2248b5f81fca9-s2",
+      "blockIds": [
+        "b-2df2248b5f81fca9"
+      ],
+      "start": 413.44,
+      "end": 416.8,
+      "startOffset": 30,
+      "endOffset": 78,
+      "text": "Enthält sie Forderung, Gruppe, Lösung und Beleg?"
+    },
+    {
+      "sentenceId": "b-2df2248b5f81fca9-s3",
+      "blockIds": [
+        "b-2df2248b5f81fca9"
+      ],
+      "start": 417.28,
+      "end": 420.96,
+      "startOffset": 79,
+      "endOffset": 141,
+      "text": "Alle vier Dinge helfen Außenstehenden, euer Ziel zu verstehen."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s1",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 420.96,
+      "end": 422.68,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "Frage zum Nachdenken."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s2",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 422.96,
+      "end": 425.2,
+      "startOffset": 22,
+      "endOffset": 59,
+      "text": "Was gehört zu einer guten Initiative?"
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s3",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 425.76,
+      "end": 428.91999999999996,
+      "startOffset": 60,
+      "endOffset": 109,
+      "text": "Eine auffällige Aktion, die viele Menschen sehen."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s4",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 429.12,
+      "end": 435.47999999999996,
+      "startOffset": 110,
+      "endOffset": 190,
+      "text": "Eine klare Forderung, eine Gruppe vor Ort, eine passende Lösung und gute Belege."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s5",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 435.68,
+      "end": 438.32,
+      "startOffset": 191,
+      "endOffset": 237,
+      "text": "Ein fertiger Plan mit Genehmigung der Behörde."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s6",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 438.71999999999997,
+      "end": 441.15999999999997,
+      "startOffset": 238,
+      "endOffset": 275,
+      "text": "Viel Geld für professionelle Werbung."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s7",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 441.44,
+      "end": 442.79999999999995,
+      "startOffset": 276,
+      "endOffset": 303,
+      "text": "Nimm dir einen Moment Zeit."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s8",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 446.44,
+      "end": 453.4,
+      "startOffset": 304,
+      "endOffset": 393,
+      "text": "Antwort: Eine klare Forderung, eine Gruppe vor Ort, eine passende Lösung und gute Belege."
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s9",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 453.79999999999995,
+      "end": 454.44,
+      "startOffset": 394,
+      "endOffset": 402,
+      "text": "Richtig!"
+    },
+    {
+      "sentenceId": "b-91daebe9bf10308b-s10",
+      "blockIds": [
+        "b-91daebe9bf10308b"
+      ],
+      "start": 454.84,
+      "end": 458.84,
+      "startOffset": 403,
+      "endOffset": 456,
+      "text": "Forderung, Gruppe, Lösung und Beleg gehören zusammen."
+    },
+    {
+      "sentenceId": "b-06908927bf60b889-s1",
+      "blockIds": [
+        "b-06908927bf60b889"
+      ],
+      "start": 458.84,
+      "end": 460.11999999999995,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "Wichtige Quellen"
+    },
+    {
+      "sentenceId": "b-710952646551c5dc-s1",
+      "blockIds": [
+        "b-710952646551c5dc"
+      ],
+      "start": 460.11999999999995,
+      "end": 463.55999999999995,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "Toolbox für City Changer: drei Workshops"
+    },
+    {
+      "sentenceId": "b-0ee04ef1b77737f1-s1",
+      "blockIds": [
+        "b-0ee04ef1b77737f1"
+      ],
+      "start": 463.55999999999995,
+      "end": 466.19999999999993,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "How To Superblock Initiativen starten"
+    },
+    {
+      "sentenceId": "b-5c6154e8de9f531c-s1",
+      "blockIds": [
+        "b-5c6154e8de9f531c"
+      ],
+      "start": 466.19999999999993,
+      "end": 468.8399999999999,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "How To Tactical Urbanism für Wien"
+    },
+    {
+      "sentenceId": "b-9c399ff70f12489e-s1",
+      "blockIds": [
+        "b-9c399ff70f12489e"
+      ],
+      "start": 468.8399999999999,
+      "end": 472.3599999999999,
+      "startOffset": 0,
+      "endOffset": 42,
+      "text": "How To: an Strategien des Wandels arbeiten"
+    },
+    {
+      "sentenceId": "b-907fbe5bafc0e883-s1",
+      "blockIds": [
+        "b-907fbe5bafc0e883"
+      ],
+      "start": 472.3599999999999,
+      "end": 475.4799999999999,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Der Street Design Workshop mit Wir machen Wien"
+    },
+    {
+      "sentenceId": "b-7152c20bc2be2355-s1",
+      "blockIds": [
+        "b-7152c20bc2be2355"
+      ],
+      "start": 475.4799999999999,
+      "end": 476.9999999999999,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "Changing Cities"
+    },
+    {
+      "sentenceId": "b-da41c15927e592f7-s1",
+      "blockIds": [
+        "b-da41c15927e592f7"
+      ],
+      "start": 476.9999999999999,
+      "end": 478.1199999999999,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Kiezblocks"
+    },
+    {
+      "sentenceId": "b-c2923b38b9db288e-s1",
+      "blockIds": [
+        "b-c2923b38b9db288e"
+      ],
+      "start": 478.1199999999999,
+      "end": 479.6399999999999,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "Prostorož (auf Englisch)"
+    },
+    {
+      "sentenceId": "b-b32746c05bb29135-s1",
+      "blockIds": [
+        "b-b32746c05bb29135"
+      ],
+      "start": 479.6399999999999,
+      "end": 482.83999999999986,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Tactical Urbanism Guide (auf Englisch)"
+    },
+    {
+      "sentenceId": "b-a16ac2f8c7d9644f-s1",
+      "blockIds": [
+        "b-a16ac2f8c7d9644f"
+      ],
+      "start": 482.83999999999986,
+      "end": 487.47999999999985,
+      "startOffset": 0,
+      "endOffset": 54,
+      "text": "LTN-Tool für Low Traffic Neighbourhoods (auf Englisch)"
+    }
+  ]
+}

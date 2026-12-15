@@ -4,7 +4,7 @@ import { datedReleaseTag } from '../lib/release-tag.mjs';
 
 export const repository = 'wirmachenwien/city-changers';
 export const releaseMetadata = 'audio-release.json';
-export const artifactPattern = /^[a-f0-9]{20}\/(en|de|sl)\/[a-z0-9-]+\.(mp3|m4b|cues\.json)$/;
+export const artifactPattern = /^[a-f0-9]{20}\/(en|de|sl|de-x-einfach)\/[a-z0-9-]+\.(mp3|m4b|cues\.json)$/;
 
 export function publicationArtifacts(publication) {
   return publication.chapters.flatMap(c => [

@@ -23,7 +23,7 @@ test('proofreading exposes exact API inputs in order, component sources, audio s
   const inputs = [...document.querySelectorAll('[data-request-text]')].map(node => node.textContent);
   assert.deepEqual(inputs, plan.chapters.flatMap(c => c.units.map(u => u.text)));
   assert.equal(inputs.reduce((n, text) => n + text.length, 0), plan.characters);
-  assert.equal(document.querySelectorAll('[data-chapter]').length, 21);
+  assert.equal(document.querySelectorAll('[data-chapter]').length, 28);
   assert.equal(document.querySelectorAll('audio').length, 0);
   for (const image of document.querySelectorAll('img')) {
     const src = image.getAttribute('src');
@@ -54,7 +54,7 @@ test('proofreading exposes exact API inputs in order, component sources, audio s
   controls.kind.dispatchEvent(new document.defaultView.Event('input'));
   assert.ok(visible().length > 0);
   assert.ok(visible().every(row => row.dataset.lang === 'en' && row.dataset.file === '04' && row.dataset.categories.split(' ').includes('visual') && row.dataset.state === visualState));
-  assert.equal(rows.filter(row => row.kind === 'visual').length, 3);
+  assert.equal(rows.filter(row => row.kind === 'visual').length, 4);
   assert.ok(rows.some(row => row.kind === 'omitted' && row.componentNames.includes('Figure') && row.reason.includes('excluded from TTS')));
   controls.state.value = visualState === 'generated' ? 'missing' : 'generated';
   controls.state.dispatchEvent(new document.defaultView.Event('input'));
@@ -65,12 +65,12 @@ test('proofreading exposes exact API inputs in order, component sources, audio s
   controls.search.dispatchEvent(new document.defaultView.Event('input'));
   assert.equal(visible().length, 1);
   assert.deepEqual(snapshot(), before);
-  for (const lang of ['en', 'de', 'sl']) assert.ok(existsSync(path(`.cache/audio/proofread/scripts-${lang}.md`)));
+  for (const lang of ['en', 'de', 'sl', 'de-x-einfach']) assert.ok(existsSync(path(`.cache/audio/proofread/scripts-${lang}.md`)));
 });
 test('glossary proofreading uses shared definitions and preserves catalogue term order', () => {
   const plan = makePlan();
   const glossary = read('src/data/glossary.json');
-  for (const lang of ['en', 'de', 'sl']) {
+  for (const lang of ['en', 'de', 'sl', 'de-x-einfach']) {
     const chapter = plan.chapters.find(c => c.id === `${lang}/glossary`);
     const rows = proofreadChapter(chapter, glossary).filter(r => r.kind === 'glossary');
     assert.deepEqual(rows.map(r => r.term), glossary[lang].map(e => e.term));

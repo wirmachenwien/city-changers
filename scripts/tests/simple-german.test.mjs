@@ -46,9 +46,14 @@ test('simple German uses German quotation marks, including default-language fall
   assert.equal(text.value, '„Ein Test“');
 });
 
-test('a text-only edition does not reuse German narration or add audio generation work', () => {
+test('simple German has its own opted-in narration plan rather than the standard-German script', () => {
   const plan = makePlan();
-  assert.ok(plan.chapters.length > 0);
-  assert.ok(plan.chapters.every(chapter => chapter.lang !== edition));
+  const chapters = plan.chapters.filter(chapter => chapter.lang === edition);
+  assert.equal(chapters.length, 7);
+  for (const chapter of chapters) {
+    const standard = plan.chapters.find(c => c.id === `de/${chapter.file}`);
+    assert.notDeepEqual(chapter.units.map(u => u.text), standard.units.map(u => u.text));
+    assert.ok(chapter.id.startsWith(`${edition}/`));
+  }
   assert.equal(plan.requiredOutputs.m4b, new Set(plan.chapters.map(chapter => chapter.lang)).size);
 });

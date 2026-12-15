@@ -7,6 +7,7 @@ import { parse as parseYaml } from 'yaml';
 import { createHash } from 'node:crypto';
 import { glossaryNarrationText } from '../../src/lib/glossary-markdown.mjs';
 import { narratedChildren, resolveNarrationLinks } from '../../src/lib/audio-downloads.mjs';
+import { narrationLanguage } from './language.mjs';
 
 export const hash = value => createHash('sha256').update(typeof value === 'string' || Buffer.isBuffer(value) ? value : JSON.stringify(value)).digest('hex');
 export const clean = text => text.replace(/\s+/gu, ' ').trim();
@@ -128,6 +129,7 @@ const counters = {
   sl: ['Prvič', 'Drugič', 'Tretjič', 'Četrtič', 'Petič', 'Šestič', 'Sedmič', 'Osmič', 'Devetič', 'Desetič', 'Enajstič', 'Dvanajstič', 'Trinajstič', 'Štirinajstič', 'Petnajstič', 'Šestnajstič', 'Sedemnajstič', 'Osemnajstič', 'Devetnajstič', 'Dvajsetič'],
 };
 export function spokenCounter(number, lang) {
+  lang = narrationLanguage(lang);
   return counters[lang][number - 1] ?? `${{ en: 'Number', de: 'Punkt', sl: 'Točka' }[lang]} ${number}`;
 }
 function narrationText(node, lang) {
@@ -152,6 +154,8 @@ export function spokenAttribution(cite, lang) {
 }
 
 export function extractTree(tree, lang, glossary) {
+  const edition = lang;
+  lang = narrationLanguage(lang);
   validateLists(tree); // Reject unsupported structures before normalization or narration.
   normalizeBlocks(tree);
   resolveNarrationLinks(tree);
@@ -185,7 +189,7 @@ export function extractTree(tree, lang, glossary) {
       return;
     }
     if (node.name === 'Glossary') {
-      for (const entry of glossary[lang] ?? []) add(node, 'glossary', `${entry.term}. ${glossaryNarrationText(entry.definition)}`, false, { term: entry.term });
+      for (const entry of glossary[edition] ?? []) add(node, 'glossary', `${entry.term}. ${glossaryNarrationText(entry.definition)}`, false, { term: entry.term });
       return;
     }
     if (node.name === 'Figure') {

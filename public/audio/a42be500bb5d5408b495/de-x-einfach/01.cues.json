@@ -1,0 +1,1072 @@
+{
+  "schemaVersion": 2,
+  "granularity": "sentence",
+  "revision": "a42be500bb5d5408b495",
+  "chapterId": "de-x-einfach/01",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.36,
+      "blockIds": [
+        "b-9fd2624c44000802"
+      ]
+    },
+    {
+      "start": 3.36,
+      "end": 23.919999999999998,
+      "blockIds": [
+        "b-365e02c64323d089"
+      ]
+    },
+    {
+      "start": 23.919999999999998,
+      "end": 45.44,
+      "blockIds": [
+        "b-c2c3e2c5ad623405"
+      ]
+    },
+    {
+      "start": 45.44,
+      "end": 66.16,
+      "blockIds": [
+        "b-1382b2aa78af92e2"
+      ]
+    },
+    {
+      "start": 66.16,
+      "end": 80,
+      "blockIds": [
+        "b-56111a862a4f63f8"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 82.16,
+      "blockIds": [
+        "b-e5197a06a4d96879"
+      ]
+    },
+    {
+      "start": 82.16,
+      "end": 85.03999999999999,
+      "blockIds": [
+        "b-cf7e2f499dc63e56"
+      ]
+    },
+    {
+      "start": 85.03999999999999,
+      "end": 98.39999999999999,
+      "blockIds": [
+        "b-9f8c49a23a157900"
+      ]
+    },
+    {
+      "start": 98.39999999999999,
+      "end": 100.24,
+      "blockIds": [
+        "b-5dce1567ed3e6d68"
+      ]
+    },
+    {
+      "start": 100.24,
+      "end": 117.28,
+      "blockIds": [
+        "b-273b957fe1975458"
+      ]
+    },
+    {
+      "start": 117.28,
+      "end": 119.36,
+      "blockIds": [
+        "b-850cbd4a58350dcc"
+      ]
+    },
+    {
+      "start": 119.36,
+      "end": 124.96,
+      "blockIds": [
+        "b-9444218a4a72a841"
+      ]
+    },
+    {
+      "start": 124.96,
+      "end": 130.72,
+      "blockIds": [
+        "b-ad451e4d60b96140"
+      ]
+    },
+    {
+      "start": 130.72,
+      "end": 135.76,
+      "blockIds": [
+        "b-4c73285880364f54"
+      ]
+    },
+    {
+      "start": 135.76,
+      "end": 144.23999999999998,
+      "blockIds": [
+        "b-78ebcc6820b575a3"
+      ]
+    },
+    {
+      "start": 144.23999999999998,
+      "end": 148.87999999999997,
+      "blockIds": [
+        "b-a5507a158d0ebc24"
+      ]
+    },
+    {
+      "start": 148.87999999999997,
+      "end": 159.03999999999996,
+      "blockIds": [
+        "b-30b387b5fa58af07"
+      ]
+    },
+    {
+      "start": 159.03999999999996,
+      "end": 168.55999999999997,
+      "blockIds": [
+        "b-278d0fb92d0ebc91"
+      ]
+    },
+    {
+      "start": 168.55999999999997,
+      "end": 171.03999999999996,
+      "blockIds": [
+        "b-acfc612b8e9871b6"
+      ]
+    },
+    {
+      "start": 171.03999999999996,
+      "end": 183.11999999999998,
+      "blockIds": [
+        "b-390c1489a63805f4"
+      ]
+    },
+    {
+      "start": 183.11999999999998,
+      "end": 204.47999999999996,
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ]
+    },
+    {
+      "start": 204.47999999999996,
+      "end": 210.79999999999995,
+      "blockIds": [
+        "b-57835bf20a927536"
+      ]
+    },
+    {
+      "start": 210.79999999999995,
+      "end": 212.31999999999996,
+      "blockIds": [
+        "b-8b4cf82b4e59a940"
+      ]
+    },
+    {
+      "start": 212.31999999999996,
+      "end": 230.39999999999998,
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ]
+    },
+    {
+      "start": 230.39999999999998,
+      "end": 247.03999999999996,
+      "blockIds": [
+        "b-05d4c534b5e68b55"
+      ]
+    },
+    {
+      "start": 247.03999999999996,
+      "end": 263.59999999999997,
+      "blockIds": [
+        "b-13f363fa8f0e35b7"
+      ]
+    }
+  ],
+  "sentenceCues": [
+    {
+      "sentenceId": "b-9fd2624c44000802-s1",
+      "blockIds": [
+        "b-9fd2624c44000802"
+      ],
+      "start": 0,
+      "end": 3.36,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "Kapitel 1: Wozu diese Toolbox?"
+    },
+    {
+      "sentenceId": "b-365e02c64323d089-s1",
+      "blockIds": [
+        "b-365e02c64323d089"
+      ],
+      "start": 3.36,
+      "end": 6.5600000000000005,
+      "startOffset": 0,
+      "endOffset": 59,
+      "text": "Du möchtest deine Nachbarschaft sicherer und grüner machen?"
+    },
+    {
+      "sentenceId": "b-365e02c64323d089-s2",
+      "blockIds": [
+        "b-365e02c64323d089"
+      ],
+      "start": 6.8,
+      "end": 9.04,
+      "startOffset": 60,
+      "endOffset": 103,
+      "text": "Alle Menschen sollen dort gut leben können?"
+    },
+    {
+      "sentenceId": "b-365e02c64323d089-s3",
+      "blockIds": [
+        "b-365e02c64323d089"
+      ],
+      "start": 9.52,
+      "end": 12.84,
+      "startOffset": 104,
+      "endOffset": 157,
+      "text": "Dieses Handbuch gibt dir dafür Ideen und Anleitungen."
+    },
+    {
+      "sentenceId": "b-365e02c64323d089-s4",
+      "blockIds": [
+        "b-365e02c64323d089"
+      ],
+      "start": 13.04,
+      "end": 16,
+      "startOffset": 158,
+      "endOffset": 213,
+      "text": "Es hilft auch bei Veränderungen für ein besseres Klima."
+    },
+    {
+      "sentenceId": "b-365e02c64323d089-s5",
+      "blockIds": [
+        "b-365e02c64323d089"
+      ],
+      "start": 16.48,
+      "end": 18.96,
+      "startOffset": 214,
+      "endOffset": 248,
+      "text": "„Toolbox“ bedeutet Werkzeugkasten."
+    },
+    {
+      "sentenceId": "b-365e02c64323d089-s6",
+      "blockIds": [
+        "b-365e02c64323d089"
+      ],
+      "start": 19.36,
+      "end": 23.919999999999998,
+      "startOffset": 249,
+      "endOffset": 324,
+      "text": "Hier findest du keine Werkzeuge zum Bauen, sondern zum gemeinsamen Handeln."
+    },
+    {
+      "sentenceId": "b-c2c3e2c5ad623405-s1",
+      "blockIds": [
+        "b-c2c3e2c5ad623405"
+      ],
+      "start": 23.919999999999998,
+      "end": 28.24,
+      "startOffset": 0,
+      "endOffset": 66,
+      "text": "Das Handbuch verbindet Erfahrungen aus Berlin, Wien und Ljubljana."
+    },
+    {
+      "sentenceId": "b-c2c3e2c5ad623405-s2",
+      "blockIds": [
+        "b-c2c3e2c5ad623405"
+      ],
+      "start": 28.72,
+      "end": 33.12,
+      "startOffset": 67,
+      "endOffset": 130,
+      "text": "Changing Cities aus Berlin unterstützt mehr als 70 Initiativen."
+    },
+    {
+      "sentenceId": "b-c2c3e2c5ad623405-s3",
+      "blockIds": [
+        "b-c2c3e2c5ad623405"
+      ],
+      "start": 33.519999999999996,
+      "end": 37.64,
+      "startOffset": 131,
+      "endOffset": 199,
+      "text": "Eine Initiative ist eine Gruppe, die gemeinsam etwas verändern will."
+    },
+    {
+      "sentenceId": "b-c2c3e2c5ad623405-s4",
+      "blockIds": [
+        "b-c2c3e2c5ad623405"
+      ],
+      "start": 37.839999999999996,
+      "end": 41.519999999999996,
+      "startOffset": 200,
+      "endOffset": 269,
+      "text": "Diese Gruppen setzen sich für Superblocks in ihrer Nachbarschaft ein."
+    },
+    {
+      "sentenceId": "b-c2c3e2c5ad623405-s5",
+      "blockIds": [
+        "b-c2c3e2c5ad623405"
+      ],
+      "start": 41.92,
+      "end": 45.44,
+      "startOffset": 270,
+      "endOffset": 323,
+      "text": "Superblocks sind Wohngebiete mit weniger Autoverkehr."
+    },
+    {
+      "sentenceId": "b-1382b2aa78af92e2-s1",
+      "blockIds": [
+        "b-1382b2aa78af92e2"
+      ],
+      "start": 45.44,
+      "end": 49.12,
+      "startOffset": 0,
+      "endOffset": 57,
+      "text": "Wir machen Wien entstand aus der Kampagne Platz für Wien."
+    },
+    {
+      "sentenceId": "b-1382b2aa78af92e2-s2",
+      "blockIds": [
+        "b-1382b2aa78af92e2"
+      ],
+      "start": 49.519999999999996,
+      "end": 53.599999999999994,
+      "startOffset": 58,
+      "endOffset": 124,
+      "text": "Eine Kampagne verbindet mehrere Aktionen für ein gemeinsames Ziel."
+    },
+    {
+      "sentenceId": "b-1382b2aa78af92e2-s3",
+      "blockIds": [
+        "b-1382b2aa78af92e2"
+      ],
+      "start": 54.08,
+      "end": 57.92,
+      "startOffset": 125,
+      "endOffset": 187,
+      "text": "Platz für Wien setzte sich für bessere Straßen und Plätze ein."
+    },
+    {
+      "sentenceId": "b-1382b2aa78af92e2-s4",
+      "blockIds": [
+        "b-1382b2aa78af92e2"
+      ],
+      "start": 58.16,
+      "end": 62.4,
+      "startOffset": 188,
+      "endOffset": 247,
+      "text": "Dafür sammelte die Kampagne mehr als 57.000 Unterschriften."
+    },
+    {
+      "sentenceId": "b-1382b2aa78af92e2-s5",
+      "blockIds": [
+        "b-1382b2aa78af92e2"
+      ],
+      "start": 62.879999999999995,
+      "end": 66.16,
+      "startOffset": 248,
+      "endOffset": 308,
+      "text": "Es war die bisher größte Kampagne der Stadt zu diesem Thema."
+    },
+    {
+      "sentenceId": "b-56111a862a4f63f8-s1",
+      "blockIds": [
+        "b-56111a862a4f63f8"
+      ],
+      "start": 66.16,
+      "end": 71.6,
+      "startOffset": 0,
+      "endOffset": 79,
+      "text": "Prostorož (Website auf Englisch) ist ein Büro für Stadtgestaltung in Slowenien."
+    },
+    {
+      "sentenceId": "b-56111a862a4f63f8-s2",
+      "blockIds": [
+        "b-56111a862a4f63f8"
+      ],
+      "start": 72,
+      "end": 75.84,
+      "startOffset": 80,
+      "endOffset": 142,
+      "text": "Es arbeitet gemeinnützig, also für das Wohl der Allgemeinheit."
+    },
+    {
+      "sentenceId": "b-56111a862a4f63f8-s3",
+      "blockIds": [
+        "b-56111a862a4f63f8"
+      ],
+      "start": 76.08,
+      "end": 80,
+      "startOffset": 143,
+      "endOffset": 208,
+      "text": "Das Team gestaltet Orte, an denen Menschen gerne Zeit verbringen."
+    },
+    {
+      "sentenceId": "b-e5197a06a4d96879-s1",
+      "blockIds": [
+        "b-e5197a06a4d96879"
+      ],
+      "start": 80,
+      "end": 82.16,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "Eine Frage steht im Mittelpunkt"
+    },
+    {
+      "sentenceId": "b-cf7e2f499dc63e56-s1",
+      "blockIds": [
+        "b-cf7e2f499dc63e56"
+      ],
+      "start": 82.16,
+      "end": 85.03999999999999,
+      "startOffset": 0,
+      "endOffset": 48,
+      "text": "Wie können wir unsere Stadt lebenswerter machen?"
+    },
+    {
+      "sentenceId": "b-9f8c49a23a157900-s1",
+      "blockIds": [
+        "b-9f8c49a23a157900"
+      ],
+      "start": 85.03999999999999,
+      "end": 87.99999999999999,
+      "startOffset": 0,
+      "endOffset": 51,
+      "text": "Die Kapitel helfen dir, darauf Antworten zu finden."
+    },
+    {
+      "sentenceId": "b-9f8c49a23a157900-s2",
+      "blockIds": [
+        "b-9f8c49a23a157900"
+      ],
+      "start": 88.39999999999999,
+      "end": 92.03999999999999,
+      "startOffset": 52,
+      "endOffset": 107,
+      "text": "Wir sind überzeugt: Städte sollen für Menschen da sein."
+    },
+    {
+      "sentenceId": "b-9f8c49a23a157900-s3",
+      "blockIds": [
+        "b-9f8c49a23a157900"
+      ],
+      "start": 92.24,
+      "end": 95.6,
+      "startOffset": 108,
+      "endOffset": 171,
+      "text": "Alle haben ein Recht auf eine schöne und sichere Nachbarschaft."
+    },
+    {
+      "sentenceId": "b-9f8c49a23a157900-s4",
+      "blockIds": [
+        "b-9f8c49a23a157900"
+      ],
+      "start": 95.91999999999999,
+      "end": 97.07999999999998,
+      "startOffset": 172,
+      "endOffset": 194,
+      "text": "Du siehst das auch so?"
+    },
+    {
+      "sentenceId": "b-9f8c49a23a157900-s5",
+      "blockIds": [
+        "b-9f8c49a23a157900"
+      ],
+      "start": 97.27999999999999,
+      "end": 98.39999999999999,
+      "startOffset": 195,
+      "endOffset": 212,
+      "text": "Dann lies weiter."
+    },
+    {
+      "sentenceId": "b-5dce1567ed3e6d68-s1",
+      "blockIds": [
+        "b-5dce1567ed3e6d68"
+      ],
+      "start": 98.39999999999999,
+      "end": 100.24,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "So nutzt du dieses Handbuch"
+    },
+    {
+      "sentenceId": "b-273b957fe1975458-s1",
+      "blockIds": [
+        "b-273b957fe1975458"
+      ],
+      "start": 100.24,
+      "end": 102.39999999999999,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "Ihr arbeitet schon als Gruppe zusammen?"
+    },
+    {
+      "sentenceId": "b-273b957fe1975458-s2",
+      "blockIds": [
+        "b-273b957fe1975458"
+      ],
+      "start": 102.64,
+      "end": 104.96,
+      "startOffset": 40,
+      "endOffset": 88,
+      "text": "Dann müsst ihr nicht alles der Reihe nach lesen."
+    },
+    {
+      "sentenceId": "b-273b957fe1975458-s3",
+      "blockIds": [
+        "b-273b957fe1975458"
+      ],
+      "start": 105.19999999999999,
+      "end": 107.44,
+      "startOffset": 89,
+      "endOffset": 132,
+      "text": "Wählt das Kapitel für eure nächste Aufgabe."
+    },
+    {
+      "sentenceId": "b-273b957fe1975458-s4",
+      "blockIds": [
+        "b-273b957fe1975458"
+      ],
+      "start": 107.83999999999999,
+      "end": 111.6,
+      "startOffset": 133,
+      "endOffset": 199,
+      "text": "Vielleicht wollt ihr eine Idee entwickeln oder eine Aktion planen."
+    },
+    {
+      "sentenceId": "b-273b957fe1975458-s5",
+      "blockIds": [
+        "b-273b957fe1975458"
+      ],
+      "start": 112,
+      "end": 113.91999999999999,
+      "startOffset": 200,
+      "endOffset": 244,
+      "text": "Vielleicht sucht ihr Menschen zum Mitmachen."
+    },
+    {
+      "sentenceId": "b-273b957fe1975458-s6",
+      "blockIds": [
+        "b-273b957fe1975458"
+      ],
+      "start": 114.32,
+      "end": 117.28,
+      "startOffset": 245,
+      "endOffset": 292,
+      "text": "Oder ihr wollt zeigen, was eure Arbeit bewirkt."
+    },
+    {
+      "sentenceId": "b-850cbd4a58350dcc-s1",
+      "blockIds": [
+        "b-850cbd4a58350dcc"
+      ],
+      "start": 117.28,
+      "end": 119.36,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "Was dieses Handbuch bietet"
+    },
+    {
+      "sentenceId": "b-9444218a4a72a841-s1",
+      "blockIds": [
+        "b-9444218a4a72a841"
+      ],
+      "start": 119.36,
+      "end": 123.12,
+      "startOffset": 0,
+      "endOffset": 55,
+      "text": "Das Handbuch ist ein Teil der Toolbox für City Changer."
+    },
+    {
+      "sentenceId": "b-9444218a4a72a841-s2",
+      "blockIds": [
+        "b-9444218a4a72a841"
+      ],
+      "start": 123.2,
+      "end": 124.96,
+      "startOffset": 56,
+      "endOffset": 80,
+      "text": "Es erklärt diese Themen:"
+    },
+    {
+      "sentenceId": "b-ad451e4d60b96140-s1",
+      "blockIds": [
+        "b-ad451e4d60b96140"
+      ],
+      "start": 124.96,
+      "end": 128.56,
+      "startOffset": 0,
+      "endOffset": 52,
+      "text": "Superblocks machen Platz für Menschen und mehr Grün."
+    },
+    {
+      "sentenceId": "b-ad451e4d60b96140-s2",
+      "blockIds": [
+        "b-ad451e4d60b96140"
+      ],
+      "start": 128.6,
+      "end": 130.72,
+      "startOffset": 53,
+      "endOffset": 83,
+      "text": "Kapitel 2 zeigt, wie das geht."
+    },
+    {
+      "sentenceId": "b-4c73285880364f54-s1",
+      "blockIds": [
+        "b-4c73285880364f54"
+      ],
+      "start": 130.72,
+      "end": 135.76,
+      "startOffset": 0,
+      "endOffset": 74,
+      "text": "Mit Tactical Urbanism testet ihr Veränderungen mit wenig Aufwand und Geld."
+    },
+    {
+      "sentenceId": "b-78ebcc6820b575a3-s1",
+      "blockIds": [
+        "b-78ebcc6820b575a3"
+      ],
+      "start": 135.76,
+      "end": 139.12,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Mit Street Design plant ihr Straßen gemeinsam."
+    },
+    {
+      "sentenceId": "b-78ebcc6820b575a3-s2",
+      "blockIds": [
+        "b-78ebcc6820b575a3"
+      ],
+      "start": 139.16,
+      "end": 142.16,
+      "startOffset": 47,
+      "endOffset": 89,
+      "text": "Kleine Aktionen zeigen neue Möglichkeiten."
+    },
+    {
+      "sentenceId": "b-78ebcc6820b575a3-s3",
+      "blockIds": [
+        "b-78ebcc6820b575a3"
+      ],
+      "start": 142.213,
+      "end": 144.23999999999998,
+      "startOffset": 90,
+      "endOffset": 119,
+      "text": "Mehr dazu steht in Kapitel 3."
+    },
+    {
+      "sentenceId": "b-a5507a158d0ebc24-s1",
+      "blockIds": [
+        "b-a5507a158d0ebc24"
+      ],
+      "start": 144.23999999999998,
+      "end": 146.87999999999997,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "Wie gewinnt ihr Menschen für euer Ziel?"
+    },
+    {
+      "sentenceId": "b-a5507a158d0ebc24-s2",
+      "blockIds": [
+        "b-a5507a158d0ebc24"
+      ],
+      "start": 146.95999999999998,
+      "end": 148.87999999999997,
+      "startOffset": 40,
+      "endOffset": 67,
+      "text": "Darum geht es in Kapitel 4."
+    },
+    {
+      "sentenceId": "b-30b387b5fa58af07-s1",
+      "blockIds": [
+        "b-30b387b5fa58af07"
+      ],
+      "start": 148.87999999999997,
+      "end": 151.63999999999996,
+      "startOffset": 0,
+      "endOffset": 44,
+      "text": "Wie sammelt ihr Belege für eine Veränderung?"
+    },
+    {
+      "sentenceId": "b-30b387b5fa58af07-s2",
+      "blockIds": [
+        "b-30b387b5fa58af07"
+      ],
+      "start": 151.91999999999996,
+      "end": 156.15999999999997,
+      "startOffset": 45,
+      "endOffset": 105,
+      "text": "Kapitel 5 zeigt einfache Methoden zum Beobachten und Zählen."
+    },
+    {
+      "sentenceId": "b-30b387b5fa58af07-s3",
+      "blockIds": [
+        "b-30b387b5fa58af07"
+      ],
+      "start": 156.39999999999998,
+      "end": 159.03999999999996,
+      "startOffset": 106,
+      "endOffset": 143,
+      "text": "Der Fachbegriff dafür ist Monitoring."
+    },
+    {
+      "sentenceId": "b-278d0fb92d0ebc91-s1",
+      "blockIds": [
+        "b-278d0fb92d0ebc91"
+      ],
+      "start": 159.03999999999996,
+      "end": 162.87999999999997,
+      "startOffset": 0,
+      "endOffset": 56,
+      "text": "Kapitel 6 enthält einen Arbeitsplan Schritt für Schritt."
+    },
+    {
+      "sentenceId": "b-278d0fb92d0ebc91-s2",
+      "blockIds": [
+        "b-278d0fb92d0ebc91"
+      ],
+      "start": 163.11999999999998,
+      "end": 164.91999999999996,
+      "startOffset": 57,
+      "endOffset": 82,
+      "text": "Danach folgt ein Glossar."
+    },
+    {
+      "sentenceId": "b-278d0fb92d0ebc91-s3",
+      "blockIds": [
+        "b-278d0fb92d0ebc91"
+      ],
+      "start": 165.11999999999998,
+      "end": 168.55999999999997,
+      "startOffset": 83,
+      "endOffset": 139,
+      "text": "Das ist eine Liste mit Erklärungen zu wichtigen Wörtern."
+    },
+    {
+      "sentenceId": "b-acfc612b8e9871b6-s1",
+      "blockIds": [
+        "b-acfc612b8e9871b6"
+      ],
+      "start": 168.55999999999997,
+      "end": 171.03999999999996,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "Wie diese Toolbox entstanden ist"
+    },
+    {
+      "sentenceId": "b-390c1489a63805f4-s1",
+      "blockIds": [
+        "b-390c1489a63805f4"
+      ],
+      "start": 171.03999999999996,
+      "end": 175.27999999999997,
+      "startOffset": 0,
+      "endOffset": 60,
+      "text": "Erasmus+ hat das Projekt Toolbox für City Changer gefördert."
+    },
+    {
+      "sentenceId": "b-390c1489a63805f4-s2",
+      "blockIds": [
+        "b-390c1489a63805f4"
+      ],
+      "start": 175.67999999999995,
+      "end": 178.87999999999997,
+      "startOffset": 61,
+      "endOffset": 118,
+      "text": "Das Projekt vermittelt Wissen und praktische Fähigkeiten."
+    },
+    {
+      "sentenceId": "b-390c1489a63805f4-s3",
+      "blockIds": [
+        "b-390c1489a63805f4"
+      ],
+      "start": 179.27999999999997,
+      "end": 183.11999999999998,
+      "startOffset": 119,
+      "endOffset": 187,
+      "text": "Es soll Menschen Mut machen, ihre Nachbarschaft selbst zu verändern."
+    },
+    {
+      "sentenceId": "b-bb0085d562d7cfaf-s1",
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ],
+      "start": 183.11999999999998,
+      "end": 185.67999999999998,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Wir haben drei Workshops veranstaltet."
+    },
+    {
+      "sentenceId": "b-bb0085d562d7cfaf-s2",
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ],
+      "start": 185.92,
+      "end": 190.07999999999998,
+      "startOffset": 39,
+      "endOffset": 108,
+      "text": "Ein Workshop ist ein Treffen zum gemeinsamen Lernen und Ausprobieren."
+    },
+    {
+      "sentenceId": "b-bb0085d562d7cfaf-s3",
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ],
+      "start": 190.31999999999996,
+      "end": 194.31999999999996,
+      "startOffset": 109,
+      "endOffset": 182,
+      "text": "Menschen aus der Nachbarschaft trafen dort auf Initiativen und Fachleute."
+    },
+    {
+      "sentenceId": "b-bb0085d562d7cfaf-s4",
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ],
+      "start": 194.71999999999997,
+      "end": 198.47999999999996,
+      "startOffset": 183,
+      "endOffset": 242,
+      "text": "Sie tauschten Erfahrungen aus: Wie gründet man eine Gruppe?"
+    },
+    {
+      "sentenceId": "b-bb0085d562d7cfaf-s5",
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ],
+      "start": 198.55999999999997,
+      "end": 201.51999999999998,
+      "startOffset": 243,
+      "endOffset": 288,
+      "text": "Wie testet man Ideen auf Straßen und Plätzen?"
+    },
+    {
+      "sentenceId": "b-bb0085d562d7cfaf-s6",
+      "blockIds": [
+        "b-bb0085d562d7cfaf"
+      ],
+      "start": 201.59999999999997,
+      "end": 204.47999999999996,
+      "startOffset": 289,
+      "endOffset": 338,
+      "text": "Wie kann man bei Entscheidungen vor Ort mitreden?"
+    },
+    {
+      "sentenceId": "b-57835bf20a927536-s1",
+      "blockIds": [
+        "b-57835bf20a927536"
+      ],
+      "start": 204.47999999999996,
+      "end": 207.67999999999995,
+      "startOffset": 0,
+      "endOffset": 57,
+      "text": "Dieses Handbuch gibt das Wissen aus den Workshops weiter."
+    },
+    {
+      "sentenceId": "b-57835bf20a927536-s2",
+      "blockIds": [
+        "b-57835bf20a927536"
+      ],
+      "start": 208.07999999999996,
+      "end": 210.79999999999995,
+      "startOffset": 58,
+      "endOffset": 109,
+      "text": "Ihr könnt die Ideen an eure Nachbarschaft anpassen."
+    },
+    {
+      "sentenceId": "b-8b4cf82b4e59a940-s1",
+      "blockIds": [
+        "b-8b4cf82b4e59a940"
+      ],
+      "start": 210.79999999999995,
+      "end": 212.31999999999996,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Die drei Workshops"
+    },
+    {
+      "sentenceId": "b-9a0feee2a4762b8b-s1",
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ],
+      "start": 212.31999999999996,
+      "end": 215.67999999999998,
+      "startOffset": 0,
+      "endOffset": 45,
+      "text": "Superblocks & spielerische Interventionen, 5."
+    },
+    {
+      "sentenceId": "b-9a0feee2a4762b8b-s2",
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ],
+      "start": 215.75999999999996,
+      "end": 218.47999999999996,
+      "startOffset": 46,
+      "endOffset": 69,
+      "text": "März 2026 in Ljubljana."
+    },
+    {
+      "sentenceId": "b-9a0feee2a4762b8b-s3",
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ],
+      "start": 218.95999999999995,
+      "end": 221.99999999999997,
+      "startOffset": 70,
+      "endOffset": 115,
+      "text": "Thema waren neue Initiativen und Superblocks."
+    },
+    {
+      "sentenceId": "b-9a0feee2a4762b8b-s4",
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ],
+      "start": 222.39999999999998,
+      "end": 224.79999999999995,
+      "startOffset": 116,
+      "endOffset": 158,
+      "text": "Außerdem ging es um spielerische Aktionen."
+    },
+    {
+      "sentenceId": "b-9a0feee2a4762b8b-s5",
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ],
+      "start": 225.27999999999997,
+      "end": 227.91999999999996,
+      "startOffset": 159,
+      "endOffset": 201,
+      "text": "Diese Aktionen heißen auch Interventionen."
+    },
+    {
+      "sentenceId": "b-9a0feee2a4762b8b-s6",
+      "blockIds": [
+        "b-9a0feee2a4762b8b"
+      ],
+      "start": 228.23999999999995,
+      "end": 230.39999999999998,
+      "startOffset": 202,
+      "endOffset": 240,
+      "text": "Sie machen auf ein Problem aufmerksam."
+    },
+    {
+      "sentenceId": "b-05d4c534b5e68b55-s1",
+      "blockIds": [
+        "b-05d4c534b5e68b55"
+      ],
+      "start": 230.39999999999998,
+      "end": 233.83999999999997,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Tactical Urbanism & Street Design, 24."
+    },
+    {
+      "sentenceId": "b-05d4c534b5e68b55-s2",
+      "blockIds": [
+        "b-05d4c534b5e68b55"
+      ],
+      "start": 233.92,
+      "end": 236.55999999999997,
+      "startOffset": 39,
+      "endOffset": 60,
+      "text": "April 2026 in Berlin."
+    },
+    {
+      "sentenceId": "b-05d4c534b5e68b55-s3",
+      "blockIds": [
+        "b-05d4c534b5e68b55"
+      ],
+      "start": 236.95999999999998,
+      "end": 239.79999999999998,
+      "startOffset": 61,
+      "endOffset": 100,
+      "text": "Thema waren günstige Tests auf Straßen."
+    },
+    {
+      "sentenceId": "b-05d4c534b5e68b55-s4",
+      "blockIds": [
+        "b-05d4c534b5e68b55"
+      ],
+      "start": 239.99999999999997,
+      "end": 243.03999999999996,
+      "startOffset": 101,
+      "endOffset": 153,
+      "text": "Sie zeigen für eine begrenzte Zeit andere Nutzungen."
+    },
+    {
+      "sentenceId": "b-05d4c534b5e68b55-s5",
+      "blockIds": [
+        "b-05d4c534b5e68b55"
+      ],
+      "start": 243.35999999999999,
+      "end": 247.03999999999996,
+      "startOffset": 154,
+      "endOffset": 215,
+      "text": "Die Gruppen entwickelten gemeinsam Ideen für bessere Straßen."
+    },
+    {
+      "sentenceId": "b-13f363fa8f0e35b7-s1",
+      "blockIds": [
+        "b-13f363fa8f0e35b7"
+      ],
+      "start": 247.03999999999996,
+      "end": 250.07999999999996,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Organising & Monitoring-Tools, 30."
+    },
+    {
+      "sentenceId": "b-13f363fa8f0e35b7-s2",
+      "blockIds": [
+        "b-13f363fa8f0e35b7"
+      ],
+      "start": 250.15999999999997,
+      "end": 252.71999999999997,
+      "startOffset": 35,
+      "endOffset": 51,
+      "text": "Mai 2026 online."
+    },
+    {
+      "sentenceId": "b-13f363fa8f0e35b7-s3",
+      "blockIds": [
+        "b-13f363fa8f0e35b7"
+      ],
+      "start": 252.95999999999995,
+      "end": 256.31999999999994,
+      "startOffset": 52,
+      "endOffset": 98,
+      "text": "Thema war, Menschen zum Mitmachen zu gewinnen."
+    },
+    {
+      "sentenceId": "b-13f363fa8f0e35b7-s4",
+      "blockIds": [
+        "b-13f363fa8f0e35b7"
+      ],
+      "start": 256.4,
+      "end": 259.52,
+      "startOffset": 99,
+      "endOffset": 152,
+      "text": "Die Gruppen lernten auch, Fortschritte zu beobachten."
+    },
+    {
+      "sentenceId": "b-13f363fa8f0e35b7-s5",
+      "blockIds": [
+        "b-13f363fa8f0e35b7"
+      ],
+      "start": 259.59999999999997,
+      "end": 263.59999999999997,
+      "startOffset": 153,
+      "endOffset": 210,
+      "text": "Sie planten Ziele, Zwischenziele und gemeinsame Aufgaben."
+    }
+  ]
+}

@@ -119,14 +119,14 @@ test('published audio survives screen-only edits without rewriting any release a
     checkAudioRelease();
     assert.deepEqual(checkRelease(after),[]);
     const playback=createAudioPublication().audioPublication();
-    assert.equal(playback.chapters.length,21);
-    assert.equal(playback.audiobooks.length,3);
+    assert.equal(playback.chapters.length,JSON.parse(original).chapters.length);
+    assert.equal(playback.audiobooks.length,JSON.parse(original).audiobooks.length);
     assert.equal(readFileSync('audio/published.json','utf8'),original);
     assert.equal(readFileSync('audio/release.json','utf8'),inventory);
     const file='src/content/book/en/02.mdx';
     writeFileSync(file,readFileSync(file,'utf8').replace('## Materials','A new sentence that must be narrated.\\n\\n## Materials'));
     assert.throws(()=>checkAudioRelease(),/stale.incomplete audio release/);
-    assert.equal(createAudioPublication().audioPublication().chapters.length,20);
+    assert.equal(createAudioPublication().audioPublication().chapters.length,JSON.parse(original).chapters.length-1);
     const cue='public/audio/'+JSON.parse(original).chapters[0].cues.file;
     writeFileSync(cue,readFileSync(cue,'utf8')+' ');
     assert.throws(()=>checkAudioRelease({allowStale:true}),/invalid website artifact/);
@@ -149,7 +149,7 @@ test('freshness identifies changed chapters and language books without requiring
   assert.match(audioFreshnessSummary(stale), /Chapters to update/);
   const missing = audioFreshness(plan, null);
   assert.equal(missing.chapters.length, plan.chapters.length);
-  assert.equal(missing.audiobooks.length, 3);
+  assert.equal(missing.audiobooks.length, new Set(plan.chapters.map(c => c.lang)).size);
   assert.equal(missing.stale, true);
 });
 
