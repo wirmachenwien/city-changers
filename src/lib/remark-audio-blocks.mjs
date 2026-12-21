@@ -4,7 +4,7 @@ import { extractTree, identify } from '../../scripts/audio/content.mjs';
 // Compile-time only. The same AST boundaries as audio:plan, before typography.
 export default function remarkAudioBlocks() {
   return (tree, file) => {
-    const match = String(file.path ?? file.history?.[0] ?? '').replaceAll('\\', '/').match(/\/content\/book\/(de|en|sl)\/([^/]+)\.mdx$/);
+    const match = String(file.path ?? file.history?.[0] ?? '').replaceAll('\\', '/').match(/\/content\/book\/(de-x-einfach|de|en|sl)\/([^/]+)\.mdx$/);
     if (!match) return;
     const [, lang, stem] = match;
     const load = name => JSON.parse(readFileSync(new URL(`../../${name}`, import.meta.url), 'utf8'));

@@ -7,14 +7,15 @@ import { prepare } from './media.mjs';
 import { preflightGet } from './preflight-get.mjs';
 import { buildProofread } from './proofread.mjs';
 import { acquireAudioLock } from './lock.mjs';
+import { narrationLanguage } from './language.mjs';
 
 const [command = 'plan', ...args] = process.argv.slice(2);
 const commands = {
   plan: { usage: '', description: 'Report costs/reuse and update the block identity ledger.', values: [] },
   proofread: { usage: '', description: 'Write .cache/audio/proofread/index.html for text comparison.', values: [] },
   preflight: { usage: '', description: 'Check allowance and voice access; no speech generation.', values: [] },
-  generate: { usage: '--budget N [--chapter ID | --units ID,ID] [--plan HASH] [--yes]', description: 'Generate missing narration only, within an explicit character budget.', values: ['budget', 'chapter', 'units', 'plan'] },
-  prepare: { usage: '[--chapter ID | --language en|de|sl]', description: 'Assemble retained narration, cues and a release inventory in public/audio/; prune stale folders. No selection prepares everything; no paid calls or uploads.', values: ['chapter', 'language'] },
+  generate: { usage: '--budget N [--chapter ID | --language ID | --units ID,ID] [--plan HASH] [--yes]', description: 'Generate missing narration only, within an explicit character budget.', values: ['budget', 'chapter', 'language', 'units', 'plan'] },
+  prepare: { usage: '[--chapter ID | --language en|de|sl|de-x-einfach]', description: 'Assemble retained narration, cues and a release inventory in public/audio/; prune stale folders. No selection prepares everything; no paid calls or uploads.', values: ['chapter', 'language'] },
 };
 function validateArguments() {
   const spec = commands[command];
@@ -35,6 +36,7 @@ function validateArguments() {
   }
   if (seen.has('chapter') && seen.has('units')) throw new Error('Choose either --chapter or --units, not both');
   if (seen.has('chapter') && seen.has('language')) throw new Error('Choose either --chapter or --language, not both');
+  if (seen.has('units') && seen.has('language')) throw new Error('Choose either --units or --language, not both');
 }
 const flag = name => args.includes(`--${name}`);
 const option = name => args[args.indexOf(`--${name}`) + 1];
@@ -66,7 +68,7 @@ async function preflight(config, langs) {
   const model = models.find(m => m.model_id === config.modelId && m.can_do_text_to_speech);
   if (!model) throw new Error('Pinned model is not available to this account');
   for (const lang of langs) {
-    if (!model.languages?.some(l => l.language_id === lang)) throw new Error(`Pinned model does not advertise ${lang}`);
+    if (!model.languages?.some(l => l.language_id === narrationLanguage(lang))) throw new Error(`Pinned model does not advertise ${narrationLanguage(lang)}`);
     const { voice } = credentials(config, lang);
     await get(`/v1/voices/${encodeURIComponent(voice)}`, key, { label: 'Narrator voice access', permission: 'Voices: Read (voices_read)' });
   }
@@ -96,6 +98,10 @@ async function generate(plan) {
     const chapterId = requireOption('chapter');
     selected = all.filter(u => u.chapterId === chapterId);
     if (!selected.length) throw new Error(`Unknown or empty chapter ${chapterId}`);
+  } else if (flag('language')) {
+    const language = requireOption('language');
+    selected = all.filter(u => u.lang === language);
+    if (!selected.length) throw new Error(`Unknown or empty language ${language}`);
   } else selected = all;
   const langs = [...new Set(selected.map(u => u.lang))];
   const voices = Object.fromEntries(langs.map(lang => [lang, credentials(plan.config, lang).voice]));
@@ -169,7 +175,7 @@ async function generate(plan) {
       write(journalPath, journal); // reserve BEFORE sending, including on crashes/timeouts
       const { key, voice } = credentials(plan.config, unit.lang);
       const request = { inputs: [{ text: unit.text, voice_id: voice }], model_id: plan.config.modelId,
-        language_code: unit.lang, settings: plan.config.settings, seed: plan.config.seed,
+        language_code: narrationLanguage(unit.lang), settings: plan.config.settings, seed: plan.config.seed,
         apply_text_normalization: plan.config.normalization,
         pronunciation_dictionary_locators: plan.config.pronunciation.dictionaries };
       const response = await fetch(`https://api.elevenlabs.io${plan.config.endpoint}?output_format=${encodeURIComponent(plan.config.outputFormat)}`, {

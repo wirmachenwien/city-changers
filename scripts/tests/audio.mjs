@@ -376,11 +376,23 @@ test('v4 terminal-character overshoot is bounded and recorded without changing r
   assert.throws(() => validateAlignment({ ...terminalLetter, character_end_times_seconds: [.8, 1.2] }, 'AB', 1), /Invalid source alignment/);
   assert.throws(() => validateAlignment({ ...alignment, character_end_times_seconds: [.8, 1.2] }, 'A.', 1), /Invalid source alignment/);
 });
-test('complete 21-track catalogue plan is deterministic, stable and endpoint-bounded', () => {
+test('only trailing punctuation may start inside the bounded terminal overshoot', () => {
+  const alignment = { characters: ['A', '.', '.'], character_start_times_seconds: [0, 1, 1.02], character_end_times_seconds: [1, 1.02, 1.08] };
+  const original = structuredClone(alignment);
+  const validated = validateAlignment(alignment, 'A..', 1);
+  assert.equal(validated.end, 1);
+  assert.deepEqual(validated.adjustments[1], { characterIndex: 2, originalEnd: 1.08, boundedEnd: 1,
+    originalStart: 1.02, boundedStart: 1, reason: 'terminal-punctuation-overshoot' });
+  assert.deepEqual(alignment, original, 'Provider alignment is retained unchanged');
+  assert.throws(() => validateAlignment({ ...alignment, characters: ['A', '.', 'B'] }, 'A.B', 1), /Invalid source alignment/);
+  assert.throws(() => validateAlignment({ ...alignment, character_start_times_seconds: [0, 1, 1.09], character_end_times_seconds: [1, 1.02, 1.1] }, 'A..', 1), /Invalid source alignment/);
+  assert.throws(() => validateAlignment({ ...alignment, characters: ['A', '.', ' '], character_start_times_seconds: [0, 1.02, 1] }, 'A. ', 1), /Invalid source alignment/);
+});
+test('complete 28-track catalogue plan is deterministic, stable and endpoint-bounded', () => {
   const plan = makePlan();
-  assert.equal(plan.chapters.length, 21);
+  assert.equal(plan.chapters.length, 28);
   assert.equal(plan.planHash, makePlan().planHash);
-  assert.equal(plan.requiredOutputs.m4b, 3);
+  assert.equal(plan.requiredOutputs.m4b, 4);
   // Script approval is no longer a separate ledger; retained audio is the
   // source of truth for what can be reused.
   assert.ok(plan.chapters.every(c => c.blocks.every(b => !('approved' in b))));
@@ -391,9 +403,9 @@ test('complete 21-track catalogue plan is deterministic, stable and endpoint-bou
     const headings = chapter.blocks.filter(b => b.chapterNumber !== undefined);
     assert.equal(headings.length, 1);
     const number = chapter.file === 'glossary' ? 7 : Number(chapter.file);
-    assert.ok(headings[0].submitted.startsWith(`${{ en: 'Chapter', de: 'Kapitel', sl: 'Poglavje' }[chapter.lang]} ${number}: `));
+    assert.ok(headings[0].submitted.startsWith(`${{ en: 'Chapter', de: 'Kapitel', sl: 'Poglavje', 'de-x-einfach': 'Kapitel' }[chapter.lang]} ${number}: `));
   }
-  assert.equal(plan.chapters.flatMap(c => c.blocks).filter(b => b.kind === 'visual').length, 3, 'Only the semicircle diagram in each language is narrated');
+  assert.equal(plan.chapters.flatMap(c => c.blocks).filter(b => b.kind === 'visual').length, 4, 'Only the semicircle diagram in each edition is narrated');
   assert.ok(plan.chapters.flatMap(c => c.blocks).filter(b => b.kind === 'table').every(b => b.submitted.includes('\n\n')));
   for (const c of plan.chapters) for (const b of c.blocks.filter(b => b.ordered)) assert.ok(b.submitted.startsWith(`${spokenCounter(b.counter, c.lang)}. `));
 });
@@ -436,7 +448,7 @@ test('rendered chapter hooks cover every narration block (build first)', { skip:
 
 test('frontpages link to the complete localized audiobook with a simple download label', { skip: !existsSync(path('dist/index.html')) }, () => {
   const manifest = audioPublication();
-  for (const lang of ['en', 'de', 'sl']) {
+  for (const lang of ['en', 'de', 'sl', 'de-x-einfach']) {
     const { document } = parseHTML(readFileSync(path(`dist/${lang === 'en' ? '' : `${lang}/`}index.html`), 'utf8'));
     const links = [...document.querySelectorAll('.download-buttons a')].filter(a => a.getAttribute('href').endsWith('.m4b'));
     const book = manifest.audiobooks.find(b => b.lang === lang);
@@ -444,7 +456,7 @@ test('frontpages link to the complete localized audiobook with a simple download
     if (book) {
       assert.equal(links[0].getAttribute('href'), book.url);
       assert.equal(links[0].hasAttribute('download'), true);
-      assert.equal(links[0].querySelector('.button-link__content').textContent.trim(), { en: 'Download audiobook', de: 'Hörbuch herunterladen', sl: 'Prenesi zvočno knjigo' }[lang]);
+      assert.equal(links[0].querySelector('.button-link__content').textContent.trim(), { en: 'Download audiobook', de: 'Hörbuch herunterladen', sl: 'Prenesi zvočno knjigo', 'de-x-einfach': 'Hörbuch herunterladen' }[lang]);
       assert.ok(links[0].querySelector('svg[aria-hidden="true"]'));
     }
   }
