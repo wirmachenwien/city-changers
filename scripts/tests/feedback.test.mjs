@@ -61,6 +61,7 @@ test('small feedback links use the language-specific form and page identificatio
   assert.match(component, /feedbackForms\[lang\]/);
   assert.match(component, /form &&/);
   assert.match(component, /feedbackUrl\(form.url, canonical\(pageUrl\), pageTitle\)/);
+  assert.match(component, /<Icon name="feedback" \/>/);
   const footer = readFileSync(new URL('../../src/components/Footer.astro', import.meta.url), 'utf8');
   assert.match(footer, /<FeedbackLink \{lang\} \{pageUrl\} \{pageTitle\}/);
   const chapter = readFileSync(new URL('../../src/layouts/BookLayout.astro', import.meta.url), 'utf8');

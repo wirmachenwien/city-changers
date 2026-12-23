@@ -117,7 +117,7 @@ const hideFromIndex = noindex || !settings.web.indexing;
     <div class="page-canvas">
       <a class="skip-link" href="#main">{t(lang, 'nav.toc', 'Contents')}</a>
       <Masthead lang={lang} />
-      <NavDrawer lang={lang} kind={kind} file={file} currentUrl={currentUrl} />
+      <NavDrawer lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />
       <div class="shell">
         <div class="main-grid">
           {sidebarToc ? (
@@ -127,7 +127,7 @@ const hideFromIndex = noindex || !settings.web.indexing;
                 <ul class="nav-list" />
               </section>
             </nav>
-          ) : <SideNav lang={lang} kind={kind} file={file} currentUrl={currentUrl} />}
+          ) : <SideNav lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />}
           <main id="main" class="article" data-pagefind-body={noindex ? undefined : ''}>
             <slot />
           </main>

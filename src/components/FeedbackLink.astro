@@ -2,6 +2,7 @@
 import type { Language } from '../data/locales';
 import { feedbackForms, feedbackUrl } from '../lib/feedback';
 import { canonical } from '../lib/site';
+import Icon from './Icon.astro';
 
 interface Props {
   lang: Language;
@@ -14,7 +15,8 @@ const form = feedbackForms[lang];
 ---
 {form && (
   <a class="feedback-link" href={feedbackUrl(form.url, canonical(pageUrl), pageTitle)} data-pagefind-ignore>
-    {form.label}
+    <Icon name="feedback" />
+    <span>{form.label}</span>
   </a>
 )}
 
@@ -22,6 +24,7 @@ const form = feedbackForms[lang];
   .feedback-link {
     display: inline-flex;
     align-items: center;
+    gap: 0.4rem;
     min-block-size: 44px;
     font-family: var(--font-ui);
     font-size: 0.875rem;
