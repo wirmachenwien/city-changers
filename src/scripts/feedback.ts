@@ -9,7 +9,8 @@ export function initFeedback(): void {
 
     const load = () => {
       if (embed.querySelector('iframe')) return;
-      const url = feedbackUrl(embed.dataset.formUrl!, window.location.href, embed.dataset.pageTitle || '');
+      const pageUrl = embed.dataset.pageUrl || `${window.location.origin}${window.location.pathname}`;
+      const url = feedbackUrl(embed.dataset.formUrl!, pageUrl, embed.dataset.pageTitle || '');
       // HeyForm's standard embed is an iframe with settings and hidden fields
       // in its query string. Creating it directly avoids the vendor script's
       // global form-ID deduplication breaking Astro reading-edition swaps.

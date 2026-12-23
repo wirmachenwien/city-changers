@@ -61,7 +61,7 @@ const renderedHome = rawHome
     </Figure>
   )}
   {renderedHome ? <Prose lang={lang} html={renderedHome.rest} /> : <Prose lang={lang}><slot /></Prose>}
-  {isHome && <Feedback {lang} pageTitle={displayTitle} />}
+  {isHome && <Feedback {lang} pageUrl={currentUrl} pageTitle={displayTitle} />}
   {isHome && <LastVisit lang={lang} />}
   {neighbours && settings.web.pagination && <Pagination lang={lang} prev={neighbours.prev} next={neighbours.next} />}
 </BaseLayout>
