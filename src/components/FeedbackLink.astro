@@ -1,0 +1,30 @@
+---
+import type { Language } from '../data/locales';
+import { feedbackForms, feedbackUrl } from '../lib/feedback';
+import { canonical } from '../lib/site';
+
+interface Props {
+  lang: Language;
+  pageUrl: string;
+  pageTitle: string;
+}
+
+const { lang, pageUrl, pageTitle } = Astro.props;
+const form = feedbackForms[lang];
+---
+{form && (
+  <a class="feedback-link" href={feedbackUrl(form.url, canonical(pageUrl), pageTitle)} data-pagefind-ignore>
+    {form.label}
+  </a>
+)}
+
+<style>
+  .feedback-link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+    font-family: var(--font-ui);
+    font-size: 0.875rem;
+    color: var(--ink-soft);
+  }
+</style>

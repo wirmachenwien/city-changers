@@ -24,6 +24,7 @@ import { initDrawnSurfaces } from '../lib/drawn-surfaces.mjs';
 import { initFeatureBrackets } from './feature-brackets';
 import { initLinkUnderlines } from './link-underlines';
 import { initSearchFocus } from './search-focus';
+import { initFeedback } from './feedback';
 import { navigate } from 'astro:transitions/client';
 
 // Bundled scripts run once, but each reading-edition swap has a fresh body.
@@ -34,6 +35,7 @@ function initPage(): void {
   initScrollOffset();
   initTheme();
   initSearchFocus();
+  initFeedback();
   initDrawer();
   initVideos();
   initQuestion();

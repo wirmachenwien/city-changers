@@ -11,15 +11,18 @@ import coFundedSlDark from '../assets/site/co-funded-eu-sl-dark.png';
 import type { Language } from '../data/locales';
 import LanguageMenu from './LanguageMenu.astro';
 import PartnerLogos from './PartnerLogos.astro';
+import FeedbackLink from './FeedbackLink.astro';
 import { textLinkMarkup } from '../lib/text-link-underlines.mjs';
 
 interface Props {
   lang: Language;
   kind: 'page' | 'book';
   file: string;
+  pageUrl: string;
+  pageTitle: string;
 }
 
-const { lang, kind, file } = Astro.props;
+const { lang, kind, file, pageUrl, pageTitle } = Astro.props;
 // The entire footer line is a single HTML string (project credit per
 // language, falling back to the default project metadata).
 const credit = textLinkMarkup(projectText(lang).credit);
@@ -36,6 +39,7 @@ const euAlt = t(lang, 'eu-funding.alt');
     <div class="footer-text">
       <PartnerLogos compact />
       <p set:html={credit} />
+      <FeedbackLink {lang} {pageUrl} {pageTitle} />
     </div>
     <LanguageMenu lang={lang} kind={kind} file={file} id="foot-language" />
     <div class="footer-eu-notice">
