@@ -7,6 +7,7 @@
     { "id": "menu", "label": "Menu", "sources": ["src/components/Masthead.astro", "src/components/NavDrawer.astro"] },
     { "id": "link", "label": "Link / joined chain", "sources": ["src/components/Share.astro"] },
     { "id": "mail", "label": "Mail", "sources": ["src/components/Share.astro"] },
+    { "id": "feedback", "label": "Feedback", "sources": ["src/components/FeedbackLink.astro"] },
     { "id": "bookmark", "label": "Bookmark", "sources": ["src/components/BookmarkAdd.astro", "src/scripts/bookmarks.ts"] },
     { "id": "download", "label": "Download", "sources": ["src/components/DownloadLink.astro"] },
     { "id": "file-text", "label": "Document / PDF", "sources": ["src/content/pages/en/index.mdx", "src/content/pages/de/index.mdx", "src/content/pages/sl/index.mdx"] },

@@ -972,7 +972,23 @@ body.drawer-open {
   margin-block: calc(var(--nav-chapter-group-gap) + 0.3rem) 0;
 }
 
+.nav-feedback {
+  margin-block-start: var(--nav-chapter-group-gap, 1rem);
+  padding-inline-start: 0.6rem;
+}
+
 @media (min-width: 60rem) {
+  .side-nav:not([data-scroll-toc]) > .nav-section:first-child {
+    display: flex;
+    flex-direction: column;
+    min-block-size: calc(100dvb - var(--site-head-height, 5rem) - 3rem);
+  }
+
+  .side-nav:not([data-scroll-toc]) > .nav-section:first-child > .nav-language {
+    margin-block: auto 0;
+    padding-block-start: calc(var(--nav-chapter-group-gap) + 0.3rem);
+  }
+
   .side-nav[data-scroll-toc] {
     position: sticky;
     align-self: start;

@@ -15,6 +15,7 @@ import { smartQuotes } from '../lib/smart-quotes';
 import { site } from '../../handbook.config';
 import type { Language } from '../data/locales';
 import Prose from '../components/Prose.astro';
+import Feedback from '../components/Feedback.astro';
 
 interface Props {
   lang: Language;
@@ -60,6 +61,7 @@ const renderedHome = rawHome
     </Figure>
   )}
   {renderedHome ? <Prose lang={lang} html={renderedHome.rest} /> : <Prose lang={lang}><slot /></Prose>}
+  {isHome && <Feedback {lang} pageUrl={currentUrl} pageTitle={displayTitle} />}
   {isHome && <LastVisit lang={lang} />}
   {neighbours && settings.web.pagination && <Pagination lang={lang} prev={neighbours.prev} next={neighbours.next} />}
 </BaseLayout>

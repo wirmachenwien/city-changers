@@ -1,0 +1,43 @@
+---
+import type { Language } from '../data/locales';
+import { feedbackForms } from '../lib/feedback';
+import { canonical } from '../lib/site';
+
+interface Props {
+  lang: Language;
+  pageUrl: string;
+  pageTitle: string;
+}
+const { lang, pageUrl, pageTitle } = Astro.props;
+const form = feedbackForms[lang];
+---
+{form && (
+  <div class="feedback shape" data-feedback data-pagefind-ignore>
+    <div data-feedback-embed data-form-url={form.url} data-page-url={canonical(pageUrl)} data-page-title={pageTitle} data-form-title={form.label} />
+  </div>
+)}
+
+<style>
+  .feedback {
+    --drawn-stroke: var(--line);
+    min-inline-size: 0;
+    margin-block: 2rem;
+    padding: 0.75rem;
+    border: 1.5px solid transparent;
+  }
+  [data-feedback-embed] :global(iframe) {
+    display: block;
+    inline-size: 100%;
+    block-size: 500px;
+    border: 0;
+  }
+  @supports not (mask-image: url('')) {
+    .feedback { border-color: var(--line); }
+  }
+  @media (forced-colors: active) {
+    .feedback { border-color: var(--line); }
+  }
+  @media print {
+    .feedback { display: none; }
+  }
+</style>

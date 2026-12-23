@@ -1,5 +1,5 @@
 {
-  "inputs": "fcb7729015025cae31aea2f2f13da6c57e079952f5146431b8e7f3268643b9a0",
+  "inputs": "37732c4373c71c2e232552654fe2fcbd2dfd7a2dcbc4ea9691ba179e164da056",
   "pngs": {
     "src/assets/icons/png/light/search.png": "27d84e3c6215e65d5124e89d0d0964801d90b22b6d0af9f38c04222f2b013590",
     "src/assets/icons/png/dark/search.png": "8b2095200a2398b2c42c687fc5528922390b9d68d93612f2eb5f73bcbf7f9dd0",
@@ -11,6 +11,8 @@
     "src/assets/icons/png/dark/link.png": "22293abc249bd1fd1feb6b664d25b0fbd028588295ace3c968235696c415a7d4",
     "src/assets/icons/png/light/mail.png": "21a035d25e559896f507c29157ea50babe2575ac1ca31018693179a5970fc178",
     "src/assets/icons/png/dark/mail.png": "02b6c0e31643fe2d477bfcd3ea5cc3e45ff9eb5e9890e6b87da14353600ed451",
+    "src/assets/icons/png/light/feedback.png": "7253922e508191c8db5f6821417bba433559795100747f6f38a1857a73997da8",
+    "src/assets/icons/png/dark/feedback.png": "83be603db60bb1f7c3275bd57b0a3a9f09ccfb7c87828bb050fd85dec319907a",
     "src/assets/icons/png/light/bookmark.png": "af541474266130a1df2b12e14a8739cf980f4bbd7554fcb5ea5830c5deb57dcc",
     "src/assets/icons/png/dark/bookmark.png": "eb0011f0c09726e5c1acdd4ff535a0a495f405f0bd0f8bcdf26eb9086864fc40",
     "src/assets/icons/png/light/download.png": "6463e6639f6f41a014333c25538af531956e87425efc3292f9eb00d78bc38521",

@@ -14,6 +14,7 @@ import { smartQuotes } from '../lib/smart-quotes';
 import type { Language } from '../data/locales';
 import Prose from '../components/Prose.astro';
 import ChapterAudio from '../components/ChapterAudio.astro';
+import FeedbackLink from '../components/FeedbackLink.astro';
 
 interface Props {
   lang: Language;
@@ -59,6 +60,7 @@ const neighbours = await paginationNeighbours(lang, 'book', file);
     {isChapter && <ChapterAudio slot="after-title" lang={lang} file={file} />}
     <slot />
   </Prose>
+  {isChapter && <div><FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} /></div>}
   {isChapter && <Share lang={lang} url={currentUrl} title={displayTitle} />}
   {neighbours && settings.web.pagination && <Pagination lang={lang} prev={neighbours.prev} next={neighbours.next} />}
 </BaseLayout>
