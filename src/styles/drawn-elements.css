@@ -343,6 +343,10 @@
       white-space: nowrap;
       pointer-events: none;
     }
+    /* Keep the native option fully named, even when the closed label is shorter. */
+    .drawn-select:has(option[data-short-label]:checked) > select { color: transparent; }
+    .drawn-select:has(option[data-short-label]:checked) > .drawn-select__value { color: var(--accent); }
+    .drawn-select:has(option[data-short-label]:checked):is(:hover, :focus-within) > .drawn-select__value { color: var(--pebble-hover-ink); }
     .drawn-select:is(:hover, :focus-within) > .drawn-select__value::after {
       content: '';
       position: absolute;

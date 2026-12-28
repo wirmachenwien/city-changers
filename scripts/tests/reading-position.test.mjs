@@ -31,7 +31,7 @@ function fixture(run) {
   }
 }
 
-test('sidebar stays stationary when section lengths change', () => fixture(state => {
+test('header language switch preserves scroll when section lengths change', () => fixture(state => {
   const position = captureReadingPosition();
   state.tops = [150, 500, 1500];
   state.scroll = 0; // The router resets scrolling before our restoration.
@@ -47,7 +47,7 @@ test('top of page remains at the top', () => fixture(state => {
   assert.equal(state.scroll, 0);
 }));
 
-test('footer checkbox remains in position when the article grows', () => fixture(state => {
+test('footer dropdown remains in position when the article grows', () => fixture(state => {
   state.scroll = 1800;
   const position = captureReadingPosition(document.querySelector('.site-footer'));
   assert.equal(position.footerTop, 300);
@@ -56,7 +56,7 @@ test('footer checkbox remains in position when the article grows', () => fixture
   assert.equal(state.scroll, 2400);
 }));
 
-test('a visible footer does not change the scroll strategy for a sidebar toggle', () => fixture(state => {
+test('a visible footer does not change the scroll strategy for a header switch', () => fixture(state => {
   state.scroll = 1800;
   const position = captureReadingPosition();
   assert.equal(position.footerTop, undefined);

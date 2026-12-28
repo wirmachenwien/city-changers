@@ -3,17 +3,20 @@ import assert from 'node:assert/strict';
 import { parseHTML } from 'linkedom';
 import { initLanguageEdition } from '../../src/scripts/language-edition.ts';
 
-async function fixture(simple, query, run) {
-  const { document, window } = parseHTML(`<html><body><main></main><div class="language-edition"><label hidden><input id="test-simple" type="checkbox" data-simple-language data-standard-url="/book/de/02-standard.html" data-simple-url="/book/de-x-einfach/02-simple.html" />Einfache Sprache</label><span data-edition-status></span></div></body></html>`);
-  const input = document.querySelector('input');
-  input.defaultChecked = simple;
-  input.checked = !simple; // Simulate a browser-restored value from before Back.
-  const location = { origin: 'https://example.test', href: `https://example.test/book/${simple ? 'de-x-einfach' : 'de'}/02.html${query}`, search: query };
+async function fixture(run) {
+  const { document, window } = parseHTML(`<html><body><main></main>
+    <details class="head-language"><summary id="head-language-toggle">Languages</summary>
+      <a href="https://example.test/sl/search.html">Slovenščina</a>
+    </details>
+    <select id="foot-language"><option selected value="/search.html">English</option></select>
+  </body></html>`);
+  const select = document.querySelector('select');
+  const location = new URL('https://example.test/de/search.html?query=Straße');
   const globals = { document, window, location,
     KeyboardEvent: class extends window.Event { constructor(type, options) { super(type); this.key = options.key; } } };
   const previous = new Map(Object.keys(globals).map(key => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
   for (const [key, value] of Object.entries(globals)) Object.defineProperty(globalThis, key, { value, configurable: true });
-  try { await run({ document, window, input, location }); }
+  try { await run({ document, window, select, location }); }
   finally {
     for (const [key, descriptor] of previous) {
       if (descriptor) Object.defineProperty(globalThis, key, descriptor);
@@ -22,53 +25,27 @@ async function fixture(simple, query, run) {
   }
 }
 
-for (const simple of [false, true]) {
-  test(`German reading toggle ${simple ? 'disables' : 'enables'} simple language without reloading`, async () => {
-    await fixture(simple, '?query=Straße', async ({ document, window, input, location }) => {
-      const calls = [];
-      let finish;
-      const navigate = (href, options) => { calls.push({ href, options }); return new Promise(resolve => { finish = resolve; }); };
-      initLanguageEdition(navigate);
-      initLanguageEdition(navigate);
-      assert.equal(input.checked, simple, 'URL-rendered state wins over restored form values');
-      assert.equal(document.querySelector('label').hidden, false);
-      input.checked = !simple;
-      input.dispatchEvent(new window.Event('change'));
-      assert.equal(calls.length, 1, 'reinitialization must not double-wire the checkbox');
-      assert.ok(location.href.includes('/02.html'), 'document location is not assigned');
-      const url = new URL(calls[0].href);
-      assert.equal(url.pathname, simple ? '/book/de/02-standard.html' : '/book/de-x-einfach/02-simple.html');
-      assert.equal(url.searchParams.get('query'), 'Straße');
-      assert.equal(calls[0].options.info.readingEdition, true);
-      assert.equal(calls[0].options.sourceElement, input);
-      assert.equal(input.disabled, true);
-      assert.equal(document.querySelector('main').getAttribute('aria-busy'), 'true');
-      finish();
-      await Promise.resolve();
-      assert.equal(input.disabled, false);
-      assert.equal(document.querySelector('main').hasAttribute('aria-busy'), false);
-      window.dispatchEvent(new window.Event('pageshow'));
-      assert.equal(input.checked, simple, 'Back restores the state matching the displayed edition');
-    });
-  });
-}
-
-test('failed client navigation keeps the current text and restores the toggle', async () => {
-  await fixture(false, '', async ({ document, window, input, location }) => {
-    const original = location.href;
-    initLanguageEdition(async () => { throw new Error('Offline'); });
-    input.checked = true;
-    input.dispatchEvent(new window.Event('change'));
-    await Promise.resolve();
-    assert.equal(location.href, original);
-    assert.equal(input.checked, false);
-    assert.equal(input.disabled, false);
-    assert.match(document.querySelector('[data-edition-status]').textContent, /nicht geladen/);
+test('header and native dropdown preserve the query and request reading-position restoration', async () => {
+  await fixture(({ document, window, select }) => {
+    const calls = [];
+    const change = initLanguageEdition(async (href, options) => calls.push({ url: new URL(href), ...options }));
+    const link = document.querySelector('a');
+    const click = ctrlKey => link.dispatchEvent(Object.assign(new window.Event('click', { bubbles: true, cancelable: true }), { button: 0, ctrlKey }));
+    click(true);
+    assert.equal(calls.length, 0);
+    click(false);
+    change(select);
+    assert.deepEqual(calls.map(call => call.url.pathname), ['/sl/search.html', '/search.html']);
+    assert.deepEqual(calls.map(call => call.sourceElement.id), ['head-language-toggle', 'foot-language']);
+    for (const call of calls) {
+      assert.equal(call.url.searchParams.get('query'), 'Straße');
+      assert.equal(call.info.readingEdition, true);
+    }
   });
 });
 
 test('ordinary links and forms opt out of client-side routing', async () => {
-  await fixture(false, '', ({ document, window }) => {
+  await fixture(({ document, window }) => {
     initLanguageEdition(async () => {});
     const link = document.createElement('a'); link.href = '/book/de/03.html';
     const form = document.createElement('form');
@@ -82,7 +59,7 @@ test('ordinary links and forms opt out of client-side routing', async () => {
 
 for (const drawer of [false, true]) {
   test(`client swap restores focus and scroll${drawer ? ', keeping the mobile menu open' : ''}`, async () => {
-    await fixture(false, '', async ({ document, window, input }) => {
+    await fixture(async ({ document, window, select }) => {
       let scrolled;
       Object.defineProperties(window, {
         scrollX: { value: 0, configurable: true },
@@ -98,26 +75,23 @@ for (const drawer of [false, true]) {
         <div class="shell"><main><details><summary>Details</summary>Text</details></main></div>
         <div data-drawer hidden><div class="drawer-inner"></div></div>
         <div data-drawer-backdrop hidden></div><button data-drawer-toggle aria-expanded="false"></button>
-        <label hidden><input id="test-simple" type="checkbox" data-simple-language checked></label>
+        <select id="foot-language"></select>
       </body></html>`).document;
       const details = document.createElement('details'); details.open = true;
       document.querySelector('main').append(details);
       initLanguageEdition(async () => {});
       const before = new window.Event('astro:before-swap');
-      Object.assign(before, { newDocument, sourceElement: input, info: { readingEdition: true } });
+      Object.assign(before, { newDocument, sourceElement: select, info: { readingEdition: true } });
       document.dispatchEvent(before);
       assert.equal(newDocument.documentElement.dataset.theme, 'dark');
       assert.equal(newDocument.querySelector('details').open, true);
       document.body.replaceWith(newDocument.body);
-      const replacement = document.querySelector('input');
-      replacement.defaultChecked = true;
+      const replacement = document.querySelector('select');
       let focused = false;
       replacement.focus = options => { focused = options.preventScroll; };
       document.querySelector('main').getBoundingClientRect = () => ({ bottom: 1500 });
-      initLanguageEdition(async () => {});
       document.dispatchEvent(new window.Event('astro:after-swap'));
       await Promise.resolve();
-      assert.equal(replacement.checked, true);
       assert.equal(focused, true);
       assert.deepEqual(scrolled, { top: 420, left: 0, behavior: 'instant' });
       assert.equal(document.body.classList.contains('drawer-open'), drawer);

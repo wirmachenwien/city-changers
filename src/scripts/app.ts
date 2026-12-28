@@ -27,7 +27,8 @@ import { initSearchFocus } from './search-focus';
 import { initFeedback } from './feedback';
 import { navigate } from 'astro:transitions/client';
 
-// Bundled scripts run once, but each reading-edition swap has a fresh body.
+// Document listeners survive language switches; body controls are replaced.
+const switchLanguage = initLanguageEdition(navigate);
 const enhanced = new WeakSet<HTMLElement>();
 function initPage(): void {
   if (enhanced.has(document.body)) return;
@@ -46,8 +47,7 @@ function initPage(): void {
   initAccordion();
   initCopy();
   initShare();
-  initSelect();
-  initLanguageEdition(navigate);
+  initSelect(switchLanguage);
   initBookmarks();
   initReadingProgress();
   initSearchHighlight();

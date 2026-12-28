@@ -1,5 +1,5 @@
 // Keep page chrome stationary rather than remapping differently sized text
-// sections. Only a toggle used in the footer anchors the footer itself.
+// sections. Only a switch from the footer anchors the footer itself.
 export interface ReadingPosition {
   top: number;
   left: number;

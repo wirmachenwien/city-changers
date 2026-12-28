@@ -66,7 +66,7 @@ const hideFromIndex = noindex || !settings.web.indexing;
 <!doctype html>
 <html lang={lang} dir={htmlDir(lang)} transition:animate="none">
   <head>
-    {(lang === 'de' || lang === 'de-x-einfach') && <ClientRouter fallback="swap" />}
+    <ClientRouter fallback="swap" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content={themeColorLight} />

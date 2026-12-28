@@ -3,21 +3,6 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const read = path => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
 
-test('simple-language toggle uses a quiet ink X with aligned label and full hit target', () => {
-  const source = read('src/components/LanguageMenu.astro');
-  assert.match(source, /language-edition__mark"><Icon name="x"/);
-  assert.doesNotMatch(source, /language-edition__check|<Icon name="check"/);
-  const css = read('src/styles/global.css');
-  const edition = css.match(/\.language-edition\s*\{([^}]+)\}/)[1];
-  assert.match(edition, /font-size: 0\.85rem/);
-  assert.match(edition, /color: var\(--ink-soft\)/);
-  const toggle = css.match(/\.language-edition__toggle\s*\{([^}]+)\}/)[1];
-  assert.match(toggle, /gap: 0\.5rem/);
-  assert.match(toggle, /min-block-size: 2\.75rem/);
-  assert.match(css, /\.language-edition__mark\s*\{[^}]*color: var\(--ink\)/);
-  assert.match(css, /\.language-edition__toggle:has\(input:focus-visible\)\s*\{[^}]*outline: 3px solid var\(--focus\)/);
-});
-
 test('all pebble hover colors come from registered, contrast-checked brand recipes', () => {
   const registry = JSON.parse(read('design/colors.json'));
   for (const token of ['pebble-hover', 'pebble-hover-ink', 'pebble-selected-hover', 'pebble-selected-hover-ink']) assert.ok(registry.tokens[token]);

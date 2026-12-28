@@ -499,71 +499,18 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
   }
 }
 
-.language-controls {
-  --language-icon-size: 1rem;
-  --language-control-gap: 0.3rem;
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0;
-  max-inline-size: 100%;
-}
-
-.language-edition {
-  font-family: var(--font-ui);
-  font-size: 0.85rem;
-  font-weight: 400;
-  color: var(--ink-soft);
-}
-
-.language-edition__toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-block-size: 2.75rem;
-  cursor: pointer;
-  line-height: 1.4;
-}
-
-.language-edition__toggle[hidden] { display: none; }
-.language-edition__toggle:hover { color: var(--ink); }
-.language-edition__toggle:has(input:focus-visible) {
-  outline: 3px solid var(--focus);
-  outline-offset: 3px;
-}
-
-.language-edition__pebble {
-  position: relative;
-  display: inline-grid;
-  place-items: center;
-  inline-size: var(--language-icon-size);
-  block-size: var(--language-icon-size);
-  flex: none;
-  color: var(--ink-soft);
-}
-
-.language-edition__pebble > .icon,
-.language-edition__mark {
-  grid-area: 1 / 1;
-  inline-size: 100%;
-  block-size: 100%;
-}
-
-.language-edition__mark { display: none; color: var(--ink); }
-.language-edition__mark > .icon { display: block; inline-size: 100%; block-size: 100%; }
-.language-edition__toggle:has(input:checked) .language-edition__mark { display: block; }
-
 .lang-menu {
   display: inline-flex;
   align-items: center;
-  gap: var(--language-control-gap);
+  gap: 0.3rem;
+  max-inline-size: 100%;
   font-family: var(--font-ui);
   font-size: 0.91rem;
 }
 
 .lang-menu > .icon {
-  inline-size: var(--language-icon-size);
-  block-size: var(--language-icon-size);
+  inline-size: 1rem;
+  block-size: 1rem;
   flex: none;
   opacity: 0.7;
 }
@@ -698,11 +645,6 @@ a[x-apple-data-detectors]:hover { color: var(--link-hover); }
   .drawer .nav-language .lang-menu {
     display: flex;
     max-inline-size: calc(min(22rem, 85dvw) - 9.25rem);
-  }
-
-  .drawer .nav-language:has(.language-edition) { background: var(--paper); }
-  .drawer:has(.language-edition) .drawer-inner {
-    padding-block-start: calc(max(var(--site-head-height, 5rem), 8.25rem) + env(safe-area-inset-top, 0px));
   }
 
   .site-head .theme-toggle,
@@ -2097,6 +2039,11 @@ html:not(.js-fold) .accordion-content {
   font-weight: 700;
   font-optical-sizing: auto;
   font-variation-settings: var(--fraunces-vars);
+}
+
+/* Keep the original Slovenščina-sized control, including padding and borders. */
+.lang-menu select {
+  inline-size: calc(6em + 3.35rem + 2px);
 }
 
 .lang-menu option,
@@ -3692,7 +3639,6 @@ input[type="search"]::placeholder {
   .share,
   .reading-progress,
   .site-footer .language-switcher,
-  .site-footer .language-controls,
   .site-footer .lang-menu,
   .footer-eu-notice .footer-eu-logo--dark {
     display: none !important;

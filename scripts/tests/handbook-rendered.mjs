@@ -57,37 +57,23 @@ for (const lang of languages) {
     }
   });
 
-  test(`${lang}: language picker separates German reading mode from language choices`, () => {
+  test(`${lang}: every language picker offers the same four same-page targets`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
     const clientRouter = document.querySelector('meta[name="astro-view-transitions-enabled"]');
-    assert.equal(Boolean(clientRouter), lang === 'de' || lang === 'de-x-einfach');
-    if (clientRouter) {
-      assert.equal(document.querySelector('meta[name="astro-view-transitions-fallback"]').getAttribute('content'), 'swap');
-      assert.equal(document.body.dataset.editionPage, 'page/index');
-    }
+    assert.ok(clientRouter);
+    assert.equal(document.querySelector('meta[name="astro-view-transitions-fallback"]').getAttribute('content'), 'swap');
+    assert.equal(document.body.dataset.editionPage, 'page/index');
     const picker = document.querySelector('.head-language');
     assert.deepEqual([...picker.querySelectorAll('a')].map(a => a.getAttribute('hreflang')), languages);
     assert.equal(picker.querySelector('[aria-current]').getAttribute('hreflang'), lang);
     assert.equal(picker.querySelector('[hreflang="de-x-einfach"]').textContent.trim(), 'Deutsch in einfacher Sprache');
-    const controls = [...document.querySelectorAll('.language-controls')];
-    assert.ok(controls.length > 0);
-    for (const control of controls) {
-      const options = [...control.querySelectorAll('option')];
-      assert.equal(options.length, languages.length - 1);
-      assert.ok(options.every(option => !option.textContent.includes('Einfache Sprache')));
-      const toggle = control.querySelector('input[data-simple-language]');
-      if (lang === 'de' || lang === 'de-x-einfach') {
-        assert.ok(toggle);
-        assert.equal(toggle.getAttribute('type'), 'checkbox');
-        assert.equal(toggle.hasAttribute('checked'), lang === 'de-x-einfach');
-        assert.equal(control.querySelector('option[selected]').textContent, 'Deutsch');
-        assert.ok(toggle.closest('label').textContent.includes('Einfache Sprache'));
-        assert.ok(toggle.closest('label').querySelector('svg'));
-        assert.ok(control.querySelector('noscript a'));
-      } else {
-        assert.equal(toggle, null, 'simple German mode only appears for German');
-      }
+    const links = [...picker.querySelectorAll('a')];
+    for (const id of ['foot-language', 'drawer-language']) {
+      const select = document.getElementById(id);
+      const options = [...select.querySelectorAll('option')];
+      assert.deepEqual(options.map(o => [o.value, o.textContent]), links.map(a => [a.getAttribute('href'), a.textContent.trim()]));
+      assert.equal(select.querySelector('option[selected]').value, picker.querySelector('[aria-current]').getAttribute('href'));
     }
   });
 

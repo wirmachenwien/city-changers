@@ -5,7 +5,7 @@ import type { HTMLAttributes } from 'astro/types';
 
 interface Props {
   id: string;
-  options: ({ label: string; selected?: boolean } & ({ href: string; value?: never } | { value: string; href?: never }))[];
+  options: ({ label: string; shortLabel?: string; selected?: boolean } & ({ href: string; value?: never } | { value: string; href?: never }))[];
   selectAttributes?: HTMLAttributes<'select'> & { 'data-speed'?: boolean };
 }
 
@@ -15,9 +15,9 @@ const selected = options.find(option => option.selected) ?? options[0];
 <span class="drawn-select">
   <select id={id} data-select {...selectAttributes}>
     {options.map(option => (
-      <option value={option.value ?? option.href} selected={option.selected || undefined}>{option.label}</option>
+      <option value={option.value ?? option.href} data-short-label={option.shortLabel} selected={option.selected || undefined}>{option.label}</option>
     ))}
   </select>
-  <span class="drawn-select__value" data-select-value aria-hidden="true">{selected?.label ?? ''}</span>
+  <span class="drawn-select__value" data-select-value aria-hidden="true">{selected?.shortLabel ?? selected?.label ?? ''}</span>
   <span class="drawn-select__chevron" aria-hidden="true"><Icon name="chevron-right" /></span>
 </span>

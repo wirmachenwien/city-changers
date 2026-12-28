@@ -1,7 +1,7 @@
 {
   "de-x-einfach": {
     "direction": "ltr",
-    "local-name": "Deutsch · Einfache Sprache",
+    "local-name": "Deutsch in einfacher Sprache",
     "eu-funding": { "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+", "disclaimer": "Die Europäische Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen." },
     "nav": { "breadcrumb": "Dein Weg zur Seite", "menu": "Menü", "next": "Weiter", "previous": "Zurück", "toc": "Inhalt" },
     "input": { "submit": "Absenden", "close": "Schließen" },
