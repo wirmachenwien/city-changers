@@ -2036,9 +2036,14 @@ html:not(.js-fold) .accordion-content {
   font-variation-settings: var(--fraunces-vars);
 }
 
-/* Keep the original Slovenščina-sized control, including padding and borders. */
+/* Allow six times the label font size (0.91rem in the footer, 1rem in
+   the drawer) for Slovenščina, plus padding and borders. */
 .lang-menu select {
-  inline-size: calc(6em + 3.35rem + 2px);
+  inline-size: calc(8.81rem + 2px);
+}
+
+.nav-language .lang-menu select {
+  inline-size: calc(9.35rem + 2px);
 }
 
 .lang-menu option,
