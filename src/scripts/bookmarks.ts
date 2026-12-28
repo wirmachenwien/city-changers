@@ -202,6 +202,7 @@ function collectTargets(prose: HTMLElement): HTMLElement[] {
   for (const child of prose.children) {
     if (!(child instanceof HTMLElement)) continue;
     if (child.hasAttribute('data-bookmark-gutter')) continue;
+    if (child.hasAttribute('data-feedback')) continue;
     const tag = child.tagName;
     if (tag === 'SCRIPT' || tag === 'STYLE') continue;
     if (tag === 'UL' || tag === 'OL' || tag === 'DL') {
@@ -219,6 +220,48 @@ function collectTargets(prose: HTMLElement): HTMLElement[] {
     targets.push(child);
   }
   return targets;
+}
+
+/** Re-find a saved passage by id, falling back to the stored excerpt. */
+function resolveTarget(mark: StoredMark, targets: HTMLElement[]): HTMLElement | null {
+  if (mark.anchor) {
+    const byId = document.getElementById(mark.anchor);
+    if (byId instanceof HTMLElement && targets.includes(byId)) return byId;
+  }
+  if (!mark.excerpt) return null;
+  const head = mark.excerpt.slice(0, 60);
+  for (const target of targets) {
+    const text = collapseText(target.textContent ?? '');
+    if (text.startsWith(head) || (head.length > 20 && text.includes(head))) return target;
+  }
+  return null;
+}
+
+function scrollToPassage(target: HTMLElement): void {
+  requestAnimationFrame(() => {
+    if (!target.isConnected) return;
+    const header = document.querySelector<HTMLElement>('.site-head');
+    const headerHeight = header?.getBoundingClientRect().height ?? 0;
+    const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
+    window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+  });
+}
+
+// LastVisit can point at an id created on desktop, absent from the static HTML.
+function resumeSavedPassage(): void {
+  const anchor = anchorFromUrl(location.hash);
+  if (!anchor.startsWith('bm-') || document.getElementById(anchor)) return;
+  const mark = readMarks().find(item => item.page === location.pathname && item.anchor === anchor);
+  const prose = document.querySelector<HTMLElement>('main [data-prose]');
+  if (!mark || !prose) return;
+  const targets = collectTargets(prose);
+  // Component excerpts can include a localized prefix absent from textContent.
+  const target = resolveTarget(mark, targets) ??
+    targets.find(item => mark.excerpt && excerptFor(item).slice(0, 200) === mark.excerpt);
+  if (!target) return;
+  if (!target.id) target.id = anchor;
+  if (document.fonts?.ready) void document.fonts.ready.then(() => scrollToPassage(target));
+  else scrollToPassage(target);
 }
 
 /** Wire the line-pinning gutter: pending pin follows the pointer, saved
@@ -289,7 +332,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
   function isSavedLine(index: number): boolean {
     const target = targets[index];
     if (!target) return false;
-    return pageMarks().some((mark) => resolveTarget(mark) === target);
+    return pageMarks().some((mark) => resolveTarget(mark, targets) === target);
   }
 
   /** Park the pending pin on a line without highlighting it. */
@@ -303,10 +346,8 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     pendingBtn.title = addLabel;
     pendingBtn.setAttribute('aria-label', excerpt ? `${addLabel}: ${excerpt.slice(0, 80)}` : addLabel);
     if (feedback && feedbackUrl) {
-      // HeyForm already records page_title. Include the passage in that field
-      // so it survives the trip through the feedback chapter.
-      const passage = excerpt && excerpt !== chapterTitle ? ` — ${excerpt.slice(0, 200)}` : '';
-      feedbackUrl.searchParams.set('page_title', chapterTitle + passage);
+      if (excerpt && excerpt !== chapterTitle) feedbackUrl.searchParams.set('page_excerpt', [...excerpt].slice(0, 200).join(''));
+      else feedbackUrl.searchParams.delete('page_excerpt');
       feedback.href = feedbackUrl.href;
       feedback.setAttribute('aria-label', excerpt ? `${feedback.title}: ${excerpt.slice(0, 80)}` : feedback.title);
     }
@@ -338,26 +379,11 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     return best;
   }
 
-  /** Re-find the line a stored mark belongs to (id first, text fallback). */
-  function resolveTarget(mark: StoredMark): HTMLElement | null {
-    if (mark.anchor) {
-      const byId = document.getElementById(mark.anchor);
-      if (byId instanceof HTMLElement && targets.includes(byId)) return byId;
-    }
-    if (!mark.excerpt) return null;
-    const head = mark.excerpt.slice(0, 60);
-    for (const target of targets) {
-      const text = collapseText(target.textContent ?? '');
-      if (text.startsWith(head) || (head.length > 20 && text.includes(head))) return target;
-    }
-    return null;
-  }
-
   function positionSaved(): void {
     for (const pin of gutterEl.querySelectorAll<HTMLElement>('[data-bookmark-saved]')) {
       const url = pin.dataset.bookmarkSaved;
       const mark = pageMarks().find((entry) => entry.url === url);
-      const target = mark ? resolveTarget(mark) : null;
+      const target = mark ? resolveTarget(mark, targets) : null;
       if (mark && target) placePin(pin, target);
       else pin.remove();
     }
@@ -367,7 +393,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     gutterEl.querySelectorAll('[data-bookmark-saved]').forEach((node) => node.remove());
     const icon = pendingBtn.querySelector('svg');
     for (const mark of pageMarks()) {
-      const target = resolveTarget(mark);
+      const target = resolveTarget(mark, targets);
       // Adopt the found line so future lookups are exact.
       if (target && !target.id && mark.anchor) target.id = mark.anchor;
       if (!target) continue;
@@ -416,12 +442,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     const target = document.getElementById(anchor);
     if (!(target instanceof HTMLElement)) return;
     setHighlight(null);
-    requestAnimationFrame(() => {
-      const header = document.querySelector<HTMLElement>('.site-head');
-      const headerHeight = header?.getBoundingClientRect().height ?? 0;
-      const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
-      window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
-    });
+    scrollToPassage(target);
   }
 
   function scrollToCurrentHash(): void {
@@ -439,7 +460,14 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     return x >= pinLeft - STRIP_MARGIN && x <= pinLeft + pinWidth + STRIP_MARGIN;
   }
 
+  let aimFrame: number | null = null;
+  function cancelAimFrame(): void {
+    if (aimFrame !== null) cancelAnimationFrame(aimFrame);
+    aimFrame = null;
+  }
+
   function setAiming(on: boolean): void {
+    if (!on) cancelAimFrame();
     aiming = on;
     const active = on || pendingBtn.matches(':focus-visible') ||
       (feedback === document.activeElement && feedback?.matches(':focus-visible'));
@@ -447,23 +475,24 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     if (!active) setHighlight(null);
   }
 
-  let scheduled = false;
   let lastY = 0;
   articleEl.addEventListener('mousemove', (event) => {
     if (mobile.matches) return;
     // Crossing from bookmark to feedback (including the gap) must not
     // retarget the next paragraph, even if the current one is a single line.
-    if (aiming && actionStack.contains(event.target as Node)) return;
+    if (aiming && actionStack.contains(event.target as Node)) {
+      cancelAimFrame();
+      return;
+    }
     if (!inStrip(event.clientX)) {
       setAiming(false);
       return;
     }
     setAiming(true);
     lastY = event.clientY;
-    if (scheduled) return;
-    scheduled = true;
-    requestAnimationFrame(() => {
-      scheduled = false;
+    if (aimFrame !== null) return;
+    aimFrame = requestAnimationFrame(() => {
+      aimFrame = null;
       if (!aiming) return;
       const index = nearestIndex(lastY);
       if (index !== null) showPending(index);
@@ -479,6 +508,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     else if (event.key === 'Home') next = 0;
     else if (event.key === 'End') next = targets.length - 1;
     if (next !== null) {
+      cancelAimFrame();
       event.preventDefault();
       showPending(next);
     }
@@ -538,6 +568,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
 
   mobile.addEventListener('change', () => {
     if (mobile.matches) {
+      cancelAimFrame();
       aiming = false;
       pendingBtn.classList.remove('is-active');
       setHighlight(null);
@@ -655,6 +686,8 @@ export function initBookmarks(): void {
     initBookmarkGutter(mobile);
     renderBookmarkLists();
   }
-  if (mobile.matches) mobile.addEventListener('change', enableDesktopBookmarks, { once: true });
-  else enableDesktopBookmarks();
+  if (mobile.matches) {
+    resumeSavedPassage();
+    mobile.addEventListener('change', enableDesktopBookmarks, { once: true });
+  } else enableDesktopBookmarks();
 }

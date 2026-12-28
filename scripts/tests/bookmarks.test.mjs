@@ -11,7 +11,7 @@ const script = ts.transpileModule(readFileSync(new URL('../../src/scripts/bookma
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
 }).outputText;
 
-function environment({ hash = '', touch = false } = {}) {
+function environment({ hash = '', touch = false, generated = false } = {}) {
   const { document, HTMLElement, Event } = parseHTML(`<html lang="en"><body>
     <main><h1>Chapter</h1><div data-bookmark-gutter><div class="bookmark-actions">
       <button data-bookmark-add><svg></svg></button>
@@ -20,8 +20,10 @@ function environment({ hash = '', touch = false } = {}) {
     <div data-prose><p id="first">First paragraph</p><p id="second">Second paragraph</p></div></main>
     <aside data-bookmark-nav><ul data-bookmark-list></ul></aside></body></html>`);
   const path = '/book/02-superblocks.html';
+  const anchor = generated ? 'bm-test-1' : 'first';
+  if (generated) document.getElementById('first').removeAttribute('id');
   const storage = new Map([['toolbox.bookmarks', JSON.stringify([
-    { page: path, url: `${path}#first`, anchor: 'first', title: 'Chapter', excerpt: 'First paragraph' },
+    { page: path, url: `${path}#${anchor}`, anchor, title: 'Chapter', excerpt: 'First paragraph' },
   ])]]);
   const localStorage = { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) };
   const location = { pathname: path, hash, href: `https://example.org${path}${hash}` };
@@ -34,7 +36,7 @@ function environment({ hash = '', touch = false } = {}) {
     addEventListener: (name, handler) => windowEvents.set(name, handler),
   };
   HTMLElement.prototype.getBoundingClientRect = function () {
-    const top = this.id === 'first' ? 100 : this.id === 'second' ? 200 : 0;
+    const top = this.id === anchor ? 100 : this.id === 'second' ? 200 : 0;
     const width = this.hasAttribute('data-prose') ? 700 : 900;
     return { top, bottom: top + 80, left: 0, right: width, width, height: 80 };
   };
@@ -54,6 +56,14 @@ function environment({ hash = '', touch = false } = {}) {
       bookmarkExcerpt: element => element.textContent.trim(), plainBookmarkText: value => value,
     },
   };
+  const frames = new Map();
+  let frameId = 0;
+  function flush() {
+    for (const [id, callback] of frames) {
+      frames.delete(id);
+      callback();
+    }
+  }
   runInNewContext(script, {
     exports, require: name => {
       assert.ok(name in imports, `Unexpected import: ${name}`);
@@ -62,15 +72,18 @@ function environment({ hash = '', touch = false } = {}) {
     document, HTMLElement, window, location, localStorage,
     sessionStorage: { getItem: () => null },
     getComputedStyle: () => ({ direction: 'ltr' }),
-    requestAnimationFrame: callback => callback(),
+    requestAnimationFrame: callback => { frames.set(++frameId, callback); return frameId; },
+    cancelAnimationFrame: id => frames.delete(id),
     CustomEvent: Event, URL,
     history: { pushState: (_state, _title, url) => { location.hash = new URL(url, 'https://example.org').hash; } },
   });
   exports.initBookmarks();
-  function event(target, type, properties = {}) {
+  flush();
+  function event(target, type, properties = {}, delayed = false) {
     const event = new Event(type, { bubbles: true, cancelable: true });
     Object.assign(event, properties);
     target.dispatchEvent(event);
+    if (!delayed) flush();
   }
   return {
     document, pending, scrolls, event,
@@ -132,16 +145,26 @@ test('mobile taps do not activate the gutter or render stored bookmarks', () => 
   assert.equal(env.document.querySelector('[data-bookmark-list] a'), null);
 });
 
-test('moving across the action stack keeps feedback attached to the selected passage', () => {
+test('mobile resume restores a generated anchor without rendering pins or highlighting', () => {
+  const env = environment({ hash: '#bm-test-1', touch: true, generated: true });
+  assert.equal(env.document.getElementById('bm-test-1').textContent, 'First paragraph');
+  assert.equal(env.scrolls[0].top, 84);
+  assert.equal(env.pins(), 0);
+  assert.equal(env.highlighted(), 0);
+});
+
+test('moving across the action stack cancels a queued frame and keeps the selected passage', () => {
   const env = environment();
   const link = env.document.querySelector('[data-bookmark-feedback]');
   env.move(720, 110);
+  env.event(env.document.querySelector('main'), 'mousemove', { clientX: 720, clientY: 210 }, true);
   env.event(link.parentElement, 'mousemove', { clientX: 720, clientY: 195 });
   env.event(link, 'mousemove', { clientX: 720, clientY: 210 });
-  assert.equal(new URL(link.href).searchParams.get('page_title'), 'Chapter — First paragraph');
+  assert.equal(new URL(link.href).searchParams.get('page_title'), 'Chapter');
+  assert.equal(new URL(link.href).searchParams.get('page_excerpt'), 'First paragraph');
   assert.ok(env.document.getElementById('first').classList.contains('is-bookmark-target'));
   env.event(link, 'keydown', { key: 'ArrowDown' });
-  assert.equal(new URL(link.href).searchParams.get('page_title'), 'Chapter — Second paragraph');
+  assert.equal(new URL(link.href).searchParams.get('page_excerpt'), 'Second paragraph');
   assert.equal(env.pins(), 1);
 });
 
