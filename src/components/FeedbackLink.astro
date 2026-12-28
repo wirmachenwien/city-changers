@@ -8,16 +8,24 @@ interface Props {
   lang: Language;
   pageUrl: string;
   pageTitle: string;
+  gutter?: boolean;
 }
 
-const { lang, pageUrl, pageTitle } = Astro.props;
+const { lang, pageUrl, pageTitle, gutter = false } = Astro.props;
 const form = feedbackForms[lang];
 const chapter = bookUrl(lang, 'feedback');
 ---
 {form && pageUrl !== chapter && (
-  <a class="feedback-link" href={`${chapter}?${feedbackParams(canonical(pageUrl), pageTitle)}`} data-pagefind-ignore>
+  <a
+    class={gutter ? 'bookmark-pin is-pending' : 'feedback-link'}
+    href={`${chapter}?${feedbackParams(canonical(pageUrl), pageTitle)}`}
+    data-bookmark-feedback={gutter || undefined}
+    title={gutter ? form.label : undefined}
+    aria-label={gutter ? form.label : undefined}
+    data-pagefind-ignore
+  >
     <Icon name="feedback" />
-    <span>{form.label}</span>
+    {!gutter && <span>{form.label}</span>}
   </a>
 )}
 

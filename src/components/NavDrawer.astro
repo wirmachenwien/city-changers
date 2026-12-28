@@ -1,12 +1,7 @@
 ---
-// Slide-over navigation: project links plus the expandable book index,
-// with the personal bookmark list directly after the main section
-// (same position as the desktop sidebar). The list itself is rendered
-// client-side from localStorage when marks exist (see bookmarks.ts, which
-// fills every [data-bookmark-list] on the page, sidebar and drawer alike).
-import { combinedNav, type NavLink } from '../lib/nav';
+// Mobile navigation: project links and the book index.
+import { combinedNav } from '../lib/nav';
 import { t } from '../lib/i18n';
-import { settings } from '../data/settings';
 import type { Language } from '../data/locales';
 import Icon from './Icon.astro';
 import ThemeToggle from './ThemeToggle.astro';
@@ -20,64 +15,23 @@ interface Props {
   file: string;
 }
 
-interface LinkSection {
-  kind: 'links';
-  heading: string | null;
-  links: NavLink[];
-}
-
-interface BookmarkSection {
-  kind: 'bookmarks';
-}
-
-type Section = LinkSection | BookmarkSection;
-
 const { lang, currentUrl, kind, file } = Astro.props;
 const { project: projectLinks, book, position } = await combinedNav(lang, currentUrl);
 
 // Project and book links render as one continuous
 // list so there is no gap between Start and Contents.
-const mainLinks: NavLink[] =
+const mainLinks =
   position === 'before' ? [...projectLinks, ...book] : [...book, ...projectLinks];
-const mainSection: LinkSection = { kind: 'links', heading: null, links: mainLinks };
-const bookmarkSection: BookmarkSection = { kind: 'bookmarks' };
-
-const sections: Section[] = [mainSection];
-// The bookmark list always sits directly after the main section.
-if (settings.web.bookmarks.enabled) {
-  sections.splice(sections.indexOf(mainSection) + 1, 0, bookmarkSection);
-}
-
-const bookmarkHeading = t(lang, 'bookmarks.bookmarks', 'Bookmarks');
-const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
 const closeLabel = t(lang, 'input.close', 'Close');
 ---
 <div class="drawer" data-drawer role="dialog" aria-modal="true" aria-label={t(lang, 'nav.menu', 'Menu')} tabindex="-1" hidden>
   <div class="drawer-inner">
-    {sections.map(
-      (section) =>
-        section.kind === 'bookmarks' ? (
-          <section class="nav-section" data-bookmark-nav hidden>
-            <h2>{bookmarkHeading}</h2>
-            <ul
-              class="nav-list bookmark-list"
-              data-bookmark-list
-              data-lang={lang}
-              data-delete-label={deleteLabel}
-            />
-          </section>
-        ) : (
-          section.links.length > 0 && (
-            <section class="nav-section">
-              <div class="nav-language">
-                <LanguageMenu {lang} {kind} {file} id="drawer-language" />
-              </div>
-              {section.heading && <h2>{section.heading}</h2>}
-              <ChapterNavLinks links={section.links} />
-            </section>
-          )
-        ),
-    )}
+    <section class="nav-section">
+      <div class="nav-language">
+        <LanguageMenu {lang} {kind} {file} id="drawer-language" />
+      </div>
+      <ChapterNavLinks links={mainLinks} />
+    </section>
   </div>
   <ThemeToggle lang={lang} float />
 </div>

@@ -13,7 +13,10 @@ const script = ts.transpileModule(readFileSync(new URL('../../src/scripts/bookma
 
 function environment({ hash = '', touch = false } = {}) {
   const { document, HTMLElement, Event } = parseHTML(`<html lang="en"><body>
-    <main><h1>Chapter</h1><div data-bookmark-gutter><button data-bookmark-add><svg></svg></button></div>
+    <main><h1>Chapter</h1><div data-bookmark-gutter><div class="bookmark-actions">
+      <button data-bookmark-add><svg></svg></button>
+      <a data-bookmark-feedback title="Feedback geben" href="/book/de/feedback.html?page_title=Chapter"></a>
+    </div></div>
     <div data-prose><p id="first">First paragraph</p><p id="second">Second paragraph</p></div></main>
     <aside data-bookmark-nav><ul data-bookmark-list></ul></aside></body></html>`);
   const path = '/book/02-superblocks.html';
@@ -21,13 +24,13 @@ function environment({ hash = '', touch = false } = {}) {
     { page: path, url: `${path}#first`, anchor: 'first', title: 'Chapter', excerpt: 'First paragraph' },
   ])]]);
   const localStorage = { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) };
-  const location = { pathname: path, hash };
+  const location = { pathname: path, hash, href: `https://example.org${path}${hash}` };
   const scrolls = [];
   const windowEvents = new Map();
   const window = {
     scrollY: 0,
     scrollTo: value => scrolls.push(value),
-    matchMedia: () => ({ matches: touch }),
+    matchMedia: () => ({ matches: touch, addEventListener() {}, removeEventListener() {} }),
     addEventListener: (name, handler) => windowEvents.set(name, handler),
   };
   HTMLElement.prototype.getBoundingClientRect = function () {
@@ -119,16 +122,27 @@ test('saving keeps the pin, but mouse focus does not latch the highlight', () =>
   assert.equal(env.highlighted(), 0);
 });
 
-test('touch save clears selection feedback without removing the saved pin', () => {
+test('mobile taps do not activate the gutter or render stored bookmarks', () => {
   const env = environment({ touch: true });
   env.event(env.document.getElementById('second'), 'click');
-  assert.equal(env.pending.classList.contains('is-active'), true);
-  assert.equal(env.highlighted(), 1);
-  env.focus();
-  env.event(env.pending, 'click');
+  env.move(720, 210);
   assert.equal(env.pending.classList.contains('is-active'), false);
   assert.equal(env.highlighted(), 0);
-  assert.equal(env.pins(), 2);
+  assert.equal(env.pins(), 0);
+  assert.equal(env.document.querySelector('[data-bookmark-list] a'), null);
+});
+
+test('moving across the action stack keeps feedback attached to the selected passage', () => {
+  const env = environment();
+  const link = env.document.querySelector('[data-bookmark-feedback]');
+  env.move(720, 110);
+  env.event(link.parentElement, 'mousemove', { clientX: 720, clientY: 195 });
+  env.event(link, 'mousemove', { clientX: 720, clientY: 210 });
+  assert.equal(new URL(link.href).searchParams.get('page_title'), 'Chapter — First paragraph');
+  assert.ok(env.document.getElementById('first').classList.contains('is-bookmark-target'));
+  env.event(link, 'keydown', { key: 'ArrowDown' });
+  assert.equal(new URL(link.href).searchParams.get('page_title'), 'Chapter — Second paragraph');
+  assert.equal(env.pins(), 1);
 });
 
 test('keyboard aiming still highlights the focused line and clears on blur', () => {
