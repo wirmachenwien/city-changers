@@ -65,7 +65,8 @@ for (const lang of languages) {
     for (const m of matches) {
       if (!lookup(m[0])) fail(`${lang}/${file}: no definition for surface form "${m[0]}"`);
     }
-    if (file !== 'glossary.mdx' && matches.length === 0) {
+    // The glossary and feedback page are reference/contact material, not lessons.
+    if (file !== 'glossary.mdx' && file !== 'feedback.mdx' && matches.length === 0) {
       fail(`${lang}/${file}: zero term matches`);
     }
     total += matches.length;

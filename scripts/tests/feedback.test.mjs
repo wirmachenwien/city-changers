@@ -7,7 +7,8 @@ import { feedbackForms, feedbackUrl } from '../../src/lib/feedback.ts';
 import { initFeedback } from '../../src/scripts/feedback.ts';
 import { chapterUrlSlug } from '../../src/lib/chapter-slug.ts';
 import { smartQuotes } from '../../src/lib/smart-quotes.ts';
-import { defaultLang } from '../../handbook.config.ts';
+import { defaultLang, languages } from '../../handbook.config.ts';
+import { pageUrl, bookUrl } from '../../src/lib/site.ts';
 
 const read = (path) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
 
@@ -40,8 +41,9 @@ function assertFeedbackLink(link, expectedUrl, expectedTitle) {
   assert.ok(link, 'feedback link exists');
   assert.ok(link.querySelector('svg.icon'), 'feedback link includes its icon');
   assert.equal(link.textContent.trim(), 'Feedback geben');
-  const url = new URL(link.getAttribute('href'));
-  assert.equal(`${url.origin}${url.pathname}`, feedbackForms.de.url);
+  const url = new URL(link.getAttribute('href'), expectedUrl);
+  assert.equal(url.origin, new URL(expectedUrl).origin);
+  assert.ok(url.pathname.endsWith(`/book/${link.ownerDocument.documentElement.lang}/feedback.html`));
   assert.equal(url.searchParams.get('page_url'), expectedUrl);
   assert.equal(url.searchParams.get('page_title'), expectedTitle);
   assert.equal(url.searchParams.get('source'), 'toolbox');
@@ -97,6 +99,15 @@ test('form loads immediately, once per page, using canonical page_url without qu
     assert.equal(fallbackUrl.searchParams.get('page_url'), `${window.location.origin}${window.location.pathname}`);
     assert.equal(fallbackUrl.searchParams.get('page_title'), 'Straßen & Plätze');
     assert.equal(fallbackUrl.searchParams.get('source'), 'toolbox');
+
+    // A chapter-end shortcut carries the original page through the feedback chapter.
+    const source = 'https://toolbox.wirmachen.wien/book/de/glossary.html';
+    window.location.href = feedbackUrl('https://toolbox.wirmachen.wien/book/de/feedback.html', source, '7. Glossar');
+    document.body.innerHTML = markup;
+    initFeedback();
+    const fromChapter = new URL(document.querySelector('iframe').src);
+    assert.equal(fromChapter.searchParams.get('page_url'), source);
+    assert.equal(fromChapter.searchParams.get('page_title'), '7. Glossar');
   } finally {
     for (const [key, value] of Object.entries(previous)) {
       if (value === undefined) delete globalThis[key];
@@ -106,33 +117,46 @@ test('form loads immediately, once per page, using canonical page_url without qu
 });
 
 for (const lang of ['de', 'de-x-einfach']) {
-  test(`${lang}: rendered homepage embed and feedback links use canonical page URL and title`, () => {
+  test(`${lang}: homepage links to chapter eight without embedding the form`, () => {
     const document = loadPage(homePath(lang));
     const canonicalHref = document.querySelector('link[rel="canonical"]').getAttribute('href');
     const sourceLang = lang === 'de-x-einfach' ? 'de-x-einfach' : 'de';
     const expectedTitle = smartQuotes(frontmatterTitle(`src/content/pages/${sourceLang}/index.mdx`), lang);
     assert.ok(expectedTitle && expectedTitle !== 'index');
 
-    const feedback = document.querySelector('.feedback[data-feedback]');
-    assert.ok(feedback, 'homepage embed container exists');
+    assert.equal(document.querySelector('[data-feedback-embed]'), null);
+    assertFeedbackLink(document.querySelector('.footer-controls .lang-menu + a.feedback-link'), canonicalHref, expectedTitle);
+    for (const selector of ['.side-nav', '.drawer']) {
+      const links = document.querySelectorAll(`${selector} a[href$="/feedback.html"]`);
+      assert.equal(links.length, 1);
+      assert.equal(links[0].querySelector('.nav-chapter__number').textContent, '8');
+    }
+  });
+
+  test(`${lang}: chapter eight links to translated feedback or the selected language's homepage`, () => {
+    const document = loadPage(bookPath(lang, 'feedback'));
+    const canonicalHref = document.querySelector('link[rel="canonical"]').getAttribute('href');
+    assert.equal(document.querySelector('h1').textContent.trim(), '8. Feedback geben');
+    assert.ok(document.querySelector('.feedback-intro a[href="mailto:info@wirmachen.wien"]'));
+    const targets = languages.map(code => feedbackForms[code] ? bookUrl(code, 'feedback') : pageUrl(code, 'index'));
+    assert.deepEqual([...document.querySelectorAll('.head-language a')].map(a => a.getAttribute('href')), targets);
+    for (const id of ['drawer-language', 'foot-language']) {
+      assert.deepEqual([...document.getElementById(id).options].map(option => option.value), targets);
+    }
+    assert.deepEqual([...document.querySelectorAll('head link[hreflang]')].map(a => a.getAttribute('hreflang')), ['de', 'de-x-einfach', 'x-default']);
+    assert.equal(document.querySelectorAll('[data-feedback-embed]').length, 1);
+    const feedback = document.querySelector('.feedback-intro + .feedback[data-feedback]');
+    assert.ok(feedback);
     assert.ok(feedback.classList.contains('feedback') && feedback.classList.contains('shape'));
     assert.equal(feedback.querySelectorAll('a').length, 0);
 
     const embed = feedback.querySelector('[data-feedback-embed]');
     assert.equal(embed.getAttribute('data-form-url'), feedbackForms[lang].url);
     assert.equal(embed.getAttribute('data-page-url'), canonicalHref);
-    assert.equal(embed.getAttribute('data-page-title'), expectedTitle);
+    assert.equal(embed.getAttribute('data-page-title'), '8. Feedback geben');
     assert.equal(embed.getAttribute('data-form-title'), 'Feedback geben');
 
-    assert.equal(document.querySelectorAll('main a.feedback-link').length, 0);
-    assertFeedbackLink(document.querySelector('.footer-controls .lang-menu + a.feedback-link'), canonicalHref, expectedTitle);
-    assertFeedbackLink(document.querySelector('.side-nav .nav-feedback a.feedback-link'), canonicalHref, expectedTitle);
-    assertFeedbackLink(document.querySelector('.drawer .nav-feedback a.feedback-link'), canonicalHref, expectedTitle);
-
-    const sideSection = document.querySelector('.side-nav > .nav-section');
-    const chapters = sideSection.querySelector('.nav-list--chapters');
-    const sideFeedback = sideSection.querySelector('.nav-feedback');
-    assert.ok(chapters.compareDocumentPosition(sideFeedback) & 4, 'sidebar feedback follows chapters');
+    assert.equal(document.querySelectorAll('a.feedback-link').length, 0);
   });
 
   test(`${lang}: rendered chapter feedback links include chapter title and appear after prose`, () => {
@@ -147,11 +171,9 @@ for (const lang of ['de', 'de-x-einfach']) {
     assert.ok(prose.compareDocumentPosition(mainLink) & 4, 'chapter link appears after prose');
     assertFeedbackLink(mainLink, canonicalHref, chapter.title);
     assertFeedbackLink(document.querySelector('.site-footer a.feedback-link'), canonicalHref, chapter.title);
-    assertFeedbackLink(document.querySelector('.side-nav .nav-feedback a.feedback-link'), canonicalHref, chapter.title);
-    assertFeedbackLink(document.querySelector('.drawer .nav-feedback a.feedback-link'), canonicalHref, chapter.title);
   });
 
-  test(`${lang}: rendered contents page omits chapter-end link while keeping footer, sidebar, and drawer links`, () => {
+  test(`${lang}: contents lists feedback as a chapter and keeps its footer shortcut`, () => {
     const document = loadPage(bookPath(lang, 'contents'));
     const canonicalHref = document.querySelector('link[rel="canonical"]').getAttribute('href');
     const expectedTitle = document.querySelector('h1').textContent.trim();
@@ -160,8 +182,7 @@ for (const lang of ['de', 'de-x-einfach']) {
     assert.equal(document.querySelectorAll('.feedback[data-feedback]').length, 0);
     assert.equal(document.querySelectorAll('main a.feedback-link').length, 0);
     assertFeedbackLink(document.querySelector('.site-footer a.feedback-link'), canonicalHref, expectedTitle);
-    assertFeedbackLink(document.querySelector('.side-nav .nav-feedback a.feedback-link'), canonicalHref, expectedTitle);
-    assertFeedbackLink(document.querySelector('.drawer .nav-feedback a.feedback-link'), canonicalHref, expectedTitle);
+    assert.ok(document.querySelector('main a[href$="/feedback.html"]'));
   });
 }
 

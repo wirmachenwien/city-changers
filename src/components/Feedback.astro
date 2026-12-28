@@ -18,6 +18,11 @@ const form = feedbackForms[lang];
 )}
 
 <style>
+  /* The chapter's email paragraph doubles as a print and no-script fallback. */
+  @media screen {
+    :global(.feedback-intro:has(+ .feedback iframe) > p:has(a[href^="mailto:"])) { display: none; }
+    .feedback:not(:has(iframe)) { display: none; }
+  }
   .feedback {
     --drawn-stroke: var(--line);
     min-inline-size: 0;

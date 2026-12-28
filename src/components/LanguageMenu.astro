@@ -1,7 +1,7 @@
 ---
  // Compact language dropdown for navigation and footer: globe icon plus a native
  // select that navigates on change (wired by the shared select enhancer).
-import { alternates } from '../lib/alternates';
+import { languageTargets } from '../lib/alternates';
 import { locales } from '../data/locales';
 import { t } from '../lib/i18n';
 import type { Language } from '../data/locales';
@@ -16,7 +16,7 @@ interface Props {
 }
 
 const { lang, kind, file, id = 'language-select' } = Astro.props;
-const targets = await alternates(kind, file);
+const targets = await languageTargets(kind, file);
 const languageLabel = t(lang, 'controls.language-select', 'Select language');
 const options = targets.map(target => ({
   href: target.url,

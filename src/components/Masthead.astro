@@ -7,7 +7,7 @@ import { projectText, t } from '../lib/i18n';
 import { smartQuotes } from '../lib/smart-quotes';
 import { withBase, DEFAULT_LANG } from '../lib/site';
 import { locales, type Language } from '../data/locales';
-import { alternates } from '../lib/alternates';
+import { languageTargets } from '../lib/alternates';
 import Icon from './Icon.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import BrandLogo from './BrandLogo.astro';
@@ -20,7 +20,7 @@ interface Props {
 }
 
 const { lang, kind, file } = Astro.props;
-const targets = await alternates(kind, file);
+const targets = await languageTargets(kind, file);
 const text = projectText(lang);
 const searchParam = settings.web.search.param;
 const homeLabel = nav[lang].find(item => item.file === 'index')?.label;

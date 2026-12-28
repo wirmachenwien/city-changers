@@ -909,11 +909,6 @@ body.drawer-open {
   margin-block-start: var(--nav-chapter-group-gap);
 }
 
-.nav-feedback {
-  margin-block-start: var(--nav-chapter-group-gap, 1rem);
-  padding-inline-start: 0.6rem;
-}
-
 @media (min-width: 60rem) {
   .side-nav[data-scroll-toc] {
     position: sticky;

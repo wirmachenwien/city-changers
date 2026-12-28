@@ -1,7 +1,7 @@
 ---
 import type { Language } from '../data/locales';
-import { feedbackForms, feedbackUrl } from '../lib/feedback';
-import { canonical } from '../lib/site';
+import { feedbackForms, feedbackParams } from '../lib/feedback';
+import { bookUrl, canonical } from '../lib/site';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -12,9 +12,10 @@ interface Props {
 
 const { lang, pageUrl, pageTitle } = Astro.props;
 const form = feedbackForms[lang];
+const chapter = bookUrl(lang, 'feedback');
 ---
-{form && (
-  <a class="feedback-link" href={feedbackUrl(form.url, canonical(pageUrl), pageTitle)} data-pagefind-ignore>
+{form && pageUrl !== chapter && (
+  <a class="feedback-link" href={`${chapter}?${feedbackParams(canonical(pageUrl), pageTitle)}`} data-pagefind-ignore>
     <Icon name="feedback" />
     <span>{form.label}</span>
   </a>

@@ -7,7 +7,8 @@ import '../styles/drawn-baseline.css';
 import '../styles/text-link-underlines.css';
 import { settings } from '../data/settings';
 import { projectText, t, htmlDir } from '../lib/i18n';
-import { canonical, LANGUAGES, withBase } from '../lib/site';
+import { canonical, withBase } from '../lib/site';
+import { availableLanguages } from '../lib/alternates';
 import { formatPageTitles, ogAlternateLocales, ogLocale } from '../lib/meta';
 import { smartQuotes } from '../lib/smart-quotes';
 import type { Language } from '../data/locales';
@@ -57,7 +58,7 @@ const projectName = smartQuotes(text.name, lang);
 const { fullTitle, ogTitle } = formatPageTitles(displayTitle, projectName, settings.web.titleDivider);
 const metaDescription = smartQuotes(description || text.description, lang);
 const currentOgLocale = ogLocale(lang);
-const alternateOgLocales = hreflang ? ogAlternateLocales(lang, LANGUAGES) : [];
+const alternateOgLocales = hreflang ? ogAlternateLocales(lang, availableLanguages(kind, file)) : [];
 // The shared og-image PNG renders the English wordmark ("Toolbox for City Changers").
 const ogImageAlt = smartQuotes(projectText('en').name, lang);
 const hideFromIndex = noindex || !settings.web.indexing;
@@ -113,7 +114,7 @@ const hideFromIndex = noindex || !settings.web.indexing;
     <div class="page-canvas">
       <a class="skip-link" href="#main">{t(lang, 'nav.toc', 'Contents')}</a>
       <Masthead {lang} {kind} {file} />
-      <NavDrawer lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />
+      <NavDrawer {lang} {kind} {file} {currentUrl} />
       <div class="shell">
         <div class="main-grid">
           {sidebarToc ? (
@@ -122,7 +123,7 @@ const hideFromIndex = noindex || !settings.web.indexing;
                 <ul class="nav-list" />
               </section>
             </nav>
-          ) : <SideNav {lang} currentUrl={currentUrl} pageTitle={displayTitle} />}
+          ) : <SideNav {lang} {currentUrl} />}
           <main id="main" class="article" data-pagefind-body={noindex ? undefined : ''}>
             <slot />
           </main>

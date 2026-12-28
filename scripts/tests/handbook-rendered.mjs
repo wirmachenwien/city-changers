@@ -104,25 +104,30 @@ for (const lang of languages) {
     }
   });
 
-  test(`${lang}: glossary is chapter seven and the final reading-order entry`, () => {
+  test(`${lang}: chapter seven leads to feedback only in the German editions`, () => {
+    const feedback = lang === 'de' || lang === 'de-x-einfach';
     const work = JSON.parse(read('src/data/works.json'))[lang];
     assert.deepEqual(work.chapters.filter(chapter => chapter.web !== false).map(chapter => chapter.file),
-      ['contents', '01', '02', '03', '04', '05', '06', 'glossary']);
+      ['contents', '01', '02', '03', '04', '05', '06', 'glossary', ...(feedback ? ['feedback'] : [])]);
     const glossary = page(lang, 'glossary');
     assert.match(glossary.querySelector('h1').textContent, /^7\. /);
     const navigation = glossary.ownerDocument.querySelector('.side-nav .nav-list--chapters');
     assert.deepEqual([...navigation.querySelectorAll('.nav-chapter__number')].map(node => node.textContent),
-      ['1', '2', '3', '4', '5', '6', '7']);
-    assert.ok(navigation.lastElementChild.querySelector('a').getAttribute('href').endsWith('/glossary.html'));
+      ['1', '2', '3', '4', '5', '6', '7', ...(feedback ? ['8'] : [])]);
+    assert.ok(navigation.lastElementChild.querySelector('a').getAttribute('href').endsWith(feedback ? '/feedback.html' : '/glossary.html'));
     assert.ok(page(lang, '06').querySelector('.pagination a[rel="next"]').getAttribute('href').endsWith('/glossary.html'));
-    assert.equal(glossary.querySelector('.pagination a[rel="next"]'), null);
+    const next = glossary.querySelector('.pagination a[rel="next"]');
+    if (feedback) {
+      assert.ok(next.getAttribute('href').endsWith('/feedback.html'));
+      assert.equal(page(lang, 'feedback').querySelector('.pagination a[rel="next"]'), null);
+    } else assert.equal(next, null);
     assert.match(glossary.querySelector('.pagination a[rel="prev"]').getAttribute('href'), /\/06-/);
   });
 
   test(`${lang}: handbook has no duplicate headings or published editorial placeholders`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const pages = [parseHTML(read(`dist/${home}`)).document.querySelector('main'),
-      ...sourceChapters.map(chapter => page(lang, chapter))];
+      ...chapters(lang).map(chapter => page(lang, chapter))];
     for (const main of pages) {
       assert.equal(main.querySelectorAll('h1').length, 1, 'each page needs a real title');
       const headings = [...main.querySelectorAll('h1, h2, h3')].map(node => node.textContent.trim().replace(/[.?!]$/, ''));
@@ -164,7 +169,7 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
   // the other translations continue to track the English editorial source.
   const editorialSource = lang === 'de-x-einfach' ? 'de' : SOURCE_LANG;
   test(`${lang}: every English source chapter has a translation`, () => {
-    assert.deepEqual(chapters(lang), sourceChapters);
+    assert.deepEqual(chapters(lang).filter(file => file !== 'feedback'), sourceChapters);
   });
 
   test(`${lang}: updated chapters retain ${editorialSource} section and interactive component coverage`, () => {

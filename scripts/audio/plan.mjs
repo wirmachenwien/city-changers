@@ -77,7 +77,7 @@ export function makePlan() {
   const chapters = [];
   // Text editions do not automatically opt in to narration.
   const audioLanguages = languages.filter(lang => Object.hasOwn(config.voices, lang));
-  for (const lang of audioLanguages) for (const chapter of works[lang].chapters.filter(c => c.web !== false && c.file !== 'contents')) {
+  for (const lang of audioLanguages) for (const chapter of works[lang].chapters.filter(c => c.web !== false && c.audio !== false && c.file !== 'contents')) {
     const id = `${lang}/${chapter.file}`;
     const source = readFileSync(path(`src/content/book/${id}.mdx`), 'utf8');
     const parsed = parseSource(source, lang, glossary);

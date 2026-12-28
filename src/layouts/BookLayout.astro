@@ -15,6 +15,7 @@ import type { Language } from '../data/locales';
 import Prose from '../components/Prose.astro';
 import ChapterAudio from '../components/ChapterAudio.astro';
 import FeedbackLink from '../components/FeedbackLink.astro';
+import Feedback from '../components/Feedback.astro';
 
 interface Props {
   lang: Language;
@@ -32,6 +33,7 @@ const displayTitle = smartQuotes(title, lang);
 const crumbs = await bookCrumbs(lang, file, displayTitle);
 const isChapter = layout === 'chapter';
 const isContents = file === 'contents';
+const isFeedback = file === 'feedback';
 const neighbours = await paginationNeighbours(lang, 'book', file);
 ---
 <BaseLayout
@@ -56,11 +58,12 @@ const neighbours = await paginationNeighbours(lang, 'book', file);
   )}
   {isContents && <ContentsPage lang={lang} title={displayTitle} />}
   {isChapter && <BookmarkAdd lang={lang} />}
-  <Prose lang={lang} glossary audioChapter={isChapter ? `${lang}/${file}` : undefined}>
+  <Prose lang={lang} glossary class={isFeedback ? 'feedback-intro' : undefined} audioChapter={isChapter ? `${lang}/${file}` : undefined}>
     {isChapter && <ChapterAudio slot="after-title" lang={lang} file={file} />}
     <slot />
   </Prose>
-  {isChapter && <div><FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} /></div>}
+  {isFeedback ? <Feedback {lang} pageUrl={currentUrl} pageTitle={displayTitle} /> :
+    isChapter && <div><FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} /></div>}
   {isChapter && <Share lang={lang} url={currentUrl} title={displayTitle} />}
   {neighbours && settings.web.pagination && <Pagination lang={lang} prev={neighbours.prev} next={neighbours.next} />}
 </BaseLayout>

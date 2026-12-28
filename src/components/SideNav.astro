@@ -7,13 +7,10 @@ import { t } from '../lib/i18n';
 import { settings } from '../data/settings';
 import type { Language } from '../data/locales';
 import ChapterNavLinks from './ChapterNavLinks.astro';
-import FeedbackLink from './FeedbackLink.astro';
-import { feedbackForms } from '../lib/feedback';
 
 interface Props {
   lang: Language;
   currentUrl: string;
-  pageTitle: string;
 }
 
 interface LinkSection {
@@ -28,11 +25,10 @@ interface BookmarkSection {
 
 type Section = LinkSection | BookmarkSection;
 
-const { lang, currentUrl, pageTitle } = Astro.props;
-const hasFeedback = Boolean(feedbackForms[lang]);
+const { lang, currentUrl } = Astro.props;
 const { project: projectLinks, book, position } = await combinedNav(lang, currentUrl);
 
-// Project (Start) and book (Contents … Glossary) render as one continuous
+// Project and book links render as one continuous
 // list so there is no gap between Start and Contents.
 const mainLinks: NavLink[] =
   position === 'before' ? [...projectLinks, ...book] : [...book, ...projectLinks];
@@ -65,11 +61,6 @@ const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
         <section class="nav-section">
           {section.heading && <h2>{section.heading}</h2>}
           <ChapterNavLinks links={section.links} />
-          {hasFeedback && (
-            <div class="nav-feedback">
-              <FeedbackLink {lang} pageUrl={currentUrl} {pageTitle} />
-            </div>
-          )}
         </section>
       )
     ),

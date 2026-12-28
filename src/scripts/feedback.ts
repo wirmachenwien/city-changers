@@ -9,11 +9,14 @@ export function initFeedback(): void {
 
     const load = () => {
       if (embed.querySelector('iframe')) return;
-      const pageUrl = embed.dataset.pageUrl || `${window.location.origin}${window.location.pathname}`;
-      const url = feedbackUrl(embed.dataset.formUrl!, pageUrl, embed.dataset.pageTitle || '');
-      // HeyForm's standard embed is an iframe with settings and hidden fields
-      // in its query string. Creating it directly avoids the vendor script's
-      // global form-ID deduplication breaking Astro reading-edition swaps.
+      const chapterUrl = embed.dataset.pageUrl || `${window.location.origin}${window.location.pathname}`;
+      const params = new URL(window.location.href).searchParams;
+      const source = params.get('page_url') ?? '';
+      const fromToolbox = source.startsWith(`${new URL(chapterUrl).origin}/`);
+      const pageUrl = fromToolbox ? source : chapterUrl;
+      const title = (fromToolbox && params.get('page_title')) || embed.dataset.pageTitle || '';
+      const url = feedbackUrl(embed.dataset.formUrl!, pageUrl, title);
+      // HeyForm's standard embed reads its hidden fields from the iframe URL.
       const frameUrl = new URL(url);
       frameUrl.searchParams.set('type', 'standard');
       const frame = document.createElement('iframe');

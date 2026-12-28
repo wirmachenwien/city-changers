@@ -155,10 +155,7 @@ for (const lang of LANGS) {
       }
       if (kind === 'book') {
         const otherChapter = CHAPTERS[other].find((chapter) => chapter.file === file);
-        if (!otherChapter) {
-          fail(`${lang}: chapter ${file} missing in ${other}`);
-          return null;
-        }
+        if (!otherChapter) return null; // Some chapters are edition-specific.
         return `${BASE}/${pagePath(other, 'book', otherChapter.slug)}`;
       }
       return `${BASE}/${pagePath(other, kind, file)}`;
