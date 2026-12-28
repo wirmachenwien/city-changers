@@ -1,7 +1,11 @@
 ---
 import type { Language } from '../data/locales';
 import { feedbackForms } from '../lib/feedback';
-import { canonical } from '../lib/site';
+import { getEntry } from 'astro:content';
+import { bookToc } from '../data/book-toc';
+import { canonical, pageUrl as projectUrl } from '../lib/site';
+import { t } from '../lib/i18n';
+import { smartQuotes } from '../lib/smart-quotes';
 
 interface Props {
   lang: Language;
@@ -10,17 +14,22 @@ interface Props {
 }
 const { lang, pageUrl, pageTitle } = Astro.props;
 const form = feedbackForms[lang];
+// Only this edition's published pages can supply context for the form.
+const home = await getEntry('pages', lang);
+const sources = (await bookToc(lang))
+  .filter(entry => entry.url !== pageUrl)
+  .map(entry => ({ url: canonical(entry.url), title: entry.label, passage: entry.file !== 'contents' }));
+if (home) sources.push({ url: canonical(projectUrl(lang, 'index')), title: smartQuotes(home.data.title, lang), passage: false });
+sources.push({ url: canonical(projectUrl(lang, 'search')), title: t(lang, 'search.search-title', 'Search'), passage: false });
 ---
 {form && (
   <div class="feedback shape" data-feedback data-pagefind-ignore>
-    <div data-feedback-embed data-form-url={form.url} data-page-url={canonical(pageUrl)} data-page-title={pageTitle} data-form-title={form.label} />
+    <div data-feedback-embed data-sources={JSON.stringify(sources)} data-form-url={form.url} data-page-url={canonical(pageUrl)} data-page-title={pageTitle} data-form-title={form.label} />
   </div>
 )}
 
 <style>
-  /* The chapter's email paragraph doubles as a print and no-script fallback. */
   @media screen {
-    :global(.feedback-intro:has(+ .feedback iframe) > p:has(a[href^="mailto:"])) { display: none; }
     .feedback:not(:has(iframe)) { display: none; }
   }
   .feedback {

@@ -26,9 +26,17 @@ const content = html ?? renderProse(await Astro.slots.render('default'), {
 // component slot immediately below it rather than above the chapter title.
 const heading = Astro.slots.has('after-title') ? /<\/h1\s*>/i.exec(content) : null;
 const split = heading ? heading.index + heading[0].length : 0;
+// Keep the MDX contact paragraph intact for exports. Encode both the link
+// and its label after HTML serialization so simple scrapers miss the address.
+const contact = Astro.slots.has('before-contact') ? /<p\b[^>]*>[^<]*<a\b[^>]*href="mailto:/i.exec(content) : null;
+const end = contact?.index ?? content.length;
+const email = content.slice(end).replace(/[\w.+-]+@[\w.-]+\.\w+/g, address =>
+  [...address].map(char => `&#${char.charCodeAt(0)};`).join(''));
 ---
 <div class:list={['prose', className]} data-prose data-glossary-terms={glossary || undefined}>
   <Fragment set:html={content.slice(0, split)} />
   <slot name="after-title" />
-  <Fragment set:html={content.slice(split)} />
+  <Fragment set:html={content.slice(split, end)} />
+  <slot name="before-contact" />
+  <Fragment set:html={email} />
 </div>

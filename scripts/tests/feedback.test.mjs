@@ -102,12 +102,28 @@ test('form loads immediately, once per page, using canonical page_url without qu
 
     // A chapter-end shortcut carries the original page through the feedback chapter.
     const source = 'https://toolbox.wirmachen.wien/book/de/glossary.html';
-    window.location.href = feedbackUrl('https://toolbox.wirmachen.wien/book/de/feedback.html', source, '7. Glossar');
+    const incoming = new URL(feedbackUrl('https://toolbox.wirmachen.wien/book/de/feedback.html', source, 'Forged title'));
+    incoming.searchParams.set('page_excerpt', '  Eine\n Idee   ' + 'ä'.repeat(250));
+    window.location.href = incoming.href;
     document.body.innerHTML = markup;
+    const sources = JSON.stringify([{ url: source, title: '7. Glossar', passage: true }]);
+    document.querySelector('[data-feedback-embed]').dataset.sources = sources;
     initFeedback();
     const fromChapter = new URL(document.querySelector('iframe').src);
     assert.equal(fromChapter.searchParams.get('page_url'), source);
     assert.equal(fromChapter.searchParams.get('page_title'), '7. Glossar');
+    assert.equal(fromChapter.searchParams.get('page_excerpt'), 'Eine Idee ' + 'ä'.repeat(190));
+    for (const invalid of [source.replace('/de/', '/de-x-einfach/'), source + '?other=1', source.replace('glossary', 'unknown')]) {
+      incoming.searchParams.set('page_url', invalid);
+      window.location.href = incoming.href;
+      document.body.innerHTML = markup;
+      document.querySelector('[data-feedback-embed]').dataset.sources = sources;
+      initFeedback();
+      const params = new URL(document.querySelector('iframe').src).searchParams;
+      assert.equal(params.get('page_url'), canonicalUrl);
+      assert.equal(params.get('page_title'), 'Straßen & Plätze');
+      assert.equal(params.has('page_excerpt'), false);
+    }
   } finally {
     for (const [key, value] of Object.entries(previous)) {
       if (value === undefined) delete globalThis[key];
@@ -137,7 +153,9 @@ for (const lang of ['de', 'de-x-einfach']) {
     const document = loadPage(bookPath(lang, 'feedback'));
     const canonicalHref = document.querySelector('link[rel="canonical"]').getAttribute('href');
     assert.equal(document.querySelector('h1').textContent.trim(), '8. Feedback geben');
-    assert.ok(document.querySelector('.feedback-intro a[href="mailto:info@wirmachen.wien"]'));
+    assert.ok(!read(`dist/${bookPath(lang, 'feedback')}`).includes('info@wirmachen.wien'));
+    const email = document.querySelector('.feedback-intro .feedback + p a[href="mailto:info@wirmachen.wien"]');
+    assert.equal(email.textContent, 'info@wirmachen.wien');
     const targets = languages.map(code => feedbackForms[code] ? bookUrl(code, 'feedback') : pageUrl(code, 'index'));
     assert.deepEqual([...document.querySelectorAll('.head-language a')].map(a => a.getAttribute('href')), targets);
     for (const id of ['drawer-language', 'foot-language']) {
@@ -145,12 +163,16 @@ for (const lang of ['de', 'de-x-einfach']) {
     }
     assert.deepEqual([...document.querySelectorAll('head link[hreflang]')].map(a => a.getAttribute('hreflang')), ['de', 'de-x-einfach', 'x-default']);
     assert.equal(document.querySelectorAll('[data-feedback-embed]').length, 1);
-    const feedback = document.querySelector('.feedback-intro + .feedback[data-feedback]');
+    const feedback = document.querySelector('.feedback-intro > .feedback[data-feedback]');
     assert.ok(feedback);
     assert.ok(feedback.classList.contains('feedback') && feedback.classList.contains('shape'));
     assert.equal(feedback.querySelectorAll('a').length, 0);
 
     const embed = feedback.querySelector('[data-feedback-embed]');
+    const sources = JSON.parse(embed.dataset.sources);
+    assert.ok(sources.some(entry => entry.url.endsWith(`/book/${lang}/glossary.html`) && entry.passage));
+    assert.ok(sources.some(entry => entry.url.endsWith(`/${lang}/`) && !entry.passage));
+    assert.ok(sources.every(entry => new URL(entry.url).pathname.includes(`/${lang}/`)));
     assert.equal(embed.getAttribute('data-form-url'), feedbackForms[lang].url);
     assert.equal(embed.getAttribute('data-page-url'), canonicalHref);
     assert.equal(embed.getAttribute('data-page-title'), '8. Feedback geben');

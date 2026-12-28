@@ -64,10 +64,10 @@ const neighbours = await paginationNeighbours(lang, 'book', file);
   )}
   <Prose lang={lang} glossary class={isFeedback ? 'feedback-intro' : undefined} audioChapter={isChapter ? `${lang}/${file}` : undefined}>
     {isChapter && <ChapterAudio slot="after-title" lang={lang} file={file} />}
+    {isFeedback && <Feedback slot="before-contact" {lang} pageUrl={currentUrl} pageTitle={displayTitle} />}
     <slot />
   </Prose>
-  {isFeedback ? <Feedback {lang} pageUrl={currentUrl} pageTitle={displayTitle} /> :
-    isChapter && <div><FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} /></div>}
+  {isChapter && !isFeedback && <div><FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} /></div>}
   {isChapter && <Share lang={lang} url={currentUrl} title={displayTitle} />}
   {neighbours && settings.web.pagination && <Pagination lang={lang} prev={neighbours.prev} next={neighbours.next} />}
 </BaseLayout>
