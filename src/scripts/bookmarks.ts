@@ -109,7 +109,8 @@ function anchorFromUrl(url: string): string {
 /** Leading-words excerpt identifying a target block. */
 export function excerptFor(element: HTMLElement, maxWords = 25): string {
   const lang = currentLanguage();
-  return bookmarkExcerpt(element, {
+  const content = element.matches('.drawn-scroll-shell') ? element.querySelector('table') ?? element : element;
+  return bookmarkExcerpt(content, {
     video: t(lang, 'bookmarks.component-labels.video', 'Video'),
     image: t(lang, 'bookmarks.component-labels.image', 'Image'),
     slideshow: t(lang, 'bookmarks.component-labels.slideshow', 'Slideshow'),
@@ -229,6 +230,10 @@ function passageId(target: HTMLElement): string | undefined {
   return target.dataset.passage ?? target.querySelector<HTMLElement>('[data-passage]')?.dataset.passage;
 }
 
+// A stale mark can be checked on every pointer move. Clone each editorial
+// block at most once for the legacy fallback, releasing it with its DOM node.
+const legacyExcerpts = new WeakMap<HTMLElement, string>();
+
 /** Re-find a saved passage by anchor or published key, then try legacy excerpts. */
 function resolveTarget(mark: StoredMark, targets: HTMLElement[]): HTMLElement | null {
   if (mark.anchor) {
@@ -245,7 +250,12 @@ function resolveTarget(mark: StoredMark, targets: HTMLElement[]): HTMLElement | 
     const text = collapseText(target.textContent ?? '');
     if (text.startsWith(head) || (head.length > 20 && text.includes(head))) return target;
   }
-  return null;
+  // Legacy component bookmarks include localized labels absent from textContent.
+  // Only compute these more expensive excerpts when the fast lookups miss.
+  return targets.find(target => {
+    if (!legacyExcerpts.has(target)) legacyExcerpts.set(target, excerptFor(target).slice(0, 200));
+    return legacyExcerpts.get(target) === mark.excerpt;
+  }) ?? null;
 }
 
 function scrollToPassage(target: HTMLElement): void {
@@ -270,10 +280,7 @@ function resumeSavedPassage(mobile: boolean): void {
   if (!target) {
     const mark = readMarks().find(item => item.page === location.pathname && item.anchor === anchor);
     if (!mark) return;
-    const targets = collectTargets(prose);
-    // Component excerpts can include a localized prefix absent from textContent.
-    target = resolveTarget(mark, targets) ??
-      targets.find(item => mark.excerpt && excerptFor(item).slice(0, 200) === mark.excerpt) ?? null;
+    target = resolveTarget(mark, collectTargets(prose));
   }
   if (!target) return;
   if (!target.id) target.id = anchor;

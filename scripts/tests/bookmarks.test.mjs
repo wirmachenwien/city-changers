@@ -7,11 +7,13 @@ import { parseHTML } from 'linkedom';
 
 // Exercise the real event handlers with DOM/storage/layout stubs. Transpile
 // locally so Node need not resolve Astro's extensionless TypeScript imports.
-const script = ts.transpileModule(readFileSync(new URL('../../src/scripts/bookmarks.ts', import.meta.url), 'utf8'), {
+const compile = path => ts.transpileModule(readFileSync(new URL(path, import.meta.url), 'utf8'), {
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
 }).outputText;
+const script = compile('../../src/scripts/bookmarks.ts');
+const titles = compile('../../src/lib/bookmark-title.ts');
 
-function environment({ hash = '', touch = false, generated = false, saved = {} } = {}) {
+function environment({ hash = '', touch = false, generated = false, saved = {}, component = '' } = {}) {
   const { document, HTMLElement, Event } = parseHTML(`<html lang="en"><body>
     <main><h1>Chapter</h1><div data-bookmark-gutter><div class="bookmark-actions">
       <button data-bookmark-add><svg></svg></button>
@@ -22,6 +24,7 @@ function environment({ hash = '', touch = false, generated = false, saved = {} }
   const path = '/book/02-superblocks.html';
   const anchor = generated ? 'bm-test-1' : 'first';
   if (generated) document.getElementById('first').removeAttribute('id');
+  if (component) document.querySelector('[data-prose]').insertAdjacentHTML('beforeend', component);
   const storage = new Map([['toolbox.bookmarks', JSON.stringify([
     { page: path, url: `${path}#${anchor}`, anchor, title: 'Chapter', excerpt: 'First paragraph', ...saved },
   ])]]);
@@ -64,14 +67,14 @@ function environment({ hash = '', touch = false, generated = false, saved = {} }
   const matches = pending.matches.bind(pending);
   pending.matches = selector => selector === ':focus-visible' ? active === pending && keyboard : matches(selector);
   const exports = {};
+  const titleExports = {};
+  runInNewContext(titles, { document, exports: titleExports });
   const imports = {
     '../lib/site': { DEFAULT_LANG: 'en' },
     '../data/locales': { languages: ['en', 'de', 'sl'] },
     '../lib/i18n': { t: (_lang, _key, fallback) => fallback },
     '../lib/icons.ts': { iconSvg: () => '<svg class="icon"></svg>' },
-    '../lib/bookmark-title': {
-      bookmarkExcerpt: element => element.textContent.trim(), plainBookmarkText: value => value,
-    },
+    '../lib/bookmark-title': titleExports,
   };
   const frames = new Map();
   let frameId = 0;
@@ -131,6 +134,25 @@ test('opening and navigating to a bookmark scrolls without highlighting it', () 
   env.history('popstate');
   assert.equal(env.highlighted(), 0);
 });
+
+for (const [excerpt, component] of [
+  ['Quote: A quieter street', '<blockquote><p>A quieter street</p></blockquote>'],
+  ['Image: More trees', '<figure><img alt="Trees"><figcaption>More trees</figcaption></figure>'],
+  ['Slideshow: Before and after', '<div data-slides aria-label="Before and after"><img alt="Before"></div>'],
+  ['Table: Traffic', '<div class="drawn-scroll-shell"><div class="table-scroll"><table><caption>Traffic</caption></table></div></div>'],
+]) {
+  test(`legacy pin without a fragment is restored once: ${excerpt}`, () => {
+    const env = environment({ generated: true, component, saved: { excerpt } });
+    assert.equal(env.document.querySelector('[data-prose]').lastElementChild.id, 'bm-test-1');
+    assert.equal(env.pins(), 1);
+    env.history('resize');
+    env.event(env.pending, 'keydown', { key: 'End' });
+    assert.ok(env.pending.classList.contains('is-behind'));
+    env.event(env.pending, 'click');
+    assert.equal(env.marks().length, 1);
+    assert.equal(env.pins(), 1);
+  });
+}
 
 test('a saved passage key takes precedence over a stale excerpt after reordering', () => {
   const env = environment({ generated: true, saved: { passage: 'p-second' } });
