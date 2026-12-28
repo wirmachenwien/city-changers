@@ -11,7 +11,7 @@ const script = ts.transpileModule(readFileSync(new URL('../../src/scripts/bookma
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
 }).outputText;
 
-function environment({ hash = '', touch = false, generated = false } = {}) {
+function environment({ hash = '', touch = false, generated = false, saved = {} } = {}) {
   const { document, HTMLElement, Event } = parseHTML(`<html lang="en"><body>
     <main><h1>Chapter</h1><div data-bookmark-gutter><div class="bookmark-actions">
       <button data-bookmark-add><svg></svg></button>
@@ -23,7 +23,7 @@ function environment({ hash = '', touch = false, generated = false } = {}) {
   const anchor = generated ? 'bm-test-1' : 'first';
   if (generated) document.getElementById('first').removeAttribute('id');
   const storage = new Map([['toolbox.bookmarks', JSON.stringify([
-    { page: path, url: `${path}#${anchor}`, anchor, title: 'Chapter', excerpt: 'First paragraph' },
+    { page: path, url: `${path}#${anchor}`, anchor, title: 'Chapter', excerpt: 'First paragraph', ...saved },
   ])]]);
   const localStorage = { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) };
   const location = { pathname: path, hash, href: `https://example.org${path}${hash}` };
@@ -104,6 +104,7 @@ function environment({ hash = '', touch = false, generated = false } = {}) {
   }
   return {
     document, pending, scrolls, event, media,
+    marks: () => JSON.parse(storage.get('toolbox.bookmarks')),
     pins: () => document.querySelectorAll('[data-bookmark-saved]').length,
     highlighted: () => document.querySelectorAll('.is-bookmark-target').length,
     move: (x, y) => event(document.querySelector('main'), 'mousemove', { clientX: x, clientY: y }),
@@ -131,6 +132,13 @@ test('opening and navigating to a bookmark scrolls without highlighting it', () 
   assert.equal(env.highlighted(), 0);
 });
 
+test('a saved passage key takes precedence over a stale excerpt after reordering', () => {
+  const env = environment({ generated: true, saved: { passage: 'p-second' } });
+  env.move(720, 210);
+  assert.equal(env.pending.classList.contains('is-behind'), true);
+  assert.equal(env.pins(), 1);
+});
+
 test('saving keeps the pin, but mouse focus does not latch the highlight', () => {
   const env = environment();
   assert.equal(env.pending.classList.contains('is-active'), false);
@@ -138,6 +146,7 @@ test('saving keeps the pin, but mouse focus does not latch the highlight', () =>
   assert.equal(env.pending.classList.contains('is-active'), true);
   env.focus();
   env.event(env.pending, 'click');
+  assert.equal(env.marks()[1].passage, 'p-second');
   assert.equal(env.pins(), 2);
   assert.equal(env.highlighted(), 1);
   env.move(300, 210);

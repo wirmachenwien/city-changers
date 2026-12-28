@@ -36,6 +36,14 @@ test('all six supplementary slide PDFs are published unchanged', () => {
 });
 
 for (const lang of languages) {
+  test(`${lang}: bookmark passage keys cover chapters and the glossary independently of feedback`, () => {
+    const main = page(lang, '02');
+    for (const selector of ['[data-prose] > p', '[data-prose] > ul > li', '[data-slides]']) {
+      assert.match(main.querySelector(selector).dataset.passage, /^[a-f0-9]{16}$/);
+    }
+    assert.ok(page(lang, 'glossary').querySelector('dt[data-passage]'));
+  });
+
   test(`${lang}: slideshow buttons inherit chapter language for tooltips and accessible names`, () => {
     const { nav } = JSON.parse(read('src/data/locales.json'))[lang];
     for (const chapter of ['02', '03']) {

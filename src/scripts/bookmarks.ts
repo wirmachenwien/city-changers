@@ -24,6 +24,7 @@ interface StoredMark {
   note: string;
   at: string;
   anchor?: string;
+  passage?: string;
 }
 
 function readMarks(): StoredMark[] {
@@ -45,6 +46,7 @@ function readMarks(): StoredMark[] {
       note: typeof mark.note === 'string' ? mark.note : '',
       at: typeof mark.at === 'string' ? mark.at : '',
       anchor,
+      passage: typeof mark.passage === 'string' ? mark.passage : undefined,
     };
   });
 }
@@ -222,11 +224,20 @@ function collectTargets(prose: HTMLElement): HTMLElement[] {
   return targets;
 }
 
-/** Re-find a saved passage by id, falling back to the stored excerpt. */
+// Responsive table shells are inserted after the chapter is rendered.
+function passageId(target: HTMLElement): string | undefined {
+  return target.dataset.passage ?? target.querySelector<HTMLElement>('[data-passage]')?.dataset.passage;
+}
+
+/** Re-find a saved passage by anchor or published key, then try legacy excerpts. */
 function resolveTarget(mark: StoredMark, targets: HTMLElement[]): HTMLElement | null {
   if (mark.anchor) {
     const byId = document.getElementById(mark.anchor);
     if (byId instanceof HTMLElement && targets.includes(byId)) return byId;
+  }
+  if (mark.passage) {
+    const match = targets.find(target => passageId(target) === mark.passage);
+    if (match) return match;
   }
   if (!mark.excerpt) return null;
   const head = mark.excerpt.slice(0, 60);
@@ -256,7 +267,7 @@ function resumeSavedPassage(mobile: boolean): void {
   if (!prose) return;
   let target = document.getElementById(anchor);
   if (target && mobile) return; // Native fragment scrolling handles static ids.
-  if (!target && anchor.startsWith('bm-')) {
+  if (!target) {
     const mark = readMarks().find(item => item.page === location.pathname && item.anchor === anchor);
     if (!mark) return;
     const targets = collectTargets(prose);
@@ -356,8 +367,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     pendingBtn.title = addLabel;
     pendingBtn.setAttribute('aria-label', excerpt ? `${addLabel}: ${excerpt.slice(0, 80)}` : addLabel);
     if (feedback && feedbackUrl) {
-      // Responsive table shells are inserted after the chapter is rendered.
-      const passage = target.dataset.passage ?? target.querySelector<HTMLElement>('[data-passage]')?.dataset.passage;
+      const passage = passageId(target);
       if (passage) feedbackUrl.searchParams.set('passage', passage);
       else feedbackUrl.searchParams.delete('passage');
       feedback.href = feedbackUrl.href;
@@ -451,7 +461,8 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
 
   function scrollToAnchor(anchor: string): void {
     if (!anchor) return;
-    const target = document.getElementById(anchor);
+    const mark = pageMarks().find(item => item.anchor === anchor);
+    const target = mark ? resolveTarget(mark, targets) : document.getElementById(anchor);
     if (!(target instanceof HTMLElement)) return;
     setHighlight(null);
     scrollToPassage(target);
@@ -531,7 +542,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     });
   }
   pendingBtn.addEventListener('click', () => {
-    if (pendingIndex === null) return;
+    if (pendingIndex === null || isSavedLine(pendingIndex)) return;
     const target = targets[pendingIndex];
     if (!target) return;
     const page = location.pathname;
@@ -552,6 +563,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
         url,
         title,
         excerpt: excerpt.slice(0, 200),
+        passage: passageId(target),
         note: '',
         at: new Date().toISOString(),
         anchor,
