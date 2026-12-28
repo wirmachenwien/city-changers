@@ -59,7 +59,7 @@ const neighbours = await paginationNeighbours(lang, 'book', file);
   {isContents && <ContentsPage lang={lang} title={displayTitle} />}
   {isChapter && (
     <BookmarkAdd {lang}>
-      <FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} gutter />
+      <FeedbackLink {lang} pageUrl={currentUrl} pageTitle={displayTitle} gutterChapter={file} />
     </BookmarkAdd>
   )}
   <Prose lang={lang} glossary class={isFeedback ? 'feedback-intro' : undefined} audioChapter={isChapter ? `${lang}/${file}` : undefined}>

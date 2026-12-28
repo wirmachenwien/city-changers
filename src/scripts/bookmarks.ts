@@ -105,7 +105,7 @@ function anchorFromUrl(url: string): string {
 }
 
 /** Leading-words excerpt identifying a target block. */
-function excerptFor(element: HTMLElement, maxWords = 25): string {
+export function excerptFor(element: HTMLElement, maxWords = 25): string {
   const lang = currentLanguage();
   return bookmarkExcerpt(element, {
     video: t(lang, 'bookmarks.component-labels.video', 'Video'),
@@ -247,21 +247,32 @@ function scrollToPassage(target: HTMLElement): void {
   });
 }
 
-// LastVisit can point at an id created on desktop, absent from the static HTML.
-function resumeSavedPassage(): void {
+// Resolve the initial fragment once. Enabling the desktop gutter later must
+// never pull the reader back to the passage they originally opened.
+function resumeSavedPassage(mobile: boolean): void {
   const anchor = anchorFromUrl(location.hash);
-  if (!anchor.startsWith('bm-') || document.getElementById(anchor)) return;
-  const mark = readMarks().find(item => item.page === location.pathname && item.anchor === anchor);
-  const prose = document.querySelector<HTMLElement>('main [data-prose]');
-  if (!mark || !prose) return;
-  const targets = collectTargets(prose);
-  // Component excerpts can include a localized prefix absent from textContent.
-  const target = resolveTarget(mark, targets) ??
-    targets.find(item => mark.excerpt && excerptFor(item).slice(0, 200) === mark.excerpt);
+  if (!anchor) return;
+  const prose = document.querySelector('[data-bookmark-gutter]')?.closest('main')?.querySelector<HTMLElement>('[data-prose]');
+  if (!prose) return;
+  let target = document.getElementById(anchor);
+  if (target && mobile) return; // Native fragment scrolling handles static ids.
+  if (!target && anchor.startsWith('bm-')) {
+    const mark = readMarks().find(item => item.page === location.pathname && item.anchor === anchor);
+    if (!mark) return;
+    const targets = collectTargets(prose);
+    // Component excerpts can include a localized prefix absent from textContent.
+    target = resolveTarget(mark, targets) ??
+      targets.find(item => mark.excerpt && excerptFor(item).slice(0, 200) === mark.excerpt) ?? null;
+  }
   if (!target) return;
   if (!target.id) target.id = anchor;
-  if (document.fonts?.ready) void document.fonts.ready.then(() => scrollToPassage(target));
-  else scrollToPassage(target);
+  const passage = target;
+  const initialY = window.scrollY;
+  const resume = () => {
+    if (window.scrollY === initialY && anchorFromUrl(location.hash) === anchor) scrollToPassage(passage);
+  };
+  if (document.fonts?.ready) void document.fonts.ready.then(resume);
+  else resume();
 }
 
 /** Wire the line-pinning gutter: pending pin follows the pointer, saved
@@ -276,7 +287,6 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
   if (!article || !prose || !pending || !actions) return;
   const feedback = actions.querySelector<HTMLAnchorElement>('[data-bookmark-feedback]');
   const feedbackUrl = feedback ? new URL(feedback.href, location.href) : null;
-  const chapterTitle = feedbackUrl?.searchParams.get('page_title') ?? '';
   // Non-nullable aliases: narrowing of the query results above is not
   // preserved inside the nested closures below.
   const articleEl: HTMLElement = article;
@@ -346,8 +356,10 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     pendingBtn.title = addLabel;
     pendingBtn.setAttribute('aria-label', excerpt ? `${addLabel}: ${excerpt.slice(0, 80)}` : addLabel);
     if (feedback && feedbackUrl) {
-      if (excerpt && excerpt !== chapterTitle) feedbackUrl.searchParams.set('page_excerpt', [...excerpt].slice(0, 200).join(''));
-      else feedbackUrl.searchParams.delete('page_excerpt');
+      // Responsive table shells are inserted after the chapter is rendered.
+      const passage = target.dataset.passage ?? target.querySelector<HTMLElement>('[data-passage]')?.dataset.passage;
+      if (passage) feedbackUrl.searchParams.set('passage', passage);
+      else feedbackUrl.searchParams.delete('passage');
       feedback.href = feedbackUrl.href;
       feedback.setAttribute('aria-label', excerpt ? `${feedback.title}: ${excerpt.slice(0, 80)}` : feedback.title);
     }
@@ -443,11 +455,6 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     if (!(target instanceof HTMLElement)) return;
     setHighlight(null);
     scrollToPassage(target);
-  }
-
-  function scrollToCurrentHash(): void {
-    const anchor = anchorFromUrl(location.hash);
-    scrollToAnchor(anchor);
   }
 
   // Aim mode lives only in the gutter strip: hovering the pin — or the
@@ -583,13 +590,7 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     observer.observe(articleEl);
     document.addEventListener('astro:before-swap', () => observer.disconnect(), { once: true });
   }
-  if (document.fonts?.ready) {
-    void document.fonts.ready.then(() => {
-      if (!proseEl.isConnected) return;
-      reposition();
-      scrollToCurrentHash();
-    });
-  }
+  void document.fonts?.ready.then(reposition);
   renderSaved();
   // Prepare the hidden add button for hover or keyboard focus on the first
   // unsaved line (or behind a saved pin if every line is taken).
@@ -599,7 +600,6 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
     const initial = targets.findIndex((_, i) => !isSavedLine(i));
     parkPin(initial === -1 ? 0 : initial);
   }
-  scrollToCurrentHash();
 
   const onBookmarkClick = (event: MouseEvent) => {
     const link = (event.target as Element | null)?.closest<HTMLAnchorElement>('[data-bookmark-list] a');
@@ -682,12 +682,12 @@ export function initBookmarks(): void {
   }
 
   const mobile = window.matchMedia('(max-width: 59.99rem), (hover: none)');
+  resumeSavedPassage(mobile.matches);
   function enableDesktopBookmarks() {
     initBookmarkGutter(mobile);
     renderBookmarkLists();
   }
   if (mobile.matches) {
-    resumeSavedPassage();
     mobile.addEventListener('change', enableDesktopBookmarks, { once: true });
   } else enableDesktopBookmarks();
 }

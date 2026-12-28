@@ -14,7 +14,7 @@ import { initAccordion } from './accordion';
 import { initCopy } from './copy';
 import { initShare } from './share';
 import { initSelect } from './select';
-import { initBookmarks } from './bookmarks';
+import { excerptFor, initBookmarks } from './bookmarks';
 import { initReadingProgress } from './reading-progress';
 import { initSearchHighlight } from './search-highlight';
 import { initImageTitles } from './image-titles';
@@ -35,7 +35,7 @@ if (location.search) {
 initScrollOffset();
 initTheme();
 initSearchFocus();
-initFeedback();
+void initFeedback(excerptFor);
 initDrawer();
 initVideos();
 initQuestion();

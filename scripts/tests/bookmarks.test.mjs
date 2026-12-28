@@ -17,7 +17,7 @@ function environment({ hash = '', touch = false, generated = false } = {}) {
       <button data-bookmark-add><svg></svg></button>
       <a data-bookmark-feedback title="Feedback geben" href="/book/de/feedback.html?page_title=Chapter"></a>
     </div></div>
-    <div data-prose><p id="first">First paragraph</p><p id="second">Second paragraph</p></div></main>
+    <div data-prose><p id="first" data-passage="p-first">First paragraph</p><p id="second" data-passage="p-second">Second paragraph</p></div></main>
     <aside data-bookmark-nav><ul data-bookmark-list></ul></aside></body></html>`);
   const path = '/book/02-superblocks.html';
   const anchor = generated ? 'bm-test-1' : 'first';
@@ -29,10 +29,27 @@ function environment({ hash = '', touch = false, generated = false } = {}) {
   const location = { pathname: path, hash, href: `https://example.org${path}${hash}` };
   const scrolls = [];
   const windowEvents = new Map();
+  const changes = new Map();
+  const media = {
+    matches: touch,
+    addEventListener(name, callback, options) {
+      assert.equal(name, 'change');
+      changes.set(callback, options?.once);
+    },
+    change(matches) {
+      if (matches === this.matches) return;
+      this.matches = matches;
+      for (const [callback, once] of [...changes]) {
+        if (once) changes.delete(callback);
+        callback({ matches });
+      }
+      flush();
+    },
+  };
   const window = {
     scrollY: 0,
     scrollTo: value => scrolls.push(value),
-    matchMedia: () => ({ matches: touch, addEventListener() {}, removeEventListener() {} }),
+    matchMedia: () => media,
     addEventListener: (name, handler) => windowEvents.set(name, handler),
   };
   HTMLElement.prototype.getBoundingClientRect = function () {
@@ -86,7 +103,7 @@ function environment({ hash = '', touch = false, generated = false } = {}) {
     if (!delayed) flush();
   }
   return {
-    document, pending, scrolls, event,
+    document, pending, scrolls, event, media,
     pins: () => document.querySelectorAll('[data-bookmark-saved]').length,
     highlighted: () => document.querySelectorAll('.is-bookmark-target').length,
     move: (x, y) => event(document.querySelector('main'), 'mousemove', { clientX: x, clientY: y }),
@@ -153,6 +170,26 @@ test('mobile resume restores a generated anchor without rendering pins or highli
   assert.equal(env.highlighted(), 0);
 });
 
+test('switching layouts enables the gutter once without repeating the initial scroll', () => {
+  const env = environment({ hash: '#bm-test-1', touch: true, generated: true });
+  assert.equal(env.scrolls.length, 1);
+  env.media.change(false);
+  assert.equal(env.pins(), 1);
+  env.move(720, 210);
+  assert.equal(env.highlighted(), 1);
+  env.event(env.document.querySelector('main'), 'mousemove', { clientX: 720, clientY: 110 }, true);
+  env.media.change(true);
+  assert.equal(env.highlighted(), 0);
+  assert.equal(env.pending.classList.contains('is-active'), false);
+  env.media.change(false);
+  assert.equal(env.scrolls.length, 1);
+  // A duplicated gutter handler would advance twice.
+  const link = env.document.querySelector('[data-bookmark-list] a');
+  link.href = new URL(link.getAttribute('href'), 'https://example.org').href;
+  env.event(link, 'click');
+  assert.equal(env.scrolls.length, 2);
+});
+
 test('moving across the action stack cancels a queued frame and keeps the selected passage', () => {
   const env = environment();
   const link = env.document.querySelector('[data-bookmark-feedback]');
@@ -161,10 +198,11 @@ test('moving across the action stack cancels a queued frame and keeps the select
   env.event(link.parentElement, 'mousemove', { clientX: 720, clientY: 195 });
   env.event(link, 'mousemove', { clientX: 720, clientY: 210 });
   assert.equal(new URL(link.href).searchParams.get('page_title'), 'Chapter');
-  assert.equal(new URL(link.href).searchParams.get('page_excerpt'), 'First paragraph');
+  assert.equal(new URL(link.href).searchParams.get('passage'), 'p-first');
+  assert.equal(new URL(link.href).searchParams.has('page_excerpt'), false);
   assert.ok(env.document.getElementById('first').classList.contains('is-bookmark-target'));
   env.event(link, 'keydown', { key: 'ArrowDown' });
-  assert.equal(new URL(link.href).searchParams.get('page_excerpt'), 'Second paragraph');
+  assert.equal(new URL(link.href).searchParams.get('passage'), 'p-second');
   assert.equal(env.pins(), 1);
 });
 
