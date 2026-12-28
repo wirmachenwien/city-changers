@@ -10,14 +10,24 @@ interface SwapEvent extends Event {
   sourceElement?: Element;
 }
 
-// Only the checkbox opts into client navigation. Links and forms keep their
-// existing full-page behavior; Astro owns URL/history and stylesheet loading.
+// Only switches between German editions opt into client navigation.
 export function initLanguageEdition(navigate: Navigate): void {
   if (!initialized.has(document)) {
     initialized.add(document);
     let restore: { position: ReadingPosition; focusId?: string; drawer: boolean; drawerScroll: number } | undefined;
     document.addEventListener('click', event => {
-      (event.target as Element | null)?.closest('a, area')?.setAttribute('data-astro-reload', '');
+      const link = (event.target as Element | null)?.closest<HTMLAnchorElement>('a, area');
+      if (!link) return;
+      link.setAttribute('data-astro-reload', '');
+      if (!link.hasAttribute('data-reading-edition') || event.button !== 0 ||
+          event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.defaultPrevented) return;
+      const trigger = document.getElementById('head-language-toggle');
+      if (!trigger) return;
+      event.preventDefault();
+      const url = new URL(link.href);
+      url.search = location.search;
+      void navigate(url.href, { sourceElement: trigger, info: { readingEdition: true } })
+        .catch(() => location.assign(url.href));
     }, true);
     document.addEventListener('submit', event => {
       (event.target as Element | null)?.closest('form')?.setAttribute('data-astro-reload', '');

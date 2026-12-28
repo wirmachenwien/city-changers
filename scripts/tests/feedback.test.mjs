@@ -132,9 +132,7 @@ for (const lang of ['de', 'de-x-einfach']) {
     const sideSection = document.querySelector('.side-nav > .nav-section');
     const chapters = sideSection.querySelector('.nav-list--chapters');
     const sideFeedback = sideSection.querySelector('.nav-feedback');
-    const sideLanguage = sideSection.querySelector('.nav-language');
     assert.ok(chapters.compareDocumentPosition(sideFeedback) & 4, 'sidebar feedback follows chapters');
-    assert.ok(sideFeedback.compareDocumentPosition(sideLanguage) & 4, 'sidebar feedback precedes language picker');
   });
 
   test(`${lang}: rendered chapter feedback links include chapter title and appear after prose`, () => {

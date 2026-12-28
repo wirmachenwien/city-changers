@@ -25,32 +25,19 @@ test('all pebble hover colors come from registered, contrast-checked brand recip
   assert.ok(registry.contrast.text.some(pair => pair[0] === 'pebble-selected-hover-ink' && pair[1] === 'pebble-selected-hover'));
 });
 
-test('language picker follows desktop chapters but leads the mobile drawer, not the header', () => {
-  assert.doesNotMatch(read('src/components/Masthead.astro'), /LanguageMenu/);
+test('language picker precedes the desktop theme toggle and leads the mobile drawer', () => {
+  assert.match(read('src/components/Masthead.astro'), /<details class="head-language">[\s\S]*<Icon name="globe" \/>[\s\S]*<\/details>\s*<ThemeToggle/);
+  assert.doesNotMatch(read('src/components/SideNav.astro'), /LanguageMenu/);
+  assert.doesNotMatch(read('src/layouts/BaseLayout.astro'), /side-language/);
+  assert.match(read('src/components/NavDrawer.astro'), /<LanguageMenu[^>]+id="drawer-language"[\s\S]*<ChapterNavLinks/);
   assert.doesNotMatch(read('src/components/DrawnSelect.astro'), /outlined/);
   assert.doesNotMatch(read('src/styles/drawn-elements.css'), /pebble--outlined|share-pebble-stroke/);
-  for (const [file, id] of [['SideNav.astro', 'side-language'], ['NavDrawer.astro', 'drawer-language']]) {
-    const source = read(`src/components/${file}`);
-    const chapterNav = source.indexOf('<ChapterNavLinks links={section.links} />');
-    assert.ok(chapterNav !== -1, `${file} renders the shared chapter navigation`);
-    if (file === 'SideNav.astro') {
-      assert.ok(source.indexOf(`id="${id}"`) > chapterNav);
-    } else {
-      assert.ok(source.indexOf(`id="${id}"`) < chapterNav);
-    }
-    assert.match(source, /kind: 'page' \| 'book'/);
-    assert.match(source, /file: string/);
-  }
-  assert.match(read('src/layouts/BaseLayout.astro'), /<div class="nav-language"><LanguageMenu[^>]+\/><\/div>\s*<ul class="nav-list" \/>/);
 });
 
-test('desktop navigation separates front matter from chapter one and keeps space before the language picker', () => {
+test('desktop navigation separates front matter from chapter one', () => {
   const css = read('src/styles/global.css');
   assert.match(css, /\.side-nav\s*\{[^}]*--nav-chapter-group-gap: 1rem;/);
   assert.match(css, /\.side-nav \.nav-chapter-group-start\s*\{\s*margin-block-start: var\(--nav-chapter-group-gap\);/);
-  const linkPadding = css.match(/\.nav-list a\s*\{[^}]*padding-block:\s*([^;]+);/)[1];
-  const languageGap = css.match(/\.side-nav \.nav-list--chapters \+ \.nav-language\s*\{([^}]+)\}/)[1];
-  assert.ok(languageGap.includes(`margin-block: calc(var(--nav-chapter-group-gap) + ${linkPadding}) 0;`));
   const source = read('src/components/ChapterNavLinks.astro');
   assert.match(source, /'nav-chapter-group-start': link\.chapterNumber !== undefined && index > 0 && links\[index - 1\]\.chapterNumber === undefined/);
 });

@@ -66,6 +66,10 @@ for (const lang of languages) {
       assert.equal(document.querySelector('meta[name="astro-view-transitions-fallback"]').getAttribute('content'), 'swap');
       assert.equal(document.body.dataset.editionPage, 'page/index');
     }
+    const picker = document.querySelector('.head-language');
+    assert.deepEqual([...picker.querySelectorAll('a')].map(a => a.getAttribute('hreflang')), languages);
+    assert.equal(picker.querySelector('[aria-current]').getAttribute('hreflang'), lang);
+    assert.equal(picker.querySelector('[hreflang="de-x-einfach"]').textContent.trim(), 'Deutsch in einfacher Sprache');
     const controls = [...document.querySelectorAll('.language-controls')];
     assert.ok(controls.length > 0);
     for (const control of controls) {

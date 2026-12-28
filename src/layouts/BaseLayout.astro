@@ -14,7 +14,6 @@ import type { Language } from '../data/locales';
 import Masthead from '../components/Masthead.astro';
 import NavDrawer from '../components/NavDrawer.astro';
 import SideNav from '../components/SideNav.astro';
-import LanguageMenu from '../components/LanguageMenu.astro';
 import Footer from '../components/Footer.astro';
 import AlternateLinks from '../components/AlternateLinks.astro';
 import Plausible from '../components/Plausible.astro';
@@ -116,18 +115,17 @@ const hideFromIndex = noindex || !settings.web.indexing;
   >
     <div class="page-canvas">
       <a class="skip-link" href="#main">{t(lang, 'nav.toc', 'Contents')}</a>
-      <Masthead lang={lang} />
+      <Masthead {lang} {kind} {file} />
       <NavDrawer lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />
       <div class="shell">
         <div class="main-grid">
           {sidebarToc ? (
             <nav class="side-nav" aria-label="Brand guide contents" data-scroll-toc>
               <section class="nav-section">
-                <div class="nav-language"><LanguageMenu {lang} {kind} {file} id="side-language" /></div>
                 <ul class="nav-list" />
               </section>
             </nav>
-          ) : <SideNav lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />}
+          ) : <SideNav {lang} currentUrl={currentUrl} pageTitle={displayTitle} />}
           <main id="main" class="article" data-pagefind-body={noindex ? undefined : ''}>
             <slot />
           </main>

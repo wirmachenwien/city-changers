@@ -5,7 +5,8 @@ import { settings } from '../data/settings';
 import { projectText, t } from '../lib/i18n';
 import { smartQuotes } from '../lib/smart-quotes';
 import { withBase, DEFAULT_LANG } from '../lib/site';
-import type { Language } from '../data/locales';
+import { locales, type Language } from '../data/locales';
+import { alternates } from '../lib/alternates';
 import Icon from './Icon.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import BrandLogo from './BrandLogo.astro';
@@ -13,9 +14,13 @@ import boundary from '../../design/elements/lines/divider-strong.svg?raw';
 
 interface Props {
   lang: Language;
+  kind: 'page' | 'book';
+  file: string;
 }
 
-const { lang } = Astro.props;
+const { lang, kind, file } = Astro.props;
+const targets = await alternates(kind, file);
+const otherEdition = lang === 'de' ? 'de-x-einfach' : lang === 'de-x-einfach' ? 'de' : null;
 const text = projectText(lang);
 const searchParam = settings.web.search.param;
 // One master for both the accent stroke and its soft-accent silhouette. Only the
@@ -59,7 +64,41 @@ const surfacePath = `M0 0V12${boundaryPath.replace(/^M/, 'L')}H960V0Z`;
           </button>
         </span>
       </form>
+      <details class="head-language">
+        <summary id="head-language-toggle" aria-label={t(lang, 'controls.language-select', 'Select language')}>
+          <Icon name="globe" />
+        </summary>
+        <div class="head-language-panel shape">
+          <ul>
+            {targets.map(target => (
+              <li>
+                <a href={target.url} lang={target.lang} hreflang={target.lang}
+                  aria-current={target.lang === lang ? 'true' : undefined}
+                  data-reading-edition={target.lang === otherEdition || undefined}>
+                  {target.lang === 'de-x-einfach' ? 'Deutsch in einfacher Sprache' : String(locales[target.lang]['local-name'] ?? target.lang)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </details>
       <ThemeToggle lang={lang} />
     </div>
   </div>
 </header>
+
+<script>
+  function dismiss(event: Event) {
+    const picker = document.querySelector<HTMLDetailsElement>('.head-language[open]');
+    if (picker && !picker.contains(event.target as Node)) picker.open = false;
+  }
+  document.addEventListener('click', dismiss);
+  document.addEventListener('focusin', dismiss);
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const picker = document.querySelector<HTMLDetailsElement>('.head-language[open]');
+    if (!picker) return;
+    picker.open = false;
+    picker.querySelector('summary')?.focus();
+  });
+</script>

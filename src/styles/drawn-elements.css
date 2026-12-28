@@ -90,13 +90,13 @@
 
     /* Icon toggles use a surface-colored pebble at rest. Only its paint is
        masked; the icon, native focus ring and 44px hit target stay intact. */
-    .theme-toggle, .menu-toggle {
+    .head-language summary, .theme-toggle, .menu-toggle {
       position: relative;
       isolation: isolate;
       border-radius: 0;
       background: transparent;
     }
-    .theme-toggle::before, .menu-toggle::before {
+    .head-language summary::before, .theme-toggle::before, .menu-toggle::before {
       content: '';
       position: absolute;
       inset: 0;
@@ -105,15 +105,17 @@
       background: var(--toggle-surface, var(--paper));
       mask: url('../../design/elements/frames/share-pebble.svg') center / 100% 100% no-repeat;
     }
+    .head-language summary:is(:hover, :focus-visible),
     .theme-toggle:is(:hover, :focus-visible), .menu-toggle:is(:hover, :focus-visible),
     body.drawer-open .drawer-toggle-float:is(:hover, :focus-visible) {
       background: transparent;
     }
+    .head-language summary:is(:hover, :focus-visible)::before,
     .theme-toggle:is(:hover, :focus-visible)::before, .menu-toggle:is(:hover, :focus-visible)::before {
       background: var(--toggle-hover, var(--accent-soft));
     }
     @media (prefers-reduced-motion: no-preference) {
-      .theme-toggle::before, .menu-toggle::before { transition: background-color 160ms ease-out; }
+      .head-language summary::before, .theme-toggle::before, .menu-toggle::before { transition: background-color 160ms ease-out; }
     }
 
     /* Keep native ordered-list numbering (including start/value/reversed),

@@ -6,7 +6,6 @@ import { combinedNav, type NavLink } from '../lib/nav';
 import { t } from '../lib/i18n';
 import { settings } from '../data/settings';
 import type { Language } from '../data/locales';
-import LanguageMenu from './LanguageMenu.astro';
 import ChapterNavLinks from './ChapterNavLinks.astro';
 import FeedbackLink from './FeedbackLink.astro';
 import { feedbackForms } from '../lib/feedback';
@@ -14,8 +13,6 @@ import { feedbackForms } from '../lib/feedback';
 interface Props {
   lang: Language;
   currentUrl: string;
-  kind: 'page' | 'book';
-  file: string;
   pageTitle: string;
 }
 
@@ -31,7 +28,7 @@ interface BookmarkSection {
 
 type Section = LinkSection | BookmarkSection;
 
-const { lang, currentUrl, kind, file, pageTitle } = Astro.props;
+const { lang, currentUrl, pageTitle } = Astro.props;
 const hasFeedback = Boolean(feedbackForms[lang]);
 const { project: projectLinks, book, position } = await combinedNav(lang, currentUrl);
 
@@ -73,9 +70,6 @@ const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
               <FeedbackLink {lang} pageUrl={currentUrl} {pageTitle} />
             </div>
           )}
-          <div class="nav-language">
-            <LanguageMenu {lang} {kind} {file} id="side-language" />
-          </div>
         </section>
       )
     ),
