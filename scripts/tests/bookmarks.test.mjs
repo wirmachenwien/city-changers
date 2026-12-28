@@ -13,7 +13,7 @@ const compile = path => ts.transpileModule(readFileSync(new URL(path, import.met
 const script = compile('../../src/scripts/bookmarks.ts');
 const titles = compile('../../src/lib/bookmark-title.ts');
 
-function environment({ hash = '', touch = false, generated = false, saved = {}, component = '' } = {}) {
+function environment({ hash = '', touch = false, generated = false, saved = {}, component = '', deferFrame = false } = {}) {
   const { document, HTMLElement, Event } = parseHTML(`<html lang="en"><body>
     <main><h1>Chapter</h1><div data-bookmark-gutter><div class="bookmark-actions">
       <button data-bookmark-add><svg></svg></button>
@@ -98,7 +98,7 @@ function environment({ hash = '', touch = false, generated = false, saved = {}, 
     history: { pushState: (_state, _title, url) => { location.hash = new URL(url, 'https://example.org').hash; } },
   });
   exports.initBookmarks();
-  flush();
+  if (!deferFrame) flush();
   function event(target, type, properties = {}, delayed = false) {
     const event = new Event(type, { bubbles: true, cancelable: true });
     Object.assign(event, properties);
@@ -106,7 +106,7 @@ function environment({ hash = '', touch = false, generated = false, saved = {}, 
     if (!delayed) flush();
   }
   return {
-    document, pending, scrolls, event, media,
+    document, pending, scrolls, event, media, window, location, flush,
     marks: () => JSON.parse(storage.get('toolbox.bookmarks')),
     pins: () => document.querySelectorAll('[data-bookmark-saved]').length,
     highlighted: () => document.querySelectorAll('.is-bookmark-target').length,
@@ -114,6 +114,21 @@ function environment({ hash = '', touch = false, generated = false, saved = {}, 
     focus: (keyboardFocus = false) => { active = pending; keyboard = keyboardFocus; event(pending, 'focus'); },
     history: name => windowEvents.get(name)?.(),
   };
+}
+
+for (const action of ['scroll', 'fragment change']) {
+  test(`a ${action} before the first frame cancels resume but keeps sidebar navigation`, () => {
+    const env = environment({ hash: '#bm-test-1', generated: true, deferFrame: true });
+    if (action === 'scroll') env.window.scrollY = 160;
+    else env.location.hash = '#second';
+    env.flush();
+    assert.equal(env.scrolls.length, 0);
+    const link = env.document.querySelector('[data-bookmark-list] a');
+    link.href = new URL(link.getAttribute('href'), 'https://example.org').href;
+    env.event(link, 'click');
+    assert.equal(env.scrolls.length, 1);
+    assert.equal(env.location.hash, '#bm-test-1');
+  });
 }
 
 test('opening and navigating to a bookmark scrolls without highlighting it', () => {

@@ -258,9 +258,9 @@ function resolveTarget(mark: StoredMark, targets: HTMLElement[]): HTMLElement | 
   }) ?? null;
 }
 
-function scrollToPassage(target: HTMLElement): void {
+function scrollToPassage(target: HTMLElement, shouldScroll = () => true): void {
   requestAnimationFrame(() => {
-    if (!target.isConnected) return;
+    if (!target.isConnected || !shouldScroll()) return;
     const header = document.querySelector<HTMLElement>('.site-head');
     const headerHeight = header?.getBoundingClientRect().height ?? 0;
     const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
@@ -286,9 +286,9 @@ function resumeSavedPassage(mobile: boolean): void {
   if (!target.id) target.id = anchor;
   const passage = target;
   const initialY = window.scrollY;
-  const resume = () => {
-    if (window.scrollY === initialY && anchorFromUrl(location.hash) === anchor) scrollToPassage(passage);
-  };
+  // Reader input can arrive after fonts settle but before the next paint.
+  const resume = () => scrollToPassage(passage,
+    () => window.scrollY === initialY && anchorFromUrl(location.hash) === anchor);
   if (document.fonts?.ready) void document.fonts.ready.then(resume);
   else resume();
 }
