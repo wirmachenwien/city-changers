@@ -54,6 +54,7 @@ if (settings.web.bookmarks.enabled) {
 
 const bookmarkHeading = t(lang, 'bookmarks.bookmarks', 'Bookmarks');
 const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
+const closeLabel = t(lang, 'input.close', 'Close');
 ---
 <div class="drawer" data-drawer role="dialog" aria-modal="true" aria-label={t(lang, 'nav.menu', 'Menu')} tabindex="-1" hidden>
   <div class="drawer-inner">
@@ -90,8 +91,8 @@ const deleteLabel = t(lang, 'bookmarks.delete-bookmark', 'Delete');
   <ThemeToggle lang={lang} float />
 </div>
 <div class="drawer-backdrop" data-drawer-backdrop hidden></div>
-<button type="button" class="menu-toggle drawer-toggle-float" data-drawer-toggle aria-expanded="false" aria-label={t(lang, 'input.close', 'Close')}>
+<button type="button" class="menu-toggle drawer-toggle-float" data-drawer-toggle aria-expanded="false" aria-label={closeLabel} title={closeLabel}>
   <span class="menu-icon"><Icon name="menu" /></span>
   <span class="menu-icon menu-icon--close"><Icon name="x" /></span>
-  <span class="menu-label">{t(lang, 'input.close', 'Close')}</span>
+  <span class="menu-label">{closeLabel}</span>
 </button>

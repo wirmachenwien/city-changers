@@ -28,9 +28,10 @@ const networks: { key: string; icon: IconName; href: string }[] = [
   { key: 'whatsapp', icon: 'whatsapp', href: `https://wa.me/?text=${encodeURIComponent(`${displayTitle} ${absolute}`)}` },
 ];
 const available = networks.filter((network) => t(lang, `share.${network.key}`, '') !== '');
+const shareLabel = t(lang, 'share.share', 'Share');
 ---
-<div class="share" data-share>
-  <span>{t(lang, 'share.share', 'Share')}:</span>
+<div class="share" data-share data-share-label={shareLabel}>
+  <span>{shareLabel}:</span>
   <ul class="share-links">
     {available.map((network) =>
       network.key === 'link' ? (

@@ -95,6 +95,7 @@ export function bindContentPopup(trigger: HTMLElement, options: PopupOptions): {
     closer.className = 'content-popup-close';
     closer.hidden = !pinned;
     closer.setAttribute('aria-label', options.closeLabel);
+    closer.title = options.closeLabel;
     closer.innerHTML = `<span class="content-popup-close-face">${iconSvg('x')}</span>`;
     const body = document.createElement('div');
     body.className = 'content-popup-body';
@@ -104,6 +105,7 @@ export function bindContentPopup(trigger: HTMLElement, options: PopupOptions): {
       jump.className = 'content-popup-action';
       jump.href = options.action.href;
       jump.setAttribute('aria-label', options.action.label);
+      jump.title = options.action.label;
       jump.addEventListener('click', (event) => {
         event.preventDefault();
         const href = jump.href;

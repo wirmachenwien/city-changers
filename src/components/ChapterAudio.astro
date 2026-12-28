@@ -18,7 +18,7 @@ const formatTime = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Ma
   <section class="chapter-audio" aria-label={labels.listen} data-chapter-audio data-id={track.id} data-revision={track.revision} data-cues={track.cues.url.startsWith('/') && !track.cues.url.startsWith('//') ? withBase(track.cues.url) : track.cues.url} data-duration={track.duration} data-play={labels.play} data-pause={labels.pause} data-failed={labels.failed} data-playback-failed={labels.playbackFailed} data-pagefind-ignore hidden>
     <audio preload="none" src={track.track.url} hidden />
     <div class="audio-shell">
-      <button class="audio-play" type="button" data-play-toggle aria-label={labels.listen}>
+      <button class="audio-play" type="button" data-play-toggle aria-label={labels.listen} title={labels.listen}>
         <span class="audio-icon-play" aria-hidden="true"><Icon name="play-out-loud" /></span>
         <svg class="audio-icon-pause" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 5q-.4 7 0 14M16 5q.4 7 0 14" /></svg>
         <span class="audio-invitation" data-invitation><span>{labels.listen}</span><span class="audio-duration">· {formatTime(track.duration)}</span></span>

@@ -11,6 +11,8 @@ interface Props {
   lang?: Language;
 }
 const { label, lang } = Astro.props;
+const previous = t(lang ?? 'en', 'nav.previous', 'Previous');
+const next = t(lang ?? 'en', 'nav.next', 'Next');
 // Author-supplied labels bypass the markdown pipeline, so quotes are
 // localised here to match the hast-transformed prose (only when lang is
 // known).
@@ -21,10 +23,10 @@ const displayLabel = lang ? smartQuotes(label ?? t(lang, 'slideshow.slides', 'Sl
     <slot />
   </div>
   <div class="slide-nav">
-    <button type="button" data-slide-prev aria-label={lang ? t(lang, 'nav.previous', 'Previous') : 'Previous'}><Icon name="arrow-left" /></button>
+    <button type="button" data-slide-prev aria-label={previous} title={previous}><Icon name="arrow-left" /></button>
     <span data-slide-count aria-live="polite" />
     <span class="slide-loading" aria-hidden="true"><Icon name="pebble-outline" /></span>
-    <button type="button" data-slide-next aria-label={lang ? t(lang, 'nav.next', 'Next') : 'Next'}><Icon name="arrow-right" /></button>
+    <button type="button" data-slide-next aria-label={next} title={next}><Icon name="arrow-right" /></button>
   </div>
   <span class="visually-hidden" data-slide-status role="status"></span>
 </div>

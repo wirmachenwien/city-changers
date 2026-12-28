@@ -2,6 +2,7 @@
  // Site masthead: brand mark, search shortcut, theme toggle, menu button.
  // Breadcrumbs live with the article heading (single source, no duplication).
 import { settings } from '../data/settings';
+import { nav } from '../data/nav';
 import { projectText, t } from '../lib/i18n';
 import { smartQuotes } from '../lib/smart-quotes';
 import { withBase, DEFAULT_LANG } from '../lib/site';
@@ -22,6 +23,10 @@ const { lang, kind, file } = Astro.props;
 const targets = await alternates(kind, file);
 const text = projectText(lang);
 const searchParam = settings.web.search.param;
+const homeLabel = nav[lang].find(item => item.file === 'index')?.label;
+const menuLabel = t(lang, 'nav.menu', 'Menu');
+const searchLabel = t(lang, 'search.search-title', 'Search');
+const languageLabel = t(lang, 'controls.language-select', 'Select language');
 // One master for both the accent stroke and its soft-accent silhouette. Only the
 // decorative paint is shaped; header content and focus rings are not clipped.
 const boundaryPath = boundary.match(/<path d="([^"]+)"/)?.[1];
@@ -35,19 +40,19 @@ const surfacePath = `M0 0V12${boundaryPath.replace(/^M/, 'L')}H960V0Z`;
   </svg>
   <div class="site-head-inner">
     <div class="site-head-main">
-      <a class="brand" href={withBase(lang === DEFAULT_LANG ? '/' : `/${lang}/`)}>
+      <a class="brand" href={withBase(lang === DEFAULT_LANG ? '/' : `/${lang}/`)} title={homeLabel}>
         <BrandLogo label={smartQuotes(text.name, lang)} animated />
       </a>
-      <button type="button" class="menu-toggle" data-drawer-toggle aria-expanded="false" aria-label={t(lang, 'nav.menu', 'Menu')}>
+      <button type="button" class="menu-toggle" data-drawer-toggle aria-expanded="false" aria-label={menuLabel} title={menuLabel}>
         <span class="menu-icon"><Icon name="menu" /></span>
         <span class="menu-icon menu-icon--close"><Icon name="x" /></span>
-        <span class="menu-label">{t(lang, 'nav.menu', 'Menu')}</span>
+        <span class="menu-label">{menuLabel}</span>
       </button>
     </div>
     <div class="site-head-tools">
       <form class="search-form search-form--mini" role="search" action={withBase(lang === DEFAULT_LANG ? '/search.html' : `/${lang}/search.html`)} method="get" data-search-form>
         <label class="visually-hidden" for="head-search">
-          {t(lang, 'search.search-title', 'Search')}
+          {searchLabel}
         </label>
         <span class="search-box">
           <Icon name="search" />
@@ -58,13 +63,13 @@ const surfacePath = `M0 0V12${boundaryPath.replace(/^M/, 'L')}H960V0Z`;
             placeholder={t(lang, 'search.placeholder', 'Search…')}
             autocomplete="off"
           />
-          <button class="search-submit" type="submit" aria-label={t(lang, 'search.search-title', 'Search')}>
+          <button class="search-submit" type="submit" aria-label={searchLabel} title={searchLabel}>
             <Icon name="chevron-right" />
           </button>
         </span>
       </form>
       <details class="head-language">
-        <summary id="head-language-toggle" aria-label={t(lang, 'controls.language-select', 'Select language')}>
+        <summary id="head-language-toggle" aria-label={languageLabel} title={languageLabel}>
           <Icon name="globe" />
         </summary>
         <div class="head-language-panel shape">

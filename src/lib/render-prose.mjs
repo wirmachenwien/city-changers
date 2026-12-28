@@ -105,7 +105,7 @@ export function renderProse(html, { lang, glossary = false, anchorLabel = 'Link 
     if (anchored) return;
     node.children.push({
       type: 'element', tagName: 'a',
-      properties: { href: `#${node.properties.id}`, dataHeadingAnchor: '', ariaLabel: anchorLabel },
+      properties: { href: `#${node.properties.id}`, dataHeadingAnchor: '', ariaLabel: anchorLabel, title: anchorLabel },
       children: processor.parse(iconSvg('heading-anchor')).children,
     });
   });

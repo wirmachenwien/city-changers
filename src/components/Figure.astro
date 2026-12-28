@@ -115,6 +115,7 @@ const pairFraction = secondImage ? ratio / (ratio + secondRatio) : undefined;
           data-play
           style={parsedVideo.poster ? `background-image: url(${parsedVideo.poster})` : undefined}
           aria-label={`${t(lang, 'video.play-video', 'Play video')}${displayCaption ? `: ${displayCaption}` : ''}`}
+          title={t(lang, 'video.play-video', 'Play video')}
         >
           <span class="play"><Icon name="play" /> {t(lang, 'video.play-video', 'Play video')}</span>
         </button>

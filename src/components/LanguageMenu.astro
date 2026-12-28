@@ -17,6 +17,7 @@ interface Props {
 
 const { lang, kind, file, id = 'language-select' } = Astro.props;
 const targets = await alternates(kind, file);
+const languageLabel = t(lang, 'controls.language-select', 'Select language');
 const options = targets.map(target => ({
   href: target.url,
   label: String(locales[target.lang]['local-name'] ?? target.lang),
@@ -24,9 +25,9 @@ const options = targets.map(target => ({
   selected: target.lang === lang,
 }));
 ---
-<span class="lang-menu" data-select-list>
+<span class="lang-menu" data-select-list title={languageLabel}>
   <label class="visually-hidden" for={id}>
-    {t(lang, 'controls.language-select', 'Select language')}
+    {languageLabel}
   </label>
   <Icon name="globe" />
   <DrawnSelect {id} {options} />

@@ -33,7 +33,7 @@ const replayLabel = `${t(lang, 'mascot-box.replay', 'Replay mascot animation')} 
       <img src={still} alt="" width="288" height="288" loading="lazy" decoding="async" />
     </picture>
     {animated && <span class="mascot-box__animation" aria-hidden="true"></span>}
-    {animated && <button class="mascot-box__replay" type="button" aria-label={replayLabel} data-pagefind-ignore hidden></button>}
+    {animated && <button class="mascot-box__replay" type="button" aria-label={replayLabel} title={replayLabel} data-pagefind-ignore hidden></button>}
   </div>
 </mascot-player>
 
