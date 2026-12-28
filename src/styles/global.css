@@ -3071,8 +3071,35 @@ html:not(.js-fold) .accordion-content {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 2rem;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
+}
+
+.footer-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  inline-size: fit-content;
+}
+
+.footer-controls .feedback-link {
+  align-self: flex-end;
+}
+
+.footer-text {
+  flex: 1 1 0;
+  min-inline-size: 0;
+}
+
+@media (max-width: 40rem) {
+  .footer-controls {
+    order: -1;
+  }
+
+  .footer-text {
+    flex-basis: 100%;
+  }
 }
 
 .footer-text p {

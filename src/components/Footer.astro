@@ -39,9 +39,11 @@ const euAlt = t(lang, 'eu-funding.alt');
     <div class="footer-text">
       <PartnerLogos compact />
       <p set:html={credit} />
+    </div>
+    <div class="footer-controls">
+      <LanguageMenu {lang} {kind} {file} id="foot-language" />
       <FeedbackLink {lang} {pageUrl} {pageTitle} />
     </div>
-    <LanguageMenu lang={lang} kind={kind} file={file} id="foot-language" />
     <div class="footer-eu-notice">
       <Image
         class="footer-eu-logo footer-eu-logo--light"

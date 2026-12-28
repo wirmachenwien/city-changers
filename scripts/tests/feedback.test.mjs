@@ -125,7 +125,7 @@ for (const lang of ['de', 'de-x-einfach']) {
     assert.equal(embed.getAttribute('data-form-title'), 'Feedback geben');
 
     assert.equal(document.querySelectorAll('main a.feedback-link').length, 0);
-    assertFeedbackLink(document.querySelector('.site-footer a.feedback-link'), canonicalHref, expectedTitle);
+    assertFeedbackLink(document.querySelector('.footer-controls .lang-menu + a.feedback-link'), canonicalHref, expectedTitle);
     assertFeedbackLink(document.querySelector('.side-nav .nav-feedback a.feedback-link'), canonicalHref, expectedTitle);
     assertFeedbackLink(document.querySelector('.drawer .nav-feedback a.feedback-link'), canonicalHref, expectedTitle);
 
