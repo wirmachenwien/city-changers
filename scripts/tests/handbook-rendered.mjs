@@ -36,6 +36,18 @@ test('all six supplementary slide PDFs are published unchanged', () => {
 });
 
 for (const lang of languages) {
+  test(`${lang}: slideshow buttons inherit chapter language for tooltips and accessible names`, () => {
+    const { nav } = JSON.parse(read('src/data/locales.json'))[lang];
+    for (const chapter of ['02', '03']) {
+      const main = page(lang, chapter);
+      for (const [direction, label] of [['prev', nav.previous], ['next', nav.next]]) {
+        const button = main.querySelector(`[data-slide-${direction}]`);
+        assert.equal(button.getAttribute('title'), label);
+        assert.equal(button.getAttribute('aria-label'), label);
+      }
+    }
+  });
+
   test(`${lang}: supplementary slides remain in chapter materials with PDF and language notes`, () => {
     const heading = { de: 'Materialien', 'de-x-einfach': 'Materialien', en: 'Materials', sl: 'Gradiva' }[lang];
     const languageNote = { de: /auf (Deutsch|Englisch)/, 'de-x-einfach': /auf (Deutsch|Englisch)/, en: /in (German|English)/, sl: /v (nemščini|angleščini)/ }[lang];
