@@ -2048,9 +2048,9 @@ html:not(.js-fold) .accordion-content {
   color: var(--ink);
 }
 
-.lang-menu select:hover,
-.select-list select:hover,
-.audio-speed select:hover {
+/* Firefox also matches select:hover over its label. Let the drawn
+   wrapper own the background even when the wrapper itself isn't hovered. */
+:where(.lang-menu, .select-list, .audio-speed) select:hover {
   background: var(--pebble-hover);
   color: var(--pebble-hover-ink);
 }

@@ -46,13 +46,23 @@ export function initLinkUnderlines(): void {
       clear(link);
       return;
     }
-    const rects: DOMRect[] = [];
+    const rects: Line[] = [];
     const walker = document.createTreeWalker(link, NodeFilter.SHOW_TEXT);
     const range = document.createRange();
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
       if (!node.textContent?.trim() || node.parentElement?.closest('[aria-hidden="true"], [hidden], .visually-hidden, svg, script, style')) continue;
       range.selectNodeContents(node);
-      rects.push(...range.getClientRects());
+      // A Range includes text hidden behind the bookmark's ellipsis. Keep
+      // its underline inside the visible label, including in RTL layouts.
+      const clip = node.parentElement?.closest('.bookmark-excerpt')?.getBoundingClientRect();
+      for (const rect of range.getClientRects()) {
+        rects.push(clip ? {
+          left: Math.max(rect.left, clip.left),
+          right: Math.min(rect.right, clip.right),
+          top: rect.top,
+          bottom: rect.bottom,
+        } : rect);
+      }
     }
     const lines = underlineLines(rects);
     if (!lines.length) { clear(link); return; }

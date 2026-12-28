@@ -75,6 +75,26 @@ function environment({ supported = true, external = false, css = false } = {}) {
   };
 }
 
+test('bookmark underlines stop at the ellipsis and follow the visible width on resize', () => {
+  const env = environment();
+  try {
+    env.link.innerHTML = '<span class="bookmark-excerpt">Long bookmark</span>';
+    let width = 60;
+    env.link.firstElementChild.getBoundingClientRect = () => ({ left: 40, right: 40 + width });
+    env.growText(900);
+    initLinkUnderlines();
+    env.flush();
+    const stroke = () => env.link.querySelector('.drawn-link-rule > span');
+    assert.equal(stroke().style.width, '60px');
+    width = 45;
+    env.resize();
+    env.flush();
+    assert.equal(stroke().style.width, '45px');
+  } finally {
+    env.cleanup();
+  }
+});
+
 test('CSS-owned prose and pebble links are neither observed nor measured by the JS renderer', () => {
   const env = environment({ css: true });
   try {
