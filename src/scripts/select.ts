@@ -1,5 +1,5 @@
 // Select lists navigate to the chosen option.
-export function initSelect(switchLanguage?: (select: HTMLSelectElement) => void): void {
+export function initSelect(): void {
   for (const root of document.querySelectorAll<HTMLElement>('[data-select-list]')) {
     const select = root.querySelector<HTMLSelectElement>('[data-select]');
     if (!select || root.dataset.wired) continue;
@@ -14,8 +14,7 @@ export function initSelect(switchLanguage?: (select: HTMLSelectElement) => void)
     select.addEventListener('change', () => {
       syncLabel();
       if (!select.value) return;
-      if (switchLanguage && root.matches('.lang-menu')) switchLanguage(select);
-      else location.href = select.value;
+      location.href = root.matches('.lang-menu') ? select.value + location.search : select.value;
     });
   }
 }

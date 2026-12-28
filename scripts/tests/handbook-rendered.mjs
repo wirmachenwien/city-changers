@@ -60,10 +60,6 @@ for (const lang of languages) {
   test(`${lang}: every language picker offers the same four same-page targets`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
-    const clientRouter = document.querySelector('meta[name="astro-view-transitions-enabled"]');
-    assert.ok(clientRouter);
-    assert.equal(document.querySelector('meta[name="astro-view-transitions-fallback"]').getAttribute('content'), 'swap');
-    assert.equal(document.body.dataset.editionPage, 'page/index');
     const picker = document.querySelector('.head-language');
     assert.deepEqual([...picker.querySelectorAll('a')].map(a => a.getAttribute('hreflang')), languages);
     assert.equal(picker.querySelector('[aria-current]').getAttribute('hreflang'), lang);

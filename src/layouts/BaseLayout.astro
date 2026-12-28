@@ -19,7 +19,6 @@ import AlternateLinks from '../components/AlternateLinks.astro';
 import Plausible from '../components/Plausible.astro';
 import { themeColorLight, themeColorDark } from '../../handbook.config';
 import ogImage from '../assets/site/og-image.png';
-import { ClientRouter } from 'astro:transitions';
 
 interface Props {
   lang: Language;
@@ -64,9 +63,8 @@ const ogImageAlt = smartQuotes(projectText('en').name, lang);
 const hideFromIndex = noindex || !settings.web.indexing;
 ---
 <!doctype html>
-<html lang={lang} dir={htmlDir(lang)} transition:animate="none">
+<html lang={lang} dir={htmlDir(lang)}>
   <head>
-    <ClientRouter fallback="swap" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content={themeColorLight} />
@@ -111,7 +109,6 @@ const hideFromIndex = noindex || !settings.web.indexing;
     data-pagefind-ignore={noindex ? '' : undefined}
     data-collapsible-sections={settings.web.collapsibleSections}
     data-search-param={settings.web.search.param}
-    data-edition-page={`${kind}/${file}`}
   >
     <div class="page-canvas">
       <a class="skip-link" href="#main">{t(lang, 'nav.toc', 'Contents')}</a>
