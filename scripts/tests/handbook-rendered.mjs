@@ -252,6 +252,15 @@ for (const [lang, href] of [
   }
 });
 
+test('chapter players declare the published MP3 type without preloading', () => {
+  for (const track of audioPublication().chapters) {
+    const audio = page(track.lang, track.file).querySelector('audio');
+    assert.equal(audio.getAttribute('preload'), 'none');
+    assert.equal(audio.hasAttribute('src'), false, 'audio src would override the typed source');
+    assert.equal(audio.querySelector('source[type="audio/mpeg"]').getAttribute('src'), track.track.url);
+  }
+});
+
 test('de-x-einfach: playback and audiobook use only the separately narrated edition', () => {
   const publication = audioPublication();
   for (const chapter of sourceChapters) {
@@ -259,7 +268,7 @@ test('de-x-einfach: playback and audiobook use only the separately narrated edit
     const audio = page('de-x-einfach', chapter).querySelector('audio');
     if (track) {
       assert.ok(audio, chapter);
-      assert.equal(audio.getAttribute('src'), track.track.url);
+      assert.equal(audio.querySelector('source').getAttribute('src'), track.track.url);
       assert.match(track.track.file, /\/de-x-einfach\//);
     } else assert.equal(audio, null);
   }
