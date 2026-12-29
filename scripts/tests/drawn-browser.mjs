@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 const svgPath = file => readFileSync(new URL(`../../design/elements/${file}`, import.meta.url), 'utf8').match(/<path[^>]*\sd="([^"]+)"/)[1];
 const pebblePath = svgPath('frames/share-pebble.svg');
 const quietPath = svgPath('lines/divider.svg');
-const selectShell = '.side-nav .drawn-select';
+const selectShell = '.site-footer .drawn-select';
 const site = process.env.SITE_URL ?? 'http://127.0.0.1:18765';
 const chrome = process.env.CHROME_URL ?? 'http://127.0.0.1:9223';
 const tab = await (await fetch(`${chrome}/json/new?about:blank`, { method: 'PUT' })).json();
@@ -122,7 +122,7 @@ try {
     await call('Emulation.setEmulatedMedia', mode === 'print' ? { media: 'print' } : { media: 'screen', features: [{ name: 'forced-colors', value: 'active' }] });
     assert.ok(await evaluate(`(() => { const node=document.querySelector('.question'); return getComputedStyle(node,'::after').maskImage==='none' && getComputedStyle(node).borderTopStyle==='solid'; })()`));
     assert.ok(await evaluate(`(() => {
-      const select = document.querySelector('.side-nav .drawn-select > select');
+      const select = document.querySelector('.site-footer .drawn-select > select');
       const arrow = select.parentElement.querySelector('.drawn-select__chevron');
       return getComputedStyle(select).appearance !== 'none' && getComputedStyle(arrow).display === 'none';
     })()`), 'selects retain native arrows when drawn decoration is disabled');
@@ -151,10 +151,10 @@ try {
     await evaluate(`document.documentElement.dataset.theme = '${theme}'; document.body.style.transition = 'none'`);
     const picker = await inspect(selectShell);
     assert.ok(await evaluate(`(() => {
-      const language = document.querySelector('.side-nav .nav-language');
-      return !document.querySelector('.site-head .lang-menu') && language.parentElement.firstElementChild === language
-        && document.querySelectorAll('#side-language').length === 1 && document.querySelectorAll('#drawer-language').length === 1;
-    })()`), 'language picker sits at the top of the sidebar TOC with unique control IDs');
+      const language = document.querySelector('.site-head .head-language');
+      return !document.querySelector('.side-nav .nav-language') && language.nextElementSibling.matches('.theme-toggle')
+        && document.querySelectorAll('#drawer-language').length === 1;
+    })()`), 'desktop language picker sits beside the theme toggle');
     const header = await evaluate(`(() => {
       const head = document.querySelector('.site-head');
       const paths = head.querySelectorAll('.site-head__edge > path');
@@ -256,7 +256,7 @@ try {
   assert.equal(card.justify, 'flex-start');
   assert.equal((await inspect(`${selectShell} > select`)).appearance, 'none');
   assert.ok(await evaluate(`(() => {
-    const shell = document.querySelector('.side-nav .drawn-select');
+    const shell = document.querySelector('.site-footer .drawn-select');
     const select = shell.querySelector('select');
     const chevron = shell.querySelector('.drawn-select__chevron');
     return parseFloat(getComputedStyle(select).paddingInlineEnd) >= 36
@@ -265,7 +265,7 @@ try {
   })()`));
   await hover(selectShell);
   assert.ok(await evaluate(`(() => {
-    const shell = document.querySelector('.side-nav .drawn-select');
+    const shell = document.querySelector('.site-footer .drawn-select');
     const rule = getComputedStyle(shell.querySelector('[data-select-value]'), '::after');
     return rule.content !== 'none' && decodeURIComponent(rule.maskImage).includes(${JSON.stringify(quietPath)})
       && rule.width === getComputedStyle(shell.querySelector('[data-select-value]')).width;

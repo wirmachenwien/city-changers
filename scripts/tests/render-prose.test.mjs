@@ -10,6 +10,16 @@ import { slugifyTerms } from '../../src/lib/slug.ts';
 import { bookUrl } from '../../src/lib/site.ts';
 
 const render = (html, options = {}) => parseHTML(`<html><body>${renderProse(html, { lang: 'en', ...options })}</body></html>`).document;
+
+test('passage keys survive reordering and restyling but are scoped to published content', () => {
+  const key = (html, passageScope = 'de/02') =>
+    render(html, { passageScope }).querySelector('li').dataset.passage;
+  const original = key('<ul><li>Ein Beispiel</li></ul>');
+  assert.match(original, /^[0-9a-f]{16}$/);
+  assert.equal(key('<p>Neu</p><ul><li class="new">Ein Beispiel</li></ul>'), original);
+  assert.notEqual(key('<ul><li>Ein Beispiel</li></ul>', 'de/03'), original);
+  assert.notEqual(key('<ul><li>Anderer Text</li></ul>'), original);
+});
 const explicit = (term, definition = 'Author-supplied definition') => `<a href="/book/en/glossary.html#term" class="definition-term" data-definition="${definition}" title="${definition}">${term}</a>`;
 
 test('glossary links resolve localized canonical entries and inflected forms to the list anchors', () => {

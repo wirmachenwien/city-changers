@@ -17,7 +17,8 @@
       { "file": "04" },
       { "file": "05" },
       { "file": "06" },
-      { "file": "glossary" }
+      { "file": "glossary" },
+      { "file": "feedback", "audio": false }
     ]
   },
   "de": {
@@ -60,6 +61,10 @@
       },
       {
         "file": "glossary"
+      },
+      {
+        "file": "feedback",
+        "audio": false
       }
     ]
   },

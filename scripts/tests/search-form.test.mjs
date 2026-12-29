@@ -33,7 +33,7 @@ test('localized search filters Pagefind results before limiting the displayed re
 
 test('navigation search includes a native, labelled chevron submit pebble revealed by its input value', () => {
   const head = read('src/components/Masthead.astro');
-  assert.match(head, /<button class="search-submit" type="submit" aria-label=\{t\(lang, 'search.search-title', 'Search'\)\}>\s*<Icon name="chevron-right" \/>/);
+  assert.match(head, /<button class="search-submit" type="submit" aria-label=\{searchLabel\} title=\{searchLabel\}>\s*<Icon name="chevron-right" \/>/);
   const css = read('src/styles/global.css');
   assert.match(css, /\.search-box > \.search-submit \{\s*display: none;/);
   assert.match(css, /\.search-box > input:not\(:placeholder-shown\) ~ \.search-submit \{\s*display: inline-flex;/);

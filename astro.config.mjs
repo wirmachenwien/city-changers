@@ -12,6 +12,7 @@ import rehypeKatex from 'rehype-katex';
 import remarkMath from 'remark-math';
 import { remarkBackslashMath } from './src/lib/remark-backslash-math.mjs';
 import remarkAudioBlocks from './src/lib/remark-audio-blocks.mjs';
+import remarkComponentLanguage from './src/lib/remark-component-language.mjs';
 import rehypeColorPebbles from './src/lib/rehype-color-pebbles.mjs';
 import rehypeBrandDownloads from './src/lib/rehype-brand-downloads.mjs';
 import { smartQuotesRehypePlugin } from './src/lib/satteri-smart-quotes.ts';
@@ -119,7 +120,7 @@ export default defineConfig({
     processor: unified({
       gfm: true,
       smartypants: false,
-      remarkPlugins: [remarkAudioBlocks, remarkBackslashMath, remarkMath],
+      remarkPlugins: [remarkAudioBlocks, remarkComponentLanguage, remarkBackslashMath, remarkMath],
       rehypePlugins: [rehypeKatex, smartQuotesRehypePlugin(defaultLang), [rehypeColorPebbles, { brandOnly: true }], rehypeBrandDownloads, rehypeDrawnContainers],
     }),
   },

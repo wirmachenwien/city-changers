@@ -18,10 +18,12 @@ export const feedbackForms: Partial<Record<Language, FeedbackForm>> = {
   },
 };
 
+export function feedbackParams(pageUrl: string, pageTitle: string) {
+  return new URLSearchParams({ page_url: pageUrl, page_title: pageTitle, source: 'toolbox' });
+}
+
 export function feedbackUrl(formUrl: string, pageUrl: string, pageTitle: string): string {
   const url = new URL(formUrl);
-  url.searchParams.set('page_url', pageUrl);
-  url.searchParams.set('page_title', pageTitle);
-  url.searchParams.set('source', 'toolbox');
+  feedbackParams(pageUrl, pageTitle).forEach((value, key) => url.searchParams.set(key, value));
   return url.href;
 }

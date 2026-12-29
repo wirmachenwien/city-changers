@@ -77,10 +77,12 @@ test('inline invitation toggles playback and exposes the keyboard-accessible tim
   assert.equal(p.document.querySelector('[data-invitation]').hidden, true);
   assert.equal(p.document.querySelector('[data-audio-options]').hidden, false);
   assert.equal(p.play.getAttribute('aria-label'), 'Pause playback');
+  assert.equal(p.play.title, 'Pause playback');
   assert.equal(p.position.disabled, false);
   p.play.click();
   assert.equal(p.audio.paused, true);
   assert.equal(p.play.getAttribute('aria-label'), 'Play chapter');
+  assert.equal(p.play.title, 'Play chapter');
   assert.equal(p.document.querySelector('[data-timeline]').hidden, false);
 });
 test('null state hides options and does not highlight or fetch cues even when the checkbox is restored', async () => {

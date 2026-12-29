@@ -1,7 +1,12 @@
 ---
 import type { Language } from '../data/locales';
-import { feedbackForms } from '../lib/feedback';
-import { canonical } from '../lib/site';
+import { feedbackForms, feedbackUrl } from '../lib/feedback';
+import Icon from './Icon.astro';
+import { getEntry } from 'astro:content';
+import { bookToc } from '../data/book-toc';
+import { canonical, pageUrl as projectUrl } from '../lib/site';
+import { t } from '../lib/i18n';
+import { smartQuotes } from '../lib/smart-quotes';
 
 interface Props {
   lang: Language;
@@ -10,18 +15,43 @@ interface Props {
 }
 const { lang, pageUrl, pageTitle } = Astro.props;
 const form = feedbackForms[lang];
+// Only this edition's published pages can supply context for the form.
+const home = await getEntry('pages', lang);
+const sources: { url: string; title: string; chapter?: string }[] = (await bookToc(lang))
+  .filter(entry => entry.url !== pageUrl)
+  .map(entry => ({ url: canonical(entry.url), title: entry.label, chapter: entry.file !== 'contents' ? entry.file : undefined }));
+if (home) sources.push({ url: canonical(projectUrl(lang, 'index')), title: smartQuotes(home.data.title, lang) });
+sources.push({ url: canonical(projectUrl(lang, 'search')), title: t(lang, 'search.search-title', 'Search') });
+const simple = lang === 'de-x-einfach';
 ---
 {form && (
-  <div class="feedback shape" data-feedback data-pagefind-ignore>
-    <div data-feedback-embed data-form-url={form.url} data-page-url={canonical(pageUrl)} data-page-title={pageTitle} data-form-title={form.label} />
+  <div class="feedback" data-feedback data-pagefind-ignore>
+    <div data-feedback-context hidden>
+      <p>{simple ? 'Deine Rückmeldung ist zu:' : 'Euer Feedback bezieht sich auf:'} <strong data-feedback-title /></p>
+      <p data-feedback-quote hidden />
+      <a href={pageUrl}>{simple ? 'Ohne diesen Bezug neu starten' : 'Bezug entfernen und Formular neu laden'}</a>
+    </div>
+    <div class="shape" data-feedback-embed data-sources={JSON.stringify(sources)} data-form-url={form.url} data-page-url={canonical(pageUrl)} data-page-title={pageTitle} data-form-title={form.label} />
+    <a data-feedback-direct data-external-link target="_blank" rel="noopener noreferrer"
+       href={feedbackUrl(form.url, canonical(pageUrl), pageTitle)}>
+      {simple ? 'Formular in einem neuen Fenster öffnen' : 'Formular direkt öffnen'}<span class="external-link-icon" aria-hidden="true"><Icon name="external-link" /></span>
+    </a>
   </div>
 )}
 
 <style>
-  .feedback {
+  [data-feedback-context] {
+    border-inline-start: .2rem solid var(--accent);
+    padding-inline-start: 1rem;
+    margin-block: 1.5rem;
+  }
+  [data-feedback-context] p { margin-block: .5rem; }
+  [data-feedback-quote] { overflow-wrap: anywhere; }
+  [data-feedback-embed]:empty { display: none; }
+  [data-feedback-embed] {
     --drawn-stroke: var(--line);
     min-inline-size: 0;
-    margin-block: 2rem;
+    margin-block: 1.5rem;
     padding: 0.75rem;
     border: 1.5px solid transparent;
   }
@@ -32,10 +62,10 @@ const form = feedbackForms[lang];
     border: 0;
   }
   @supports not (mask-image: url('')) {
-    .feedback { border-color: var(--line); }
+    [data-feedback-embed] { border-color: var(--line); }
   }
   @media (forced-colors: active) {
-    .feedback { border-color: var(--line); }
+    [data-feedback-embed] { border-color: var(--line); }
   }
   @media print {
     .feedback { display: none; }

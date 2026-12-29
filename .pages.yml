@@ -65,7 +65,7 @@ components:
         - name: de
           label: "Deutsch"
         - name: de-x-einfach
-          label: "Deutsch · Einfache Sprache"
+          label: "Deutsch in einfacher Sprache"
         - name: en
           label: "English"
         - name: sl
@@ -654,7 +654,7 @@ content:
               rename: safe
 
   - name: language_de-x-einfach
-    label: "Deutsch · Einfache Sprache"
+    label: "Deutsch in einfacher Sprache"
     type: group
     items:
       - name: project_settings_de-x-einfach

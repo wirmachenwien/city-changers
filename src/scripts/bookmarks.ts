@@ -24,6 +24,7 @@ interface StoredMark {
   note: string;
   at: string;
   anchor?: string;
+  passage?: string;
 }
 
 function readMarks(): StoredMark[] {
@@ -45,6 +46,7 @@ function readMarks(): StoredMark[] {
       note: typeof mark.note === 'string' ? mark.note : '',
       at: typeof mark.at === 'string' ? mark.at : '',
       anchor,
+      passage: typeof mark.passage === 'string' ? mark.passage : undefined,
     };
   });
 }
@@ -105,9 +107,10 @@ function anchorFromUrl(url: string): string {
 }
 
 /** Leading-words excerpt identifying a target block. */
-function excerptFor(element: HTMLElement, maxWords = 25): string {
+export function excerptFor(element: HTMLElement, maxWords = 25): string {
   const lang = currentLanguage();
-  return bookmarkExcerpt(element, {
+  const content = element.matches('.drawn-scroll-shell') ? element.querySelector('table') ?? element : element;
+  return bookmarkExcerpt(content, {
     video: t(lang, 'bookmarks.component-labels.video', 'Video'),
     image: t(lang, 'bookmarks.component-labels.image', 'Image'),
     slideshow: t(lang, 'bookmarks.component-labels.slideshow', 'Slideshow'),
@@ -202,6 +205,7 @@ function collectTargets(prose: HTMLElement): HTMLElement[] {
   for (const child of prose.children) {
     if (!(child instanceof HTMLElement)) continue;
     if (child.hasAttribute('data-bookmark-gutter')) continue;
+    if (child.hasAttribute('data-feedback')) continue;
     const tag = child.tagName;
     if (tag === 'SCRIPT' || tag === 'STYLE') continue;
     if (tag === 'UL' || tag === 'OL' || tag === 'DL') {
@@ -221,20 +225,92 @@ function collectTargets(prose: HTMLElement): HTMLElement[] {
   return targets;
 }
 
+// Responsive table shells are inserted after the chapter is rendered.
+function passageId(target: HTMLElement): string | undefined {
+  return target.dataset.passage ?? target.querySelector<HTMLElement>('[data-passage]')?.dataset.passage;
+}
+
+// A stale mark can be checked on every pointer move. Clone each editorial
+// block at most once for the legacy fallback, releasing it with its DOM node.
+const legacyExcerpts = new WeakMap<HTMLElement, string>();
+
+/** Re-find a saved passage by anchor or published key, then try legacy excerpts. */
+function resolveTarget(mark: StoredMark, targets: HTMLElement[]): HTMLElement | null {
+  if (mark.anchor) {
+    const byId = document.getElementById(mark.anchor);
+    if (byId instanceof HTMLElement && targets.includes(byId)) return byId;
+  }
+  if (mark.passage) {
+    const match = targets.find(target => passageId(target) === mark.passage);
+    if (match) return match;
+  }
+  if (!mark.excerpt) return null;
+  const head = mark.excerpt.slice(0, 60);
+  for (const target of targets) {
+    const text = collapseText(target.textContent ?? '');
+    if (text.startsWith(head) || (head.length > 20 && text.includes(head))) return target;
+  }
+  // Legacy component bookmarks include localized labels absent from textContent.
+  // Only compute these more expensive excerpts when the fast lookups miss.
+  return targets.find(target => {
+    if (!legacyExcerpts.has(target)) legacyExcerpts.set(target, excerptFor(target).slice(0, 200));
+    return legacyExcerpts.get(target) === mark.excerpt;
+  }) ?? null;
+}
+
+function scrollToPassage(target: HTMLElement, shouldScroll = () => true): void {
+  requestAnimationFrame(() => {
+    if (!target.isConnected || !shouldScroll()) return;
+    const header = document.querySelector<HTMLElement>('.site-head');
+    const headerHeight = header?.getBoundingClientRect().height ?? 0;
+    const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
+    window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+  });
+}
+
+// Resolve the initial fragment once. Enabling the desktop gutter later must
+// never pull the reader back to the passage they originally opened.
+function resumeSavedPassage(mobile: boolean): void {
+  const anchor = anchorFromUrl(location.hash);
+  if (!anchor) return;
+  const prose = document.querySelector('[data-bookmark-gutter]')?.closest('main')?.querySelector<HTMLElement>('[data-prose]');
+  if (!prose) return;
+  let target = document.getElementById(anchor);
+  if (target && mobile) return; // Native fragment scrolling handles static ids.
+  if (!target) {
+    const mark = readMarks().find(item => item.page === location.pathname && item.anchor === anchor);
+    if (!mark) return;
+    target = resolveTarget(mark, collectTargets(prose));
+  }
+  if (!target) return;
+  if (!target.id) target.id = anchor;
+  const passage = target;
+  const initialY = window.scrollY;
+  // Reader input can arrive after fonts settle but before the next paint.
+  const resume = () => scrollToPassage(passage,
+    () => window.scrollY === initialY && anchorFromUrl(location.hash) === anchor);
+  if (document.fonts?.ready) void document.fonts.ready.then(resume);
+  else resume();
+}
+
 /** Wire the line-pinning gutter: pending pin follows the pointer, saved
  *  pins stay anchored to their lines. */
-function initBookmarkGutter(): void {
+function initBookmarkGutter(mobile: MediaQueryList): void {
   const gutter = document.querySelector<HTMLElement>('[data-bookmark-gutter]');
   if (!gutter) return;
   const article = gutter.closest('main');
   const prose = article?.querySelector<HTMLElement>('[data-prose]');
   const pending = gutter.querySelector<HTMLButtonElement>('[data-bookmark-add]');
-  if (!article || !prose || !pending) return;
+  const actions = gutter.querySelector<HTMLElement>('.bookmark-actions');
+  if (!article || !prose || !pending || !actions) return;
+  const feedback = actions.querySelector<HTMLAnchorElement>('[data-bookmark-feedback]');
+  const feedbackUrl = feedback ? new URL(feedback.href, location.href) : null;
   // Non-nullable aliases: narrowing of the query results above is not
   // preserved inside the nested closures below.
   const articleEl: HTMLElement = article;
   const proseEl: HTMLElement = prose;
   const pendingBtn: HTMLButtonElement = pending;
+  const actionStack: HTMLElement = actions;
   const gutterEl: HTMLElement = gutter;
   const lang = currentLanguage();
   const addLabel = gutter.dataset.addLabel ?? t(lang, 'bookmarks.bookmark', 'Bookmark');
@@ -261,7 +337,7 @@ function initBookmarkGutter(): void {
     const articleRect = articleEl.getBoundingClientRect();
     const proseRect = proseEl.getBoundingClientRect();
     const rect = target.getBoundingClientRect();
-    const pinHeight = pin.offsetHeight || 32;
+    const pinHeight = pendingBtn.offsetHeight || 32;
     const pinWidth = pin.offsetWidth || 32;
     const top = rect.top - articleRect.top + Math.max(0, Math.min(4, (rect.height - pinHeight) / 2));
     const rtl = getComputedStyle(articleEl).direction === 'rtl';
@@ -284,7 +360,7 @@ function initBookmarkGutter(): void {
   function isSavedLine(index: number): boolean {
     const target = targets[index];
     if (!target) return false;
-    return pageMarks().some((mark) => resolveTarget(mark) === target);
+    return pageMarks().some((mark) => resolveTarget(mark, targets) === target);
   }
 
   /** Park the pending pin on a line without highlighting it. */
@@ -292,11 +368,18 @@ function initBookmarkGutter(): void {
     const target = targets[index];
     if (!target) return;
     pendingIndex = index;
-    placePin(pendingBtn, target);
+    placePin(actionStack, target);
     pendingBtn.classList.toggle('is-behind', isSavedLine(index));
     const excerpt = excerptFor(target);
     pendingBtn.title = addLabel;
     pendingBtn.setAttribute('aria-label', excerpt ? `${addLabel}: ${excerpt.slice(0, 80)}` : addLabel);
+    if (feedback && feedbackUrl) {
+      const passage = passageId(target);
+      if (passage) feedbackUrl.searchParams.set('passage', passage);
+      else feedbackUrl.searchParams.delete('passage');
+      feedback.href = feedbackUrl.href;
+      feedback.setAttribute('aria-label', excerpt ? `${feedback.title}: ${excerpt.slice(0, 80)}` : feedback.title);
+    }
   }
 
   /** Park the pending pin and highlight its line (aiming feedback). */
@@ -325,26 +408,11 @@ function initBookmarkGutter(): void {
     return best;
   }
 
-  /** Re-find the line a stored mark belongs to (id first, text fallback). */
-  function resolveTarget(mark: StoredMark): HTMLElement | null {
-    if (mark.anchor) {
-      const byId = document.getElementById(mark.anchor);
-      if (byId instanceof HTMLElement && targets.includes(byId)) return byId;
-    }
-    if (!mark.excerpt) return null;
-    const head = mark.excerpt.slice(0, 60);
-    for (const target of targets) {
-      const text = collapseText(target.textContent ?? '');
-      if (text.startsWith(head) || (head.length > 20 && text.includes(head))) return target;
-    }
-    return null;
-  }
-
   function positionSaved(): void {
     for (const pin of gutterEl.querySelectorAll<HTMLElement>('[data-bookmark-saved]')) {
       const url = pin.dataset.bookmarkSaved;
       const mark = pageMarks().find((entry) => entry.url === url);
-      const target = mark ? resolveTarget(mark) : null;
+      const target = mark ? resolveTarget(mark, targets) : null;
       if (mark && target) placePin(pin, target);
       else pin.remove();
     }
@@ -354,7 +422,7 @@ function initBookmarkGutter(): void {
     gutterEl.querySelectorAll('[data-bookmark-saved]').forEach((node) => node.remove());
     const icon = pendingBtn.querySelector('svg');
     for (const mark of pageMarks()) {
-      const target = resolveTarget(mark);
+      const target = resolveTarget(mark, targets);
       // Adopt the found line so future lookups are exact.
       if (target && !target.id && mark.anchor) target.id = mark.anchor;
       if (!target) continue;
@@ -379,7 +447,8 @@ function initBookmarkGutter(): void {
       const index = targets.indexOf(target);
       pin.addEventListener('mouseenter', () => setHighlight(index));
       pin.addEventListener('focus', () => setHighlight(index));
-      pin.addEventListener('mouseleave', () => {
+      pin.addEventListener('mouseleave', (event) => {
+        if (event.relatedTarget instanceof Node && actionStack.contains(event.relatedTarget)) return;
         if (document.activeElement !== pendingBtn) setHighlight(null);
       });
       pin.addEventListener('blur', () => {
@@ -399,20 +468,11 @@ function initBookmarkGutter(): void {
 
   function scrollToAnchor(anchor: string): void {
     if (!anchor) return;
-    const target = document.getElementById(anchor);
+    const mark = pageMarks().find(item => item.anchor === anchor);
+    const target = mark ? resolveTarget(mark, targets) : document.getElementById(anchor);
     if (!(target instanceof HTMLElement)) return;
     setHighlight(null);
-    requestAnimationFrame(() => {
-      const header = document.querySelector<HTMLElement>('.site-head');
-      const headerHeight = header?.getBoundingClientRect().height ?? 0;
-      const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
-      window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
-    });
-  }
-
-  function scrollToCurrentHash(): void {
-    const anchor = anchorFromUrl(location.hash);
-    scrollToAnchor(anchor);
+    scrollToPassage(target);
   }
 
   // Aim mode lives only in the gutter strip: hovering the pin — or the
@@ -425,25 +485,39 @@ function initBookmarkGutter(): void {
     return x >= pinLeft - STRIP_MARGIN && x <= pinLeft + pinWidth + STRIP_MARGIN;
   }
 
-  function setAiming(on: boolean): void {
-    aiming = on;
-    pendingBtn.classList.toggle('is-active', on || pendingBtn.matches(':focus-visible'));
-    if (!on && !pendingBtn.matches(':focus-visible')) setHighlight(null);
+  let aimFrame: number | null = null;
+  function cancelAimFrame(): void {
+    if (aimFrame !== null) cancelAnimationFrame(aimFrame);
+    aimFrame = null;
   }
 
-  let scheduled = false;
+  function setAiming(on: boolean): void {
+    if (!on) cancelAimFrame();
+    aiming = on;
+    const active = on || pendingBtn.matches(':focus-visible') ||
+      (feedback === document.activeElement && feedback?.matches(':focus-visible'));
+    pendingBtn.classList.toggle('is-active', active);
+    if (!active) setHighlight(null);
+  }
+
   let lastY = 0;
   articleEl.addEventListener('mousemove', (event) => {
+    if (mobile.matches) return;
+    // Keep the passage selected by keyboard or pointer while crossing
+    // between the bookmark and feedback controls, including the gap.
+    if ((aiming || pendingBtn.classList.contains('is-active')) && actionStack.contains(event.target as Node)) {
+      cancelAimFrame();
+      return;
+    }
     if (!inStrip(event.clientX)) {
       setAiming(false);
       return;
     }
     setAiming(true);
     lastY = event.clientY;
-    if (scheduled) return;
-    scheduled = true;
-    requestAnimationFrame(() => {
-      scheduled = false;
+    if (aimFrame !== null) return;
+    aimFrame = requestAnimationFrame(() => {
+      aimFrame = null;
       if (!aiming) return;
       const index = nearestIndex(lastY);
       if (index !== null) showPending(index);
@@ -451,14 +525,7 @@ function initBookmarkGutter(): void {
   });
   articleEl.addEventListener('mouseleave', () => setAiming(false));
 
-  pendingBtn.addEventListener('focus', () => {
-    showPending(pendingIndex ?? 0);
-  });
-  pendingBtn.addEventListener('blur', () => {
-    if (!aiming) pendingBtn.classList.remove('is-active');
-    setHighlight(null);
-  });
-  pendingBtn.addEventListener('keydown', (event) => {
+  actionStack.addEventListener('keydown', (event) => {
     if (pendingIndex === null) return;
     let next: number | null = null;
     if (event.key === 'ArrowDown') next = Math.min(pendingIndex + 1, targets.length - 1);
@@ -466,13 +533,23 @@ function initBookmarkGutter(): void {
     else if (event.key === 'Home') next = 0;
     else if (event.key === 'End') next = targets.length - 1;
     if (next !== null) {
+      cancelAimFrame();
       event.preventDefault();
       showPending(next);
-      pendingBtn.focus();
     }
   });
+  for (const control of [pendingBtn, feedback]) {
+    if (!control) continue;
+    control.addEventListener('focus', () => showPending(pendingIndex ?? 0));
+    control.addEventListener('blur', () => {
+      if (!aiming) {
+        pendingBtn.classList.remove('is-active');
+        setHighlight(null);
+      }
+    });
+  }
   pendingBtn.addEventListener('click', () => {
-    if (pendingIndex === null) return;
+    if (pendingIndex === null || isSavedLine(pendingIndex)) return;
     const target = targets[pendingIndex];
     if (!target) return;
     const page = location.pathname;
@@ -493,6 +570,7 @@ function initBookmarkGutter(): void {
         url,
         title,
         excerpt: excerpt.slice(0, 200),
+        passage: passageId(target),
         note: '',
         at: new Date().toISOString(),
         anchor,
@@ -507,28 +585,21 @@ function initBookmarkGutter(): void {
     }
   });
 
-  // Touch devices have no hover: tapping a line parks the pending pin
-  // there (with highlight as selection feedback), tapping the pin saves.
-  if (window.matchMedia('(hover: none)').matches) {
-    proseEl.addEventListener('click', (event) => {
-      let node = event.target as HTMLElement | null;
-      while (node && node !== proseEl) {
-        const index = targets.indexOf(node);
-        if (index !== -1) {
-          showPending(index);
-          return;
-        }
-        node = node.parentElement;
-      }
-    });
-  }
-
   function reposition(): void {
-    if (!proseEl.isConnected) return;
+    if (!proseEl.isConnected || mobile.matches) return;
     targets = collectTargets(proseEl);
     if (pendingIndex !== null && targets[pendingIndex]) parkPin(pendingIndex);
     positionSaved();
   }
+
+  mobile.addEventListener('change', () => {
+    if (mobile.matches) {
+      cancelAimFrame();
+      aiming = false;
+      pendingBtn.classList.remove('is-active');
+      setHighlight(null);
+    } else reposition();
+  });
 
   gutterEl.addEventListener('bookmarks:changed', renderSaved);
   window.addEventListener('resize', reposition);
@@ -538,13 +609,7 @@ function initBookmarkGutter(): void {
     observer.observe(articleEl);
     document.addEventListener('astro:before-swap', () => observer.disconnect(), { once: true });
   }
-  if (document.fonts?.ready) {
-    void document.fonts.ready.then(() => {
-      if (!proseEl.isConnected) return;
-      reposition();
-      scrollToCurrentHash();
-    });
-  }
+  void document.fonts?.ready.then(reposition);
   renderSaved();
   // Prepare the hidden add button for hover or keyboard focus on the first
   // unsaved line (or behind a saved pin if every line is taken).
@@ -554,7 +619,6 @@ function initBookmarkGutter(): void {
     const initial = targets.findIndex((_, i) => !isSavedLine(i));
     parkPin(initial === -1 ? 0 : initial);
   }
-  scrollToCurrentHash();
 
   const onBookmarkClick = (event: MouseEvent) => {
     const link = (event.target as Element | null)?.closest<HTMLAnchorElement>('[data-bookmark-list] a');
@@ -636,6 +700,13 @@ export function initBookmarks(): void {
     toast.hidden = false;
   }
 
-  initBookmarkGutter();
-  renderBookmarkLists();
+  const mobile = window.matchMedia('(max-width: 59.99rem), (hover: none)');
+  resumeSavedPassage(mobile.matches);
+  function enableDesktopBookmarks() {
+    initBookmarkGutter(mobile);
+    renderBookmarkLists();
+  }
+  if (mobile.matches) {
+    mobile.addEventListener('change', enableDesktopBookmarks, { once: true });
+  } else enableDesktopBookmarks();
 }

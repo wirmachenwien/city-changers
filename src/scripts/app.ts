@@ -14,8 +14,7 @@ import { initAccordion } from './accordion';
 import { initCopy } from './copy';
 import { initShare } from './share';
 import { initSelect } from './select';
-import { initLanguageEdition } from './language-edition';
-import { initBookmarks } from './bookmarks';
+import { excerptFor, initBookmarks } from './bookmarks';
 import { initReadingProgress } from './reading-progress';
 import { initSearchHighlight } from './search-highlight';
 import { initImageTitles } from './image-titles';
@@ -25,37 +24,34 @@ import { initFeatureBrackets } from './feature-brackets';
 import { initLinkUnderlines } from './link-underlines';
 import { initSearchFocus } from './search-focus';
 import { initFeedback } from './feedback';
-import { navigate } from 'astro:transitions/client';
 
-// Bundled scripts run once, but each reading-edition swap has a fresh body.
-const enhanced = new WeakSet<HTMLElement>();
-function initPage(): void {
-  if (enhanced.has(document.body)) return;
-  enhanced.add(document.body);
-  initScrollOffset();
-  initTheme();
-  initSearchFocus();
-  initFeedback();
-  initDrawer();
-  initVideos();
-  initQuestion();
-  initDefinitions();
-  initTables();
-  initFootnotePopups();
-  initSlides();
-  initAccordion();
-  initCopy();
-  initShare();
-  initSelect();
-  initLanguageEdition(navigate);
-  initBookmarks();
-  initReadingProgress();
-  initSearchHighlight();
-  initImageTitles();
-  initSpoiler();
-  initDrawnSurfaces();
-  initFeatureBrackets();
-  initLinkUnderlines();
+// Carry search terms across translations, but leave anchors and scroll behind.
+if (location.search) {
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.head-language a, .language-switcher a')) {
+    link.search = location.search;
+  }
 }
-document.addEventListener('astro:after-swap', initPage);
-initPage();
+
+initScrollOffset();
+initTheme();
+initSearchFocus();
+void initFeedback(excerptFor);
+initDrawer();
+initVideos();
+initQuestion();
+initDefinitions();
+initTables();
+initFootnotePopups();
+initSlides();
+initAccordion();
+initCopy();
+initShare();
+initSelect();
+initBookmarks();
+initReadingProgress();
+initSearchHighlight();
+initImageTitles();
+initSpoiler();
+initDrawnSurfaces();
+initFeatureBrackets();
+initLinkUnderlines();

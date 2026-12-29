@@ -6,13 +6,15 @@ export function initSelect(): void {
     root.dataset.wired = 'true';
     const value = root.querySelector<HTMLElement>('[data-select-value]');
     const syncLabel = () => {
-      if (value) value.textContent = select.selectedOptions[0]?.textContent ?? '';
+      const option = select.selectedOptions[0];
+      if (value) value.textContent = option?.dataset.shortLabel ?? option?.textContent ?? '';
     };
     syncLabel();
     select.addEventListener('input', syncLabel);
     select.addEventListener('change', () => {
       syncLabel();
-      if (select.value) location.href = select.value;
+      if (!select.value) return;
+      location.href = root.matches('.lang-menu') ? select.value + location.search : select.value;
     });
   }
 }

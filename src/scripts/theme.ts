@@ -75,7 +75,10 @@ function syncButton(mode: ThemeMode): void {
     const target = shown === 'dark' ? 'toLight' : 'toDark';
     const label =
       target === 'toLight' ? button.dataset.labelToLight : button.dataset.labelToDark;
-    if (label) button.setAttribute('aria-label', label);
+    if (label) {
+      button.setAttribute('aria-label', label);
+      button.title = label;
+    }
   }
 }
 

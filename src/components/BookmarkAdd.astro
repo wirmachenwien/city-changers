@@ -26,14 +26,17 @@ const deleteLabel = t(lang, 'bookmarks.remove-bookmark', 'Remove bookmark');
     data-delete-label={deleteLabel}
     aria-hidden="false"
   >
-    <button
-      type="button"
-      class="bookmark-pin is-pending"
-      data-bookmark-add
-      title={addLabel}
-      aria-label={addLabel}
-    >
-      <Icon name="bookmark" />
-    </button>
+    <div class="bookmark-actions">
+      <button
+        type="button"
+        class="bookmark-pin is-pending"
+        data-bookmark-add
+        title={addLabel}
+        aria-label={addLabel}
+      >
+        <Icon name="bookmark" />
+      </button>
+      <slot />
+    </div>
   </div>
 )}

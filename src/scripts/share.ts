@@ -12,7 +12,9 @@ export function initShare(): void {
     button.type = 'button';
     button.className = 'share-btn';
     button.textContent = '···';
-    button.setAttribute('aria-label', 'Share');
+    const label = root.dataset.shareLabel ?? 'Share';
+    button.setAttribute('aria-label', label);
+    button.title = label;
     button.addEventListener('click', () => {
       void navigator.share({ title: document.title, url: location.href });
     });

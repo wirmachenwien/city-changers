@@ -36,6 +36,26 @@ test('all six supplementary slide PDFs are published unchanged', () => {
 });
 
 for (const lang of languages) {
+  test(`${lang}: bookmark passage keys cover chapters and the glossary independently of feedback`, () => {
+    const main = page(lang, '02');
+    for (const selector of ['[data-prose] > p', '[data-prose] > ul > li', '[data-slides]']) {
+      assert.match(main.querySelector(selector).dataset.passage, /^[a-f0-9]{16}$/);
+    }
+    assert.ok(page(lang, 'glossary').querySelector('dt[data-passage]'));
+  });
+
+  test(`${lang}: slideshow buttons inherit chapter language for tooltips and accessible names`, () => {
+    const { nav } = JSON.parse(read('src/data/locales.json'))[lang];
+    for (const chapter of ['02', '03']) {
+      const main = page(lang, chapter);
+      for (const [direction, label] of [['prev', nav.previous], ['next', nav.next]]) {
+        const button = main.querySelector(`[data-slide-${direction}]`);
+        assert.equal(button.getAttribute('title'), label);
+        assert.equal(button.getAttribute('aria-label'), label);
+      }
+    }
+  });
+
   test(`${lang}: supplementary slides remain in chapter materials with PDF and language notes`, () => {
     const heading = { de: 'Materialien', 'de-x-einfach': 'Materialien', en: 'Materials', sl: 'Gradiva' }[lang];
     const languageNote = { de: /auf (Deutsch|Englisch)/, 'de-x-einfach': /auf (Deutsch|Englisch)/, en: /in (German|English)/, sl: /v (nemščini|angleščini)/ }[lang];
@@ -57,33 +77,19 @@ for (const lang of languages) {
     }
   });
 
-  test(`${lang}: language picker separates German reading mode from language choices`, () => {
+  test(`${lang}: every language picker offers the same four same-page targets`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
-    const clientRouter = document.querySelector('meta[name="astro-view-transitions-enabled"]');
-    assert.equal(Boolean(clientRouter), lang === 'de' || lang === 'de-x-einfach');
-    if (clientRouter) {
-      assert.equal(document.querySelector('meta[name="astro-view-transitions-fallback"]').getAttribute('content'), 'swap');
-      assert.equal(document.body.dataset.editionPage, 'page/index');
-    }
-    const controls = [...document.querySelectorAll('.language-controls')];
-    assert.ok(controls.length > 0);
-    for (const control of controls) {
-      const options = [...control.querySelectorAll('option')];
-      assert.equal(options.length, languages.length - 1);
-      assert.ok(options.every(option => !option.textContent.includes('Einfache Sprache')));
-      const toggle = control.querySelector('input[data-simple-language]');
-      if (lang === 'de' || lang === 'de-x-einfach') {
-        assert.ok(toggle);
-        assert.equal(toggle.getAttribute('type'), 'checkbox');
-        assert.equal(toggle.hasAttribute('checked'), lang === 'de-x-einfach');
-        assert.equal(control.querySelector('option[selected]').textContent, 'Deutsch');
-        assert.ok(toggle.closest('label').textContent.includes('Einfache Sprache'));
-        assert.ok(toggle.closest('label').querySelector('svg'));
-        assert.ok(control.querySelector('noscript a'));
-      } else {
-        assert.equal(toggle, null, 'simple German mode only appears for German');
-      }
+    const picker = document.querySelector('.head-language');
+    assert.deepEqual([...picker.querySelectorAll('a')].map(a => a.getAttribute('hreflang')), languages);
+    assert.equal(picker.querySelector('[aria-current]').getAttribute('hreflang'), lang);
+    assert.equal(picker.querySelector('[hreflang="de-x-einfach"]').textContent.trim(), 'Deutsch in einfacher Sprache');
+    const links = [...picker.querySelectorAll('a')];
+    for (const id of ['foot-language', 'drawer-language']) {
+      const select = document.getElementById(id);
+      const options = [...select.querySelectorAll('option')];
+      assert.deepEqual(options.map(o => [o.value, o.textContent]), links.map(a => [a.getAttribute('href'), a.textContent.trim()]));
+      assert.equal(select.querySelector('option[selected]').value, picker.querySelector('[aria-current]').getAttribute('href'));
     }
   });
 
@@ -118,25 +124,30 @@ for (const lang of languages) {
     }
   });
 
-  test(`${lang}: glossary is chapter seven and the final reading-order entry`, () => {
+  test(`${lang}: chapter seven leads to feedback only in the German editions`, () => {
+    const feedback = lang === 'de' || lang === 'de-x-einfach';
     const work = JSON.parse(read('src/data/works.json'))[lang];
     assert.deepEqual(work.chapters.filter(chapter => chapter.web !== false).map(chapter => chapter.file),
-      ['contents', '01', '02', '03', '04', '05', '06', 'glossary']);
+      ['contents', '01', '02', '03', '04', '05', '06', 'glossary', ...(feedback ? ['feedback'] : [])]);
     const glossary = page(lang, 'glossary');
     assert.match(glossary.querySelector('h1').textContent, /^7\. /);
     const navigation = glossary.ownerDocument.querySelector('.side-nav .nav-list--chapters');
     assert.deepEqual([...navigation.querySelectorAll('.nav-chapter__number')].map(node => node.textContent),
-      ['1', '2', '3', '4', '5', '6', '7']);
-    assert.ok(navigation.lastElementChild.querySelector('a').getAttribute('href').endsWith('/glossary.html'));
+      ['1', '2', '3', '4', '5', '6', '7', ...(feedback ? ['8'] : [])]);
+    assert.ok(navigation.lastElementChild.querySelector('a').getAttribute('href').endsWith(feedback ? '/feedback.html' : '/glossary.html'));
     assert.ok(page(lang, '06').querySelector('.pagination a[rel="next"]').getAttribute('href').endsWith('/glossary.html'));
-    assert.equal(glossary.querySelector('.pagination a[rel="next"]'), null);
+    const next = glossary.querySelector('.pagination a[rel="next"]');
+    if (feedback) {
+      assert.ok(next.getAttribute('href').endsWith('/feedback.html'));
+      assert.equal(page(lang, 'feedback').querySelector('.pagination a[rel="next"]'), null);
+    } else assert.equal(next, null);
     assert.match(glossary.querySelector('.pagination a[rel="prev"]').getAttribute('href'), /\/06-/);
   });
 
   test(`${lang}: handbook has no duplicate headings or published editorial placeholders`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const pages = [parseHTML(read(`dist/${home}`)).document.querySelector('main'),
-      ...sourceChapters.map(chapter => page(lang, chapter))];
+      ...chapters(lang).map(chapter => page(lang, chapter))];
     for (const main of pages) {
       assert.equal(main.querySelectorAll('h1').length, 1, 'each page needs a real title');
       const headings = [...main.querySelectorAll('h1, h2, h3')].map(node => node.textContent.trim().replace(/[.?!]$/, ''));
@@ -178,7 +189,7 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
   // the other translations continue to track the English editorial source.
   const editorialSource = lang === 'de-x-einfach' ? 'de' : SOURCE_LANG;
   test(`${lang}: every English source chapter has a translation`, () => {
-    assert.deepEqual(chapters(lang), sourceChapters);
+    assert.deepEqual(chapters(lang).filter(file => file !== 'feedback'), sourceChapters);
   });
 
   test(`${lang}: updated chapters retain ${editorialSource} section and interactive component coverage`, () => {

@@ -47,7 +47,7 @@ const audioEntries = !explicit && lang ? identify(entries.map((entry, index) => 
 ---
 <dl class="glossary">
   {displayEntries.map((entry, index) => (
-    <dt id={slugs[index]}>{entry.term}<a href={`#${slugs[index]}`} data-heading-anchor aria-label={anchorLabel}>#</a></dt>
+    <dt id={slugs[index]}>{entry.term}<a href={`#${slugs[index]}`} data-heading-anchor aria-label={anchorLabel} title={anchorLabel}>#</a></dt>
     <dd data-audio-block={audioEntries[index]?.id} set:html={entry.definition} />
   ))}
 </dl>

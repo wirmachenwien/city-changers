@@ -14,6 +14,8 @@ const chapterSchema = z.object({
   file: z.string(),
   /** Print-only chapters (cover/title sheets) have no web page. */
   web: z.boolean().optional().default(true),
+  /** A contact page can appear in the book without a narrated track. */
+  audio: z.boolean().optional().default(true),
 });
 
 const workSchema = z.object({

@@ -75,7 +75,9 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
   function updatePlayback() {
     const playing = !audio.paused && !audio.ended;
     root.toggleAttribute('data-playing', playing);
-    play.setAttribute('aria-label', (!activated ? root.getAttribute('aria-label') : playing ? root.dataset.pause : root.dataset.play) ?? root.dataset.play!);
+    const action = (!activated ? root.getAttribute('aria-label') : playing ? root.dataset.pause : root.dataset.play) ?? root.dataset.play!;
+    play.setAttribute('aria-label', action);
+    play.title = action;
   }
   audio.addEventListener('loadedmetadata', () => {
     const seconds = audio.duration;

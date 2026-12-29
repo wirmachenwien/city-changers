@@ -24,10 +24,8 @@ export function initDrawer(): void {
   const close = (): void => {
     if (!isOpen()) return;
     drawer.setAttribute('hidden', '');
-    document.querySelectorAll<HTMLElement>('.drawer, .drawer-toggle-float, .theme-toggle--float')
-      .forEach(node => node.style.removeProperty('animation'));
     backdrop?.setAttribute('hidden', '');
-    document.body.classList.remove('drawer-open', 'drawer-restored');
+    document.body.classList.remove('drawer-open');
     for (const landmark of page) landmark.removeAttribute('inert');
     setExpanded(false);
     toggles[0]?.focus({ preventScroll: true });
@@ -53,10 +51,7 @@ export function initDrawer(): void {
     });
   }
   backdrop?.addEventListener('click', close);
-  // Links inside the sheet navigate away (page reload discards the sheet
-  // anyway) or — for same-page targets like drawer bookmarks — scroll in
-  // place via pushState, which would otherwise leave the sheet open over
-  // the target. Dismiss on any drawer link click.
+  // Dismiss on any drawer link click, including same-page links.
   drawer.addEventListener('click', (event) => {
     if ((event.target as Element | null)?.closest('a')) close();
   });

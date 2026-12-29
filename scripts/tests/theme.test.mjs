@@ -46,6 +46,7 @@ function environment({ dark = false, stored = null, blocked = false } = {}) {
     click: () => buttonEvents.get('click')(),
     shown: () => attributes.get('data-mode'),
     label: () => attributes.get('aria-label'),
+    tooltip: () => button.title,
     paper: () => meta.get('content'),
     mode: () => root.dataset.theme,
     osChange: (next) => { media.matches = next; events.get('os-change')(); },
@@ -64,6 +65,7 @@ for (const dark of [false, true]) {
       env.click();
       assert.notEqual(env.shown(), initial);
       assert.equal(env.label(), env.shown() === 'dark' ? 'Light' : 'Dark');
+      assert.equal(env.tooltip(), env.label());
       assert.equal(env.paper(), env.shown() === 'dark' ? '#161511' : '#fdfcf9');
       env.click();
       assert.equal(env.shown(), initial);

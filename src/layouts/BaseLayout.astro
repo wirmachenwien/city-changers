@@ -7,20 +7,19 @@ import '../styles/drawn-baseline.css';
 import '../styles/text-link-underlines.css';
 import { settings } from '../data/settings';
 import { projectText, t, htmlDir } from '../lib/i18n';
-import { canonical, LANGUAGES, withBase } from '../lib/site';
+import { canonical, withBase } from '../lib/site';
+import { availableLanguages } from '../lib/alternates';
 import { formatPageTitles, ogAlternateLocales, ogLocale } from '../lib/meta';
 import { smartQuotes } from '../lib/smart-quotes';
 import type { Language } from '../data/locales';
 import Masthead from '../components/Masthead.astro';
 import NavDrawer from '../components/NavDrawer.astro';
 import SideNav from '../components/SideNav.astro';
-import LanguageMenu from '../components/LanguageMenu.astro';
 import Footer from '../components/Footer.astro';
 import AlternateLinks from '../components/AlternateLinks.astro';
 import Plausible from '../components/Plausible.astro';
 import { themeColorLight, themeColorDark } from '../../handbook.config';
 import ogImage from '../assets/site/og-image.png';
-import { ClientRouter } from 'astro:transitions';
 
 interface Props {
   lang: Language;
@@ -59,15 +58,14 @@ const projectName = smartQuotes(text.name, lang);
 const { fullTitle, ogTitle } = formatPageTitles(displayTitle, projectName, settings.web.titleDivider);
 const metaDescription = smartQuotes(description || text.description, lang);
 const currentOgLocale = ogLocale(lang);
-const alternateOgLocales = hreflang ? ogAlternateLocales(lang, LANGUAGES) : [];
+const alternateOgLocales = hreflang ? ogAlternateLocales(lang, availableLanguages(kind, file)) : [];
 // The shared og-image PNG renders the English wordmark ("Toolbox for City Changers").
 const ogImageAlt = smartQuotes(projectText('en').name, lang);
 const hideFromIndex = noindex || !settings.web.indexing;
 ---
 <!doctype html>
-<html lang={lang} dir={htmlDir(lang)} transition:animate="none">
+<html lang={lang} dir={htmlDir(lang)}>
   <head>
-    {(lang === 'de' || lang === 'de-x-einfach') && <ClientRouter fallback="swap" />}
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content={themeColorLight} />
@@ -112,22 +110,20 @@ const hideFromIndex = noindex || !settings.web.indexing;
     data-pagefind-ignore={noindex ? '' : undefined}
     data-collapsible-sections={settings.web.collapsibleSections}
     data-search-param={settings.web.search.param}
-    data-edition-page={`${kind}/${file}`}
   >
     <div class="page-canvas">
       <a class="skip-link" href="#main">{t(lang, 'nav.toc', 'Contents')}</a>
-      <Masthead lang={lang} />
-      <NavDrawer lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />
+      <Masthead {lang} {kind} {file} />
+      <NavDrawer {lang} {kind} {file} {currentUrl} />
       <div class="shell">
         <div class="main-grid">
           {sidebarToc ? (
             <nav class="side-nav" aria-label="Brand guide contents" data-scroll-toc>
               <section class="nav-section">
-                <div class="nav-language"><LanguageMenu {lang} {kind} {file} id="side-language" /></div>
                 <ul class="nav-list" />
               </section>
             </nav>
-          ) : <SideNav lang={lang} kind={kind} file={file} currentUrl={currentUrl} pageTitle={displayTitle} />}
+          ) : <SideNav {lang} {currentUrl} />}
           <main id="main" class="article" data-pagefind-body={noindex ? undefined : ''}>
             <slot />
           </main>
