@@ -21,6 +21,7 @@ def load_builder(name):
 
 PDF = load_builder("build-pdf")
 EPUB = load_builder("build-epub")
+from handbook.book import publication_dates
 TITLE = 'Toolbox & "City" Changers'
 WORK = {
     "title": TITLE,
@@ -29,11 +30,26 @@ WORK = {
     "publisher": "PUBLISHER LINE MUST NOT APPEAR",
     "contributor": "Alice Example, Bob & Co",
     "designer": "Bernhard Hayden",
+    "date": "2026-12-29",
+    "modified": "2026-12-29",
 }
 FILES = ["0-0-cover", "0-1-titlepage"]
 
 
 class FrontmatterTest(unittest.TestCase):
+    def test_revision_keeps_the_release_date(self):
+        for lang, label, revision in [
+            ("de", "Aktualisiert am", "3. März 2027"),
+            ("de-x-einfach", "Aktualisiert am", "3. März 2027"),
+            ("sl", "Posodobljeno", "3. marec 2027"),
+            ("en", "Updated on", "3 March 2027"),
+        ]:
+            with self.subTest(lang=lang):
+                original = publication_dates(lang, WORK)
+                self.assertEqual(len(original), 1)
+                revised = publication_dates(lang, {**WORK, "modified": "2027-03-03"})
+                self.assertEqual(revised, original + [(label, revision)])
+
     def test_partner_assets_resolve_and_are_packaged(self):
         book = EPUB.EpubBook("en", WORK, Path("unused.epub"))
         partners = json.loads((ROOT / "src/data/partners.json").read_text())
@@ -69,6 +85,8 @@ class FrontmatterTest(unittest.TestCase):
         self.assertIn("Alice\u00a0Example, Bob\u00a0&amp;\u00a0Co", title)
         self.assertIn('class="title-page-label">Contributors</span>', title)
         self.assertIn('class="title-page-label">Design</span><br />Bernhard\u00a0Hayden', title)
+        self.assertIn('Published on</span><br />29\u00a0December\u00a02026', title)
+        self.assertNotIn("Updated on", title)
         self.assertNotIn(WORK["creator"], title)
         self.assertNotIn(WORK["publisher"], title)
         self.assertNotIn(WORK["subtitle"], title)

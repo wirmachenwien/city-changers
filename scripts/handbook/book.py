@@ -27,6 +27,7 @@ regardless of where Python is invoked from.
 from __future__ import annotations
 
 import argparse
+from datetime import date
 import functools
 from html import escape
 import json
@@ -117,6 +118,32 @@ def licence_icons_html(image_src: Callable[[str], str]) -> str:
     return f'<span class="licence-icons">{icons}</span>'
 
 
+def publication_dates(lang: str, work: dict) -> list[tuple[str, str]]:
+    """Keep the original publication date visible after later revisions."""
+    if not work.get("date"):
+        return []
+    published = date.fromisoformat(work["date"])
+    revised = date.fromisoformat(work["modified"]) if work.get("modified") else published
+    language = lang.split("-")[0]
+    release, update, months = {
+        "de": ("Veröffentlicht am", "Aktualisiert am",
+               "Januar Februar März April Mai Juni Juli August September Oktober November Dezember"),
+        "en": ("Published on", "Updated on",
+               "January February March April May June July August September October November December"),
+        "sl": ("Objavljeno", "Posodobljeno",
+               "januar februar marec april maj junij julij avgust september oktober november december"),
+    }[language]
+
+    def format_date(value: date) -> str:
+        day = str(value.day) if language == "en" else f"{value.day}."
+        return f"{day} {months.split()[value.month - 1]} {value.year}"
+
+    dates = [(release, format_date(published))]
+    if revised > published:
+        dates.append((update, format_date(revised)))
+    return dates
+
+
 def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], str]) -> str:
     """Shared PDF/EPUB credits: partner marks, contributors and legal attribution.
 
@@ -147,6 +174,7 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
         for label, name in (
             (locale_text(lang, "metadata.contributor", "Contributors"), work.get("contributor")),
             (design_label, work.get("designer")),
+            *publication_dates(lang, work),
         ) if name
     )
     eu_lang = "de" if lang.startswith("de") else lang
