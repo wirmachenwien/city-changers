@@ -250,7 +250,9 @@ for (const lang of ['de', 'de-x-einfach']) {
     assert.equal(document.querySelectorAll('.feedback[data-feedback]').length, 0);
     assert.equal(document.querySelectorAll('main a.feedback-link').length, 0);
     assertFeedbackLink(document.querySelector('.site-footer a.feedback-link'), canonicalHref, expectedTitle);
-    assert.ok(document.querySelector('main a[href$="/feedback.html"]'));
+    const feedback = document.querySelector('.contents-list a.contents-chapter[href$="/feedback.html"]');
+    assert.equal(feedback.querySelector('.nav-chapter__number').textContent, '8');
+    assert.equal(feedback.lastElementChild.textContent, 'Feedback geben');
   });
 }
 
