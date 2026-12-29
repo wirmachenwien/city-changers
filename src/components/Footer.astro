@@ -1,6 +1,9 @@
 ---
 // Site footer: credits, language dropdown, and EU funding notice.
-import { projectText, t } from '../lib/i18n';
+import { t } from '../lib/i18n';
+import { getWork } from '../data/works';
+import { project } from '../data/project';
+import partners from '../data/partners.json';
 import { Image } from 'astro:assets';
 import coFundedDe from '../assets/site/co-funded-eu-de.png';
 import coFundedDeDark from '../assets/site/co-funded-eu-de-dark.png';
@@ -14,7 +17,6 @@ import PartnerLogos from './PartnerLogos.astro';
 import FeedbackLink from './FeedbackLink.astro';
 import CcIcons from './CcIcons.astro';
 import LicenceNotice from './LicenceNotice.astro';
-import { textLinkMarkup } from '../lib/text-link-underlines.mjs';
 
 interface Props {
   lang: Language;
@@ -25,10 +27,7 @@ interface Props {
 }
 
 const { lang, kind, file, pageUrl, pageTitle } = Astro.props;
-// Insert the page-specific feedback link before the legal notice in the CMS credit.
-const credit = textLinkMarkup(projectText(lang).credit);
-const legal = credit.search(/<a\b[^>]*\bhref="https:\/\/wirmachen\.wien\/impressum\/?"/i);
-const split = legal < 0 ? credit.length : legal;
+const { footer } = getWork(lang);
 
 const euLogos = lang === 'de' || lang.startsWith('de-')
   ? { light: coFundedDe, dark: coFundedDeDark }
@@ -42,9 +41,14 @@ const euAlt = t(lang, 'eu-funding.alt');
     <div class="footer-text">
       <PartnerLogos compact />
       <p>
-        <Fragment set:html={credit.slice(0, split).trimEnd()} />{' '}
+        {footer.credit}{' '}
+        {partners.map(({ name, href }, index) => {
+          const separator = index === partners.length - 1 ? ` ${footer.conjunction} ` : ', ';
+          return <>{index > 0 && separator}<a href={href} data-css-underline="text"><span data-text-link-label>{name}</span></a></>;
+        })}.{' '}
         <FeedbackLink {lang} {pageUrl} {pageTitle} inline />
-        {' '}<Fragment set:html={credit.slice(split)} />
+        {' '}<a href={project.legalUrl} data-css-underline="text"><span data-text-link-label>{footer.legal}</span></a>.{' '}
+        <a href={project.repositoryUrl} data-css-underline="text"><span data-text-link-label>GitHub</span></a>.
       </p>
     </div>
     <div class="footer-controls">

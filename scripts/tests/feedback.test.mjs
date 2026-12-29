@@ -11,6 +11,8 @@ import { defaultLang, languages } from '../../handbook.config.ts';
 import { pageUrl, bookUrl } from '../../src/lib/site.ts';
 
 const read = (path) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
+const project = JSON.parse(read('src/data/project.json'));
+const partners = JSON.parse(read('src/data/partners.json'));
 
 function frontmatterTitle(path) {
   return read(path).match(/^title:\s*(.+)$/m)[1].replace(/^["'](.*)["']$/, '$1');
@@ -41,7 +43,9 @@ function assertFeedbackLink(link, expectedUrl, expectedTitle) {
   assert.ok(link, 'feedback link exists');
   if (link.closest('.site-footer')) {
     assert.equal(link.querySelector('svg'), null);
-    assert.equal(link.nextElementSibling.getAttribute('href'), 'https://wirmachen.wien/impressum/');
+    assert.deepEqual([...link.parentElement.querySelectorAll('a')].map(a => a.getAttribute('href')), [
+      ...partners.map(partner => partner.href), link.getAttribute('href'), project.legalUrl, project.repositoryUrl,
+    ]);
     assert.ok(link.parentElement.textContent.includes(`. ${link.textContent.trim()}. ${link.nextElementSibling.textContent}`));
     assert.equal(link.getAttribute('data-css-underline'), 'text');
   } else {

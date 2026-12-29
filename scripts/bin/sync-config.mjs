@@ -285,6 +285,14 @@ function sharedProjectMetadata() {
             type: string
           - name: designer
             type: string
+          - name: legalUrl
+            label: Legal notice URL
+            type: string
+            required: true
+          - name: repositoryUrl
+            label: GitHub repository URL
+            type: string
+            required: true
           - name: publisher
             type: string
           - name: rights
@@ -326,9 +334,23 @@ function metadata(lang) {
               - name: description
                 label: Description
                 type: text
-              - name: credit
-                label: Credit
-                type: text
+              - name: footer
+                label: Footer
+                type: object
+                required: true
+                fields:
+                  - name: credit
+                    label: Text before the partner names
+                    type: string
+                    required: true
+                  - name: conjunction
+                    label: Word or symbol before the last partner
+                    type: string
+                    required: true
+                  - name: legal
+                    label: Legal notice link label
+                    type: string
+                    required: true
               - name: language
                 type: string
               - name: type
