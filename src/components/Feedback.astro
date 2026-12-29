@@ -22,19 +22,18 @@ const sources: { url: string; title: string; chapter?: string }[] = (await bookT
   .map(entry => ({ url: canonical(entry.url), title: entry.label, chapter: entry.file !== 'contents' ? entry.file : undefined }));
 if (home) sources.push({ url: canonical(projectUrl(lang, 'index')), title: smartQuotes(home.data.title, lang) });
 sources.push({ url: canonical(projectUrl(lang, 'search')), title: t(lang, 'search.search-title', 'Search') });
-const simple = lang === 'de-x-einfach';
 ---
 {form && (
   <div class="feedback" data-feedback data-pagefind-ignore>
     <div data-feedback-context hidden>
-      <p>{simple ? 'Deine Rückmeldung ist zu:' : 'Dein Feedback bezieht sich auf:'} <strong data-feedback-title /></p>
+      <p>{form.context} <strong data-feedback-title /></p>
       <p data-feedback-quote hidden />
-      <a href={pageUrl}>{simple ? 'Ohne diesen Bezug neu starten' : 'Bezug entfernen und Formular neu laden'}</a>
+      <a href={pageUrl}>{form.reset}</a>
     </div>
     <div class="shape" data-feedback-embed data-sources={JSON.stringify(sources)} data-form-url={form.url} data-page-url={canonical(pageUrl)} data-page-title={pageTitle} data-form-title={form.label} />
     <a data-feedback-direct data-external-link target="_blank" rel="noopener noreferrer"
        href={feedbackUrl(form.url, canonical(pageUrl), pageTitle)}>
-      {simple ? 'Formular in einem neuen Fenster öffnen' : 'Formular direkt öffnen'}<span class="external-link-icon" aria-hidden="true"><Icon name="external-link" /></span>
+      {form.direct}<span class="external-link-icon" aria-hidden="true"><Icon name="external-link" /></span>
     </a>
   </div>
 )}

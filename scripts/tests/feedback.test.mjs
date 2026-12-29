@@ -40,21 +40,21 @@ function chapterMeta(lang, chapter) {
 function assertFeedbackLink(link, expectedUrl, expectedTitle) {
   assert.ok(link, 'feedback link exists');
   assert.ok(link.querySelector('svg.icon'), 'feedback link includes its icon');
-  assert.equal(link.textContent.trim(), 'Feedback geben');
+  const lang = link.ownerDocument.documentElement.lang;
+  assert.equal(link.textContent.trim(), feedbackForms[lang].label);
   const url = new URL(link.getAttribute('href'), expectedUrl);
   assert.equal(url.origin, new URL(expectedUrl).origin);
-  assert.ok(url.pathname.endsWith(`/book/${link.ownerDocument.documentElement.lang}/feedback.html`));
+  assert.equal(url.pathname, bookUrl(lang, 'feedback'));
   assert.equal(url.searchParams.get('page_url'), expectedUrl);
   assert.equal(url.searchParams.get('page_title'), expectedTitle);
   assert.equal(url.searchParams.get('source'), 'toolbox');
 }
 
-test('feedback is opt-in per language, with both German editions enabled', () => {
-  assert.deepEqual(Object.keys(feedbackForms), ['de', 'de-x-einfach']);
+test('each edition uses its designated feedback form', () => {
   assert.equal(feedbackForms.de.url, 'https://forms.wirmachen.wien/form/8HLD4Ai1');
   assert.equal(feedbackForms['de-x-einfach'].url, feedbackForms.de.url);
-  assert.equal(feedbackForms.en, undefined);
-  assert.equal(feedbackForms.sl, undefined);
+  assert.equal(feedbackForms.en.url, 'https://forms.wirmachen.wien/form/QzLGxpQc');
+  assert.equal(feedbackForms.sl.url, 'https://forms.wirmachen.wien/form/DJsf1Jg6');
 });
 
 test('hidden fields preserve URLs, Unicode titles and the toolbox source', () => {
@@ -132,7 +132,8 @@ test('form loads immediately, once per page, using canonical page_url without qu
   }
 });
 
-for (const lang of ['de', 'de-x-einfach']) {
+for (const lang of languages) {
+  const form = feedbackForms[lang];
   test(`${lang}: both form routes use only the published passage, with a removable reference`, async () => {
     const chapter = chapterMeta(lang, '02');
     const html = read(`dist/${chapter.path}`);
@@ -161,11 +162,15 @@ for (const lang of ['de', 'de-x-einfach']) {
         const expected = id === target.dataset.passage
           ? [...target.textContent.replace(/\s+/g, ' ').trim()].slice(0, 200).join('') : null;
         for (const url of [document.querySelector('[data-feedback-embed] iframe').src, document.querySelector('[data-feedback-direct]').getAttribute('href')]) {
-          const params = new URL(url).searchParams;
+          const destination = new URL(url);
+          assert.equal(destination.origin + destination.pathname, form.url);
+          const params = destination.searchParams;
           assert.equal(params.get('page_excerpt'), expected);
           assert.equal(params.get('page_title'), chapter.title);
         }
         assert.equal(document.querySelector('[data-feedback-quote]').hidden, !expected);
+        if (expected) assert.equal(document.querySelector('[data-feedback-quote]').textContent,
+          lang === 'en' ? `“${expected}”` : `„${expected}“`);
         assert.equal(document.querySelector('[data-feedback-title]').textContent, chapter.title);
         assert.equal(document.querySelector('[data-feedback-context] a').href, bookUrl(lang, 'feedback'));
       }
@@ -180,8 +185,7 @@ for (const lang of ['de', 'de-x-einfach']) {
   test(`${lang}: homepage links to chapter eight without embedding the form`, () => {
     const document = loadPage(homePath(lang));
     const canonicalHref = document.querySelector('link[rel="canonical"]').getAttribute('href');
-    const sourceLang = lang === 'de-x-einfach' ? 'de-x-einfach' : 'de';
-    const expectedTitle = smartQuotes(frontmatterTitle(`src/content/pages/${sourceLang}/index.mdx`), lang);
+    const expectedTitle = smartQuotes(frontmatterTitle(`src/content/pages/${lang}/index.mdx`), lang);
     assert.ok(expectedTitle && expectedTitle !== 'index');
 
     assert.equal(document.querySelector('[data-feedback-embed]'), null);
@@ -193,19 +197,20 @@ for (const lang of ['de', 'de-x-einfach']) {
     }
   });
 
-  test(`${lang}: chapter eight links to translated feedback or the selected language's homepage`, () => {
+  test(`${lang}: chapter eight links directly to the other feedback editions`, () => {
     const document = loadPage(bookPath(lang, 'feedback'));
     const canonicalHref = document.querySelector('link[rel="canonical"]').getAttribute('href');
-    assert.equal(document.querySelector('h1').textContent.trim(), '8. Feedback geben');
+    assert.equal(document.querySelector('h1').textContent.trim(), `8. ${form.label}`);
+    assert.equal(document.querySelector('[data-chapter-audio]'), null);
     assert.ok(!read(`dist/${bookPath(lang, 'feedback')}`).includes('info@wirmachen.wien'));
     const email = document.querySelector('.feedback-intro .feedback + p a[href="mailto:info@wirmachen.wien"]');
     assert.equal(email.textContent, 'info@wirmachen.wien');
-    const targets = languages.map(code => feedbackForms[code] ? bookUrl(code, 'feedback') : pageUrl(code, 'index'));
+    const targets = languages.map(code => bookUrl(code, 'feedback'));
     assert.deepEqual([...document.querySelectorAll('.head-language a')].map(a => a.getAttribute('href')), targets);
     for (const id of ['drawer-language', 'foot-language']) {
       assert.deepEqual([...document.getElementById(id).options].map(option => option.value), targets);
     }
-    assert.deepEqual([...document.querySelectorAll('head link[hreflang]')].map(a => a.getAttribute('hreflang')), ['de', 'de-x-einfach', 'x-default']);
+    assert.deepEqual([...document.querySelectorAll('head link[hreflang]')].map(a => a.getAttribute('hreflang')), [...languages, 'x-default']);
     assert.equal(document.querySelectorAll('[data-feedback-embed]').length, 1);
     const feedback = document.querySelector('.feedback-intro > .feedback[data-feedback]');
     assert.ok(feedback);
@@ -216,13 +221,15 @@ for (const lang of ['de', 'de-x-einfach']) {
 
     const embed = feedback.querySelector('[data-feedback-embed]');
     const sources = JSON.parse(embed.dataset.sources);
-    assert.ok(sources.some(entry => entry.url.endsWith(`/book/${lang}/glossary.html`) && entry.chapter === 'glossary'));
-    assert.ok(sources.some(entry => entry.url.endsWith(`/${lang}/`) && !entry.chapter));
-    assert.ok(sources.every(entry => new URL(entry.url).pathname.includes(`/${lang}/`)));
+    const expectedPaths = [pageUrl(lang, 'index'), pageUrl(lang, 'search'), bookUrl(lang, 'contents'),
+      ...['01', '02', '03', '04', '05', '06', 'glossary'].map(file => `/${chapterMeta(lang, file).path}`)];
+    assert.deepEqual(sources.map(entry => new URL(entry.url).pathname).sort(), expectedPaths.sort());
+    assert.equal(feedback.querySelector('[data-feedback-direct]').textContent.trim(), form.direct);
+    assert.equal(feedback.querySelector('[data-feedback-context] a').textContent.trim(), form.reset);
     assert.equal(embed.getAttribute('data-form-url'), feedbackForms[lang].url);
     assert.equal(embed.getAttribute('data-page-url'), canonicalHref);
-    assert.equal(embed.getAttribute('data-page-title'), '8. Feedback geben');
-    assert.equal(embed.getAttribute('data-form-title'), 'Feedback geben');
+    assert.equal(embed.getAttribute('data-page-title'), `8. ${form.label}`);
+    assert.equal(embed.getAttribute('data-form-title'), form.label);
 
     assert.equal(document.querySelectorAll('a.feedback-link').length, 0);
   });
@@ -252,7 +259,7 @@ for (const lang of ['de', 'de-x-einfach']) {
     assertFeedbackLink(document.querySelector('.site-footer a.feedback-link'), canonicalHref, expectedTitle);
     const feedback = document.querySelector('.contents-list a.contents-chapter[href$="/feedback.html"]');
     assert.equal(feedback.querySelector('.nav-chapter__number').textContent, '8');
-    assert.equal(feedback.lastElementChild.textContent, '8. Feedback geben');
+    assert.equal(feedback.lastElementChild.textContent, `8. ${form.label}`);
   });
 }
 
@@ -270,19 +277,6 @@ for (const lang of languages) {
       assert.equal(link.querySelector('.visually-hidden').textContent.trim(), `${pebble.textContent}.`);
       pebble.remove();
       assert.equal(link.textContent.trim(), title);
-    }
-  });
-}
-
-for (const lang of ['en', 'sl']) {
-  test(`${lang}: rendered homepage and chapter omit all feedback embeds and links`, () => {
-    const chapter = chapterMeta(lang, '02');
-    for (const path of [homePath(lang), chapter.path]) {
-      const document = loadPage(path);
-      assert.equal(document.querySelectorAll('a.feedback-link').length, 0, `${path}: no feedback links`);
-      assert.equal(document.querySelectorAll('.nav-feedback').length, 0, `${path}: no nav feedback wrapper`);
-      assert.equal(document.querySelectorAll('.feedback[data-feedback]').length, 0, `${path}: no feedback container`);
-      assert.equal(document.querySelectorAll('[data-feedback-embed]').length, 0, `${path}: no feedback embed`);
     }
   });
 }
