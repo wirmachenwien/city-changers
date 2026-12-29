@@ -3152,6 +3152,8 @@ html:not(.js-fold) .accordion-content {
 
 .footer-cc-notice .cc-icons {
   justify-content: flex-end;
+  /* Match the EU artwork's 1/80-width transparent right margin. */
+  padding-inline-end: 0.125rem;
   color: var(--black);
 }
 

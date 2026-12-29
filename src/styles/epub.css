@@ -315,6 +315,8 @@ figcaption {
   height: 1.75rem;
 }
 .licence-icons img + img { margin-left: 0.25rem; }
+/* Match the EU artwork's 1/80-width transparent right margin. */
+.title-page-notice .licence-icons img:last-child { margin-right: 0.1125rem; }
 /* Component styles mirror the print stylesheet (src/styles/print.css):
    tip boxes, pull quotes, glossary lists, question boxes and tables.
    Deliberately absent here: printed link URLs (reader links are tappable)

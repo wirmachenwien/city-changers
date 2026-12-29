@@ -738,6 +738,8 @@ table tbody tr:last-child > :last-child {
   vertical-align: middle;
 }
 .licence-icons img + img { margin-left: 1mm; }
+/* Match the EU artwork's 1/80-width transparent right margin. */
+.title-page-notice .licence-icons img:last-child { margin-right: 0.45mm; }
 
 /* Spoilers print revealed: paper has no click-to-reveal. */
 .spoiler {

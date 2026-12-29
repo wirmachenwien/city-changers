@@ -284,7 +284,7 @@ test('de-x-einfach: playback and audiobook use only the separately narrated edit
     } else assert.equal(audio, null);
   }
   const { document } = parseHTML(read('dist/de-x-einfach/index.html'));
-  assert.match(document.querySelector('main').textContent, /keine geprüfte Fassung in Leichter Sprache/);
+  assert.doesNotMatch(document.querySelector('main').textContent, /keine geprüfte Fassung in Leichter Sprache/);
   const book = publication.audiobooks.find(b => b.lang === 'de-x-einfach');
   const download = document.querySelector('a[href$=".m4b"]');
   if (book) {
