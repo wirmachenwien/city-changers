@@ -17,6 +17,7 @@ import base64
 import html
 import io
 import mimetypes
+import os
 import posixpath
 import re
 import shutil
@@ -24,6 +25,7 @@ import sys
 import tempfile
 import uuid
 import zipfile
+from datetime import UTC, datetime
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
@@ -77,7 +79,7 @@ from handbook.mdx import (
     footnote_attrs,
     glossary_html,
     glossary_lang_html,
-    licence_html,
+    attribution_html,
     mascot_open_html,
     pullquote_html,
     question_html,
@@ -294,10 +296,7 @@ class EpubBook:
 
         text = FIGURE_RE.sub(figure, text)
         text = strip_static_handlers(text)
-        text = CCBADGE_RE.sub(
-            '<p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Wir machen Wien, Changing Cities &amp; Prostorož</p>',
-            text,
-        )
+        text = CCBADGE_RE.sub(f'<p>{attribution_html(self.lang)}</p>', text)
         text = FEATURE_OPEN_RE.sub(lambda m: feature_open_html(
             attrs(m.group(1)).get("title"), html.escape, tone=attrs(m.group(1)).get("tone", "default")), text)
         text = FEATURE_CLOSE_RE.sub('\n</div>\n', text)
@@ -451,6 +450,14 @@ class EpubBook:
         )
 
     def opf_document(self) -> str:
+        # EPUB requires a modification timestamp even for undated publications.
+        modified = self.works.get("modified") or self.works.get("date")
+        if modified:
+            timestamp = f"{modified}T00:00:00Z"
+        else:
+            epoch = os.environ.get("SOURCE_DATE_EPOCH")
+            built = datetime.fromtimestamp(int(epoch), UTC) if epoch else datetime.now(UTC)
+            timestamp = built.strftime("%Y-%m-%dT%H:%M:%SZ")
         image_items = []
         for index, href in enumerate(self.images.values(), start=1):
             source_name = posixpath.basename(href)
@@ -495,7 +502,7 @@ class EpubBook:
                 f'<dc:rights>{xml_escape(self.works.get("rights", ""))}</dc:rights>',
                 f'<dc:date>{xml_escape(self.works["date"])}</dc:date>' if self.works.get("date") else "",
                 subjects,
-                f'<meta property="dcterms:modified">{xml_escape(self.works.get("modified") or self.works["date"])}T00:00:00Z</meta>',
+                f'<meta property="dcterms:modified">{xml_escape(timestamp)}</meta>',
                 "</metadata>",
                 "<manifest>",
                 '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',

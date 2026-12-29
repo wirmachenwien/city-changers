@@ -101,6 +101,10 @@ for (const lang of languages) {
     const main = document.querySelector('main').textContent;
     assert.ok(main.includes(notice));
     assert.ok(main.indexOf(notice) < main.indexOf('CC BY 4.0'));
+    for (const selector of ['main', '.footer-cc-notice']) {
+      const text = document.querySelector(selector).textContent.replaceAll('\u00a0', ' ');
+      assert.ok(text.includes('CC BY 4.0 Wir machen Wien, Changing Cities & Prostorož.'));
+    }
   });
 
   test(`${lang}: homepage raster logos and figures use right-sized WebP variants`, () => {

@@ -1,6 +1,8 @@
 """Publication front-matter checks; no PDF renderer or browser required."""
 
 import importlib.util
+import os
+from datetime import UTC, datetime
 from pathlib import Path
 import re
 import sys
@@ -37,6 +39,27 @@ FILES = ["0-0-cover", "0-1-titlepage"]
 
 
 class FrontmatterTest(unittest.TestCase):
+    def test_epub_dates(self):
+        for fields, expected in [
+            ({}, "1970-01-01T00:00:00Z"),
+            ({"date": "", "modified": ""}, "1970-01-01T00:00:00Z"),
+            ({"date": "2026-12-29"}, "2026-12-29T00:00:00Z"),
+            ({"modified": "2027-01-02"}, "2027-01-02T00:00:00Z"),
+            ({"date": "2026-12-29", "modified": "2027-01-02"}, "2027-01-02T00:00:00Z"),
+        ]:
+            with self.subTest(fields=fields), patch.dict(os.environ, SOURCE_DATE_EPOCH="0"):
+                book = EPUB.EpubBook("en", {"title": TITLE, **fields}, Path("unused.epub"))
+                opf = book.opf_document()
+                self.assertIn(f'<meta property="dcterms:modified">{expected}</meta>', opf)
+                self.assertEqual("<dc:date>" in opf, bool(fields.get("date")))
+
+    def test_undated_epub_uses_current_utc_time_without_epoch(self):
+        with patch.dict(os.environ, SOURCE_DATE_EPOCH=""):
+            start = datetime.now(UTC).replace(microsecond=0)
+            opf = EPUB.EpubBook("en", {"title": TITLE}, Path("unused.epub")).opf_document()
+            timestamp = re.search(r'dcterms:modified">([^<]+)', opf)[1]
+            self.assertTrue(start <= datetime.fromisoformat(timestamp) <= datetime.now(UTC))
+
     def test_revision_keeps_the_release_date(self):
         for lang, label, revision in [
             ("de", "Aktualisiert am", "3. März 2027"),
@@ -78,7 +101,7 @@ class FrontmatterTest(unittest.TestCase):
         self.assertIn('This website reflects the views only of the authors', title)
         self.assertIn('/cc.svg"', title)
         self.assertIn('/by.svg"', title)
-        self.assertIn('>CC BY 4.0</a>', title)
+        self.assertIn('>CC BY 4.0</a> Wir machen Wien, Changing Cities &amp; Prostorož.', title.replace("\u00a0", " "))
         self.assertIn('class="title-page-partners"', title)
         for organisation in ["Wir machen Wien", "Changing Cities", "Prostorož"]:
             self.assertIn(f'alt="{organisation}"', title)
@@ -99,8 +122,6 @@ class FrontmatterTest(unittest.TestCase):
                             front_opener=lambda _: "",
                             cover_resolution_warning=lambda _: None,
                             image_uri=lambda name: f"file:///fixtures/{name}",
-                            cc_badge_html=lambda: "",
-                            licence_html=lambda _: "",
                             print_css=lambda: "",
                             pdf_notes_mode=lambda: "footnotes"):
             document = PDF.build_document("en")
@@ -112,8 +133,7 @@ class FrontmatterTest(unittest.TestCase):
         with patch.multiple(EPUB,
                             chapter_lists=lambda _: (FILES, []),
                             front_opener=lambda _: "",
-                            katex_font_files=lambda: [],
-                            licence_html=lambda *_: ""), \
+                            katex_font_files=lambda: []), \
              patch.object(book, "add_font"), \
              patch.object(book, "add_image", side_effect=lambda name: f"images/{name}"):
             book.build_chapters()

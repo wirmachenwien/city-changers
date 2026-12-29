@@ -303,16 +303,18 @@ def glossary_lang_html(lang: str, data: dict, escape_fn: EscapeFn = _identity) -
     return f'\n\n<dl class="glossary">{items}</dl>\n'
 
 
-# Shared with the website footer.
+# Shared with the front pages and website footer.
 LICENCE_TEXT = json.loads((ROOT / "src/data/licence.json").read_text(encoding="utf-8"))
 
 
-def licence_html(lang: str, escape_fn: EscapeFn = _identity) -> str:
-    """Licence sentence paragraph. The deed link stays markup so it
-    survives escaping of the surrounding prose."""
+def attribution_html(lang: str) -> str:
     entry = LICENCE_TEXT.get(lang, LICENCE_TEXT["en"])
-    link = f'<a href="{entry["deed"]}">CC BY 4.0</a>'
-    return f"<p>{escape_fn(entry['pre'])}{link}{escape_fn(entry['post'])}</p>"
+    return f'<a href="{escape(entry["deed"])}">CC BY 4.0</a> {escape(LICENCE_TEXT["attribution"])}'
+
+
+def licence_html(lang: str) -> str:
+    entry = LICENCE_TEXT.get(lang, LICENCE_TEXT["en"])
+    return f"<p>{escape(entry['pre'])} {attribution_html(lang)}. {escape(entry['post'])}</p>"
 
 
 def pullquote_html(match: re.Match[str], escape_fn: EscapeFn = _identity) -> str:

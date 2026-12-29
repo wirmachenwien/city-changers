@@ -13,7 +13,7 @@ import LanguageMenu from './LanguageMenu.astro';
 import PartnerLogos from './PartnerLogos.astro';
 import FeedbackLink from './FeedbackLink.astro';
 import CcIcons from './CcIcons.astro';
-import licences from '../data/licence.json';
+import LicenceNotice from './LicenceNotice.astro';
 import { textLinkMarkup } from '../lib/text-link-underlines.mjs';
 
 interface Props {
@@ -29,7 +29,6 @@ const { lang, kind, file, pageUrl, pageTitle } = Astro.props;
 const credit = textLinkMarkup(projectText(lang).credit);
 const legal = credit.search(/<a\b[^>]*\bhref="https:\/\/wirmachen\.wien\/impressum\/?"/i);
 const split = legal < 0 ? credit.length : legal;
-const licence = licences[lang];
 
 const euLogos = lang === 'de' || lang.startsWith('de-')
   ? { light: coFundedDe, dark: coFundedDeDark }
@@ -72,7 +71,7 @@ const euAlt = t(lang, 'eu-funding.alt');
     </div>
     <div class="footer-notice footer-cc-notice">
       <CcIcons />
-      <p><small>{licence.pre}<a rel="license" href={licence.deed} data-css-underline="text"><span data-text-link-label>CC BY 4.0</span></a>{licence.post}</small></p>
+      <LicenceNotice {lang} footer />
     </div>
   </div>
 </footer>

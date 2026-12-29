@@ -124,23 +124,16 @@ def publication_dates(lang: str, work: dict) -> list[tuple[str, str]]:
         return []
     published = date.fromisoformat(work["date"])
     revised = date.fromisoformat(work["modified"]) if work.get("modified") else published
-    language = lang.split("-")[0]
-    release, update, months = {
-        "de": ("Veröffentlicht am", "Aktualisiert am",
-               "Januar Februar März April Mai Juni Juli August September Oktober November Dezember"),
-        "en": ("Published on", "Updated on",
-               "January February March April May June July August September October November December"),
-        "sl": ("Objavljeno", "Posodobljeno",
-               "januar februar marec april maj junij julij avgust september oktober november december"),
-    }[language]
+    publication = locales_data()[lang.split("-")[0]]["publication"]
 
     def format_date(value: date) -> str:
-        day = str(value.day) if language == "en" else f"{value.day}."
-        return f"{day} {months.split()[value.month - 1]} {value.year}"
+        return publication["format"].format(
+            day=value.day, month=publication["months"][value.month - 1], year=value.year
+        )
 
-    dates = [(release, format_date(published))]
+    dates = [(publication["published"], format_date(published))]
     if revised > published:
-        dates.append((update, format_date(revised)))
+        dates.append((publication["updated"], format_date(revised)))
     return dates
 
 
@@ -162,7 +155,7 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
             f'alt="{escape(partner["name"], quote=True)}" '
             f'width="{partner["width"]}" height="{partner["height"]}" /></a></li>'
         )
-    design_label = {"de": "Gestaltung", "de-x-einfach": "Gestaltung", "sl": "Oblikovanje"}.get(lang, "Design")
+    design_label = locale_text(lang.split("-")[0], "publication.designer")
 
     def credit_names(names: str) -> str:
         return ", ".join(escape(name.strip()).replace(" ", "\u00a0") for name in names.split(","))
@@ -188,7 +181,7 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
         f'alt="{escape(locale_text(lang, "eu-funding.alt"), quote=True)}" />'
         f'<p>{escape(locale_text(lang, "eu-funding.disclaimer"))}</p></div>'
         '<div class="title-page-notice">'
-        f'{licence_icons_html(image_src)}{licence_html(lang, escape)}'
+        f'{licence_icons_html(image_src)}{licence_html(lang)}'
         '</div></div></div>'
     )
 
