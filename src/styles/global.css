@@ -3127,6 +3127,11 @@ html:not(.js-fold) .accordion-content {
   margin-block: 0.25rem;
 }
 
+.footer-text p a,
+.footer-cc-notice a {
+  white-space: nowrap;
+}
+
 .footer-notice {
   flex-basis: 100%;
   display: flex;
@@ -3143,6 +3148,11 @@ html:not(.js-fold) .accordion-content {
 
 .footer-cc-notice {
   --cc-icon-size: 2rem;
+}
+
+.footer-cc-notice .cc-icons {
+  justify-content: flex-end;
+  color: var(--black);
 }
 
 .footer-eu-notice .footer-eu-logo--dark {
@@ -3601,6 +3611,10 @@ input[type="search"]::placeholder {
   }
 }
 
+:root[data-theme="dark"] .footer-cc-notice .cc-icons {
+  color: var(--white);
+}
+
 :root[data-theme="dark"] .footer-eu-notice .footer-eu-logo--light {
   display: none;
 }
@@ -3610,6 +3624,10 @@ input[type="search"]::placeholder {
 }
 
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .footer-cc-notice .cc-icons {
+    color: var(--white);
+  }
+
   :root:not([data-theme]) .footer-eu-notice .footer-eu-logo--light {
     display: none;
   }
@@ -3696,6 +3714,10 @@ input[type="search"]::placeholder {
 
   .footer-eu-notice .footer-eu-logo--light {
     display: block !important;
+  }
+
+  .footer-cc-notice .cc-icons {
+    color: var(--black) !important;
   }
 
   body {

@@ -136,10 +136,14 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
             f'width="{partner["width"]}" height="{partner["height"]}" /></a></li>'
         )
     design_label = {"de": "Gestaltung", "de-x-einfach": "Gestaltung", "sl": "Oblikovanje"}.get(lang, "Design")
+
+    def credit_names(names: str) -> str:
+        return ", ".join(escape(name.strip()).replace(" ", "\u00a0") for name in names.split(","))
+
     credits = "".join(
         '<p class="title-page-contributors">'
         f'<span class="title-page-label">{escape(label)}</span>'
-        f'<br />{escape(name)}</p>'
+        f'<br />{credit_names(name)}</p>'
         for label, name in (
             (locale_text(lang, "metadata.contributor", "Contributors"), work.get("contributor")),
             (design_label, work.get("designer")),

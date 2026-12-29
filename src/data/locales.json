@@ -2,7 +2,7 @@
   "de-x-einfach": {
     "direction": "ltr",
     "local-name": "Deutsch in einfacher Sprache",
-    "eu-funding": { "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+", "disclaimer": "Die Europäische Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen." },
+    "eu-funding": { "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+", "disclaimer": "Die Europäische\u00a0Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen." },
     "nav": { "breadcrumb": "Dein Weg zur Seite", "menu": "Menü", "next": "Weiter", "previous": "Zurück", "toc": "Inhalt" },
     "input": { "submit": "Absenden", "close": "Schließen" },
     "errors": { "page-not-found": "Diese Seite gibt es nicht" },
@@ -28,7 +28,7 @@
     "direction": "ltr",
     "eu-funding": {
       "alt": "Kofinanziert von der Europäischen Union: Erasmus+",
-      "disclaimer": "Dieses Projekt wurde mit Unterstützung der Europäischen Kommission finanziert. Diese Website gibt ausschließlich die Ansichten der Autor:innen wieder, und die Kommission kann nicht für die Verwendung der darin enthaltenen Informationen verantwortlich gemacht werden."
+      "disclaimer": "Dieses Projekt wurde mit Unterstützung der Europäischen\u00a0Kommission finanziert. Diese Website gibt ausschließlich die Ansichten der Autor:innen wieder, und die Kommission kann nicht für die Verwendung der darin enthaltenen Informationen verantwortlich gemacht werden."
     },
     "local-name": "Deutsch",
     "nav": {
@@ -151,7 +151,7 @@
     "direction": "ltr",
     "eu-funding": {
       "alt": "Co-funded by the European Union: Erasmus+",
-      "disclaimer": "This project has been funded with support from the European Commission. This website reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein."
+      "disclaimer": "This project has been funded with support from the European\u00a0Commission. This website reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein."
     },
     "local-name": "English",
     "nav": {
