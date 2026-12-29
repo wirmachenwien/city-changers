@@ -48,7 +48,7 @@ export async function initFeedback(excerptFor: Excerpt): Promise<void> {
   if (source && context) {
     context.querySelector<HTMLElement>('[data-feedback-title]')!.textContent = title;
     const quote = context.querySelector<HTMLElement>('[data-feedback-quote]')!;
-    quote.textContent = excerpt ? `„${excerpt}“` : '';
+    quote.textContent = excerpt ? (document.documentElement.lang === 'en' ? `“${excerpt}”` : `„${excerpt}“`) : '';
     quote.hidden = !excerpt;
     context.hidden = false;
   }

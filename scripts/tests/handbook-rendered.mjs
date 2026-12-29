@@ -124,23 +124,20 @@ for (const lang of languages) {
     }
   });
 
-  test(`${lang}: chapter seven leads to feedback only in the German editions`, () => {
-    const feedback = lang === 'de' || lang === 'de-x-einfach';
+  test(`${lang}: chapter seven leads to feedback`, () => {
     const work = JSON.parse(read('src/data/works.json'))[lang];
     assert.deepEqual(work.chapters.filter(chapter => chapter.web !== false).map(chapter => chapter.file),
-      ['contents', '01', '02', '03', '04', '05', '06', 'glossary', ...(feedback ? ['feedback'] : [])]);
+      ['contents', '01', '02', '03', '04', '05', '06', 'glossary', 'feedback']);
     const glossary = page(lang, 'glossary');
     assert.match(glossary.querySelector('h1').textContent, /^7\. /);
     const navigation = glossary.ownerDocument.querySelector('.side-nav .nav-list--chapters');
     assert.deepEqual([...navigation.querySelectorAll('.nav-chapter__number')].map(node => node.textContent),
-      ['1', '2', '3', '4', '5', '6', '7', ...(feedback ? ['8'] : [])]);
-    assert.ok(navigation.lastElementChild.querySelector('a').getAttribute('href').endsWith(feedback ? '/feedback.html' : '/glossary.html'));
+      ['1', '2', '3', '4', '5', '6', '7', '8']);
+    assert.ok(navigation.lastElementChild.querySelector('a').getAttribute('href').endsWith('/feedback.html'));
     assert.ok(page(lang, '06').querySelector('.pagination a[rel="next"]').getAttribute('href').endsWith('/glossary.html'));
     const next = glossary.querySelector('.pagination a[rel="next"]');
-    if (feedback) {
-      assert.ok(next.getAttribute('href').endsWith('/feedback.html'));
-      assert.equal(page(lang, 'feedback').querySelector('.pagination a[rel="next"]'), null);
-    } else assert.equal(next, null);
+    assert.ok(next.getAttribute('href').endsWith('/feedback.html'));
+    assert.equal(page(lang, 'feedback').querySelector('.pagination a[rel="next"]'), null);
     assert.match(glossary.querySelector('.pagination a[rel="prev"]').getAttribute('href'), /\/06-/);
   });
 
@@ -189,7 +186,7 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
   // the other translations continue to track the English editorial source.
   const editorialSource = lang === 'de-x-einfach' ? 'de' : SOURCE_LANG;
   test(`${lang}: every English source chapter has a translation`, () => {
-    assert.deepEqual(chapters(lang).filter(file => file !== 'feedback'), sourceChapters);
+    assert.deepEqual(chapters(lang), sourceChapters);
   });
 
   test(`${lang}: updated chapters retain ${editorialSource} section and interactive component coverage`, () => {
@@ -221,7 +218,9 @@ for (const lang of languages.filter(lang => lang !== SOURCE_LANG)) {
       'https://www.prostoroz.org/projekti/intervencije': 'https://www.prostoroz.org/projects/interventions',
       'https://www.prostoroz.org/projekti/najcenejsa-mestna-klop': 'https://www.prostoroz.org/projects/the-cheapest-city-bench',
     };
+    // The form destination and reset link are edition-specific and checked in feedback.test.mjs.
     const targets = main => [...main.querySelectorAll('[data-prose] a[href]:not([data-definition])')]
+      .filter(link => !link.closest('.feedback[data-feedback]'))
       .map(link => link.getAttribute('href')).filter(href => !href.startsWith('#'))
       .map(href => {
         const url = new URL(href, site);

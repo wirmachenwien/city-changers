@@ -108,6 +108,10 @@
       },
       {
         "file": "glossary"
+      },
+      {
+        "file": "feedback",
+        "audio": false
       }
     ]
   },
@@ -151,6 +155,10 @@
       },
       {
         "file": "glossary"
+      },
+      {
+        "file": "feedback",
+        "audio": false
       }
     ]
   }
