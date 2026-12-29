@@ -33,8 +33,12 @@ function canonical(text) {
 
 export function markSentenceHooks(tree, blocks, lang) {
   const lookup = new Map(blocks.map(b => [b.id, b]));
-  function visit(node) {
-    for (const child of node.children ?? []) visit(child);
+  function visit(node, previous) {
+    let sibling;
+    for (const child of node.children ?? []) {
+      visit(child, sibling);
+      if (child.type === 'element') sibling = child;
+    }
     if (node.type !== 'element' || !node.properties?.dataAudioBlock) return;
     for (const id of String(node.properties.dataAudioBlock).split(' ')) {
       const block = lookup.get(id);
@@ -48,17 +52,28 @@ export function markSentenceHooks(tree, blocks, lang) {
         continue;
       }
       if (!block || block.adaptation || block.spoken !== block.text || block.submitted !== block.text) continue;
+      // The recording joins two sibling elements with a spoken sentence break.
+      // Count the separator for offsets without painting it or the permalink.
+      const term = block.kind === 'glossary' && node.tagName === 'dd' && previous?.tagName === 'dt' ? previous : null;
       const leaves = [];
       let visible = '';
+      let downloadStart;
       function collect(child) {
         if (child !== node && child.type === 'element' && (child.properties?.dataAudioBlock !== undefined ||
             child.properties?.dataHeadingAnchor !== undefined || child.properties?.ariaHidden === 'true' || ['script', 'style'].includes(child.tagName))) return;
+        if (term && child.tagName === 'a' && /^\/resources\/.*\.pdf$/i.test(child.properties.href)) downloadStart = visible.length;
         if (child.type === 'text') { leaves.push({ node: child, start: visible.length, end: visible.length + child.value.length }); visible += child.value; }
         else for (const nested of child.children ?? []) collect(nested);
       }
+      if (term) {
+        collect(term);
+        visible += '. ';
+      }
       collect(node);
-      const actual = canonical(visible);
+      let actual = canonical(visible);
       const expected = canonical(block.submitted);
+      // Some definitions end with a screen-only PDF download prompt.
+      if (downloadStart !== undefined && actual.value !== expected.value) actual = canonical(visible.slice(0, downloadStart));
       if (actual.value !== expected.value) continue; // Non-verbatim passages use block highlighting instead.
       const ranges = sentenceSpans(block.submitted, lang, id).map(sentence => {
         const first = expected.positions.findIndex(p => p.end > sentence.startOffset);
@@ -89,6 +104,7 @@ export function markSentenceHooks(tree, blocks, lang) {
           return [child];
         });
       }
+      if (term) replace(term);
       replace(node);
     }
   }
