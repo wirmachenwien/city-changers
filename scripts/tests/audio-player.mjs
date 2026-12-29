@@ -8,7 +8,7 @@ import { parseHTML } from 'linkedom';
 const script = transpileModule(readFileSync('src/scripts/chapter-audio.ts', 'utf8'), { compilerOptions: { module: ModuleKind.None } }).outputText;
 function player({ saved = {}, fail = false, failPlayback = false, highlighted = true, delayedMetadata = false, glossary = false } = {}) {
   const { document, window, Event } = parseHTML(`<section data-chapter-audio data-id="en/01" data-revision="new" data-cues="/cues.json" data-duration="20" data-play="Play chapter" data-pause="Pause playback" data-failed="Highlighting unavailable" data-playback-failed="Playback unavailable" hidden>
-    <audio preload="none" hidden></audio><button data-play-toggle aria-label="Play chapter"></button>
+    <audio preload="none" hidden><source src="chapter.mp3" type="audio/mpeg"></audio><button data-play-toggle aria-label="Play chapter"></button>
     <div data-invitation>Listen</div><div data-timeline hidden><input data-position type="range" value="0" disabled><span data-elapsed></span><span data-total></span></div>
     <div class="audio-options" data-audio-options hidden><span class="drawn-select"><select data-speed></select><span data-select-value>1×</span></span><input data-highlight type="checkbox"></div><p data-audio-status></p></section>
     <div data-prose><p data-audio-block="a"><span data-audio-sentence="a-s1">One.</span> <span data-audio-sentence="a-s2">Another.</span></p><p data-audio-block="b"><span data-audio-sentence="b-s1">Two.</span></p><table data-audio-block="adapted"><tr><td>Different displayed wording</td></tr></table></div>`);
@@ -349,6 +349,21 @@ test('failed cues leave custom playback available and announce a localized error
   assert.equal(p.document.querySelector('[data-audio-status]').textContent, 'Highlighting unavailable');
   p.play.click(); await settle();
   assert.equal(p.counts().plays, 1);
+});
+test('a failed source releases a pending play request and reloads on the next tap', async () => {
+  const p = player();
+  const play = p.audio.play;
+  p.audio.play = () => { p.audio.paused = false; return new Promise(() => {}); };
+  p.play.click();
+  p.audio.querySelector('source').dispatchEvent(new p.Event('error'));
+  assert.equal(p.document.querySelector('[data-audio-status]').textContent, 'Playback unavailable');
+  assert.equal(p.play.title, 'Play chapter');
+  p.audio.play = play;
+  p.play.click();
+  await settle();
+  assert.equal(p.loads(), 1);
+  assert.equal(p.audio.paused, false);
+  assert.equal(p.document.querySelector('[data-audio-status]').textContent, '');
 });
 test('failed playback restores the play button and keeps the timeline available for retry', async () => {
   const p = player({ failPlayback: true });

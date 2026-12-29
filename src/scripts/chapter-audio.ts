@@ -20,6 +20,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
   let savedPosition = 0;
   let queuedSeek = false;
   let playRequested = false;
+  let sourceFailed = false;
   let playbackAttempt = 0;
   let playbackFailed = false;
   let cuesFailed = false;
@@ -115,7 +116,8 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
     updateStatus();
     fixedVolume();
     try {
-      if (audio.error) {
+      if (audio.error || sourceFailed) {
+        sourceFailed = false;
         savedPosition = playbackPosition();
         queuedSeek = true;
         const rate = audio.playbackRate;
@@ -152,11 +154,20 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
   audio.addEventListener('play', updatePlayback);
   audio.addEventListener('pause', () => { updatePlayback(); save(); });
   audio.addEventListener('ended', () => { updatePlayback(); updatePosition(); clear(); save(); });
-  audio.addEventListener('error', () => {
+  function mediaError() {
     savedPosition = audio.currentTime || savedPosition || lastPosition;
     playbackFailed = true;
     updateStatus();
     updatePlayback();
+  }
+  audio.addEventListener('error', mediaError);
+  // A failed <source> can leave play() pending and audio.error unset.
+  audio.querySelector('source')?.addEventListener('error', () => {
+    sourceFailed = true;
+    playbackAttempt++;
+    playRequested = false;
+    audio.pause();
+    mediaError();
   });
   window.addEventListener('pagehide', save);
   let lastSaved = 0;
