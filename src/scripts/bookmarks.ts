@@ -503,9 +503,9 @@ function initBookmarkGutter(mobile: MediaQueryList): void {
   let lastY = 0;
   articleEl.addEventListener('mousemove', (event) => {
     if (mobile.matches) return;
-    // Crossing from bookmark to feedback (including the gap) must not
-    // retarget the next paragraph, even if the current one is a single line.
-    if (aiming && actionStack.contains(event.target as Node)) {
+    // Keep the passage selected by keyboard or pointer while crossing
+    // between the bookmark and feedback controls, including the gap.
+    if ((aiming || pendingBtn.classList.contains('is-active')) && actionStack.contains(event.target as Node)) {
       cancelAimFrame();
       return;
     }

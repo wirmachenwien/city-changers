@@ -252,6 +252,23 @@ test('moving across the action stack cancels a queued frame and keeps the select
   assert.equal(env.pins(), 1);
 });
 
+for (const entry of ['feedback', 'gap']) {
+  test(`entering the ${entry} preserves the keyboard-selected passage until aiming resumes`, () => {
+    const env = environment();
+    const link = env.document.querySelector('[data-bookmark-feedback]');
+    env.focus(true);
+    env.event(env.pending, 'keydown', { key: 'Home' });
+    const label = link.getAttribute('aria-label');
+    env.event(entry === 'gap' ? link.parentElement : link, 'mousemove', { clientX: 720, clientY: 210 });
+    assert.equal(new URL(link.href).searchParams.get('passage'), 'p-first');
+    assert.equal(link.getAttribute('aria-label'), label);
+    assert.ok(env.document.getElementById('first').classList.contains('is-bookmark-target'));
+
+    env.move(720, 210);
+    assert.equal(new URL(link.href).searchParams.get('passage'), 'p-second');
+  });
+}
+
 test('keyboard aiming still highlights the focused line and clears on blur', () => {
   const env = environment();
   env.focus(true);
