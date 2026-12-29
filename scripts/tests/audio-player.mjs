@@ -358,9 +358,14 @@ test('a failed source releases a pending play request and reloads on the next ta
   p.audio.querySelector('source').dispatchEvent(new p.Event('error'));
   assert.equal(p.document.querySelector('[data-audio-status]').textContent, 'Playback unavailable');
   assert.equal(p.play.title, 'Play chapter');
-  p.audio.play = play;
+  let loadsBeforeRetry;
+  p.audio.play = () => {
+    loadsBeforeRetry = p.loads();
+    return play();
+  };
   p.play.click();
   await settle();
+  assert.equal(loadsBeforeRetry, 1);
   assert.equal(p.loads(), 1);
   assert.equal(p.audio.paused, false);
   assert.equal(p.document.querySelector('[data-audio-status]').textContent, '');
