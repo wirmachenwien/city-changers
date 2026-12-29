@@ -2314,8 +2314,10 @@ html:not(.js-fold) .accordion-content {
 }
 
 .glossary dt {
-  font-family: var(--font-ui);
+  font-family: var(--font-title);
   font-weight: 700;
+  font-optical-sizing: auto;
+  font-variation-settings: var(--fraunces-vars);
 }
 
 .glossary dd {
