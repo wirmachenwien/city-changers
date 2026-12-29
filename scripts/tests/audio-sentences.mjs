@@ -75,6 +75,18 @@ test('sentence hooks preserve inline links/emphasis, visible text, typography an
   const quotes = renderProse('<p data-audio-block="b">„Hallo“, sagt sie. Noch ein Satz.</p>', { lang: 'de', audioBlocks: [block('"Hallo", sagt sie. Noch ein Satz.')] });
   assert.equal(parseHTML(quotes).document.querySelectorAll('[data-audio-sentence]').length, 2);
 });
+test('glossary cues span sibling elements without reading the permalink or download prompt', () => {
+  const text = 'Radar. First sentence. Second sentence.';
+  const html = renderProse(`<dl><dt>Radar<a data-heading-anchor href="#radar">#</a></dt>
+    <dd data-audio-block="b">First sentence. Second sentence. <a href="/resources/radar.pdf">Download PDF</a>.</dd></dl>`,
+    { lang: 'en', audioBlocks: [{ ...block(text), kind: 'glossary' }] });
+  const { document } = parseHTML(html);
+  assert.equal(document.querySelector('dt [data-audio-sentence="b-s1"]').textContent, 'Radar');
+  assert.equal(document.querySelector('dd [data-audio-sentence="b-s2"]').textContent, 'First sentence.');
+  assert.equal(document.querySelector('dd [data-audio-sentence="b-s3"]').textContent, 'Second sentence.');
+  assert.equal(document.querySelector('a [data-audio-sentence]'), null);
+  assert.equal(document.querySelector('dd a').textContent, 'Download PDF');
+});
 test('adaptations and non-matching visible prose are not falsely marked as verbatim sentences', () => {
   for (const b of [{ ...block('Spoken comparison.'), adaptation: true }, block('Different spoken text.')]) {
     const html = renderProse('<p data-audio-block="b">Original displayed passage.</p>', { lang: 'en', audioBlocks: [b] });

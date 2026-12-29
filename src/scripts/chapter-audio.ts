@@ -164,6 +164,8 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
   let loading: Promise<void> | undefined;
   const targets = [...document.querySelectorAll<HTMLElement>('[data-prose] [data-audio-block]')];
   const sentenceTargets = [...document.querySelectorAll<HTMLElement>('[data-prose] [data-audio-sentence]')];
+  // A sentence can live outside its block element (glossary dt before dd).
+  const mappedSentences = new Set(sentenceTargets.map(el => el.dataset.audioSentence));
   const clear = () => [...targets, ...sentenceTargets].forEach(el => el.removeAttribute('data-audio-active'));
   function updateHighlight() {
     clear();
@@ -179,8 +181,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-chapter-audio]'
     targets.forEach(el => {
       const blocks = el.dataset.audioBlock!.split(' ');
       const mapped = active.filter(c => c.blockIds.some(id => blocks.includes(id)));
-      const hooks = [...el.querySelectorAll<HTMLElement>('[data-audio-sentence]')].map(span => span.dataset.audioSentence);
-      if (mapped.some(c => !hooks.includes(c.sentenceId))) el.setAttribute('data-audio-active', '');
+      if (mapped.some(c => !mappedSentences.has(c.sentenceId))) el.setAttribute('data-audio-active', '');
     });
   }
   async function load() {

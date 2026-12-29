@@ -250,7 +250,27 @@ for (const lang of ['de', 'de-x-einfach']) {
     assert.equal(document.querySelectorAll('.feedback[data-feedback]').length, 0);
     assert.equal(document.querySelectorAll('main a.feedback-link').length, 0);
     assertFeedbackLink(document.querySelector('.site-footer a.feedback-link'), canonicalHref, expectedTitle);
-    assert.ok(document.querySelector('main a[href$="/feedback.html"]'));
+    const feedback = document.querySelector('.contents-list a.contents-chapter[href$="/feedback.html"]');
+    assert.equal(feedback.querySelector('.nav-chapter__number').textContent, '8');
+    assert.equal(feedback.lastElementChild.textContent, '8. Feedback geben');
+  });
+}
+
+for (const lang of languages) {
+  test(`${lang}: contents links preserve each chapter number once for screen readers`, () => {
+    const document = loadPage(bookPath(lang, 'contents'));
+    const chapters = JSON.parse(read('src/data/works.json'))[lang].chapters
+      .filter(chapter => chapter.web !== false && chapter.file !== 'contents');
+    const links = document.querySelectorAll('.contents-list a.contents-chapter');
+    assert.equal(links.length, chapters.length);
+    for (const [index, link] of links.entries()) {
+      const { title } = chapterMeta(lang, chapters[index].file);
+      const pebble = link.querySelector('.nav-chapter__number');
+      assert.equal(pebble.getAttribute('aria-hidden'), 'true');
+      assert.equal(link.querySelector('.visually-hidden').textContent.trim(), `${pebble.textContent}.`);
+      pebble.remove();
+      assert.equal(link.textContent.trim(), title);
+    }
   });
 }
 

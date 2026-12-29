@@ -6,12 +6,15 @@ import { transpileModule, ModuleKind } from 'typescript';
 import { parseHTML } from 'linkedom';
 
 const script = transpileModule(readFileSync('src/scripts/chapter-audio.ts', 'utf8'), { compilerOptions: { module: ModuleKind.None } }).outputText;
-function player({ saved = {}, fail = false, failPlayback = false, highlighted = true, delayedMetadata = false } = {}) {
+function player({ saved = {}, fail = false, failPlayback = false, highlighted = true, delayedMetadata = false, glossary = false } = {}) {
   const { document, window, Event } = parseHTML(`<section data-chapter-audio data-id="en/01" data-revision="new" data-cues="/cues.json" data-duration="20" data-play="Play chapter" data-pause="Pause playback" data-failed="Highlighting unavailable" data-playback-failed="Playback unavailable" hidden>
     <audio preload="none" hidden></audio><button data-play-toggle aria-label="Play chapter"></button>
     <div data-invitation>Listen</div><div data-timeline hidden><input data-position type="range" value="0" disabled><span data-elapsed></span><span data-total></span></div>
     <div class="audio-options" data-audio-options hidden><span class="drawn-select"><select data-speed></select><span data-select-value>1×</span></span><input data-highlight type="checkbox"></div><p data-audio-status></p></section>
     <div data-prose><p data-audio-block="a"><span data-audio-sentence="a-s1">One.</span> <span data-audio-sentence="a-s2">Another.</span></p><p data-audio-block="b"><span data-audio-sentence="b-s1">Two.</span></p><table data-audio-block="adapted"><tr><td>Different displayed wording</td></tr></table></div>`);
+  if (glossary) document.querySelector('[data-prose]').innerHTML = `
+    <dl><dt><span data-audio-sentence="a-s1">Term</span></dt>
+    <dd data-audio-block="a"><span data-audio-sentence="a-s2">Definition.</span></dd></dl>`;
   const storage = new Map(Object.entries(saved));
   const audio = document.querySelector('audio');
   const play = document.querySelector('[data-play-toggle]');
@@ -40,6 +43,16 @@ function player({ saved = {}, fail = false, failPlayback = false, highlighted = 
   return { document, window, Event, audio, play, position, speed, storage, metadata, setCueFailure: value => { fail = value; }, loads: () => loads, counts: () => ({ plays, fetches }) };
 }
 const settle = () => new Promise(resolve => setImmediate(resolve));
+test('glossary playback highlights only the term, then only its definition', async () => {
+  const p = player({ glossary: true });
+  p.play.click();
+  await settle();
+  for (const [time, expected] of [[1, 'Term'], [3, 'Definition.'], [1, 'Term']]) {
+    p.audio.currentTime = time;
+    p.audio.dispatchEvent(new p.Event('timeupdate'));
+    assert.deepEqual([...p.document.querySelectorAll('[data-audio-active]')].map(el => el.textContent), [expected]);
+  }
+});
 test('reading-edition swaps pause playback, save the cursor and clear highlighting', async () => {
   const p = player();
   p.play.click();

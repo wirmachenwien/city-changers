@@ -17,6 +17,7 @@ const FRONTMATTER_FILES = new Set(['contents']);
 export interface TocEntry {
   /** Localised display title (smart quotes applied). */
   label: string;
+  chapterNumber?: number;
   /** Catalogue file stem ("01", "contents", "glossary"). */
   file: string;
   /** URL slug derived from the frontmatter title ("01-why-this-toolbox"). */
@@ -46,8 +47,11 @@ export async function bookToc(lang: Language): Promise<TocEntry[]> {
         throw new Error(`Missing frontmatter "title" in src/content/book/${lang}/${chapter.file}.mdx`);
       }
       const slug = chapterUrlSlug(chapter.file, title);
+      // Named chapters such as the glossary and feedback also have numbered titles.
+      const number = title.match(/^(\d+)\.\s/);
       return {
         label: smartQuotes(title, lang),
+        ...(number ? { chapterNumber: Number(number[1]) } : {}),
         file: chapter.file,
         slug,
         url: bookUrl(lang, slug),
