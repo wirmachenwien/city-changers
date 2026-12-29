@@ -47,15 +47,15 @@ const euAlt = t(lang, 'eu-funding.alt');
         <FeedbackLink {lang} {pageUrl} {pageTitle} inline />
         {' '}<Fragment set:html={credit.slice(split)} />
       </p>
-      <p class="cc-line">
-        <CcIcons />
-        <span>{licence.pre}<a rel="license" href={licence.deed} data-css-underline="text"><span data-text-link-label>CC BY 4.0</span></a>{licence.post}</span>
-      </p>
     </div>
     <div class="footer-controls">
       <LanguageMenu {lang} {kind} {file} id="foot-language" />
     </div>
-    <div class="footer-eu-notice">
+    <div class="footer-notice footer-cc-notice">
+      <CcIcons />
+      <p><small>{licence.pre}<a rel="license" href={licence.deed} data-css-underline="text"><span data-text-link-label>CC BY 4.0</span></a>{licence.post}</small></p>
+    </div>
+    <div class="footer-notice footer-eu-notice">
       <Image
         class="footer-eu-logo footer-eu-logo--light"
         src={euLogos.light}

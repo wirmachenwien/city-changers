@@ -3127,7 +3127,7 @@ html:not(.js-fold) .accordion-content {
   margin-block: 0.25rem;
 }
 
-.footer-eu-notice {
+.footer-notice {
   flex-basis: 100%;
   display: flex;
   flex-wrap: wrap;
@@ -3135,16 +3135,21 @@ html:not(.js-fold) .accordion-content {
   gap: 0.75rem 1rem;
 }
 
-.footer-eu-notice img {
+.footer-notice .cc-icons,
+.footer-notice .footer-eu-logo {
   inline-size: 10rem;
   block-size: auto;
+}
+
+.footer-cc-notice {
+  --cc-icon-size: 2rem;
 }
 
 .footer-eu-notice .footer-eu-logo--dark {
   display: none;
 }
 
-.footer-eu-notice p {
+.footer-notice p {
   flex: 1 1 30rem;
   margin: 0;
   max-inline-size: 90ch;
@@ -3152,7 +3157,7 @@ html:not(.js-fold) .accordion-content {
   line-height: 1.5;
 }
 
-.footer-eu-notice small {
+.footer-notice small {
   font-size: inherit;
 }
 
@@ -3180,11 +3185,6 @@ html:not(.js-fold) .accordion-content {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-}
-
-.footer-text .cc-line {
-  align-items: flex-start;
-  margin-block-start: 0.75rem;
 }
 
 .license-box {

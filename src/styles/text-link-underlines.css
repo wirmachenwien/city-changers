@@ -7,8 +7,8 @@
       text-decoration-line: none;
     }
     [data-css-underline="text"]:hover { --text-link-rule: var(--link-rule-link-hover); }
-    .footer-text [data-css-underline="text"] { --text-link-rule: var(--link-rule-ink-soft); }
-    .footer-text [data-css-underline="text"]:hover { --text-link-rule: var(--link-rule-footer-link-hover); }
+    .site-footer [data-css-underline="text"] { --text-link-rule: var(--link-rule-ink-soft); }
+    .site-footer [data-css-underline="text"]:hover { --text-link-rule: var(--link-rule-footer-link-hover); }
     [data-css-underline="text"] [data-text-link-label] {
       -webkit-box-decoration-break: clone;
       box-decoration-break: clone;
