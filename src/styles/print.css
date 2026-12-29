@@ -336,6 +336,7 @@ dl.glossary dt {
 }
 .title-page-partner--wirmachen-wien img { height: 18mm; }
 .title-page-contributors { margin: 0; }
+.title-page-contributors + .title-page-contributors { margin-top: 3mm; }
 .title-page-label {
   font-size: 7.5pt;
   color: var(--ink-soft);

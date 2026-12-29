@@ -28,6 +28,7 @@ WORK = {
     "creator": "CREATOR LINE MUST NOT APPEAR",
     "publisher": "PUBLISHER LINE MUST NOT APPEAR",
     "contributor": "Alice & Bob",
+    "designer": "Bernhard Hayden",
 }
 FILES = ["0-0-cover", "0-1-titlepage"]
 
@@ -64,6 +65,7 @@ class FrontmatterTest(unittest.TestCase):
             self.assertIn(f'alt="{organisation}"', title)
         self.assertIn("Alice &amp; Bob", title)
         self.assertIn('class="title-page-label">Contributors</span>', title)
+        self.assertIn('class="title-page-label">Design</span><br />Bernhard Hayden', title)
         self.assertNotIn(WORK["creator"], title)
         self.assertNotIn(WORK["publisher"], title)
         self.assertNotIn(WORK["subtitle"], title)

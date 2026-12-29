@@ -283,6 +283,8 @@ function sharedProjectMetadata() {
             type: string
           - name: contributor
             type: string
+          - name: designer
+            type: string
           - name: publisher
             type: string
           - name: rights

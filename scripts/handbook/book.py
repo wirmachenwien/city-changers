@@ -135,12 +135,16 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
             f'alt="{escape(partner["name"], quote=True)}" '
             f'width="{partner["width"]}" height="{partner["height"]}" /></a></li>'
         )
-    contributor = work.get("contributor", "")
-    credits = (
+    design_label = {"de": "Gestaltung", "de-x-einfach": "Gestaltung", "sl": "Oblikovanje"}.get(lang, "Design")
+    credits = "".join(
         '<p class="title-page-contributors">'
-        f'<span class="title-page-label">{escape(locale_text(lang, "metadata.contributor", "Contributors"))}</span>'
-        f'<br />{escape(contributor)}</p>'
-    ) if contributor else ""
+        f'<span class="title-page-label">{escape(label)}</span>'
+        f'<br />{escape(name)}</p>'
+        for label, name in (
+            (locale_text(lang, "metadata.contributor", "Contributors"), work.get("contributor")),
+            (design_label, work.get("designer")),
+        ) if name
+    )
     return (
         '<div class="title-page-details">'
         f'<ul class="title-page-partners">{"".join(marks)}</ul>{credits}'

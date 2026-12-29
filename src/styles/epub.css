@@ -281,6 +281,7 @@ figcaption {
 }
 .title-page-partner--wirmachen-wien img { height: 3.75rem; }
 .title-page-contributors { margin: 0; }
+.title-page-contributors + .title-page-contributors { margin-top: 0.75rem; }
 .title-page-label { font-size: 0.85rem; }
 .title-page-licence {
   border-top: 1px solid var(--line);

@@ -1,7 +1,5 @@
 ---
-// Official icons from https://mirrors.creativecommons.org/presskit/icons/
-import cc from '../assets/site/cc.svg?url';
-import by from '../assets/site/by.svg?url';
+import CcIcons from './CcIcons.astro';
 
 interface Props {
   href?: string;
@@ -10,7 +8,6 @@ interface Props {
 const { href = 'https://creativecommons.org/licenses/by/4.0/' } = Astro.props;
 ---
 <a class="cc-badge" href={href} rel="license">
-  <img src={cc} alt="" width="24" height="24" loading="lazy" decoding="async" />
-  <img src={by} alt="" width="24" height="24" loading="lazy" decoding="async" />
-  <slot><span class="visually-hidden">CC BY 4.0</span></slot>
+  <CcIcons />
+  <span class="visually-hidden">CC BY 4.0</span>
 </a>

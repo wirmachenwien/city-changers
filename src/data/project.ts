@@ -6,6 +6,7 @@ import raw from './project.json';
 const projectSchema = z.object({
   creator: z.string().optional().default(''),
   contributor: z.string().optional().default(''),
+  designer: z.string().optional().default(''),
   publisher: z.string().optional().default(''),
   rights: z.string().optional().default(''),
   date: z.string().optional().default(''),

@@ -12,7 +12,8 @@ import type { Language } from '../data/locales';
 import LanguageMenu from './LanguageMenu.astro';
 import PartnerLogos from './PartnerLogos.astro';
 import FeedbackLink from './FeedbackLink.astro';
-import CcBadge from './CcBadge.astro';
+import CcIcons from './CcIcons.astro';
+import licences from '../data/licence.json';
 import { textLinkMarkup } from '../lib/text-link-underlines.mjs';
 
 interface Props {
@@ -24,16 +25,11 @@ interface Props {
 }
 
 const { lang, kind, file, pageUrl, pageTitle } = Astro.props;
-// The entire footer line is a single HTML string (project credit per
-// language, falling back to the default project metadata).
+// Insert the page-specific feedback link before the legal notice in the CMS credit.
 const credit = textLinkMarkup(projectText(lang).credit);
-const deed = 'https://creativecommons.org/licenses/by/4.0/' + (lang.startsWith('de') ? 'deed.de' : '');
-const licence = {
-  de: 'Sofern nicht anders angegeben, darfst du die Inhalte dieses Handbuchs teilen und bearbeiten, wenn du die Urheber:innen nennst.',
-  'de-x-einfach': 'Du darfst die Inhalte teilen und ändern. Nenne dabei die Urheber. Für manche Inhalte gelten andere Regeln.',
-  en: 'Unless otherwise stated, you may share and adapt this handbook as long as you credit the authors.',
-  sl: 'Če ni navedeno drugače, lahko vsebine priročnika deliš in prirejaš, če navedeš avtorje.',
-}[lang];
+const legal = credit.search(/<a\b[^>]*\bhref="https:\/\/wirmachen\.wien\/impressum\/?"/i);
+const split = legal < 0 ? credit.length : legal;
+const licence = licences[lang];
 
 const euLogos = lang === 'de' || lang.startsWith('de-')
   ? { light: coFundedDe, dark: coFundedDeDark }
@@ -46,15 +42,18 @@ const euAlt = t(lang, 'eu-funding.alt');
   <div class="shell">
     <div class="footer-text">
       <PartnerLogos compact />
-      <p set:html={credit} />
+      <p>
+        <Fragment set:html={credit.slice(0, split).trimEnd()} />{' '}
+        <FeedbackLink {lang} {pageUrl} {pageTitle} inline />
+        {' '}<Fragment set:html={credit.slice(split)} />
+      </p>
       <p class="cc-line">
-        <CcBadge href={deed}><span>CC BY 4.0</span></CcBadge>
-        <span>{licence}</span>
+        <CcIcons />
+        <span>{licence.pre}<a rel="license" href={licence.deed} data-css-underline="text"><span data-text-link-label>CC BY 4.0</span></a>{licence.post}</span>
       </p>
     </div>
     <div class="footer-controls">
       <LanguageMenu {lang} {kind} {file} id="foot-language" />
-      <FeedbackLink {lang} {pageUrl} {pageTitle} />
     </div>
     <div class="footer-eu-notice">
       <Image
