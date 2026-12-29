@@ -342,9 +342,6 @@ dl.glossary dt {
   color: var(--ink-soft);
 }
 .title-page-licence {
-  display: flex;
-  align-items: flex-start;
-  gap: 4mm;
   border-top: 0.5pt solid var(--line);
   padding-top: 5mm;
   margin-top: 8mm;
@@ -352,11 +349,23 @@ dl.glossary dt {
   line-height: 1.5;
   color: var(--ink-soft);
 }
-.title-page-licence p { margin: 0; }
-.licence-icons {
+.title-page-notice {
+  display: flex;
+  align-items: center;
+  gap: 4mm;
+}
+.title-page-notice + .title-page-notice { margin-top: 4mm; }
+.title-page-notice p { margin: 0; flex: 1; }
+.title-page-notice a { white-space: nowrap; }
+.title-page-notice .funding-logo,
+.title-page-notice .licence-icons {
   flex: none;
+  width: 36mm;
+  height: auto;
+  text-align: right;
+}
+.licence-icons {
   white-space: nowrap;
-  margin-top: 0.5mm;
 }
 
 figure {

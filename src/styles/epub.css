@@ -289,11 +289,25 @@ figcaption {
   margin-top: 2rem;
   font-size: 0.85rem;
 }
-.title-page-licence p { margin: 0; }
-.licence-icons {
+.title-page-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  break-inside: avoid;
+}
+.title-page-notice + .title-page-notice { margin-top: 1rem; }
+.title-page-notice p { margin: 0; flex: 1 1 24rem; }
+.title-page-notice a { white-space: nowrap; }
+.title-page-notice .funding-logo,
+.title-page-notice .licence-icons {
   display: block;
+  width: 9rem;
+  height: auto;
+  text-align: right;
+}
+.licence-icons {
   white-space: nowrap;
-  margin-bottom: 0.75rem;
 }
 .licence-icons img {
   display: inline-block;

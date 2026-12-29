@@ -115,6 +115,7 @@ for (const lang of languages) {
     const euLight = document.querySelector('.footer-eu-notice .footer-eu-logo--light');
     const euDark = document.querySelector('.footer-eu-notice .footer-eu-logo--dark');
     assert.ok(euLight && euDark);
+    assert.ok(document.querySelector('.footer-eu-notice + .footer-cc-notice a[rel="license"]'));
     assert.match(euLight.getAttribute('src'), new RegExp(`co-funded-eu-${euStem}\\.[^/]+\\.webp$`));
     assert.match(euDark.getAttribute('src'), new RegExp(`co-funded-eu-${euStem}-dark\\.[^/]+\\.webp$`));
     for (const euLogo of [euLight, euDark]) {

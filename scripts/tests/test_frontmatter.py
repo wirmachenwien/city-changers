@@ -57,6 +57,8 @@ class FrontmatterTest(unittest.TestCase):
         heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", title, re.S).group(1)
         self.assertTrue(heading.strip().startswith("<img"))
         self.assertIn('class="title-page-details"', title)
+        self.assertIn('/co-funded-eu-en.png"', title)
+        self.assertLess(title.index('Erasmus+-funded'), title.index('/cc.svg'))
         self.assertIn('/cc.svg"', title)
         self.assertIn('/by.svg"', title)
         self.assertIn('>CC BY 4.0</a>', title)

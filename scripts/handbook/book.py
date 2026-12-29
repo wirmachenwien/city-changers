@@ -149,12 +149,19 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
             (design_label, work.get("designer")),
         ) if name
     )
+    eu_lang = "de" if lang.startswith("de") else lang
+    eu_logo = image_src(f"co-funded-eu-{eu_lang}.png")
     return (
         '<div class="title-page-details">'
         f'<ul class="title-page-partners">{"".join(marks)}</ul>{credits}'
         '<div class="title-page-licence">'
-        f'{licence_icons_html(image_src)}'
-        f'<div>{licence_html(lang, escape)}</div></div></div>'
+        '<div class="title-page-notice">'
+        f'<img class="funding-logo" src="{escape(eu_logo, quote=True)}" '
+        f'alt="{escape(locale_text(lang, "eu-funding.alt"), quote=True)}" />'
+        f'<p>{escape(locale_text(lang, "eu-funding.handbook"))}</p></div>'
+        '<div class="title-page-notice">'
+        f'{licence_icons_html(image_src)}{licence_html(lang, escape)}'
+        '</div></div></div>'
     )
 
 
