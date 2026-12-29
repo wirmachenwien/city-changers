@@ -18,7 +18,9 @@ const entries = (await bookToc(lang)).filter(entry => entry.file !== excludeFile
         {entry.chapterNumber !== undefined && (
           <span class="nav-chapter__number" aria-hidden="true" data-digits={String(entry.chapterNumber).length}>{entry.chapterNumber}</span>
         )}
-        <span>{entry.label.replace(/^\d+\.\s+/, '')}</span>
+        <span>{entry.chapterNumber !== undefined ? (
+          <><span class="visually-hidden">{entry.chapterNumber}. </span>{entry.label.replace(/^\d+\.\s+/, '')}</>
+        ) : entry.label}</span>
       </a>
     </li>
   ))}
