@@ -56,6 +56,9 @@ class FrontmatterTest(unittest.TestCase):
         heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", title, re.S).group(1)
         self.assertTrue(heading.strip().startswith("<img"))
         self.assertIn('class="title-page-details"', title)
+        self.assertIn('/cc.svg"', title)
+        self.assertIn('/by.svg"', title)
+        self.assertIn('>CC BY 4.0</a>', title)
         self.assertIn('class="title-page-partners"', title)
         for organisation in ["Wir machen Wien", "Changing Cities", "Prostorož"]:
             self.assertIn(f'alt="{organisation}"', title)
@@ -89,8 +92,7 @@ class FrontmatterTest(unittest.TestCase):
                             katex_font_files=lambda: [],
                             licence_html=lambda *_: ""), \
              patch.object(book, "add_font"), \
-             patch.object(book, "add_image", side_effect=lambda name: f"images/{name}"), \
-             patch.object(book, "cc_badge_html", return_value=""):
+             patch.object(book, "add_image", side_effect=lambda name: f"images/{name}"):
             book.build_chapters()
         self.check_markup(*(chapter["body"] for chapter in book.chapters))
 

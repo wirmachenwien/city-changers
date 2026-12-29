@@ -289,11 +289,17 @@ figcaption {
   font-size: 0.85rem;
 }
 .title-page-licence p { margin: 0; }
-.title-page-licence .title-page-cc {
-  width: 5rem;
-  height: auto;
+.licence-icons {
+  display: block;
+  white-space: nowrap;
   margin-bottom: 0.75rem;
 }
+.licence-icons img {
+  display: inline-block;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+.licence-icons img + img { margin-left: 0.25rem; }
 /* Component styles mirror the print stylesheet (src/styles/print.css):
    tip boxes, pull quotes, glossary lists, question boxes and tables.
    Deliberately absent here: printed link URLs (reader links are tappable)

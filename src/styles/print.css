@@ -352,10 +352,9 @@ dl.glossary dt {
   color: var(--ink-soft);
 }
 .title-page-licence p { margin: 0; }
-.title-page-licence .title-page-cc {
+.licence-icons {
   flex: none;
-  width: 18mm;
-  height: auto;
+  white-space: nowrap;
   margin-top: 0.5mm;
 }
 
@@ -723,10 +722,12 @@ table tbody tr:last-child > :last-child {
   margin: 8pt 0;
 }
 
-.cc-badge img {
-  width: 24mm;
+.licence-icons img {
+  width: 7mm;
+  height: 7mm;
   vertical-align: middle;
 }
+.licence-icons img + img { margin-left: 1mm; }
 
 /* Spoilers print revealed: paper has no click-to-reveal. */
 .spoiler {

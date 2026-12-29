@@ -108,6 +108,15 @@ def front_opener(lang: str) -> str:
     return front_opener_for_pages(PAGES, lang)
 
 
+def licence_icons_html(image_src: Callable[[str], str]) -> str:
+    """Keep the two marks together; the adjacent licence link supplies their text."""
+    icons = "".join(
+        f'<img src="{escape(image_src(name), quote=True)}" alt="" width="24" height="24" />'
+        for name in ("cc.svg", "by.svg")
+    )
+    return f'<span class="licence-icons">{icons}</span>'
+
+
 def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], str]) -> str:
     """Shared PDF/EPUB credits: partner marks, contributors and legal attribution.
 
@@ -136,8 +145,7 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
         '<div class="title-page-details">'
         f'<ul class="title-page-partners">{"".join(marks)}</ul>{credits}'
         '<div class="title-page-licence">'
-        f'<img class="title-page-cc" src="{escape(image_src("cc-by-88x31.png"), quote=True)}" '
-        'alt="CC BY 4.0" width="88" height="31" />'
+        f'{licence_icons_html(image_src)}'
         f'<div>{licence_html(lang, escape)}</div></div></div>'
     )
 

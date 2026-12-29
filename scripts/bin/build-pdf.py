@@ -48,6 +48,7 @@ from handbook.book import (
     render_math_html,
     resolve_jobs,
     resolve_color_tokens,
+    licence_icons_html,
     title_page_details_html,
 )
 from handbook.media import figure_video_export_url
@@ -174,10 +175,9 @@ def cover_resolution_warning(filename: str) -> str | None:
 
 
 def cc_badge_html() -> str:
-    src = image_uri("cc-by-88x31.png")
     return (
         '<p class="cc-badge">'
-        f'<img src="{src}" alt="CC BY 4.0" width="88" height="31"/> '
+        f'{licence_icons_html(image_uri)} '
         '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Wir machen Wien, '
         'Changing Cities &amp; Prostorož</p>'
     )
