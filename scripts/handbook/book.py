@@ -158,7 +158,7 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
         '<div class="title-page-notice">'
         f'<img class="funding-logo" src="{escape(eu_logo, quote=True)}" '
         f'alt="{escape(locale_text(lang, "eu-funding.alt"), quote=True)}" />'
-        f'<p>{escape(locale_text(lang, "eu-funding.handbook"))}</p></div>'
+        f'<p>{escape(locale_text(lang, "eu-funding.disclaimer"))}</p></div>'
         '<div class="title-page-notice">'
         f'{licence_icons_html(image_src)}{licence_html(lang, escape)}'
         '</div></div></div>'

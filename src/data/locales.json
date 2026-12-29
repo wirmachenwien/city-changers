@@ -4,7 +4,6 @@
     "local-name": "Deutsch in einfacher Sprache",
     "eu-funding": {
       "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+",
-      "handbook": "Erasmus+ ist ein Förderprogramm der Europäischen\u00a0Union. Es hat die Zusammenarbeit und die Workshops mitfinanziert. Die Ansichten in diesem Handbuch stammen von den Menschen, die die Texte geschrieben haben. Sie müssen nicht den Ansichten der Europäischen\u00a0Union entsprechen. Das gilt auch für die Europäische Exekutivagentur für Bildung und Kultur. Weder die Europäische\u00a0Union noch die Bewilligungsbehörde sind für diese Ansichten verantwortlich.",
       "disclaimer": "Die Europäische\u00a0Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen."
     },
     "nav": { "breadcrumb": "Dein Weg zur Seite", "menu": "Menü", "next": "Weiter", "previous": "Zurück", "toc": "Inhalt" },
@@ -32,7 +31,6 @@
     "direction": "ltr",
     "eu-funding": {
       "alt": "Kofinanziert von der Europäischen Union: Erasmus+",
-      "handbook": "Die Workshopreihe entstand im Rahmen einer Erasmus+-geförderten Zusammenarbeit. Die geäußerten Ansichten und Meinungen entsprechen den jeweiligen Autor:innen und spiegeln nicht zwingend die der Europäischen\u00a0Union oder der Europäischen Exekutivagentur für Bildung und Kultur wider. Weder die Europäische\u00a0Union noch die Bewilligungsbehörde können dafür verantwortlich gemacht werden.",
       "disclaimer": "Dieses Projekt wurde mit Unterstützung der Europäischen\u00a0Kommission finanziert. Diese Website gibt ausschließlich die Ansichten der Autor:innen wieder, und die Kommission kann nicht für die Verwendung der darin enthaltenen Informationen verantwortlich gemacht werden."
     },
     "local-name": "Deutsch",
@@ -156,7 +154,6 @@
     "direction": "ltr",
     "eu-funding": {
       "alt": "Co-funded by the European Union: Erasmus+",
-      "handbook": "The workshop series was developed through an Erasmus+-funded collaboration. The views and opinions expressed are those of the respective authors and do not necessarily reflect those of the European\u00a0Union or the European Education and Culture Executive Agency. Neither the European\u00a0Union nor the granting authority can be held responsible for them.",
       "disclaimer": "This project has been funded with support from the European\u00a0Commission. This website reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein."
     },
     "local-name": "English",
@@ -281,7 +278,6 @@
     "local-name": "Slovenščina",
     "eu-funding": {
       "alt": "Sofinancira Evropska unija: Erasmus+",
-      "handbook": "Serija delavnic je nastala v okviru sodelovanja, financiranega iz programa Erasmus+. Izražena stališča in mnenja so stališča in mnenja posameznih avtorjev ter ne odražajo nujno stališč Evropske\u00a0unije ali Evropske izvajalske agencije za izobraževanje in kulturo. Evropska\u00a0unija in organ, ki dodeli sredstva, zanje ne moreta odgovarjati.",
       "disclaimer": "Projekt je bil financiran s podporo Evropske\u00a0komisije. To spletno mesto odraža izključno stališča avtorjev. Komisija ni odgovorna za morebitno uporabo informacij, ki jih spletno mesto vsebuje."
     },
     "nav": {

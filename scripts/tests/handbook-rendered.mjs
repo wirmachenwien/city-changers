@@ -93,6 +93,16 @@ for (const lang of languages) {
     }
   });
 
+  test(`${lang}: the homepage repeats the localized footer funding notice before the licence`, () => {
+    const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
+    const { document } = parseHTML(read(`dist/${home}`));
+    const notice = JSON.parse(read('src/data/locales.json'))[lang]['eu-funding'].disclaimer;
+    assert.equal(document.querySelector('.footer-eu-notice p').textContent.trim(), notice);
+    const main = document.querySelector('main').textContent;
+    assert.ok(main.includes(notice));
+    assert.ok(main.indexOf(notice) < main.indexOf('CC BY 4.0'));
+  });
+
   test(`${lang}: homepage raster logos and figures use right-sized WebP variants`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
