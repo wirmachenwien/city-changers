@@ -281,6 +281,7 @@ figcaption {
 }
 .title-page-partner--wirmachen-wien img { height: 3.75rem; }
 .title-page-contributors { margin: 0; }
+.title-page-contributors + .title-page-contributors { margin-top: 0.75rem; }
 .title-page-label { font-size: 0.85rem; }
 .title-page-licence {
   border-top: 1px solid var(--line);
@@ -288,12 +289,34 @@ figcaption {
   margin-top: 2rem;
   font-size: 0.85rem;
 }
-.title-page-licence p { margin: 0; }
-.title-page-licence .title-page-cc {
-  width: 5rem;
-  height: auto;
-  margin-bottom: 0.75rem;
+.title-page-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  break-inside: avoid;
 }
+.title-page-notice + .title-page-notice { margin-top: 1rem; }
+.title-page-notice p { margin: 0; flex: 1 1 24rem; }
+.title-page-notice a { white-space: nowrap; }
+.title-page-notice .funding-logo,
+.title-page-notice .licence-icons {
+  display: block;
+  width: 9rem;
+  height: auto;
+  text-align: right;
+}
+.licence-icons {
+  white-space: nowrap;
+}
+.licence-icons img {
+  display: inline-block;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+.licence-icons img + img { margin-left: 0.25rem; }
+/* Match the EU artwork's 1/80-width transparent right margin. */
+.title-page-notice .licence-icons img:last-child { margin-right: 0.1125rem; }
 /* Component styles mirror the print stylesheet (src/styles/print.css):
    tip boxes, pull quotes, glossary lists, question boxes and tables.
    Deliberately absent here: printed link URLs (reader links are tappable)

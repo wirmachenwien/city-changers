@@ -17,6 +17,7 @@ import base64
 import html
 import io
 import mimetypes
+import os
 import posixpath
 import re
 import shutil
@@ -24,6 +25,7 @@ import sys
 import tempfile
 import uuid
 import zipfile
+from datetime import UTC, datetime
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
@@ -54,6 +56,7 @@ from handbook.book import (
     resolve_jobs,
     resolve_color_tokens,
     title_page_details_html,
+    validated_dates,
 )
 from handbook.media import figure_video_export_url
 from handbook.drawn import drawn_css, frame_paths, image_uri, media_svg
@@ -77,7 +80,7 @@ from handbook.mdx import (
     footnote_attrs,
     glossary_html,
     glossary_lang_html,
-    licence_html,
+    attribution_html,
     mascot_open_html,
     pullquote_html,
     question_html,
@@ -294,10 +297,7 @@ class EpubBook:
 
         text = FIGURE_RE.sub(figure, text)
         text = strip_static_handlers(text)
-        text = CCBADGE_RE.sub(
-            '<p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Wir machen Wien, Changing Cities &amp; Prostorož</p>',
-            text,
-        )
+        text = CCBADGE_RE.sub(f'<p>{attribution_html(self.lang)}</p>', text)
         text = FEATURE_OPEN_RE.sub(lambda m: feature_open_html(
             attrs(m.group(1)).get("title"), html.escape, tone=attrs(m.group(1)).get("tone", "default")), text)
         text = FEATURE_CLOSE_RE.sub('\n</div>\n', text)
@@ -347,17 +347,6 @@ class EpubBook:
     def render_markdown(self, md_text: str) -> str:
         # Render-time typographic quotes (source keeps straight quotes).
         return as_xhtml(render_math_html(markdown_to_html(self.convert_mdx(md_text), self.lang)))
-
-    def cc_badge_html(self) -> str:
-        """CC badge with packaged image for the print-only title page
-        (inline <CcBadge/> markers stay text-only per the deliberate
-        PDF/EPUB divergence noted in handbook/mdx.py)."""
-        href = html.escape(self.add_image("cc-by-88x31.png"), quote=True)
-        return (
-            f'<p><img src="{href}" alt="CC BY 4.0" /> '
-            '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Wir machen Wien, '
-            "Changing Cities &amp; Prostorož</p>"
-        )
 
     def add_chapter(self, slug: str, title: str, body: str) -> None:
         filename = f"{slug}.xhtml"
@@ -462,6 +451,14 @@ class EpubBook:
         )
 
     def opf_document(self) -> str:
+        # EPUB requires a modification timestamp even for undated publications.
+        published, modified = validated_dates(self.works)
+        if modified or published:
+            timestamp = f"{modified or published}T00:00:00Z"
+        else:
+            epoch = os.environ.get("SOURCE_DATE_EPOCH")
+            built = datetime.fromtimestamp(int(epoch), UTC) if epoch else datetime.now(UTC)
+            timestamp = built.strftime("%Y-%m-%dT%H:%M:%SZ")
         image_items = []
         for index, href in enumerate(self.images.values(), start=1):
             source_name = posixpath.basename(href)
@@ -504,8 +501,9 @@ class EpubBook:
                 f'<dc:publisher>{xml_escape(self.works.get("publisher", ""))}</dc:publisher>',
                 f'<dc:description>{xml_escape(self.works.get("description", ""))}</dc:description>',
                 f'<dc:rights>{xml_escape(self.works.get("rights", ""))}</dc:rights>',
+                f'<dc:date>{published}</dc:date>' if published else "",
                 subjects,
-                f'<meta property="dcterms:modified">{xml_escape(self.works.get("modified", self.works.get("date", "2026-09-03")))}T00:00:00Z</meta>',
+                f'<meta property="dcterms:modified">{xml_escape(timestamp)}</meta>',
                 "</metadata>",
                 "<manifest>",
                 '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',

@@ -48,6 +48,7 @@ from handbook.book import (
     render_math_html,
     resolve_jobs,
     resolve_color_tokens,
+    licence_icons_html,
     title_page_details_html,
 )
 from handbook.media import figure_video_export_url
@@ -75,7 +76,7 @@ from handbook.mdx import (
     footnote_attrs,
     glossary_html,
     glossary_lang_html,
-    licence_html,
+    attribution_html,
     mascot_open_html,
     pullquote_html,
     question_html,
@@ -173,13 +174,11 @@ def cover_resolution_warning(filename: str) -> str | None:
     )
 
 
-def cc_badge_html() -> str:
-    src = image_uri("cc-by-88x31.png")
+def cc_badge_html(lang: str) -> str:
     return (
         '<p class="cc-badge">'
-        f'<img src="{src}" alt="CC BY 4.0" width="88" height="31"/> '
-        '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Wir machen Wien, '
-        'Changing Cities &amp; Prostorož</p>'
+        f'{licence_icons_html(image_uri)} '
+        f'{attribution_html(lang)}</p>'
     )
 
 
@@ -262,7 +261,7 @@ def convert_mdx(text: str, lang: str = DEFAULT_LANG) -> str:
     text = SLIDESHOW_OPEN_RE.sub('\n\n<div class="slideshow">\n\n', text)
     text = SLIDESHOW_CLOSE_RE.sub('\n\n</div>\n\n', text)
     text = strip_static_handlers(text)
-    text = CCBADGE_RE.sub(cc_badge_html(), text)
+    text = CCBADGE_RE.sub(cc_badge_html(lang), text)
     text = FEATURE_OPEN_RE.sub(lambda m: feature_open_html(
         attrs(m.group(1)).get("title"), tone=attrs(m.group(1)).get("tone", "default")), text)
     text = FEATURE_CLOSE_RE.sub('\n</div>\n', text)

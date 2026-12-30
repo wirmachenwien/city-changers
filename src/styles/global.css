@@ -3108,10 +3108,6 @@ html:not(.js-fold) .accordion-content {
   inline-size: fit-content;
 }
 
-.footer-controls .feedback-link {
-  align-self: flex-end;
-}
-
 .footer-text {
   flex: 1 1 0;
   min-inline-size: 0;
@@ -3131,7 +3127,12 @@ html:not(.js-fold) .accordion-content {
   margin-block: 0.25rem;
 }
 
-.footer-eu-notice {
+.footer-text p a,
+.footer-cc-notice a {
+  white-space: nowrap;
+}
+
+.footer-notice {
   flex-basis: 100%;
   display: flex;
   flex-wrap: wrap;
@@ -3139,16 +3140,28 @@ html:not(.js-fold) .accordion-content {
   gap: 0.75rem 1rem;
 }
 
-.footer-eu-notice img {
+.footer-notice .cc-icons,
+.footer-notice .footer-eu-logo {
   inline-size: 10rem;
   block-size: auto;
+}
+
+.footer-cc-notice {
+  --cc-icon-size: 2rem;
+}
+
+.footer-cc-notice .cc-icons {
+  justify-content: flex-end;
+  /* Match the EU artwork's 1/80-width transparent right margin. */
+  padding-inline-end: 0.125rem;
+  color: var(--black);
 }
 
 .footer-eu-notice .footer-eu-logo--dark {
   display: none;
 }
 
-.footer-eu-notice p {
+.footer-notice p {
   flex: 1 1 30rem;
   margin: 0;
   max-inline-size: 90ch;
@@ -3156,7 +3169,7 @@ html:not(.js-fold) .accordion-content {
   line-height: 1.5;
 }
 
-.footer-eu-notice small {
+.footer-notice small {
   font-size: inherit;
 }
 
@@ -3171,18 +3184,15 @@ html:not(.js-fold) .accordion-content {
 /* ---------- Licence badge ---------- */
 
 .cc-badge {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  white-space: nowrap;
   vertical-align: middle;
   color: var(--ink);
 }
 
-.cc-badge img {
-  display: block;
-  block-size: 1.9375rem;
-  inline-size: auto;
-}
-
-/* Badge + trailing text on one vertically centred line. */
+/* Keep the marks beside the licence, including on narrow screens. */
 .cc-line {
   display: inline-flex;
   align-items: center;
@@ -3603,6 +3613,10 @@ input[type="search"]::placeholder {
   }
 }
 
+:root[data-theme="dark"] .footer-cc-notice .cc-icons {
+  color: var(--white);
+}
+
 :root[data-theme="dark"] .footer-eu-notice .footer-eu-logo--light {
   display: none;
 }
@@ -3612,6 +3626,10 @@ input[type="search"]::placeholder {
 }
 
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .footer-cc-notice .cc-icons {
+    color: var(--white);
+  }
+
   :root:not([data-theme]) .footer-eu-notice .footer-eu-logo--light {
     display: none;
   }
@@ -3698,6 +3716,10 @@ input[type="search"]::placeholder {
 
   .footer-eu-notice .footer-eu-logo--light {
     display: block !important;
+  }
+
+  .footer-cc-notice .cc-icons {
+    color: var(--black) !important;
   }
 
   body {

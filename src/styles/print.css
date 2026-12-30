@@ -336,14 +336,12 @@ dl.glossary dt {
 }
 .title-page-partner--wirmachen-wien img { height: 18mm; }
 .title-page-contributors { margin: 0; }
+.title-page-contributors + .title-page-contributors { margin-top: 3mm; }
 .title-page-label {
   font-size: 7.5pt;
   color: var(--ink-soft);
 }
 .title-page-licence {
-  display: flex;
-  align-items: flex-start;
-  gap: 4mm;
   border-top: 0.5pt solid var(--line);
   padding-top: 5mm;
   margin-top: 8mm;
@@ -351,12 +349,23 @@ dl.glossary dt {
   line-height: 1.5;
   color: var(--ink-soft);
 }
-.title-page-licence p { margin: 0; }
-.title-page-licence .title-page-cc {
+.title-page-notice {
+  display: flex;
+  align-items: center;
+  gap: 4mm;
+}
+.title-page-notice + .title-page-notice { margin-top: 4mm; }
+.title-page-notice p { margin: 0; flex: 1; }
+.title-page-notice a { white-space: nowrap; }
+.title-page-notice .funding-logo,
+.title-page-notice .licence-icons {
   flex: none;
-  width: 18mm;
+  width: 36mm;
   height: auto;
-  margin-top: 0.5mm;
+  text-align: right;
+}
+.licence-icons {
+  white-space: nowrap;
 }
 
 figure {
@@ -723,10 +732,14 @@ table tbody tr:last-child > :last-child {
   margin: 8pt 0;
 }
 
-.cc-badge img {
-  width: 24mm;
+.licence-icons img {
+  width: 7mm;
+  height: 7mm;
   vertical-align: middle;
 }
+.licence-icons img + img { margin-left: 1mm; }
+/* Match the EU artwork's 1/80-width transparent right margin. */
+.title-page-notice .licence-icons img:last-child { margin-right: 0.45mm; }
 
 /* Spoilers print revealed: paper has no click-to-reveal. */
 .spoiler {

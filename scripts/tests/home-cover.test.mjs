@@ -48,6 +48,6 @@ for (const lang of languages) {
     const prose = document.querySelector('main > [data-prose]');
     assert.ok(prose, `${lang}: remaining prose exists`);
     assert.equal(prose.querySelector('h1'), null, `${lang}: no duplicate h1 in prose`);
-    assert.ok(prose.firstElementChild?.classList.contains('mascot-box'), `${lang}: prose starts with mascot box`);
+    assert.equal(prose.firstElementChild?.tagName, 'H2', `${lang}: prose starts with the first section`);
   });
 }

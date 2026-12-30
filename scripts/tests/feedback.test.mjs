@@ -39,7 +39,14 @@ function chapterMeta(lang, chapter) {
 
 function assertFeedbackLink(link, expectedUrl, expectedTitle) {
   assert.ok(link, 'feedback link exists');
-  assert.ok(link.querySelector('svg.icon'), 'feedback link includes its icon');
+  if (link.closest('.site-footer')) {
+    assert.equal(link.querySelector('svg'), null);
+    assert.equal(link.nextElementSibling.getAttribute('href'), 'https://wirmachen.wien/impressum/');
+    assert.ok(link.parentElement.textContent.includes(`. ${link.textContent.trim()}. ${link.nextElementSibling.textContent}`));
+    assert.equal(link.getAttribute('data-css-underline'), 'text');
+  } else {
+    assert.ok(link.querySelector('svg.icon'), 'chapter feedback link includes its icon');
+  }
   const lang = link.ownerDocument.documentElement.lang;
   assert.equal(link.textContent.trim(), feedbackForms[lang].label);
   const url = new URL(link.getAttribute('href'), expectedUrl);
@@ -189,7 +196,7 @@ for (const lang of languages) {
     assert.ok(expectedTitle && expectedTitle !== 'index');
 
     assert.equal(document.querySelector('[data-feedback-embed]'), null);
-    assertFeedbackLink(document.querySelector('.footer-controls .lang-menu + a.feedback-link'), canonicalHref, expectedTitle);
+    assertFeedbackLink(document.querySelector('.footer-text a.feedback-link'), canonicalHref, expectedTitle);
     for (const selector of ['.side-nav', '.drawer']) {
       const links = document.querySelectorAll(`${selector} a[href$="/feedback.html"]`);
       assert.equal(links.length, 1);

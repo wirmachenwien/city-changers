@@ -2,7 +2,10 @@
   "de-x-einfach": {
     "direction": "ltr",
     "local-name": "Deutsch in einfacher Sprache",
-    "eu-funding": { "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+", "disclaimer": "Die Europäische Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen." },
+    "eu-funding": {
+      "alt": "Die Europäische Union unterstützt das Projekt: Erasmus+",
+      "disclaimer": "Die Europäische\u00a0Kommission hat dieses Projekt mitfinanziert. Auf dieser Website stehen die Ansichten der Menschen, die die Texte geschrieben haben. Die Kommission übernimmt keine Verantwortung für die Nutzung dieser Informationen."
+    },
     "nav": { "breadcrumb": "Dein Weg zur Seite", "menu": "Menü", "next": "Weiter", "previous": "Zurück", "toc": "Inhalt" },
     "input": { "submit": "Absenden", "close": "Schließen" },
     "errors": { "page-not-found": "Diese Seite gibt es nicht" },
@@ -28,9 +31,16 @@
     "direction": "ltr",
     "eu-funding": {
       "alt": "Kofinanziert von der Europäischen Union: Erasmus+",
-      "disclaimer": "Dieses Projekt wurde mit Unterstützung der Europäischen Kommission finanziert. Diese Website gibt ausschließlich die Ansichten der Autor:innen wieder, und die Kommission kann nicht für die Verwendung der darin enthaltenen Informationen verantwortlich gemacht werden."
+      "disclaimer": "Dieses Projekt wurde mit Unterstützung der Europäischen\u00a0Kommission finanziert. Diese Website gibt ausschließlich die Ansichten der Autor:innen wieder, und die Kommission kann nicht für die Verwendung der darin enthaltenen Informationen verantwortlich gemacht werden."
     },
     "local-name": "Deutsch",
+    "publication": {
+      "designer": "Gestaltung",
+      "published": "Veröffentlicht am",
+      "updated": "Aktualisiert am",
+      "format": "{day}. {month} {year}",
+      "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+    },
     "nav": {
       "breadcrumb": "Breadcrumb",
       "menu": "Menü",
@@ -151,9 +161,16 @@
     "direction": "ltr",
     "eu-funding": {
       "alt": "Co-funded by the European Union: Erasmus+",
-      "disclaimer": "This project has been funded with support from the European Commission. This website reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein."
+      "disclaimer": "This project has been funded with support from the European\u00a0Commission. This website reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein."
     },
     "local-name": "English",
+    "publication": {
+      "designer": "Design",
+      "published": "Published on",
+      "updated": "Updated on",
+      "format": "{day} {month} {year}",
+      "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    },
     "nav": {
       "breadcrumb": "Breadcrumb",
       "menu": "Menu",
@@ -273,6 +290,17 @@
   "sl": {
     "direction": "ltr",
     "local-name": "Slovenščina",
+    "publication": {
+      "designer": "Oblikovanje",
+      "published": "Objavljeno",
+      "updated": "Posodobljeno",
+      "format": "{day}. {month} {year}",
+      "months": ["januar", "februar", "marec", "april", "maj", "junij", "julij", "avgust", "september", "oktober", "november", "december"]
+    },
+    "eu-funding": {
+      "alt": "Sofinancira Evropska unija: Erasmus+",
+      "disclaimer": "Projekt je bil financiran s podporo Evropske\u00a0komisije. To spletno mesto odraža izključno stališča avtorjev. Komisija ni odgovorna za morebitno uporabo informacij, ki jih spletno mesto vsebuje."
+    },
     "nav": {
       "breadcrumb": "Drobtinice",
       "menu": "Meni",

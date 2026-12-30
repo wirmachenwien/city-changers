@@ -27,11 +27,13 @@ regardless of where Python is invoked from.
 from __future__ import annotations
 
 import argparse
+from datetime import date
 import functools
 from html import escape
 import json
 import re
 import subprocess
+import warnings
 from pathlib import Path
 from typing import Callable
 from color_registry import load_colors
@@ -77,6 +79,10 @@ def load_works() -> dict:
     works = json.loads(DATA.read_text(encoding="utf-8"))
     project = json.loads(PROJECT_DATA.read_text(encoding="utf-8"))
     for work in works.values():
+        # Match the website: only valid edition dates override project dates.
+        for field in ("date", "modified"):
+            if field in work and parse_publication_day(work, field) is None:
+                del work[field]
         for key, value in project.items():
             work.setdefault(key, value)
     return works
@@ -108,6 +114,58 @@ def front_opener(lang: str) -> str:
     return front_opener_for_pages(PAGES, lang)
 
 
+def licence_icons_html(image_src: Callable[[str], str]) -> str:
+    """Keep the two marks together; the adjacent licence link supplies their text."""
+    icons = "".join(
+        f'<img src="{escape(image_src(name), quote=True)}" alt="" width="24" height="24" />'
+        for name in ("cc.svg", "by.svg")
+    )
+    return f'<span class="licence-icons">{icons}</span>'
+
+
+def parse_publication_day(work: dict, field: str) -> date | None:
+    value = work.get(field)
+    if value is None or value == "":
+        return None
+    try:
+        parsed = date.fromisoformat(value)
+        # fromisoformat also accepts compact dates and ISO week dates.
+        if parsed.isoformat() == value:
+            return parsed
+    except (TypeError, ValueError):
+        pass
+    warnings.warn(f"Ignoring invalid {field} {value!r}; expected YYYY-MM-DD")
+    return None
+
+
+def validated_dates(work: dict) -> tuple[date | None, date | None]:
+    """Keep title-page dates and EPUB metadata on the same calendar-day policy."""
+    published = parse_publication_day(work, "date")
+    modified = parse_publication_day(work, "modified")
+    if published and modified and modified < published:
+        warnings.warn(f"Ignoring modified {modified} before publication date {published}")
+        modified = None
+    return published, modified
+
+
+def publication_dates(lang: str, work: dict) -> list[tuple[str, str]]:
+    """Keep the original publication date visible after later revisions."""
+    published, revised = validated_dates(work)
+    if not published:
+        return []
+    publication = locales_data()[lang.split("-")[0]]["publication"]
+
+    def format_date(value: date) -> str:
+        return publication["format"].format(
+            day=value.day, month=publication["months"][value.month - 1], year=value.year
+        )
+
+    dates = [(publication["published"], format_date(published))]
+    if revised and revised > published:
+        dates.append((publication["updated"], format_date(revised)))
+    return dates
+
+
 def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], str]) -> str:
     """Shared PDF/EPUB credits: partner marks, contributors and legal attribution.
 
@@ -126,19 +184,34 @@ def title_page_details_html(lang: str, work: dict, image_src: Callable[[str], st
             f'alt="{escape(partner["name"], quote=True)}" '
             f'width="{partner["width"]}" height="{partner["height"]}" /></a></li>'
         )
-    contributor = work.get("contributor", "")
-    credits = (
+    design_label = locale_text(lang.split("-")[0], "publication.designer")
+
+    def credit_names(names: str) -> str:
+        return ", ".join(escape(name.strip()).replace(" ", "\u00a0") for name in names.split(","))
+
+    credits = "".join(
         '<p class="title-page-contributors">'
-        f'<span class="title-page-label">{escape(locale_text(lang, "metadata.contributor", "Contributors"))}</span>'
-        f'<br />{escape(contributor)}</p>'
-    ) if contributor else ""
+        f'<span class="title-page-label">{escape(label)}</span>'
+        f'<br />{credit_names(name)}</p>'
+        for label, name in (
+            (locale_text(lang, "metadata.contributor", "Contributors"), work.get("contributor")),
+            (design_label, work.get("designer")),
+            *publication_dates(lang, work),
+        ) if name
+    )
+    eu_lang = "de" if lang.startswith("de") else lang
+    eu_logo = image_src(f"co-funded-eu-{eu_lang}.png")
     return (
         '<div class="title-page-details">'
         f'<ul class="title-page-partners">{"".join(marks)}</ul>{credits}'
         '<div class="title-page-licence">'
-        f'<img class="title-page-cc" src="{escape(image_src("cc-by-88x31.png"), quote=True)}" '
-        'alt="CC BY 4.0" width="88" height="31" />'
-        f'<div>{licence_html(lang, escape)}</div></div></div>'
+        '<div class="title-page-notice">'
+        f'<img class="funding-logo" src="{escape(eu_logo, quote=True)}" '
+        f'alt="{escape(locale_text(lang, "eu-funding.alt"), quote=True)}" />'
+        f'<p>{escape(locale_text(lang, "eu-funding.disclaimer"))}</p></div>'
+        '<div class="title-page-notice">'
+        f'{licence_icons_html(image_src)}{licence_html(lang)}'
+        '</div></div></div>'
     )
 
 

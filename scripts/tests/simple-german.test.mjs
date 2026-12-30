@@ -18,7 +18,7 @@ test('simple German is a complete, separately selectable edition', () => {
   const files = lang => readdirSync(new URL(`../../src/content/book/${lang}`, import.meta.url)).sort();
   assert.deepEqual(files(edition), files('de'));
   const home = read(`src/content/pages/${edition}/index.mdx`);
-  assert.match(home, /keine geprüfte Fassung in Leichter Sprache/);
+  assert.match(home, /^lang: de-x-einfach$/m);
   assert.match(home, /toolbox-city-changer-de-x-einfach\.pdf/);
   assert.match(home, /toolbox-city-changer-de-x-einfach\.epub/);
   for (const file of files(edition)) {

@@ -12,6 +12,8 @@ import type { Language } from '../data/locales';
 import LanguageMenu from './LanguageMenu.astro';
 import PartnerLogos from './PartnerLogos.astro';
 import FeedbackLink from './FeedbackLink.astro';
+import CcIcons from './CcIcons.astro';
+import LicenceNotice from './LicenceNotice.astro';
 import { textLinkMarkup } from '../lib/text-link-underlines.mjs';
 
 interface Props {
@@ -23,9 +25,10 @@ interface Props {
 }
 
 const { lang, kind, file, pageUrl, pageTitle } = Astro.props;
-// The entire footer line is a single HTML string (project credit per
-// language, falling back to the default project metadata).
+// Insert the page-specific feedback link before the legal notice in the CMS credit.
 const credit = textLinkMarkup(projectText(lang).credit);
+const legal = credit.search(/<a\b[^>]*\bhref="https:\/\/wirmachen\.wien\/impressum\/?"/i);
+const split = legal < 0 ? credit.length : legal;
 
 const euLogos = lang === 'de' || lang.startsWith('de-')
   ? { light: coFundedDe, dark: coFundedDeDark }
@@ -38,13 +41,16 @@ const euAlt = t(lang, 'eu-funding.alt');
   <div class="shell">
     <div class="footer-text">
       <PartnerLogos compact />
-      <p set:html={credit} />
+      <p>
+        <Fragment set:html={credit.slice(0, split).trimEnd()} />{' '}
+        <FeedbackLink {lang} {pageUrl} {pageTitle} inline />
+        {' '}<Fragment set:html={credit.slice(split)} />
+      </p>
     </div>
     <div class="footer-controls">
       <LanguageMenu {lang} {kind} {file} id="foot-language" />
-      <FeedbackLink {lang} {pageUrl} {pageTitle} />
     </div>
-    <div class="footer-eu-notice">
+    <div class="footer-notice footer-eu-notice">
       <Image
         class="footer-eu-logo footer-eu-logo--light"
         src={euLogos.light}
@@ -62,6 +68,10 @@ const euAlt = t(lang, 'eu-funding.alt');
         loading="lazy"
       />
       <p><small>{t(lang, 'eu-funding.disclaimer')}</small></p>
+    </div>
+    <div class="footer-notice footer-cc-notice">
+      <CcIcons />
+      <LicenceNotice {lang} footer />
     </div>
   </div>
 </footer>

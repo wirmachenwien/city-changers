@@ -1,0 +1,23 @@
+---
+// Official icons from https://mirrors.creativecommons.org/presskit/icons/
+import CC from '../assets/site/cc.svg';
+import BY from '../assets/site/by.svg';
+---
+<span class="cc-icons" aria-hidden="true">
+  <CC width="24" height="24" fill="currentColor" />
+  <BY width="24" height="24" fill="currentColor" />
+</span>
+
+<style>
+  .cc-icons {
+    display: inline-flex;
+    flex: none;
+    gap: 0.25rem;
+  }
+  .cc-icons :global(svg) {
+    inline-size: var(--cc-icon-size, 1.5rem);
+    block-size: var(--cc-icon-size, 1.5rem);
+  }
+  /* The white backing discs are only needed in standalone export assets. */
+  .cc-icons :global(circle) { display: none; }
+</style>

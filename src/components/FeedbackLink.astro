@@ -9,29 +9,33 @@ interface Props {
   pageUrl: string;
   pageTitle: string;
   gutterChapter?: string;
+  inline?: boolean;
 }
 
-const { lang, pageUrl, pageTitle, gutterChapter } = Astro.props;
+const { lang, pageUrl, pageTitle, gutterChapter, inline } = Astro.props;
 const gutter = Boolean(gutterChapter);
 const form = feedbackForms[lang];
 const chapter = bookUrl(lang, 'feedback');
 ---
 {form && pageUrl !== chapter && (
-  <a
-    class={gutter ? 'bookmark-pin is-pending' : 'feedback-link'}
-    href={`${chapter}?${gutterChapter ? new URLSearchParams({ chapter: gutterChapter }) : feedbackParams(canonical(pageUrl), pageTitle)}`}
-    data-bookmark-feedback={gutter || undefined}
-    title={gutter ? form.label : undefined}
-    aria-label={gutter ? form.label : undefined}
-    data-pagefind-ignore
-  >
-    <Icon name="feedback" />
-    {!gutter && <span>{form.label}</span>}
-  </a>
+  <>
+    <a
+      class={gutter ? 'bookmark-pin is-pending' : 'feedback-link'}
+      href={`${chapter}?${gutterChapter ? new URLSearchParams({ chapter: gutterChapter }) : feedbackParams(canonical(pageUrl), pageTitle)}`}
+      data-bookmark-feedback={gutter || undefined}
+      data-css-underline={inline ? 'text' : undefined}
+      title={gutter ? form.label : undefined}
+      aria-label={gutter ? form.label : undefined}
+      data-pagefind-ignore
+    >
+      {!inline && <Icon name="feedback" />}
+      {!gutter && <span data-text-link-label={inline || undefined}>{form.label}</span>}
+    </a>{inline && '.'}
+  </>
 )}
 
 <style>
-  .feedback-link {
+  .feedback-link:not([data-css-underline]) {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;

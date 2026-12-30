@@ -303,40 +303,18 @@ def glossary_lang_html(lang: str, data: dict, escape_fn: EscapeFn = _identity) -
     return f'\n\n<dl class="glossary">{items}</dl>\n'
 
 
-# Licence sentence for the print-only title page (PDF + EPUB builders).
-# Source texts match the Licence sections of the language start pages
-# (src/content/pages/<lang>/index.mdx), which the web keeps; print reuses
-# them here because the About page that carried them was removed.
-LICENCE_TEXT: dict[str, dict[str, str]] = {
-    "de-x-einfach": {
-        "deed": "https://creativecommons.org/licenses/by/4.0/deed.de",
-        "pre": "Für die Inhalte gilt in der Regel die Lizenz ",
-        "post": " von Wir machen Wien, Changing Cities und Prostorož. Ihr dürft die Inhalte teilen und bearbeiten. Dabei müsst ihr die Urheber nennen und die Bedingungen der Lizenz beachten. Für manche Inhalte gelten andere Angaben.",
-    },
-    "de": {
-        "deed": "https://creativecommons.org/licenses/by/4.0/deed.de",
-        "pre": "Sofern nicht anders angegeben, stehen die Inhalte dieses Handbuchs unter der Creative-Commons-Lizenz ",
-        "post": " Wir machen Wien, Changing Cities & Prostorož. Sie dürfen geteilt und bearbeitet werden, sofern die Urheber:innen genannt werden.",
-    },
-    "en": {
-        "deed": "https://creativecommons.org/licenses/by/4.0/",
-        "pre": "Unless stated otherwise, the contents of this handbook are licensed under the Creative Commons licence ",
-        "post": " by Wir machen Wien, Changing Cities, and Prostorož. You may share and adapt the contents as long as you give appropriate credit to the authors.",
-    },
-    "sl": {
-        "deed": "https://creativecommons.org/licenses/by/4.0/",
-        "pre": "Če ni navedeno drugače, so vsebine tega priročnika licencirane pod licenco Creative Commons ",
-        "post": " Wir machen Wien, Changing Cities & Prostorož. Vsebine lahko delite in prirejate, če navedete avtorje.",
-    },
-}
+# Shared with the front pages and website footer.
+LICENCE_TEXT = json.loads((ROOT / "src/data/licence.json").read_text(encoding="utf-8"))
 
 
-def licence_html(lang: str, escape_fn: EscapeFn = _identity) -> str:
-    """Licence sentence paragraph. The deed link stays markup so it
-    survives escaping of the surrounding prose."""
+def attribution_html(lang: str) -> str:
     entry = LICENCE_TEXT.get(lang, LICENCE_TEXT["en"])
-    link = f'<a href="{entry["deed"]}">CC BY 4.0</a>'
-    return f"<p>{escape_fn(entry['pre'])}{link}{escape_fn(entry['post'])}</p>"
+    return f'<a href="{escape(entry["deed"])}">CC BY 4.0</a> {escape(LICENCE_TEXT["attribution"])}'
+
+
+def licence_html(lang: str) -> str:
+    entry = LICENCE_TEXT.get(lang, LICENCE_TEXT["en"])
+    return f"<p>{escape(entry['pre'])} {attribution_html(lang)}. {escape(entry['post'])}</p>"
 
 
 def pullquote_html(match: re.Match[str], escape_fn: EscapeFn = _identity) -> str:

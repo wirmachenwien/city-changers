@@ -1,0 +1,15 @@
+---
+import type { Language } from '../data/locales';
+import licences from '../data/licence.json';
+
+interface Props {
+  lang: Language;
+  footer?: boolean;
+}
+
+const { lang, footer } = Astro.props;
+const licence = licences[lang];
+const explanation = !footer && 'frontpage' in licence ? licence.frontpage : licence.post;
+---
+<!-- Keep the attribution uninterrupted by the prose renderer's external-link icon. -->
+<p>{licence.pre}{' '}<a rel="license" href={licence.deed} data-external-link data-css-underline="text"><span data-text-link-label>CC BY 4.0</span></a>{' '}{licences.attribution}. {explanation}</p>

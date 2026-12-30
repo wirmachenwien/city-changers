@@ -93,6 +93,20 @@ for (const lang of languages) {
     }
   });
 
+  test(`${lang}: the homepage repeats the localized footer funding notice before the licence`, () => {
+    const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
+    const { document } = parseHTML(read(`dist/${home}`));
+    const notice = JSON.parse(read('src/data/locales.json'))[lang]['eu-funding'].disclaimer;
+    assert.equal(document.querySelector('.footer-eu-notice p').textContent.trim(), notice);
+    const main = document.querySelector('main').textContent;
+    assert.ok(main.includes(notice));
+    assert.ok(main.indexOf(notice) < main.indexOf('CC BY 4.0'));
+    for (const selector of ['main', '.footer-cc-notice']) {
+      const text = document.querySelector(selector).textContent.replaceAll('\u00a0', ' ');
+      assert.ok(text.includes('CC BY 4.0 Wir machen Wien, Changing Cities & Prostorož.'));
+    }
+  });
+
   test(`${lang}: homepage raster logos and figures use right-sized WebP variants`, () => {
     const home = lang === defaultLang ? 'index.html' : `${lang}/index.html`;
     const { document } = parseHTML(read(`dist/${home}`));
@@ -115,6 +129,7 @@ for (const lang of languages) {
     const euLight = document.querySelector('.footer-eu-notice .footer-eu-logo--light');
     const euDark = document.querySelector('.footer-eu-notice .footer-eu-logo--dark');
     assert.ok(euLight && euDark);
+    assert.ok(document.querySelector('.footer-eu-notice + .footer-cc-notice a[rel="license"]'));
     assert.match(euLight.getAttribute('src'), new RegExp(`co-funded-eu-${euStem}\\.[^/]+\\.webp$`));
     assert.match(euDark.getAttribute('src'), new RegExp(`co-funded-eu-${euStem}-dark\\.[^/]+\\.webp$`));
     for (const euLogo of [euLight, euDark]) {
@@ -273,7 +288,7 @@ test('de-x-einfach: playback and audiobook use only the separately narrated edit
     } else assert.equal(audio, null);
   }
   const { document } = parseHTML(read('dist/de-x-einfach/index.html'));
-  assert.match(document.querySelector('main').textContent, /keine geprüfte Fassung in Leichter Sprache/);
+  assert.doesNotMatch(document.querySelector('main').textContent, /keine geprüfte Fassung in Leichter Sprache/);
   const book = publication.audiobooks.find(b => b.lang === 'de-x-einfach');
   const download = document.querySelector('a[href$=".m4b"]');
   if (book) {

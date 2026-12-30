@@ -1,0 +1,24 @@
+{
+  "attribution": "Wir\u00a0machen\u00a0Wien, Changing\u00a0Cities & Prostorož",
+  "de-x-einfach": {
+    "deed": "https://creativecommons.org/licenses/by/4.0/deed.de",
+    "pre": "Für die meisten Inhalte gilt diese Lizenz:",
+    "post": "Ihr dürft die Inhalte teilen und bearbeiten. Dabei müsst ihr die Urheber nennen und die Bedingungen der Lizenz beachten. Für manche Inhalte gelten andere Regeln.",
+    "frontpage": "Eine Lizenz legt fest, wie du Inhalte nutzen darfst. Du darfst sie teilen und bearbeiten. Dabei musst du die drei genannten Organisationen als Urheber nennen. Beachte auch die weiteren Bedingungen der Lizenz. Für manche Inhalte stehen eigene Angaben dabei. Dann gelten diese Angaben."
+  },
+  "de": {
+    "deed": "https://creativecommons.org/licenses/by/4.0/deed.de",
+    "pre": "Sofern nicht anders angegeben, gilt für die Inhalte dieses Handbuchs folgende Creative\u2011Commons-Lizenz:",
+    "post": "Die Inhalte dürfen geteilt und bearbeitet werden, sofern die Urheber:innen genannt werden."
+  },
+  "en": {
+    "deed": "https://creativecommons.org/licenses/by/4.0/",
+    "pre": "Unless stated otherwise, the following Creative\u00a0Commons licence applies to this handbook:",
+    "post": "You may share and adapt the contents as long as you give appropriate credit to the authors."
+  },
+  "sl": {
+    "deed": "https://creativecommons.org/licenses/by/4.0/",
+    "pre": "Če ni navedeno drugače, za vsebine tega priročnika velja naslednja licenca Creative\u00a0Commons:",
+    "post": "Vsebine lahko delite in prirejate, če navedete avtorje."
+  }
+}
