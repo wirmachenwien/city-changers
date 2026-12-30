@@ -79,6 +79,10 @@ def load_works() -> dict:
     works = json.loads(DATA.read_text(encoding="utf-8"))
     project = json.loads(PROJECT_DATA.read_text(encoding="utf-8"))
     for work in works.values():
+        # Match the website: only valid edition dates override project dates.
+        for field in ("date", "modified"):
+            if field in work and parse_publication_day(work, field) is None:
+                del work[field]
         for key, value in project.items():
             work.setdefault(key, value)
     return works
@@ -119,23 +123,25 @@ def licence_icons_html(image_src: Callable[[str], str]) -> str:
     return f'<span class="licence-icons">{icons}</span>'
 
 
+def parse_publication_day(work: dict, field: str) -> date | None:
+    value = work.get(field)
+    if value is None or value == "":
+        return None
+    try:
+        parsed = date.fromisoformat(value)
+        # fromisoformat also accepts compact dates and ISO week dates.
+        if parsed.isoformat() == value:
+            return parsed
+    except (TypeError, ValueError):
+        pass
+    warnings.warn(f"Ignoring invalid {field} {value!r}; expected YYYY-MM-DD")
+    return None
+
+
 def validated_dates(work: dict) -> tuple[date | None, date | None]:
     """Keep title-page dates and EPUB metadata on the same calendar-day policy."""
-    def parse(field: str) -> date | None:
-        value = work.get(field)
-        if value is None or value == "":
-            return None
-        try:
-            parsed = date.fromisoformat(value)
-            # fromisoformat also accepts compact dates and ISO week dates.
-            if parsed.isoformat() == value:
-                return parsed
-        except (TypeError, ValueError):
-            pass
-        warnings.warn(f"Ignoring invalid {field} {value!r}; expected YYYY-MM-DD")
-        return None
-
-    published, modified = parse("date"), parse("modified")
+    published = parse_publication_day(work, "date")
+    modified = parse_publication_day(work, "modified")
     if published and modified and modified < published:
         warnings.warn(f"Ignoring modified {modified} before publication date {published}")
         modified = None
