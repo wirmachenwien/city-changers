@@ -7,6 +7,7 @@
 import { z } from 'zod';
 import { languages } from '../../handbook.config.ts';
 import { project } from './project';
+import { orderedDates, publicationFields } from './publication-dates';
 import raw from './works.json';
 import type { Language } from './locales';
 
@@ -33,8 +34,7 @@ const workSchema = z.object({
   publisher: z.string().optional().default(''),
   rights: z.string().optional().default(''),
   language: z.string(),
-  date: z.string().optional().default(''),
-  modified: z.string().optional().default(''),
+  ...publicationFields,
   type: z.string().optional().default(''),
   subject: z.string().optional().default(''),
   identifier: z.string().optional().default(''),
@@ -64,8 +64,7 @@ for (const work of Object.values(works)) {
     contributor: work.contributor || project.contributor,
     publisher: work.publisher || project.publisher,
     rights: work.rights || project.rights,
-    date: work.date || project.date,
-    modified: work.modified || project.modified,
+    ...orderedDates(work.date || project.date, work.modified || project.modified),
     identifier: work.identifier || project.identifier,
   });
 }

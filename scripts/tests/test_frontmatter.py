@@ -24,6 +24,7 @@ def load_builder(name):
 PDF = load_builder("build-pdf")
 EPUB = load_builder("build-epub")
 from handbook.book import publication_dates
+from handbook import book as handbook
 TITLE = 'Toolbox & "City" Changers'
 WORK = {
     "title": TITLE,
@@ -39,6 +40,28 @@ FILES = ["0-0-cover", "0-1-titlepage"]
 
 
 class FrontmatterTest(unittest.TestCase):
+    def test_bad_edition_overrides_inherit_project_dates_before_ordering(self):
+        editions = {
+            "en": {"date": "29.12.2026", "modified": None},
+            "de": {"date": "", "modified": "2027-01-02"},
+            "sl": {"date": "2027-01-03", "modified": "2027-02-29"},
+        }
+        with patch.object(handbook, "DATA") as data, patch.object(handbook, "PROJECT_DATA") as project:
+            data.read_text.return_value = json.dumps(editions)
+            project.read_text.return_value = json.dumps(WORK)
+            with self.assertWarnsRegex(UserWarning, "Ignoring invalid date"):
+                works = handbook.load_works.__wrapped__()
+        title = handbook.title_page_details_html("en", works["en"], str)
+        self.assertIn("29\u00a0December\u00a02026", title)
+        opf = EPUB.EpubBook("en", works["en"], Path("unused.epub")).opf_document()
+        self.assertIn("<dc:date>2026-12-29</dc:date>", opf)
+        self.assertIn('dcterms:modified">2026-12-29T00:00:00Z', opf)
+        self.assertEqual(publication_dates("de", works["de"]), [
+            ("Veröffentlicht am", "29. Dezember 2026"), ("Aktualisiert am", "2. Januar 2027"),
+        ])
+        with self.assertWarnsRegex(UserWarning, "before publication"):
+            self.assertEqual(publication_dates("sl", works["sl"]), [("Objavljeno", "3. januar 2027")])
+
     def test_epub_dates(self):
         for fields, expected in [
             ({}, "1970-01-01T00:00:00Z"),
@@ -59,6 +82,24 @@ class FrontmatterTest(unittest.TestCase):
             opf = EPUB.EpubBook("en", {"title": TITLE}, Path("unused.epub")).opf_document()
             timestamp = re.search(r'dcterms:modified">([^<]+)', opf)[1]
             self.assertTrue(start <= datetime.fromisoformat(timestamp) <= datetime.now(UTC))
+
+    def test_invalid_dates_do_not_break_title_pages_or_leak_into_epub_metadata(self):
+        for fields, published, modified in [
+            ({"date": "29.12.2026"}, None, "1970-01-01"),
+            ({"date": "20261229", "modified": "2026-12-30"}, None, "2026-12-30"),
+            ({"modified": "2026-02-29"}, None, "1970-01-01"),
+            ({"date": "2024-02-29", "modified": "30.12.2026"}, "2024-02-29", "2024-02-29"),
+            ({"date": "2024-02-29", "modified": "2023-01-01"}, "2024-02-29", "2024-02-29"),
+        ]:
+            with self.subTest(fields=fields), patch.dict(os.environ, SOURCE_DATE_EPOCH="0"):
+                with self.assertWarnsRegex(UserWarning, "Ignoring"):
+                    dates = publication_dates("en", fields)
+                self.assertEqual(dates, [("Published on", "29 February 2024")] if published else [])
+                book = EPUB.EpubBook("en", {"title": TITLE, **fields}, Path("unused.epub"))
+                with self.assertWarnsRegex(UserWarning, "Ignoring"):
+                    opf = book.opf_document()
+                self.assertIn(f'<meta property="dcterms:modified">{modified}T00:00:00Z</meta>', opf)
+                self.assertEqual(re.findall(r"<dc:date>(.*?)</dc:date>", opf), [published] if published else [])
 
     def test_revision_keeps_the_release_date(self):
         for lang, label, revision in [
