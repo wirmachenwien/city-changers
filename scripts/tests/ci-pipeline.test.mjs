@@ -28,7 +28,7 @@ test('PR and production use the same unconditional validation action and build e
   assert.equal(ci.on.pull_request?.paths, undefined);
   assert.equal(ci.on.pull_request?.['paths-ignore'], undefined);
   assert.deepEqual(ci.jobs.build.steps.map(step => step.uses), [
-    'actions/checkout@v4', action, 'actions/upload-artifact@v4',
+    'actions/checkout@v7', action, 'actions/upload-artifact@v7',
   ]);
 });
 
