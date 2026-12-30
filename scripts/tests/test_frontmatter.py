@@ -60,6 +60,24 @@ class FrontmatterTest(unittest.TestCase):
             timestamp = re.search(r'dcterms:modified">([^<]+)', opf)[1]
             self.assertTrue(start <= datetime.fromisoformat(timestamp) <= datetime.now(UTC))
 
+    def test_invalid_dates_do_not_break_title_pages_or_leak_into_epub_metadata(self):
+        for fields, published, modified in [
+            ({"date": "29.12.2026"}, None, "1970-01-01"),
+            ({"date": "20261229", "modified": "2026-12-30"}, None, "2026-12-30"),
+            ({"modified": "2026-02-29"}, None, "1970-01-01"),
+            ({"date": "2024-02-29", "modified": "30.12.2026"}, "2024-02-29", "2024-02-29"),
+            ({"date": "2024-02-29", "modified": "2023-01-01"}, "2024-02-29", "2024-02-29"),
+        ]:
+            with self.subTest(fields=fields), patch.dict(os.environ, SOURCE_DATE_EPOCH="0"):
+                with self.assertWarnsRegex(UserWarning, "Ignoring"):
+                    dates = publication_dates("en", fields)
+                self.assertEqual(dates, [("Published on", "29 February 2024")] if published else [])
+                book = EPUB.EpubBook("en", {"title": TITLE, **fields}, Path("unused.epub"))
+                with self.assertWarnsRegex(UserWarning, "Ignoring"):
+                    opf = book.opf_document()
+                self.assertIn(f'<meta property="dcterms:modified">{modified}T00:00:00Z</meta>', opf)
+                self.assertEqual(re.findall(r"<dc:date>(.*?)</dc:date>", opf), [published] if published else [])
+
     def test_revision_keeps_the_release_date(self):
         for lang, label, revision in [
             ("de", "Aktualisiert am", "3. März 2027"),

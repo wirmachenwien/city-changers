@@ -56,6 +56,7 @@ from handbook.book import (
     resolve_jobs,
     resolve_color_tokens,
     title_page_details_html,
+    validated_dates,
 )
 from handbook.media import figure_video_export_url
 from handbook.drawn import drawn_css, frame_paths, image_uri, media_svg
@@ -451,9 +452,9 @@ class EpubBook:
 
     def opf_document(self) -> str:
         # EPUB requires a modification timestamp even for undated publications.
-        modified = self.works.get("modified") or self.works.get("date")
-        if modified:
-            timestamp = f"{modified}T00:00:00Z"
+        published, modified = validated_dates(self.works)
+        if modified or published:
+            timestamp = f"{modified or published}T00:00:00Z"
         else:
             epoch = os.environ.get("SOURCE_DATE_EPOCH")
             built = datetime.fromtimestamp(int(epoch), UTC) if epoch else datetime.now(UTC)
@@ -500,7 +501,7 @@ class EpubBook:
                 f'<dc:publisher>{xml_escape(self.works.get("publisher", ""))}</dc:publisher>',
                 f'<dc:description>{xml_escape(self.works.get("description", ""))}</dc:description>',
                 f'<dc:rights>{xml_escape(self.works.get("rights", ""))}</dc:rights>',
-                f'<dc:date>{xml_escape(self.works["date"])}</dc:date>' if self.works.get("date") else "",
+                f'<dc:date>{published}</dc:date>' if published else "",
                 subjects,
                 f'<meta property="dcterms:modified">{xml_escape(timestamp)}</meta>',
                 "</metadata>",

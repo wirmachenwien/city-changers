@@ -2,6 +2,7 @@
 // PagesCMS); this module validates it and exposes typed access.
 import { z } from 'zod';
 import raw from './project.json';
+import { publicationFields } from './publication-dates';
 
 const projectSchema = z.object({
   creator: z.string().optional().default(''),
@@ -9,8 +10,7 @@ const projectSchema = z.object({
   designer: z.string().optional().default(''),
   publisher: z.string().optional().default(''),
   rights: z.string().optional().default(''),
-  date: z.string().optional().default(''),
-  modified: z.string().optional().default(''),
+  ...publicationFields,
   identifier: z.string().optional().default(''),
 });
 

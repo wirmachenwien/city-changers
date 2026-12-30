@@ -33,6 +33,7 @@ from html import escape
 import json
 import re
 import subprocess
+import warnings
 from pathlib import Path
 from typing import Callable
 from color_registry import load_colors
@@ -118,12 +119,34 @@ def licence_icons_html(image_src: Callable[[str], str]) -> str:
     return f'<span class="licence-icons">{icons}</span>'
 
 
+def validated_dates(work: dict) -> tuple[date | None, date | None]:
+    """Keep title-page dates and EPUB metadata on the same calendar-day policy."""
+    def parse(field: str) -> date | None:
+        value = work.get(field)
+        if value is None or value == "":
+            return None
+        try:
+            parsed = date.fromisoformat(value)
+            # fromisoformat also accepts compact dates and ISO week dates.
+            if parsed.isoformat() == value:
+                return parsed
+        except (TypeError, ValueError):
+            pass
+        warnings.warn(f"Ignoring invalid {field} {value!r}; expected YYYY-MM-DD")
+        return None
+
+    published, modified = parse("date"), parse("modified")
+    if published and modified and modified < published:
+        warnings.warn(f"Ignoring modified {modified} before publication date {published}")
+        modified = None
+    return published, modified
+
+
 def publication_dates(lang: str, work: dict) -> list[tuple[str, str]]:
     """Keep the original publication date visible after later revisions."""
-    if not work.get("date"):
+    published, revised = validated_dates(work)
+    if not published:
         return []
-    published = date.fromisoformat(work["date"])
-    revised = date.fromisoformat(work["modified"]) if work.get("modified") else published
     publication = locales_data()[lang.split("-")[0]]["publication"]
 
     def format_date(value: date) -> str:
@@ -132,7 +155,7 @@ def publication_dates(lang: str, work: dict) -> list[tuple[str, str]]:
         )
 
     dates = [(publication["published"], format_date(published))]
-    if revised > published:
+    if revised and revised > published:
         dates.append((publication["updated"], format_date(revised)))
     return dates
 

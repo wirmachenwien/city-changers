@@ -290,9 +290,17 @@ function sharedProjectMetadata() {
           - name: rights
             type: text
           - name: date
-            type: string
+            label: Publication date
+            type: date
+            default: ""
+            options:
+              format: yyyy-MM-dd
           - name: modified
-            type: string
+            label: Last updated
+            type: date
+            default: ""
+            options:
+              format: yyyy-MM-dd
           - name: identifier
             type: string
 `;
