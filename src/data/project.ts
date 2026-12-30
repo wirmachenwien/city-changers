@@ -8,6 +8,8 @@ const projectSchema = z.object({
   creator: z.string().optional().default(''),
   contributor: z.string().optional().default(''),
   designer: z.string().optional().default(''),
+  legalUrl: z.httpUrl(),
+  repositoryUrl: z.httpUrl(),
   publisher: z.string().optional().default(''),
   rights: z.string().optional().default(''),
   ...publicationFields,

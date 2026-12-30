@@ -3,7 +3,7 @@
 // *titles* come from the MDX frontmatter of the book collection and are
 // resolved in ./book-toc.ts (server-only, build-time). This module stays
 // client-safe (no astro:content import) because lib/i18n.ts reads the book
-// title/description/credit for the site chrome.
+// title and description for the site chrome.
 import { z } from 'zod';
 import { languages } from '../../handbook.config.ts';
 import { project } from './project';
@@ -25,7 +25,11 @@ const workSchema = z.object({
   creator: z.string().optional().default(''),
   contributor: z.string().optional().default(''),
   description: z.string().optional().default(''),
-  credit: z.string().optional().default(''),
+  footer: z.object({
+    credit: z.string().min(1),
+    conjunction: z.string().min(1),
+    legal: z.string().min(1),
+  }),
   image: z.string().optional().default(''),
   publisher: z.string().optional().default(''),
   rights: z.string().optional().default(''),

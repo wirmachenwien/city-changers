@@ -29,16 +29,12 @@ export function htmlDir(lang: Language): 'ltr' | 'rtl' {
   return getLocale(lang).direction === 'rtl' ? 'rtl' : 'ltr';
 }
 
-/** Project name/description/credit for the active language.
- *  The single Title/Description/Credit fields in works.json serve both the
- *  site chrome and the book metadata. Languages without their own block fall
- *  back to English. */
-export function projectText(lang: Language): { name: string; description: string; credit: string } {
+/** Project name and description for the active language, with English fallback. */
+export function projectText(lang: Language): { name: string; description: string } {
   const work = getWork(lang) ?? getWork(ENGLISH_LANG);
   const fallback = getWork(ENGLISH_LANG);
   return {
     name: work.title || fallback.title,
     description: work.description || fallback.description,
-    credit: work.credit || fallback.credit,
   };
 }
